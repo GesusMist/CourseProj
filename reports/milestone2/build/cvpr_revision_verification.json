@@ -1,0 +1,61 @@
+{
+  "kind": "cvpr_proposal_style_report_revision_verification",
+  "status": "passed",
+  "observed_utc": "2026-11-02T05:50:18.055698+00:00",
+  "review_date_local": "2026-11-01",
+  "timezone": "America/Chicago",
+  "report_pages": 4,
+  "cited_references": 10,
+  "latex_passes": 2,
+  "auxiliary_references_stable": true,
+  "report_sha256": "7974a902a1acab840fbb2cde04826907c562f9a31b580ea8cde09c039bdf13b8",
+  "source_sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1",
+  "references_sha256": "f2c24b8ec3c19f5f3f47543029cbdbab0319c770887b562663777d7fc3cec658",
+  "official_template_provenance": "cvpr_template_provenance.json",
+  "proposal_source_sha256": "834f114a0c524a3d856f35e00d5befe10afebda33568e29eda5bfd3748f6af75",
+  "proposal_pdf_sha256": "2dfbb22fe669e8373e09cfcb6dbda1ed48307423d97be0685066f2abeaae06fe",
+  "proposal_phrases_retained_verbatim_after_whitespace_normalization": [
+    "We study whether a pretrained action-conditioned video diffusion model can be improved at inference time without additional training.",
+    "Starting from the same initial scene, the frozen model generates paired futures under different actions.",
+    "Can a frozen action-conditioned video diffusion model be corrected during sampling using feedback from paired futures generated under different actions?",
+    "Simply making the videos similar is not enough, because a nearly frozen video could score as consistent while ignoring both actions.",
+    "The corrected latent is then returned to the normal denoising process."
+  ],
+  "scientific_evidence_unchanged": true,
+  "tested_python_source_unchanged": "4f55e2d9ca76b88ecf4a410ee3725800148a1433a8a682f5a31c8a6676ef107a",
+  "reference_corrections": [
+    "IRASim ICCV pages added",
+    "TITAN-Guide publisher Alignment title spelling and ICCV pages",
+    "WorldForge CVPR pages and publisher URL",
+    "WMReward updated from arXiv-only to published CVPR proceedings entry",
+    "Ctrl-World official ICLR proceedings URL",
+    "Full verified DROID author list retained; all author spellings checked"
+  ],
+  "audits": [
+    {
+      "path": "docs/environment/reference_recheck_a.json",
+      "sha256": "66bd4402b08581cee73763df3cb077cf3d76cb2d984e2a8e527ebf6444a81fd4"
+    },
+    {
+      "path": "docs/environment/reference_recheck_b.json",
+      "sha256": "3eb116c46b7108a32b5cea427cefcad00f078063a4ffd4f8cf768a3b7bd03a6c"
+    },
+    {
+      "path": "docs/environment/reference_recheck_final.json",
+      "sha256": "baadd80018449c4bf06d95927bf4ed102d6d72a9dfb61ee17a473765c1bf90db"
+    },
+    {
+      "path": "docs/environment/cvpr_report_scientific_audit.json",
+      "sha256": "fa1f05cab74c747726e459b2bfe4f86ec55e3a76931f78425e7209c2b99b345b"
+    },
+    {
+      "path": "docs/environment/cvpr_rendered_references_check.json",
+      "sha256": "7d91c0c312946a27709ac7a301beb63aa43a00a77de83b58292f05b1f0662b3d"
+    }
+  ],
+  "visual_review_sha256": "27fa7d80da6dedb7268f13a6633e9feefe6b13801e6bb79a5039ed7b63ab27e1",
+  "author_review": "pending",
+  "previous_report_checkpoint": "pre_cvpr_checkpoint/",
+  "previous_full_archive_unchanged": "artifacts/milestone2_expanded_20261101.tar.gz",
+  "report_only_package": "artifacts/milestone2_cvpr_report_20261101.zip"
+}

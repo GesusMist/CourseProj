@@ -1,0 +1,62 @@
+{
+  "kind": "paired_unguided_report_snapshot",
+  "run_id": "ea79c011d7c106f54e63",
+  "sources": [
+    {
+      "source": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/ea79c011d7c106f54e63/run.json",
+      "report_copy": "evidence/paired_run.json",
+      "sha256": "9090cfdbe773a216ade5b63ac8f31caa4368a1a55c7a4a2101a936cb836ec727"
+    },
+    {
+      "source": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/ea79c011d7c106f54e63/paired_metrics.json",
+      "report_copy": "evidence/paired_metrics.json",
+      "sha256": "859815ea35b83caa8b5c7a8783c605edd1d1605440c2528a14eee5e14959163f"
+    },
+    {
+      "source": "/home/shig/CS689Zhengzhong/docs/environment/paired_review/summary.json",
+      "report_copy": "evidence/paired_summary.json",
+      "sha256": "c5ada609df1e02e74818080feeaec16952c5f7c2a8c6bfb16efd081870127824"
+    },
+    {
+      "source": "/home/shig/CS689Zhengzhong/docs/environment/paired_review/full_image_difference_future_slots.csv",
+      "report_copy": "tables/paired_future_slot_difference.csv",
+      "sha256": "68d4ce9df74dfb2d4612405e5f6d9c2a162596b53cb20a3a284879c95a6a89e8"
+    },
+    {
+      "source": "/home/shig/CS689Zhengzhong/docs/environment/paired_review/requested_and_effective_actions.csv",
+      "report_copy": "tables/paired_requested_effective_actions.csv",
+      "sha256": "7214abc7d837a35304dc7a96275e09d4f1b82dda90490375a694ba62493d3c08"
+    },
+    {
+      "source": "/home/shig/CS689Zhengzhong/manifests/jobs/3227455.json",
+      "report_copy": "evidence/paired_job_accounting.json",
+      "sha256": "27ad7044d7631a4db6153648b12a73375facc60a62f0b8e9fadc2b303251da41"
+    }
+  ],
+  "unique_cases": 1,
+  "physical_scene_count": null,
+  "seeds": {
+    "A": 20261031,
+    "B": 20261032
+  },
+  "denoising_calls": 6,
+  "future_slots": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "guidance_enabled": false,
+  "human_review": "unreviewed",
+  "interpretation": "Whole-image differences jointly reflect commanded state changes and sampling noise. They establish neither correct action response nor unaffected-region stability. Six calls are controls on one case, not six independent cases.",
+  "figures": [
+    {
+      "path": "figures/paired_noise_difference.png",
+      "sha256": "e58c4906303e3579c2a8787ede8b2d00914532a27f1254ba7e8df58e3296d25f"
+    },
+    {
+      "path": "figures/paired_noise_difference.pdf",
+      "sha256": "bdbd23dbc9df90fa11bbd0d41b34d0c0b2ddae75f122265944b77a81fbd3c955"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+This is BibTeX, Version 0.99d (TeX Live 2023)
+The top-level auxiliary file: build/expanded_layout_source.aux
+The style file: IEEEtran.bst
+Database file #1: references.bib
+Database file #2: control.bib
+-- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
+-- http://www.michaelshell.org/tex/ieeetran/bibtex/
+-- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
+** IEEEtran BST control entry "reportControl" detected.
+
+Done.

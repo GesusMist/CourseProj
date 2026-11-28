@@ -1,0 +1,12 @@
+{
+  "evidence_type": "synthetic_test_only",
+  "command": "python -m unittest discover -s tests/unit -p test_guided.py -v",
+  "tests_run": 10,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "duration_seconds": 61.359,
+  "result": "OK",
+  "coverage": ["exact staged VJP versus full autograd and finite differences", "explicit denoiser-stop-gradient distinction", "BF16 realized trust region", "differentiable sequence-safe decoder", "future-slot exclusion", "zero-strength equivalence in synthetic 50-step loop", "pair-disabled independent-guidance equivalence", "branch swap", "scheduler advance counts"],
+  "limitation": "CPU synthetic controls do not establish pretrained-model gradients, native equivalence, or guidance efficacy."
+}

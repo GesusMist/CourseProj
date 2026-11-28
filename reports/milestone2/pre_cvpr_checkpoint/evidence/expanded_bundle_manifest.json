@@ -1,0 +1,509 @@
+{
+  "author_review_required": true,
+  "collector_sha256": "8ba0d5ff8de135e2dea2d9a430af6ffd72050adc7675ff698434ab814e24ee26",
+  "files": [
+    {
+      "report_path": "evidence/expanded/baseline_18/summary.json",
+      "sha256": "b2ec4ff3d0a8ccd65ee48e8ed9a18c82cbb97d23ed882fd960c33e69ca9164ca",
+      "source": "docs/environment/pilot_analysis/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_18/pair_metrics.csv",
+      "sha256": "045aef786c3c5e7137a0570f001ed30cbacc08cf56229c54fe071483953c213f",
+      "source": "docs/environment/pilot_analysis/pair_metrics.csv"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_18/paired_contrast_units.csv",
+      "sha256": "def891f6ffa64bae082f5eb8c18f242ea16d77d9bb8ff41d71ceb098e40b3990",
+      "source": "docs/environment/pilot_analysis/paired_contrast_units.csv"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_18/paired_contrast_scenes.csv",
+      "sha256": "6cf7fd179ad4382e59cf1f28af06f5f73b8233e81b11506bc53ac1a06b8a700f",
+      "source": "docs/environment/pilot_analysis/paired_contrast_scenes.csv"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_18/guidance_step_traces.csv",
+      "sha256": "1ae97d817506f8ac819fe8acf46fa00955388450f5f415b5ac4c5a921e35ecb7",
+      "source": "docs/environment/pilot_analysis/guidance_step_traces.csv"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_18/freeze_controls.csv",
+      "sha256": "b188c76be24137aa29e585248b0b833f4c5ad5d6c57956eafe1795c2c3c44ed5",
+      "source": "docs/environment/pilot_analysis/freeze_controls.csv"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_18/assistant_visual_review_summary.json",
+      "sha256": "98b4fe2bab8ed1d3a091c2b2e4d568b178796afb93358ff75175aeb877dc85cc",
+      "source": "docs/environment/pilot_analysis/assistant_visual_review_summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_18/figures/blinded_review/assistant_visual_review.json",
+      "sha256": "0a84716f9bc5e3c4ff93d92a45ba6645a6fb3d398f7f0a5e20cbdd19c6f2fed0",
+      "source": "docs/environment/pilot_analysis/figures/blinded_review/assistant_visual_review.json"
+    },
+    {
+      "report_path": "evidence/expanded/strength_half/summary.json",
+      "sha256": "740cb8e78406b03a8eeada6806c2de1741a957862059f47570972b5190bf30f9",
+      "source": "docs/environment/strength_half_analysis/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/strength_half/pair_metrics.csv",
+      "sha256": "92b280dd44d1950692108d01cc2c2cdc70511f8aa10d6cac5e138bc07103a43e",
+      "source": "docs/environment/strength_half_analysis/pair_metrics.csv"
+    },
+    {
+      "report_path": "evidence/expanded/strength_half/paired_contrast_units.csv",
+      "sha256": "b3f2f016aca5ee171756ad566baa5a3a109e1138ff3687fa7c3c4298342fe056",
+      "source": "docs/environment/strength_half_analysis/paired_contrast_units.csv"
+    },
+    {
+      "report_path": "evidence/expanded/strength_half/paired_contrast_scenes.csv",
+      "sha256": "48f5bb8dbae13cda08fbb9e1487581259a903d0437f94d6fdd2078a7ed51da56",
+      "source": "docs/environment/strength_half_analysis/paired_contrast_scenes.csv"
+    },
+    {
+      "report_path": "evidence/expanded/strength_half/guidance_step_traces.csv",
+      "sha256": "9968bf3463e0468b54a1511df687cd8ac9a5d032f796ac1bd3475dfe19c41dcd",
+      "source": "docs/environment/strength_half_analysis/guidance_step_traces.csv"
+    },
+    {
+      "report_path": "evidence/expanded/strength_half/freeze_controls.csv",
+      "sha256": "0d51b0a72c86282484050319d4f7da3d3611b10b59a91128716fd28df9c29d0d",
+      "source": "docs/environment/strength_half_analysis/freeze_controls.csv"
+    },
+    {
+      "report_path": "evidence/expanded/strength_quarter/summary.json",
+      "sha256": "5573c19ccefd7ad0301f306be5f4019739ca129c9df3eb140942fe8e9a9a632c",
+      "source": "docs/environment/strength_quarter_analysis/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/strength_quarter/pair_metrics.csv",
+      "sha256": "7ae4699280dc61969c5cd00e23fc6ed829f48a5e135bb1dc28ea1bf28f603099",
+      "source": "docs/environment/strength_quarter_analysis/pair_metrics.csv"
+    },
+    {
+      "report_path": "evidence/expanded/strength_quarter/paired_contrast_units.csv",
+      "sha256": "c358b6024ba016e2b2c6d21ad791b9eedf88ade5e5dbdc67bdf66c55c1025546",
+      "source": "docs/environment/strength_quarter_analysis/paired_contrast_units.csv"
+    },
+    {
+      "report_path": "evidence/expanded/strength_quarter/paired_contrast_scenes.csv",
+      "sha256": "9166a903426e008f985bf10d52960048654271056ab6397745e38f0d201b2bf9",
+      "source": "docs/environment/strength_quarter_analysis/paired_contrast_scenes.csv"
+    },
+    {
+      "report_path": "evidence/expanded/strength_quarter/guidance_step_traces.csv",
+      "sha256": "ed8d07a670f7454735f6a85e1b575f6e5944efd985d98e01f4a72cad284cc2e4",
+      "source": "docs/environment/strength_quarter_analysis/guidance_step_traces.csv"
+    },
+    {
+      "report_path": "evidence/expanded/strength_quarter/freeze_controls.csv",
+      "sha256": "0d51b0a72c86282484050319d4f7da3d3611b10b59a91128716fd28df9c29d0d",
+      "source": "docs/environment/strength_quarter_analysis/freeze_controls.csv"
+    },
+    {
+      "report_path": "evidence/expanded/recorded_expansion/summary.json",
+      "sha256": "47a705ef6c60be80757743019e524c9d5698812270c84df46e97085e69a4c60a",
+      "source": "docs/environment/recorded_expansion_analysis/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/recorded_expansion/pair_metrics.csv",
+      "sha256": "8c5c7b2917d75040589e53ea80582ebaf68a9024291b149abde27a9e7f898b70",
+      "source": "docs/environment/recorded_expansion_analysis/pair_metrics.csv"
+    },
+    {
+      "report_path": "evidence/expanded/recorded_expansion/paired_contrast_units.csv",
+      "sha256": "5021051e0d11aece4a97a1b64f26965c9839fe9f4b0615418a04127922412e19",
+      "source": "docs/environment/recorded_expansion_analysis/paired_contrast_units.csv"
+    },
+    {
+      "report_path": "evidence/expanded/recorded_expansion/paired_contrast_scenes.csv",
+      "sha256": "67e8f4b1d9d152b31a35904b9157810709bf8f5fc8e8a1ad78b8852365b12fdd",
+      "source": "docs/environment/recorded_expansion_analysis/paired_contrast_scenes.csv"
+    },
+    {
+      "report_path": "evidence/expanded/recorded_expansion/guidance_step_traces.csv",
+      "sha256": "8c0b99e93c9ec1763a5c006a9034e7e8f67513df23a55a0fbdae8fa85961b19e",
+      "source": "docs/environment/recorded_expansion_analysis/guidance_step_traces.csv"
+    },
+    {
+      "report_path": "evidence/expanded/recorded_expansion/freeze_controls.csv",
+      "sha256": "3652b460451b91e1057a42df849c149d737eb7434710b70b06bee0ae76bc13de",
+      "source": "docs/environment/recorded_expansion_analysis/freeze_controls.csv"
+    },
+    {
+      "report_path": "evidence/expanded/recorded_expansion/assistant_visual_review_summary.json",
+      "sha256": "33101b5297d1dce8220ec3b1ec3fc6b9b4b271e81529d6880bf7fbe0056ccc77",
+      "source": "docs/environment/recorded_expansion_analysis/assistant_visual_review_summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/recorded_expansion/figures/blinded_review/assistant_visual_review.json",
+      "sha256": "b8481316d27a684e311f799ac2eb9787ecca72a5f3818eda5edc8c96f06385b2",
+      "source": "docs/environment/recorded_expansion_analysis/figures/blinded_review/assistant_visual_review.json"
+    },
+    {
+      "report_path": "evidence/expanded/initial_layouts/summary.json",
+      "sha256": "e83bf145a876eb16312902261036852f4e0593910d478cd68ff7c9f22cacdd78",
+      "source": "docs/environment/initial_snapshot_analysis/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/initial_layouts/pair_metrics.csv",
+      "sha256": "8290e9d1a81c0eb6850e7eaa2a473d58ff2c3c511043360ba0543b9fa88ea8a9",
+      "source": "docs/environment/initial_snapshot_analysis/pair_metrics.csv"
+    },
+    {
+      "report_path": "evidence/expanded/initial_layouts/paired_contrast_units.csv",
+      "sha256": "5ae1b57ae1911a59d9f71ba4690063e6222de24449a271a14bb5a520114110c3",
+      "source": "docs/environment/initial_snapshot_analysis/paired_contrast_units.csv"
+    },
+    {
+      "report_path": "evidence/expanded/initial_layouts/paired_contrast_scenes.csv",
+      "sha256": "cc4fba5e945f8a04018af6335a692149b2960050b9b864573eb86d026f550047",
+      "source": "docs/environment/initial_snapshot_analysis/paired_contrast_scenes.csv"
+    },
+    {
+      "report_path": "evidence/expanded/initial_layouts/guidance_step_traces.csv",
+      "sha256": "4be013cf6033da8773ca21ead6969ae00ccaff792ce53ebbfda4d6c803c91866",
+      "source": "docs/environment/initial_snapshot_analysis/guidance_step_traces.csv"
+    },
+    {
+      "report_path": "evidence/expanded/initial_layouts/freeze_controls.csv",
+      "sha256": "e37db8cd15a2929ba812e2d2d7f1b5510907f54d69cdfe8e1417851685ca6ba3",
+      "source": "docs/environment/initial_snapshot_analysis/freeze_controls.csv"
+    },
+    {
+      "report_path": "evidence/expanded/initial_layouts/assistant_visual_review_summary.json",
+      "sha256": "da829e046b6f12af8856a111fb0b5f999a88cf2e8c6a8b621986e927b5a96650",
+      "source": "docs/environment/initial_snapshot_analysis/assistant_visual_review_summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/initial_layouts/figures/blinded_review/assistant_visual_review.json",
+      "sha256": "50fbf037c5fb95a0e57b1d2cd4fb14cc4702c0ba1d322f4443959e048242033a",
+      "source": "docs/environment/initial_snapshot_analysis/figures/blinded_review/assistant_visual_review.json"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_repeat/summary.json",
+      "sha256": "42e6858d7d0d8f92549f959a42968fad1be76a3ada1196f8d6cd7629d84f01a2",
+      "source": "docs/environment/repeat_comparison/candidate/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_repeat/pair_metrics.csv",
+      "sha256": "fc9fa3b4a7cd4a495cbe278f4a52e0aab5bea365412fd8a66937a974fa97d822",
+      "source": "docs/environment/repeat_comparison/candidate/pair_metrics.csv"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_repeat/paired_contrast_units.csv",
+      "sha256": "a5b873f05519fff8ceecb262ca1d3639c2336ae239a2f3213e7531b57d05a245",
+      "source": "docs/environment/repeat_comparison/candidate/paired_contrast_units.csv"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_repeat/paired_contrast_scenes.csv",
+      "sha256": "74d406ba74b2b5a4c645686ba58efa8c9ae62c717cfdb27f500e507a5b8a55e3",
+      "source": "docs/environment/repeat_comparison/candidate/paired_contrast_scenes.csv"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_repeat/guidance_step_traces.csv",
+      "sha256": "7aa769c968247d99c7f4df33e17ae93b39a70770422e29051c9282dfd8a834c8",
+      "source": "docs/environment/repeat_comparison/candidate/guidance_step_traces.csv"
+    },
+    {
+      "report_path": "evidence/expanded/baseline_repeat/freeze_controls.csv",
+      "sha256": "2c02e36a7ddcfedaa51daa879b6f49daf568649277a7e42f30301b27cc37f24a",
+      "source": "docs/environment/repeat_comparison/candidate/freeze_controls.csv"
+    },
+    {
+      "report_path": "evidence/expanded/late_step_ablation/summary.json",
+      "sha256": "6df1b4868030d9dcdc2356e2fd4954c0da569c6b254dad9eee1e533690aeedf6",
+      "source": "docs/environment/schedule_comparison/candidate/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/late_step_ablation/pair_metrics.csv",
+      "sha256": "3c99e03f9105601c16bc863ced8557c5de76035bdb5a70746261f0765a349a84",
+      "source": "docs/environment/schedule_comparison/candidate/pair_metrics.csv"
+    },
+    {
+      "report_path": "evidence/expanded/late_step_ablation/paired_contrast_units.csv",
+      "sha256": "3d1134fe337969f9d646c2a49b1a3ff71a228c217ef913ee26956a96e099cea3",
+      "source": "docs/environment/schedule_comparison/candidate/paired_contrast_units.csv"
+    },
+    {
+      "report_path": "evidence/expanded/late_step_ablation/paired_contrast_scenes.csv",
+      "sha256": "579f35cde95afb900ecbe445df3822d58636d2c534483a616ddc02b561ccb40f",
+      "source": "docs/environment/schedule_comparison/candidate/paired_contrast_scenes.csv"
+    },
+    {
+      "report_path": "evidence/expanded/late_step_ablation/guidance_step_traces.csv",
+      "sha256": "d73cba749247e81074c4f85f2b6b2ac1bfb69bb3057c2fe2886d33cd57e3bd38",
+      "source": "docs/environment/schedule_comparison/candidate/guidance_step_traces.csv"
+    },
+    {
+      "report_path": "evidence/expanded/late_step_ablation/freeze_controls.csv",
+      "sha256": "2c02e36a7ddcfedaa51daa879b6f49daf568649277a7e42f30301b27cc37f24a",
+      "source": "docs/environment/schedule_comparison/candidate/freeze_controls.csv"
+    },
+    {
+      "report_path": "evidence/campaign_comparison.json",
+      "sha256": "579a65655362d7c577dacdade272384efd6e31cde5aa1393e7b2f209a84006c1",
+      "source": "docs/environment/campaign_comparison/campaign_comparison.json"
+    },
+    {
+      "report_path": "evidence/expanded/case_atlas_validation.json",
+      "sha256": "0e89557183a5eb5ed080047d321cebc3c6638dda17416527251d08a32baf4635",
+      "source": "docs/environment/case_atlas_validation.json"
+    },
+    {
+      "report_path": "evidence/expanded/presentation_visual_review.json",
+      "sha256": "5952a0dcc9b581ccff25c811d3b3649a8b5e7f34f5a49acb3b53d89cd55db2cd",
+      "source": "reports/milestone2/case_atlas/presentation_visual_review.json"
+    },
+    {
+      "report_path": "evidence/expanded/all_campaign_metric_crosschecks.json",
+      "sha256": "86b04d46179d51f70015965cea100112d70269c08a1724ded3880673e4dd26eb",
+      "source": "docs/environment/all_campaign_metric_crosschecks.json"
+    },
+    {
+      "report_path": "evidence/campaign_comparison.csv",
+      "sha256": "c2357c19a83bcdf5cb950f5bb982ec39cf9cbc78f5710144adf6a6f8fee80612",
+      "source": "docs/environment/campaign_comparison/campaign_comparison.csv"
+    },
+    {
+      "report_path": "tables/expanded_comparison_source.tex",
+      "sha256": "05880b647cc093b20066eba439b9f9114e1fc7ed81d74086aa2fb8d7f0481e61",
+      "source": "docs/environment/campaign_comparison/campaign_comparison.tex"
+    },
+    {
+      "report_path": "tables/expanded_comparison.tex",
+      "sha256": "ade111d8c94c0db1af4b6183ce6b3745e3faee057b9d6f5ab494d1eb37a89d51",
+      "source": "docs/environment/campaign_comparison/campaign_comparison.tex",
+      "source_sha256": "05880b647cc093b20066eba439b9f9114e1fc7ed81d74086aa2fb8d7f0481e61",
+      "transformation": "Display-only header Windows to Inputs; mixed recorded windows and initial snapshots. Numerical values unchanged."
+    },
+    {
+      "report_path": "evidence/expanded/baseline_validation.json",
+      "sha256": "4ac27f8e8633755f1abb896c6d82f5dc18fea2baffbec472d831113f6e072f00",
+      "source": "docs/environment/pilot_matrix_validation.json"
+    },
+    {
+      "report_path": "evidence/expanded/recorded_expansion_validation.json",
+      "sha256": "2f4bb1fd6fe2037ac88ee2cce14fb0851332e9e9ac70a61be2e995dce5fbd4ef",
+      "source": "docs/environment/recorded_expansion_validation.json"
+    },
+    {
+      "report_path": "evidence/expanded/recorded_expansion_metric_crosscheck.json",
+      "sha256": "0e0e8b937e0e3a5c76568b100f5e4381ccbb9dc3699e2f563a9d608026e9fc99",
+      "source": "docs/environment/recorded_expansion_metric_crosscheck.json"
+    },
+    {
+      "report_path": "evidence/expanded/initial_snapshot_validation.json",
+      "sha256": "62c1f5924e8c6495a6726800c179423233075c5e8b057bd47ea532786e752930",
+      "source": "docs/environment/initial_snapshot_validation.json"
+    },
+    {
+      "report_path": "evidence/expanded/initial_snapshot_metric_crosscheck.json",
+      "sha256": "2e42f58671c68db1bcd42cdea59eb4a74c2379130e9169b3dc7f28115cbc0242",
+      "source": "docs/environment/initial_snapshot_metric_crosscheck.json"
+    },
+    {
+      "report_path": "evidence/expanded/strength_summary.json",
+      "sha256": "34b0b707d5fb407a7852f162a9351726be50aa731f53082fac54ff1fe80913b7",
+      "source": "docs/environment/strength_analysis/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/strength_validation.json",
+      "sha256": "07bce21082e40f9b4730c4db400cc3fa71967c14897404c7696fc9ad1a7a4833",
+      "source": "docs/environment/strength_analysis/campaign_validation.json"
+    },
+    {
+      "report_path": "evidence/expanded/strength_first_gradients.csv",
+      "sha256": "c411ae9cee9ea0f107ac6a328c3dfb8071f563e168c48a29629149f94142ce25",
+      "source": "docs/environment/strength_analysis/first_step_gradient_comparisons.csv"
+    },
+    {
+      "report_path": "evidence/expanded/strength_input_and_forward_match.json",
+      "sha256": "2d8c2f7eccbd28ddd620bc70bb447ddc3e435fa03f34478fcd65607f3a86ed10",
+      "source": "docs/environment/strength_input_and_forward_match.json"
+    },
+    {
+      "report_path": "evidence/expanded/gradient_repeat_storage_audit.json",
+      "sha256": "78c652ddb47ff2e3d726d11490aa317115c0e400997f18bcd9d0266e62ccc84b",
+      "source": "docs/environment/gradient_repeat_storage_audit.json"
+    },
+    {
+      "report_path": "figures/strength_sensitivity.pdf",
+      "sha256": "580623e209e1112d0cf8c3e3521f6d15e66abd43d90f2ac7164cdf32e9a2bdda",
+      "source": "docs/environment/strength_analysis/strength_sensitivity.pdf"
+    },
+    {
+      "report_path": "evidence/expanded/repeat_comparison.json",
+      "sha256": "49bec493c4436d75d6f846efb46f19132bb116f63eded57b104141a208d8cc64",
+      "source": "docs/environment/repeat_comparison/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/repeat_validation.json",
+      "sha256": "c885975b6047d1d796f11deeed48a9f7d2a55dcf64313fdeedbd89912c019644",
+      "source": "docs/environment/repeat_comparison/campaign_validation.json"
+    },
+    {
+      "report_path": "evidence/expanded/repeat_reproducibility_details.json",
+      "sha256": "9b7c43a3b754e0dbd9c67e0b8dbe87aa9c41d0df6fe8652a13d851677f26b0de",
+      "source": "docs/environment/repeat_comparison/repeat_reproducibility_details.json"
+    },
+    {
+      "report_path": "evidence/expanded/repeat_forward_array_hash_checks.json",
+      "sha256": "1698a553de2446cd498136763e3f997382104efb64aaec919fb0a0c7e216310c",
+      "source": "docs/environment/repeat_comparison/repeat_forward_array_hash_checks.json"
+    },
+    {
+      "report_path": "evidence/expanded/repeat_first_gradients.csv",
+      "sha256": "4329882596365c70f11c24f21bb899869f8372049585fd40ae87b8dd42a1bba5",
+      "source": "docs/environment/repeat_comparison/first_step_gradient_comparisons.csv"
+    },
+    {
+      "report_path": "evidence/expanded/repeat_output_differences.csv",
+      "sha256": "5dd700ec9ee05ffe35324615c0e5f24a3004e7727d48e9475db34e6cea1c4b1a",
+      "source": "docs/environment/repeat_comparison/paired_output_differences.csv"
+    },
+    {
+      "report_path": "evidence/expanded/repeat_figure_manifest.json",
+      "sha256": "282a431de669b162094cf6fd29957f9d5616ff30429011a465a0cfcd4c4c9f83",
+      "source": "docs/environment/repeat_comparison/compact_figures/figure_manifest.json"
+    },
+    {
+      "report_path": "figures/output_comparison_compact.pdf",
+      "sha256": "b66836a4c3b06e50bad09e2ef1219dff8722c5f1da8799484cfc8f4f2a334e68",
+      "source": "docs/environment/repeat_comparison/compact_figures/output_comparison_compact.pdf"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_comparison.json",
+      "sha256": "1a9dfec60043e32786c27f4fe2ba125f1511d783f055b0366a28a164d844c2b4",
+      "source": "docs/environment/schedule_comparison/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_validation_standalone.json",
+      "sha256": "bcdbbd86360052b89e5fb77b703db854d068897bdcd11bbae01c33d451fdcc48",
+      "source": "docs/environment/schedule_validation.json"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_metric_crosscheck.json",
+      "sha256": "da08fcb56fbd715bb96a76e0afa991eec6040592ac4d7b877fd6b2d819fba57f",
+      "source": "docs/environment/schedule_metric_crosscheck.json"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_source_plan_precheck.json",
+      "sha256": "c3913f555f173a13cd8d93e2cc835170fc477d91f15d31e164198e2bacdff552",
+      "source": "docs/environment/schedule_source_plan_precheck.json"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_validation.json",
+      "sha256": "e947d15755ba47ff6c31a5efd7d46c465c422bceea8281637c134a9f806432ee",
+      "source": "docs/environment/schedule_comparison/campaign_validation.json"
+    },
+    {
+      "report_path": "evidence/expanded/factual_mask_audit.json",
+      "sha256": "d004daa66999ec36c531782aa54209efe06fbc162608cf812f6da5e2a9ececa2",
+      "source": "docs/environment/factual_mask_audit/combined/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/factual_mask_audit_cases.csv",
+      "sha256": "5160fc2a253fc2ddc9455336f3f1059b55f7093d52953788ef3d4bb42308886b",
+      "source": "docs/environment/factual_mask_audit/combined/cases.csv"
+    },
+    {
+      "report_path": "evidence/expanded_final_cpu_validation.json",
+      "sha256": "e8cbf8e8f78229dce1b759c98fdaf9695ced20d6b2ac044c80d9ae7964478c55",
+      "source": "docs/environment/expanded_final_cpu_validation.json"
+    },
+    {
+      "report_path": "evidence/expanded_final_unit_validation.txt",
+      "sha256": "56e0b19bc6fbd1bb7f2693139bca5a7d4fb28ded585ed3b85d99935d5c649bbc",
+      "source": "docs/environment/expanded_final_unit_validation.txt"
+    },
+    {
+      "report_path": "evidence/expanded_final_integration_validation.txt",
+      "sha256": "a1cde191c566e84da4fb8eadb4af8a49f6a74bd3d4d23e203a9c001a386d7407",
+      "source": "docs/environment/expanded_final_integration_validation.txt"
+    },
+    {
+      "report_path": "evidence/expanded_job_accounting.json",
+      "sha256": "fa6aecd5d638b4f071f5a6cf8871c26a9691adba4a719b545d6fa70367cbd1e3",
+      "source": "docs/environment/job_accounting.json"
+    },
+    {
+      "report_path": "evidence/expanded/input_visual_review.json",
+      "sha256": "f3570ee4b50e1642b84061f7852dc5b99aab3bb369c980ae3e513b91e9927856",
+      "source": "docs/environment/expanded_input_visual_review.json"
+    },
+    {
+      "report_path": "evidence/expanded/recorded_cohort.json",
+      "sha256": "4738d3b4f632f4fb5e150f7824515864a4e29a4e77a00f691bdef7a68805a085",
+      "source": "annotations/expanded_review/cohort.json"
+    },
+    {
+      "report_path": "evidence/expanded/initial_snapshot_cohort.json",
+      "sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+      "source": "annotations/exploratory_initials/cohort.json"
+    },
+    {
+      "report_path": "evidence/expanded/campaigns.json",
+      "sha256": "6cad7c0d4025b2548d1a1bdecb3eeea3775c52af69f4a091e6ca05fb5b8b5ece",
+      "source": "reports/milestone2/case_atlas/campaigns.json"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_vs_repeat/campaign_validation.json",
+      "sha256": "56aa5605750f207feb684ddf1b68bcf398bcebdeb02131a85cbfa2a4695a284e",
+      "source": "docs/environment/schedule_vs_repeat/campaign_validation.json"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_vs_repeat/summary.json",
+      "sha256": "caf381f8c8a9532ccc3e2709b694333f956d9b855c0c815dab07bd39bba1f692",
+      "source": "docs/environment/schedule_vs_repeat/summary.json"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_vs_repeat/first_step_gradient_comparisons.csv",
+      "sha256": "e55003052ca955de24298cd8ed21b5613d23b1c4c702b3a02924b72abef962cb",
+      "source": "docs/environment/schedule_vs_repeat/first_step_gradient_comparisons.csv"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_vs_repeat/future_output_differences.csv",
+      "sha256": "4beeaf4f786720b70e950dde3b7935b8a53acabee939de1cf9c70c324e7b31cc",
+      "source": "docs/environment/schedule_vs_repeat/future_output_differences.csv"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_vs_repeat/guided_metric_changes.csv",
+      "sha256": "5d7f209a9583101c1057b50ebf9dacf93482ec88befbcd59298aece9e46f08da",
+      "source": "docs/environment/schedule_vs_repeat/guided_metric_changes.csv"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_vs_repeat/paired_output_differences.csv",
+      "sha256": "d587f5047126864bf37bbb71ddd6bf97c9232fa8dd9ca09b66ac8f573e13896e",
+      "source": "docs/environment/schedule_vs_repeat/paired_output_differences.csv"
+    },
+    {
+      "report_path": "evidence/expanded/repeat_resource_adjustment.json",
+      "sha256": "ea3a0136dd431902556bf231a61f9f210d85431e88736b6373ee0d1894d4b57a",
+      "source": "docs/environment/repeat_resource_adjustment.json"
+    },
+    {
+      "report_path": "evidence/expanded/schedule_reference_sensitivity.json",
+      "sha256": "a9cb2162344da97f254502a65c78015974c1c373d63d4f86ff50b799ee780694",
+      "source": "docs/environment/schedule_reference_sensitivity.json"
+    },
+    {
+      "report_path": "evidence/expanded/scientific_audit.json",
+      "sha256": "84d9afdff543eee470888f01a948012635cb2aefc3bc7fba67de5b9b193c9f25",
+      "source": "docs/environment/expanded_report_scientific_audit.json"
+    },
+    {
+      "report_path": "evidence/expanded/visual_review.json",
+      "sha256": "b76e2faa38d94f87e13d48d2da56163e334715d5de627d99636c5e6d2317f602",
+      "source": "docs/environment/expanded_report_visual_review.json"
+    }
+  ],
+  "historical_baseline": "baseline_checkpoint/",
+  "human_output_review": "unreviewed",
+  "kind": "verified_expanded_report_evidence_copies",
+  "observed_utc": "2026-11-02T04:23:49.797703+00:00",
+  "registry_sha256": "6cad7c0d4025b2548d1a1bdecb3eeea3775c52af69f4a091e6ca05fb5b8b5ece",
+  "scope": "Separate completed development campaigns; no cross-campaign pooled efficacy estimate."
+}

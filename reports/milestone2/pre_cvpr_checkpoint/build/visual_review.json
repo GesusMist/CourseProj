@@ -1,0 +1,48 @@
+{
+  "all_pages_inspected": true,
+  "checks": {
+    "author_review_required": true,
+    "case_pairs": 135,
+    "cpu_tests": 192,
+    "four_required_sections": true,
+    "gpu_hours": 2.5583333333333336,
+    "negative_result_and_schedule_tradeoff_explicit": true,
+    "no_overflow_or_clipping": true,
+    "references_resolved": true,
+    "repeat_plot_and_axes_readable": true,
+    "seven_row_table_readable": true
+  },
+  "historical_baseline_review_preserved": "evidence/historical_baseline_visual_review.json",
+  "human_review": "unreviewed",
+  "kind": "assistant_document_layout_review_not_human_approval",
+  "observed_utc": "2026-11-02T04:35:34.144381+00:00",
+  "pages": 4,
+  "pdf": "main.pdf",
+  "pdf_sha256": "d43c990c8104f59288975fe92bc28bb0708056372eabdb29402596a07d3c2c13",
+  "rendered_pages": [
+    {
+      "path": "build/rendered/page-1.png",
+      "sha256": "ca1452cb53caaf13052709505edd5b41a2c3c1512383994abc703d055a3c15fc"
+    },
+    {
+      "path": "build/rendered/page-2.png",
+      "sha256": "fad29183c610e66cdab622edff8434d61554d942b07d7728b52ed82cac1b0a16"
+    },
+    {
+      "path": "build/rendered/page-3.png",
+      "sha256": "9dde52ec8107fb5bca8a7baded84cec64fc236ee21abf47c10182af197ee145a"
+    },
+    {
+      "path": "build/rendered/page-4.png",
+      "sha256": "b0f5ce2553f364cd0e0c6e159a0d666e9daf2b7b968c2f6ef1cd0807dd2062b6"
+    }
+  ],
+  "reviewers": [
+    "report_assistant_review_ingestion",
+    "root_assistant"
+  ],
+  "root_review_sha256": "b76e2faa38d94f87e13d48d2da56163e334715d5de627d99636c5e6d2317f602",
+  "root_review_source": "docs/environment/expanded_report_visual_review.json",
+  "source_sha256": "d8c4a2b0fb0952b9c52770df84905ec3cece9bc4e72f1b3814f3e83e2a95abb7",
+  "status": "passed"
+}

@@ -1,0 +1,41 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{irasim2025,ctrlworld2026}
+\citation{droid2024}
+\citation{irasim2025,ctrlworld2026}
+\citation{coco2026}
+\citation{titan2025,worldforge2026,wmreward2026}
+\citation{twin2026}
+\citation{oneworld2026}
+\@writefile{toc}{\contentsline {section}{\numberline {1}\hskip -1em.~Introduction and Project Overview}{1}{section.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2}\hskip -1em.~Literature Review}{1}{section.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3}\hskip -1em.~Proposed Method}{1}{section.3}\protected@file@percent }
+\citation{lpips2018}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Between-execution future RGB difference over the whole selected view, averaged across branches. Points: six case/seed units per method; bars: equal-setup means. This is neither a masked score nor a between-method comparison.}}{2}{figure.caption.2}\protected@file@percent }
+\newlabel{fig:repeat}{{1}{2}{Between-execution future RGB difference over the whole selected view, averaged across branches. Points: six case/seed units per method; bars: equal-setup means. This is neither a masked score nor a between-method comparison}{figure.caption.2}{}}
+\newlabel{fig:repeat@cref}{{[figure][1][]1}{[1][2][]2}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}\hskip -1em.~Preliminary Investigations}{2}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}\hskip -1em.~Reproduction and development inputs}{2}{subsection.4.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Separate development campaigns: M2 minus anchoring, scaled by $10^4$. Case/seed results are averaged within setup labels, then equally across labels. Negative drift/gap favors M2; outside-mask change is descriptive. Additional inputs/settings are exploratory, without verified scene independence or pooled inference. Snapshots lack factual scores.}}{3}{table.caption.1}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:expanded}{{1}{3}{Separate development campaigns: M2 minus anchoring, scaled by $10^4$. Case/seed results are averaged within setup labels, then equally across labels. Negative drift/gap favors M2; outside-mask change is descriptive. Additional inputs/settings are exploratory, without verified scene independence or pooled inference. Snapshots lack factual scores}{table.caption.1}{}}
+\newlabel{tab:expanded@cref}{{[table][1][]1}{[1][2][]3}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}\hskip -1em.~Prespecified comparison and exploratory results}{3}{subsection.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}\hskip -1em.~Repeatability and measurement limits}{3}{subsection.4.3}\protected@file@percent }
+\bibstyle{ieeenat_fullname}
+\bibdata{references}
+\bibcite{ctrlworld2026}{{1}{2026}{{Guo et~al.}}{{Guo, Shi, Chen, and Finn}}}
+\bibcite{oneworld2026}{{2}{2026}{{He et~al.}}{{He, Ding, and Yang}}}
+\bibcite{droid2024}{{3}{2024}{{Khazatsky et~al.}}{{Khazatsky, Pertsch, Nair, Balakrishna, Dasari, Karamcheti, Nasiriany, Srirama, Chen, Ellis, Fagan, Hejna, Itkina, Lepert, Ma, Miller, Wu, Belkhale, Dass, Ha, Jain, Lee, Lee, Memmel, Park, Radosavovic, Wang, Zhan, Black, Chi, Hatch, Lin, Lu, Mercat, Rehman, Sanketi, Sharma, Simpson, Vuong, Walke, Wulfe, Xiao, Yang, Yavary, Zhao, Agia, Baijal, Castro, Chen, Chen, Chung, Drake, Foster, Gao, Herrera, Heo, Hsu, Hu, Jackson, Le, Li, Lin, Ma, Maddukuri, Mirchandani, Morton, Nguyen, O'Neill, Scalise, Seale, Son, Tian, Tran, Wang, Wu, Xie, Yang, Yin, Zhang, Bastani, Berseth, Bohg, Goldberg, Gupta, Gupta, Jayaraman, Lim, Malik, Mart{\'i}n-Mart{\'i}n, Ramamoorthy, Sadigh, Song, Wu, Yip, Zhu, Kollar, Levine, and Finn}}}
+\bibcite{twin2026}{{4}{2026}{{Ma et~al.}}{{Ma, Shi, and Xu}}}
+\bibcite{coco2026}{{5}{2026}{{Shi et~al.}}{{Shi, Chu, Wei, Hao, Liu, and Fu}}}
+\bibcite{titan2025}{{6}{2025}{{Simon et~al.}}{{Simon, Ishii, Hayakawa, Zhong, Takahashi, Shibuya, and Mitsufuji}}}
+\bibcite{worldforge2026}{{7}{2026}{{Song et~al.}}{{Song, Yang, Zhao, Li, and Zhang}}}
+\bibcite{wmreward2026}{{8}{2026}{{Yuan et~al.}}{{Yuan, Zhang, Friedrich, Beltran-Velez, Hall, Askari-Hemmat, Han, Ballas, Drozdzal, and Romero-Soriano}}}
+\bibcite{lpips2018}{{9}{2018}{{Zhang et~al.}}{{Zhang, Isola, Efros, Shechtman, and Wang}}}
+\bibcite{irasim2025}{{10}{2025}{{Zhu et~al.}}{{Zhu, Wu, Guo, Liu, Cheang, and Kong}}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}\hskip -1em.~Cost and next steps}{4}{subsection.4.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Individual work and assistance.}{4}{section*.3}\protected@file@percent }
+\gdef \@abspage@last{4}

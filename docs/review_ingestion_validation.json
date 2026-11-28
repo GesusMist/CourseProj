@@ -1,0 +1,42 @@
+{
+  "actual_core_mask_validator_passed": true,
+  "artifact_type": "review_ingestion_validation",
+  "cohort_path": "annotations/validated_review/cohort.json",
+  "cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+  "generated_images_used_for_mask_selection": false,
+  "human_review_validation": {
+    "action_guidance_validated": false,
+    "eligible_cases_created": 0,
+    "human_reviewed_tasks": 12,
+    "tasks": 12,
+    "unreviewed_tasks": 0
+  },
+  "mask_coverages": {
+    "official_1799_start23": 0.013248697916666666,
+    "official_18599_start14": 0.022200520833333334,
+    "official_899_start8": 0.020475260416666665
+  },
+  "mask_minimum_coverage": 0.01,
+  "model_inference_performed": false,
+  "original_source_unchanged": true,
+  "recorded_at": "2026-11-02T01:00:00.329498+00:00",
+  "review_source_sha256": "a14b11cb8e3986351c3cc2877fb69bc1442f20f0cfc740027fefa3105d1d8429",
+  "tests": [
+    {
+      "command": "python -m unittest discover -s tests/integration -p 'test_review*.py' -v",
+      "errors": 0,
+      "failures": 0,
+      "skips": 0,
+      "stage": "before frozen-mask overwrite guard",
+      "tests_run": 22
+    },
+    {
+      "command": "python -m unittest discover -s tests/integration -p 'test_review_ingestion.py' -v",
+      "errors": 0,
+      "failures": 0,
+      "skips": 0,
+      "stage": "final ingestion implementation including frozen-mask overwrite guard",
+      "tests_run": 7
+    }
+  ]
+}

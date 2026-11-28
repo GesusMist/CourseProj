@@ -1,0 +1,38 @@
+{
+  "kind": "report_evidence_snapshot_no_model_results",
+  "files": [
+    {
+      "source": "docs/environment/example_metadata_audit.json",
+      "report_copy": "evidence/example_metadata_audit.json",
+      "sha256": "9bced885fe11ef8b0b85c1f6e451bfb189a761ae0ca4cd5ce9910cc50ff53a8b"
+    },
+    {
+      "source": "docs/environment/latest_cpu_validation.json",
+      "report_copy": "evidence/cpu_validation.json",
+      "sha256": "3ebc2429e381fb34b85f224e6566a3f646cfc0e10c914790f9623150228f9e15"
+    },
+    {
+      "source": "docs/environment/cpu_validation.json",
+      "report_copy": "evidence/initial_cpu_validation.json",
+      "sha256": "257b6ae5ba71c4206a3873df710294f4cfde378b09b4b77fbfee70eff0db8796"
+    },
+    {
+      "source": "annotations/candidate_initial_frames.json",
+      "report_copy": "evidence/candidate_initial_frames.json",
+      "sha256": "7fd8ed8089b1d00bc3752e3c4db25866a2dc405580358dadb0beeedd90d5f47f"
+    },
+    {
+      "source": "annotations/candidate_initial_frames.png",
+      "report_copy": "figures/recorded_candidate_inputs.png",
+      "sha256": "03449f4b1ac0466737543c300fae85ab4a55348072ca8788336e2df2c82cffd3"
+    }
+  ],
+  "counts": {
+    "AuditedEpisodeCount": 4,
+    "AuditedContainerCount": 12,
+    "CpuTestCount": 67,
+    "CpuSkipCount": 0,
+    "CpuFailureCount": 0,
+    "CpuErrorCount": 0
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "kind": "saved_array_locality_measurement_illustration",
+  "case_id": "official_899_start8",
+  "seed": 0,
+  "view": 1,
+  "selection": "Outcome-aware illustrative selection after baseline results; the baseline cohort was prespecified, while this diagnostic was chosen later. Display crop uses the frozen input mask only.",
+  "crop_xyxy": [
+    24,
+    0,
+    77,
+    49
+  ],
+  "crop_context_pixels": 8,
+  "mask_pixels": 1258,
+  "difference_definition": "mean over future slots1-4 and RGB channels of abs(branch_a-branch_b), followed by mean over the fixed mask",
+  "color_scale_rgb01": [
+    0,
+    0.02
+  ],
+  "scale_rule": "Common masked maximum rounded upward to nearest0.005 RGB01; no clipping",
+  "outside_mask_display": "gray, excluded from score",
+  "source_rows": [
+    {
+      "method": "M0",
+      "label": "Unguided",
+      "mask_mean": 0.001776302562040441,
+      "pair_metadata": "results/milestone2/pilot_a7a01624017344a5e44d/official_899_start8_seed0_M0/pair.json",
+      "pair_metadata_sha256": "94484f1785a145b511ea68834e4b01242f4bdfa023acb1b0b56fb1f15adb693a",
+      "arrays_sha256": "bfa711ac56385daa6a85b08f246081927253adcc7ed4296bcb10ffc9ac9b3725",
+      "pixels_above_color_scale": 0
+    },
+    {
+      "method": "B_anchor",
+      "label": "Independent anchor",
+      "mask_mean": 0.001526812870286417,
+      "pair_metadata": "results/milestone2/pilot_a7a01624017344a5e44d/official_899_start8_seed0_B_anchor/pair.json",
+      "pair_metadata_sha256": "9211e592dff611facfd1fcc56bc05df6bd2aa95b496996e9b1868b924b85ff81",
+      "arrays_sha256": "47f479a9f9fa5d41ce2d9cc81223aba2ef6c78e2a004da797bf39009b457a0f7",
+      "pixels_above_color_scale": 0
+    },
+    {
+      "method": "M2",
+      "label": "Paired locality",
+      "mask_mean": 0.002351794220116256,
+      "pair_metadata": "results/milestone2/pilot_a7a01624017344a5e44d/official_899_start8_seed0_M2/pair.json",
+      "pair_metadata_sha256": "8b710e462388b4000f6aa93485046703592b981d386e8847bc80092a6257100e",
+      "arrays_sha256": "337433da170e0254e8656c502a3bbe4bd362d37c147ab6d0206075d129b1f005",
+      "pixels_above_color_scale": 0
+    }
+  ],
+  "human_output_review": false,
+  "action_accuracy_claim": false,
+  "builder_sha256": "39e33e847e24fcda9e9afc85cb3f4994ee2b39eb1b0107a3a30e1392f794ce17",
+  "artifacts": [
+    {
+      "path": "locality_diagnostic.png",
+      "sha256": "945db7165dfc32fb215a4cc71e3d93bb04f61fb4d21acfe57e8d4580eeac9cd9"
+    },
+    {
+      "path": "locality_diagnostic.pdf",
+      "sha256": "c9f8193c4dd56909283b37306c0ddede9aa55a35bda2f98126c678b3136c2d79"
+    }
+  ]
+}

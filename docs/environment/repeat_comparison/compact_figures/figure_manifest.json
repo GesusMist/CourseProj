@@ -1,0 +1,19 @@
+{
+  "figure_size_inches": [
+    3.3,
+    2.35
+  ],
+  "interpretation": "One observed repeat, not a variance distribution or action/quality score; method order and numerical-core bytes match, while the runner wrapper differs",
+  "mean_definition": "Average paired values within declared scene labels, then equally weight the three labels",
+  "outputs": {
+    "output_comparison_compact.pdf": "b66836a4c3b06e50bad09e2ef1219dff8722c5f1da8799484cfc8f4f2a334e68",
+    "output_comparison_compact.png": "37dba490f8cdd83adc713332306a0af4f8d954e16c8ac4616aff534d250d15b5"
+  },
+  "pair_points_per_method": 6,
+  "renderer_sha256": "e70c8c7648e289a8e73c31bda4b1dceae19238d12d7c5d893d3b027c875c318a",
+  "source_csv": "/home/shig/CS689Zhengzhong/docs/environment/repeat_comparison/paired_output_differences.csv",
+  "source_csv_sha256": "5dd700ec9ee05ffe35324615c0e5f24a3004e7727d48e9475db34e6cea1c4b1a",
+  "source_summary": "/home/shig/CS689Zhengzhong/docs/environment/repeat_comparison/summary.json",
+  "source_summary_sha256": "49bec493c4436d75d6f846efb46f19132bb116f63eded57b104141a208d8cc64",
+  "y_definition": "Mean absolute RGB output difference between original and repeated run, selected external camera, future slots 1\u20134, averaged over two branches; displayed multiplied by 1000"
+}

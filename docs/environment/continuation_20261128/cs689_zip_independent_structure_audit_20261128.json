@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "zip": "/scratch/user/shig/cs689_causal_guidance/exports/CS689Zhengzhong_20261128.zip",
+  "bytes": 3413990084,
+  "sha256": "45a1049cd4dd738ef38bb650cbfbc17b62186d061b7d93c6dd372e60c65e1f44",
+  "members": 5484,
+  "original_files": 5482,
+  "paired_comparisons": 135,
+  "comparison_camera_videos": 810,
+  "additional_smoke_pairs": 4,
+  "result_folders": 13,
+  "home_download_links_resolve": true,
+  "manifest_matches_external_sidecar": true,
+  "unique_source_archives_original_bytes": true,
+  "whole_archive_and_all_member_hashes_reverified_by_finalizer": true,
+  "exclusion_boundary": [
+    "git internals",
+    "bytecode/cache",
+    "top-level local allocation config; immutable historical execution configs retained",
+    "model weights",
+    "installed environment",
+    "duplicate top-level handoff archive bundles"
+  ]
+}

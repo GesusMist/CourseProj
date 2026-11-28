@@ -1,0 +1,22 @@
+
+  FASTER partitions:   cpu  gpu
+  FASTER GPUs in gpu partition:  a100:16  a100:4  a100:6  a100:8  a10:2  a10:4  a30:2  a40:2  a40:4  t4:4
+
+  Showing selected parameters (cores, mem) for partition gpu and a100:1
+
+  (CPU-billing + (GPU-billing * GPU-count)) * hours * nodes =   SUs
+  (          7 + (        128 *         1)) *     1 *     1 =   135
+
+#!/bin/bash
+#SBATCH --job-name=my_job
+#SBATCH --time=01:00:00
+#SBATCH --partition=gpu
+#SBATCH --nodes=1          # max 32 nodes for partition gpu
+#SBATCH --ntasks-per-node=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=24G
+#SBATCH --gres=gpu:a100:1
+#SBATCH --output=stdout.%x.%j
+#SBATCH --error=stderr.%x.%j
+
+

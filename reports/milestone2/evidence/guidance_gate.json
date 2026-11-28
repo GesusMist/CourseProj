@@ -1,0 +1,149 @@
+{
+  "frozen_model": {
+    "before_sha256": "4b8600e12583de12b93c12ca4be8f3b795c1e1b462d28bef70e56c49c1f1c5bf",
+    "evidence": "runtime before/after model-state comparison in archived runner",
+    "unchanged": true
+  },
+  "gate": "G3",
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "limitations": [
+    "Native-reference tensor and per-step corrected latent states were not retained by this smoke runner; their runtime numeric checks cannot be independently reconstructed.",
+    "A valid guidance gradient and equivalence do not demonstrate improved final videos or calibrated action adherence."
+  ],
+  "native_equivalence": {
+    "atol": 1e-05,
+    "evidence": "runtime numeric comparison; native reference tensor not retained",
+    "exact_equal": true,
+    "max_abs": 0.0,
+    "rtol": 1e-05,
+    "within_tolerance": true
+  },
+  "pair_checks": {
+    "official_899_start8_seed0_B_anchor": {
+      "arrays_sha256": "8653376cad1cc5cf285b88fb70f7aa6e9d2b31e96f04e458fccc9f7535af13cb",
+      "artifacts_verified": 9,
+      "case_id": "official_899_start8",
+      "gradients": {
+        "applied_updates_per_branch": [
+          3,
+          3
+        ],
+        "gradient_arrays": [
+          {
+            "branch": 0,
+            "clean_gradient_rms": 5.969833805572413e-05,
+            "latent_gradient_rms": 7.79728904003383e-07,
+            "step": 30
+          },
+          {
+            "branch": 1,
+            "clean_gradient_rms": 6.57189757311065e-05,
+            "latent_gradient_rms": 1.918369067283103e-06,
+            "step": 30
+          }
+        ],
+        "gradient_artifact_sha256": "e829cf70c929a39095b5993513ed0159c2561e42571838a7468575c5b990de43",
+        "update_bound_evidence": "rechecked runtime scalar traces; per-step latent deltas not saved"
+      },
+      "method": "B_anchor",
+      "seed": 0,
+      "stage": "smoke"
+    },
+    "official_899_start8_seed0_M0": {
+      "arrays_sha256": "e27e5f736171b53368cfb4ca2c5216a7efc403ded47cac2848cad9b5e5d854ac",
+      "artifacts_verified": 8,
+      "case_id": "official_899_start8",
+      "method": "M0",
+      "seed": 0,
+      "stage": "smoke"
+    },
+    "official_899_start8_seed0_M0_zero": {
+      "arrays_sha256": "e27e5f736171b53368cfb4ca2c5216a7efc403ded47cac2848cad9b5e5d854ac",
+      "artifacts_verified": 8,
+      "case_id": "official_899_start8",
+      "method": "M2",
+      "seed": 0,
+      "stage": "equivalence"
+    },
+    "official_899_start8_seed0_M2": {
+      "arrays_sha256": "9026883e3bc9435f4612bb5c706ffe6964db013f1a05ed85d0f6889e2861c78d",
+      "artifacts_verified": 9,
+      "case_id": "official_899_start8",
+      "gradients": {
+        "applied_updates_per_branch": [
+          3,
+          3
+        ],
+        "gradient_arrays": [
+          {
+            "branch": 0,
+            "clean_gradient_rms": 0.00010475288053311267,
+            "latent_gradient_rms": 1.891676518660764e-06,
+            "step": 30
+          },
+          {
+            "branch": 1,
+            "clean_gradient_rms": 0.00012190529710101459,
+            "latent_gradient_rms": 2.5104744926115325e-06,
+            "step": 30
+          }
+        ],
+        "gradient_artifact_sha256": "129afc923667edaa5237777b36f4f65313a74d2777e5b1d5712974cd199b58e0",
+        "update_bound_evidence": "rechecked runtime scalar traces; per-step latent deltas not saved"
+      },
+      "method": "M2",
+      "seed": 0,
+      "stage": "smoke"
+    }
+  },
+  "recomputed_comparisons": [
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "zero_strength": {
+        "generated_a": {
+          "atol": 1e-05,
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rtol": 1e-05,
+          "within_tolerance": true
+        },
+        "generated_b": {
+          "atol": 1e-05,
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rtol": 1e-05,
+          "within_tolerance": true
+        },
+        "latents_a": {
+          "atol": 1e-05,
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rtol": 1e-05,
+          "within_tolerance": true
+        },
+        "latents_b": {
+          "atol": 1e-05,
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rtol": 1e-05,
+          "within_tolerance": true
+        }
+      }
+    }
+  ],
+  "run_id": "pilot_51a013d45ce306eb7205",
+  "run_metadata_sha256": "75677f5ad7cbf2077349efe1cb5ca2e34ef8c4fdaebb5371af9af83c64d34359",
+  "run_path": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_51a013d45ce306eb7205",
+  "scope": "real exact-gradient locality smoke; no efficacy/action-quality claim",
+  "slurm_job_id": "3229193",
+  "snapshot": {
+    "cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+    "snapshot_sha256": "efde18486e5d0fde6a42f262bfa84357ce6314fb9f98f4caaa3bb08af0bd1606",
+    "source_digest": "8900778cb9d767c9924b5e9b3c179e4b64ad3014c67e59b39702718cc6594d0f",
+    "source_files": 27
+  },
+  "status": "passed",
+  "synthetic_test_evidence": "Separate tests/unit/test_guided.py; not counted as model experiments",
+  "verified_utc": "2026-11-02T01:06:28.981010+00:00"
+}

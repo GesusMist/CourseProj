@@ -1,0 +1,31 @@
+{
+  "accounting": {
+    "accounting_final": true,
+    "allocated_cpus": 4,
+    "allocated_gpu_hours": 0.1511111111111111,
+    "allocated_gpus": 1,
+    "allocated_tres": "billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1",
+    "application_success": null,
+    "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+    "elapsed_seconds": 544,
+    "ended": "2026-11-27T11:03:20",
+    "exit_code": "0:0",
+    "gpu_hours_interpretation": "final_allocated_elapsed",
+    "job_id": "3285107",
+    "job_name": "cs689-grad-diagnostic",
+    "sacct_display_timezone": "UTC",
+    "scheduler_state": "COMPLETED",
+    "scheduler_state_raw": "COMPLETED",
+    "started": "2026-11-27T10:54:16"
+  },
+  "accounting_observed_utc": "2026-11-27T11:24:52.728260+00:00",
+  "artifact_validation": "passed",
+  "attempt_id": "40bcf6978136411294bcb78ec7045e77",
+  "config": "configs/milestone2/guidance_diagnostic.yaml",
+  "diagnostic_evidence": "docs/environment/continuation_20261127/default_diagnostic",
+  "job_id": "3285107",
+  "name": "cs689-guidance-diag",
+  "reserved_gpu_hours": 0.3333333333333333,
+  "status": "completed_validated",
+  "submission_key": "1ac56afaf31bc6c713dca2917c7445cffb465592db0e81d2d6945ed51e25a411"
+}

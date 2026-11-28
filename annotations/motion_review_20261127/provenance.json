@@ -1,0 +1,18 @@
+{
+  "campaign": "pilot_a7a01624017344a5e44d",
+  "cohort_path": "/home/shig/CS689Zhengzhong/annotations/validated_review/cohort.json",
+  "cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+  "source_run_sha256": "466df11c12259a90fabf29ade8368cafc206111d8784fec57f3f73c39fab1e91",
+  "builder_path": "scripts/prepare_motion_review.py",
+  "builder_sha256": "6cc8f7b104ad6c327e600c7e25a9f71798236bf672818a6dec455b16e9d116f3",
+  "selected_frame_count": 30,
+  "float_to_png": "round(saved clamped RGB01 *255) to uint8, no resize; original float frame hashes retained",
+  "calibration_records": 0,
+  "verified_camera_projection": false,
+  "physical_timing_verified": false,
+  "direction_only_scoring": "not_yet_validated; factual replay may be evaluated after independent visible-landmark review and detectable-motion checks",
+  "held_out_test_used": false,
+  "labels_created": 0,
+  "action_guidance_validated": false,
+  "generated_output_selection": "fixed complete endpoint strata; no visibility-based filtering"
+}

@@ -1,0 +1,8 @@
+{
+  "tasks": 30,
+  "human_reviewed": 0,
+  "unreviewed": 30,
+  "action_guidance_validated": false,
+  "direction_scoring_validated": false,
+  "note": "Schema checks do not authenticate a reviewer or validate measurement accuracy."
+}

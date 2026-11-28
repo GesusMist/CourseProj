@@ -1,0 +1,26 @@
+{
+  "candidate_run_id": "pilot_0bf51c4b98cda6481e88",
+  "candidate_run_record_sha256_at_preflight": "48647549b94eb765da06ea78264744a274436a5055151daaa5a43b211c5aef35",
+  "candidate_runner_wrapper_sha256": "5f6b5f831510a35c44334d0dd6e2797a36a1f2fb3045626c26384a032a57b6cb",
+  "candidate_source_digest": "ad031cb5c067c28a829d1e6ed4fc123acd5443bffc1b84c975ddc95f42fee85a",
+  "full_program_byte_identical": false,
+  "matched_config_fields": [
+    "methods",
+    "case_ids",
+    "seeds",
+    "guidance",
+    "cohort"
+  ],
+  "numerical_core_subset_sha256": {
+    "src/causal_guidance/backbone/ctrl_world_adapter.py": "b522c46224cc7b61027bd0c65bf76435bdb0b514dff6df3efe29b712403d349a",
+    "src/causal_guidance/measurements/losses.py": "c69a03719b1022ee3fb3ffe9fa3b59b3834262580eb9e0ac3268b2752e3cb5bf",
+    "src/causal_guidance/sampling/guided.py": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+    "src/causal_guidance/sampling/paired.py": "c00fa3cc2df5d532b971e12c4165afbaa726f1e4289057fd6f0335cdb7ec4e82",
+    "src/causal_guidance/sampling/scheduler_adapter.py": "cfac5a2fe573362d4b342acc20c56bf181d398dfd5655278f7a43aaead31c91b"
+  },
+  "reference_run_id": "pilot_a7a01624017344a5e44d",
+  "reference_runner_wrapper_sha256": "c6f86dd96b507c50be9b5efac7bb16dc0797f6ebe121af87f42705727ed25e55",
+  "reference_source_digest": "179a02417bb0c031d5527f1475bf0c57592a8c51029bfc4025f0106dc412c332",
+  "scope": "Archived source and declared repeat plan only; actual inputs/outputs/order await completed run",
+  "status": "passed"
+}

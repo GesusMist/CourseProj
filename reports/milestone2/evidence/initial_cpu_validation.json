@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-11-01T01:12:18.264028+00:00",
+  "errors": 0,
+  "evidence_type": "synthetic_test_only",
+  "failures": 0,
+  "gpu_inference_performed": false,
+  "log": "docs/environment/cpu_validation.txt",
+  "model_evidence_gates_satisfied": [],
+  "packages": {
+    "diffusers": "0.34.0",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu126",
+    "transformers": "4.48.1"
+  },
+  "passed": 45,
+  "python_executable": "/scratch/user/shig/cs689_causal_guidance/env/bin/python",
+  "python_version": "3.11.7",
+  "reproduction_command": "source scripts/env_paths.sh; source scripts/activate_env.sh; export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1; python -m unittest discover -s tests/unit -v; python -m unittest discover -s tests/integration -v",
+  "setup_stamp_present_at_completion": true,
+  "skip_details": [],
+  "skipped": 0,
+  "successful": true,
+  "suite_directories": [
+    "tests/unit",
+    "tests/integration"
+  ],
+  "tests_run": 45
+}

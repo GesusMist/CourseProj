@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-31",
+  "observer": "Codex report agent",
+  "observer_type": "assistant",
+  "human_review": "unreviewed",
+  "figure_sha256": "851a5819feb69e5458098e7ff995e0413283e6c49aae8048b9971094d2283859",
+  "observations": [
+    "All six panels and labels are visible; source layout and fixed slot/view selection checked against arrays.",
+    "Generated columns retain broad tabletop/camera layout but show softened texture relative to recorded reference."
+  ],
+  "limitations": [
+    "No human rating, calibrated action adherence, or quality superiority between decoder policies is inferred.",
+    "Figure selects fixed first/last future slots in external view1 of one case; not a multi-scene evaluation."
+  ]
+}

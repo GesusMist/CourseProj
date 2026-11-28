@@ -1,0 +1,101 @@
+{
+  "artifact_type": "development_locality_pilot_figures",
+  "blinded_review_identity_key": "/home/shig/CS689Zhengzhong/docs/environment/recorded_expansion_analysis/figures/blinded_review/identity_key.json",
+  "blinded_review_tasks": "/home/shig/CS689Zhengzhong/docs/environment/recorded_expansion_analysis/figures/blinded_review/review_tasks.json",
+  "blinding_seed": 689,
+  "compact_contact_sheet_selection": null,
+  "gallery_files": [
+    "official_1799_start14__seed0.png",
+    "official_1799_start6__seed0.png",
+    "official_18599_start1__seed0.png",
+    "official_18599_start10__seed0.png",
+    "official_199_start6__seed0.png",
+    "official_899_start113__seed0.png",
+    "official_899_start18__seed0.png"
+  ],
+  "gallery_selection": [
+    {
+      "case_id": "official_1799_start14",
+      "seed": 0,
+      "selected_view": 0,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_1799_start6",
+      "seed": 0,
+      "selected_view": 0,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_18599_start1",
+      "seed": 0,
+      "selected_view": 0,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_18599_start10",
+      "seed": 0,
+      "selected_view": 0,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_199_start6",
+      "seed": 0,
+      "selected_view": 0,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_899_start113",
+      "seed": 0,
+      "selected_view": 1,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_899_start18",
+      "seed": 0,
+      "selected_view": 1,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    }
+  ],
+  "independent_human_output_review": "pending",
+  "interpretation": "Image-change diagnostics are not action adherence; declared scenes are not established independent physical setups",
+  "outputs": {
+    "blinded_review/identity_key.json": "a2f1de8c825728a75910ac875ed5e9cf732e0fcf44c415bdb8db9a31fcbe2c1b",
+    "blinded_review/review_001.png": "950741f8042b014225ef2eae7a227f93a361ec6bd3a9f6d66cec07d02de0404b",
+    "blinded_review/review_002.png": "0af9074fb19c1ec9acf04515498923cfb71b9f12fc821d46261baa5a81b28423",
+    "blinded_review/review_003.png": "69817b42c0bceff58c49b03e0d6533923b5294ab88f10f638d7098376af3d57a",
+    "blinded_review/review_004.png": "14795eed08cc0e5ce8eda2d1e8d5f864975e91798f3b898ce640abd468f0aad4",
+    "blinded_review/review_005.png": "748802d02b2e24c27f71565fa8562e67c8c6781d429ad6395acc777ef0633ac1",
+    "blinded_review/review_006.png": "ebcb6f3e3c08688110ad0c28a88f6c26b84e4fc7ec65aa485b01e44d66377395",
+    "blinded_review/review_007.png": "dd75562f820349a14362fdcf4821dcd8dfc79f3d354fd3beec4aebfc10f9054b",
+    "blinded_review/review_008.png": "5e276bdbe5ac7f7f700fd0572ebf81cc1c3b4f0a629c723087f2cb0cf532ba2a",
+    "blinded_review/review_009.png": "4a4abfada5043659a8131b54d3e32164c57bbbb206186c2f5b3fa0db2f20f1ed",
+    "blinded_review/review_010.png": "6717c4e389fc8dccc741b8af12a1685ea301ca31867d9653ff34c28c4edb88b6",
+    "blinded_review/review_011.png": "02b5efa055a78150bac603e690cb0618c2819c5ea7e589a282954e5f11c533cd",
+    "blinded_review/review_012.png": "55b1b38d010820c147bcfbf55343002ad6a1b2517088ad53aede4252dcc20729",
+    "blinded_review/review_013.png": "68125eed5606d1ca4156775c5c7b7c5b049d542a2fcc7fe00bb2de4aee288441",
+    "blinded_review/review_014.png": "c31a13718f7a3056581f775fa0b9a99edee7586af2382cf96f8d5eaa2e8eef53",
+    "blinded_review/review_015.png": "ca7440ce5be9cd6fe8d32822acebc4f970d18b6bf66360c68afe06148a338226",
+    "blinded_review/review_016.png": "57fcd8636ff68ab7a09af0cd0388220ae9cffdd5ccf097ceed41a1ae66674f9f",
+    "blinded_review/review_017.png": "2ade1bc93700f73b8175b1b5cca0e12a1d55255f630453ea10079e090a749e38",
+    "blinded_review/review_018.png": "6d925d0eaea1d5a54db43b515d784528257c79f133927fc2f830799538ccd0b4",
+    "blinded_review/review_019.png": "6f1a8017bf6aaed333a836feb6bd19715a3a723562cc6c35f7fce9879b5041bb",
+    "blinded_review/review_020.png": "6d5898355413332b598f1efa4bda7b34946c37b92d1e399e72d76f9f8dd7a0a8",
+    "blinded_review/review_021.png": "e91afd2062b46412fdfaf9a7db627de608f172eaf12b8702256e6125d7b16de9",
+    "blinded_review/review_tasks.json": "1534bb628f19d035e92dd85709090836ab5dbe770973b681f46dcd2239277cd4",
+    "official_1799_start14__seed0.png": "fe175577eacadf5d4c6478d1fd3482da0a3ec0e0fde6c5c11f767406f67d2aaa",
+    "official_1799_start6__seed0.png": "2ef04c1ffc71e6d255bfdcd05355c7cde1435cb51e3ce9c1325c95cd6b2214d0",
+    "official_18599_start10__seed0.png": "47558322561310a6e04a505fdc9ab7e30da8262ebc3245567821ab2d443b5c14",
+    "official_18599_start1__seed0.png": "008080f98036b709e697668c8ecb67f88f0074a152d132642b188637707e617b",
+    "official_199_start6__seed0.png": "d8d2638e133001e32a9d830d8489985ea1ae4ecbc6e3886034e8541ef722de55",
+    "official_899_start113__seed0.png": "e4a7988eb8fc1db27575037e42fab402eae283f4f349600381544fc9c11d4e4b",
+    "official_899_start18__seed0.png": "ef94339186f1951d1236ecdbc50168d0842d9ef2eca9313b0f42b259e605e940",
+    "pilot_comparison.tex": "1221fc1bb3aae628862271b651ca3b1f0a49d162e7224eb8618ddb639e4aa177",
+    "pilot_metrics.pdf": "b99d2de051c40e86a0a5e2b0aa34613929d26d4a1c8742116818d040d074a380",
+    "pilot_metrics.png": "a67b817a481035a7726285c351bb126022baabea2de9d1e9aa2139b434d66782",
+    "pilot_stability_change.pdf": "90b35ca21615f061400dfab812053d8f91a07bb0402d27134332ffbd45850d5c",
+    "pilot_stability_change.png": "1461c7ebff7f195ddccdd631346aefe212d50c5f7e4444be4d925b778c6759a4"
+  },
+  "source_summary": "/home/shig/CS689Zhengzhong/docs/environment/recorded_expansion_analysis/summary.json",
+  "source_summary_sha256": "47a705ef6c60be80757743019e524c9d5698812270c84df46e97085e69a4c60a"
+}

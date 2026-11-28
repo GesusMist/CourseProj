@@ -1,0 +1,65 @@
+{
+  "finished_utc": "2026-11-27T11:01:36.056597+00:00",
+  "gpu_inference": false,
+  "source_digest_after": "5f86d9cd4bbe8a3a7e9d7c1703105a654404095dde23e5908dbd8ffdbaa0ba09",
+  "source_digest_before": "5f86d9cd4bbe8a3a7e9d7c1703105a654404095dde23e5908dbd8ffdbaa0ba09",
+  "sources_unchanged": true,
+  "started_utc": "2026-11-27T10:54:43.442597+00:00",
+  "status": "passed",
+  "suites": [
+    {
+      "command": [
+        "/scratch/user/shig/cs689_causal_guidance/env/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit",
+        "-v"
+      ],
+      "elapsed_seconds": 171.2115695939865,
+      "exit_code": 0,
+      "log": "docs/environment/continuation_20261127/unit.txt",
+      "suite": "unit",
+      "tests": 58
+    },
+    {
+      "command": [
+        "/scratch/user/shig/cs689_causal_guidance/env/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/integration",
+        "-v"
+      ],
+      "elapsed_seconds": 91.30148163202102,
+      "exit_code": 0,
+      "log": "docs/environment/continuation_20261127/integration.txt",
+      "suite": "integration",
+      "tests": 151
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/integration",
+        "-p",
+        "test_motion_review.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "docs/environment/continuation_20261127/motion_review.txt",
+      "note": "Converted six pytest functions to unittest.TestCase after discovering they were omitted by the standard suite; these six checks complement, not duplicate, the 209 prior tests.",
+      "suite": "motion_review",
+      "tests": 6
+    }
+  ],
+  "total_tests": 215
+}

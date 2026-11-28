@@ -1,0 +1,138 @@
+{
+  "final_rebuild_review_carry_forward": {
+    "all_eight_rendered_pages_pixel_identical": true,
+    "checks": [
+      {
+        "current_render": "reports/milestone2/build/final_presentation_page-1.png",
+        "current_render_sha256": "0c1df9ffcf4f9296a731aa6511a0453d4a9f03a270e7a0971fb3d73859f25d95",
+        "original_render_sha256": "0c1df9ffcf4f9296a731aa6511a0453d4a9f03a270e7a0971fb3d73859f25d95",
+        "page": 1,
+        "pixels_identical": true
+      },
+      {
+        "current_render": "reports/milestone2/build/final_presentation_page-2.png",
+        "current_render_sha256": "d72760f3ffb4559ca8fa4fe153fd51efb872e42dbad4da2c0185233852007436",
+        "original_render_sha256": "d72760f3ffb4559ca8fa4fe153fd51efb872e42dbad4da2c0185233852007436",
+        "page": 2,
+        "pixels_identical": true
+      },
+      {
+        "current_render": "reports/milestone2/build/final_presentation_page-3.png",
+        "current_render_sha256": "11c8eb48f34dd03a7a038fdcd44ec5f258e43c0314f1e05854425746940dba37",
+        "original_render_sha256": "11c8eb48f34dd03a7a038fdcd44ec5f258e43c0314f1e05854425746940dba37",
+        "page": 3,
+        "pixels_identical": true
+      },
+      {
+        "current_render": "reports/milestone2/build/final_presentation_page-4.png",
+        "current_render_sha256": "ad0230ceccc2aa3e9aabdade6df86c718301f97a7d2d180669f110b2d12f0dd2",
+        "original_render_sha256": "ad0230ceccc2aa3e9aabdade6df86c718301f97a7d2d180669f110b2d12f0dd2",
+        "page": 4,
+        "pixels_identical": true
+      },
+      {
+        "current_render": "reports/milestone2/build/final_presentation_page-5.png",
+        "current_render_sha256": "28085c4f9bd28b869d126d400f1a74cfb8a21b62e46067fc043f1cd4fda267bc",
+        "original_render_sha256": "28085c4f9bd28b869d126d400f1a74cfb8a21b62e46067fc043f1cd4fda267bc",
+        "page": 5,
+        "pixels_identical": true
+      },
+      {
+        "current_render": "reports/milestone2/build/final_presentation_page-6.png",
+        "current_render_sha256": "3ef5afb4bea83af54ed0cf2c93e681b0eccd1f33968eb9bd7ee7a9ed5e1d8d54",
+        "original_render_sha256": "3ef5afb4bea83af54ed0cf2c93e681b0eccd1f33968eb9bd7ee7a9ed5e1d8d54",
+        "page": 6,
+        "pixels_identical": true
+      },
+      {
+        "current_render": "reports/milestone2/build/final_presentation_page-7.png",
+        "current_render_sha256": "acbc7dc8b5e788ef91c90d318174d4531a0e4b00209680a253544b595e2f02fd",
+        "original_render_sha256": "acbc7dc8b5e788ef91c90d318174d4531a0e4b00209680a253544b595e2f02fd",
+        "page": 7,
+        "pixels_identical": true
+      },
+      {
+        "current_render": "reports/milestone2/build/final_presentation_page-8.png",
+        "current_render_sha256": "cd4e9054cd47f9800c37393e611b613df1904f92b671b7e3b855dcab2c61d5e2",
+        "original_render_sha256": "cd4e9054cd47f9800c37393e611b613df1904f92b671b7e3b855dcab2c61d5e2",
+        "page": 8,
+        "pixels_identical": true
+      }
+    ],
+    "meaning": "Previous complete assistant layout inspection applies to the pixel-identical rebuilt presentation. PDF metadata/hash differs.",
+    "observed_utc": "2026-11-02T04:17:54.982897+00:00"
+  },
+  "human_review": false,
+  "independent_physical_scene_claim": false,
+  "observed_utc": "2026-11-02T03:50:30.316396+00:00",
+  "page7_followup": {
+    "apparent_issue": "Full-page viewer initially made left row labels appear absent.",
+    "pdf_strip_path": "reports/milestone2/build/snapshot0010_pdf_label_strip.png",
+    "pdf_strip_sha256": "61c464995739c64f8dda6045d1d818949d45b6348b55c856e4b202fc5170c4d3",
+    "resolution": "Fresh render was pixel-identical to reviewed render; enlarged source and PDF strips show all7complete row labels. No source or PDF correction was required."
+  },
+  "pages": 8,
+  "pages_reviewed": [
+    {
+      "page": 1,
+      "rendered_path": "reports/milestone2/build/presentation_page-1.png",
+      "rendered_sha256": "0c1df9ffcf4f9296a731aa6511a0453d4a9f03a270e7a0971fb3d73859f25d95",
+      "result": "Legible and unclipped; source/branch labels and illustrative selection limitations retained.",
+      "reviewer": "root_assistant"
+    },
+    {
+      "page": 2,
+      "rendered_path": "reports/milestone2/build/presentation_page-2.png",
+      "rendered_sha256": "d72760f3ffb4559ca8fa4fe153fd51efb872e42dbad4da2c0185233852007436",
+      "result": "Legible and unclipped; source/branch labels and illustrative selection limitations retained.",
+      "reviewer": "root_assistant"
+    },
+    {
+      "page": 3,
+      "rendered_path": "reports/milestone2/build/presentation_page-3.png",
+      "rendered_sha256": "11c8eb48f34dd03a7a038fdcd44ec5f258e43c0314f1e05854425746940dba37",
+      "result": "Legible and unclipped; source/branch labels and illustrative selection limitations retained.",
+      "reviewer": "independent_guidance_audit_assistant"
+    },
+    {
+      "page": 4,
+      "rendered_path": "reports/milestone2/build/presentation_page-4.png",
+      "rendered_sha256": "ad0230ceccc2aa3e9aabdade6df86c718301f97a7d2d180669f110b2d12f0dd2",
+      "result": "Legible and unclipped; source/branch labels and illustrative selection limitations retained.",
+      "reviewer": "independent_guidance_audit_assistant"
+    },
+    {
+      "page": 5,
+      "rendered_path": "reports/milestone2/build/presentation_page-5.png",
+      "rendered_sha256": "28085c4f9bd28b869d126d400f1a74cfb8a21b62e46067fc043f1cd4fda267bc",
+      "result": "Legible and unclipped; source/branch labels and illustrative selection limitations retained.",
+      "reviewer": "independent_guidance_audit_assistant"
+    },
+    {
+      "page": 6,
+      "rendered_path": "reports/milestone2/build/presentation_page-6.png",
+      "rendered_sha256": "3ef5afb4bea83af54ed0cf2c93e681b0eccd1f33968eb9bd7ee7a9ed5e1d8d54",
+      "result": "Legible and unclipped; source/branch labels and illustrative selection limitations retained.",
+      "reviewer": "independent_guidance_audit_assistant"
+    },
+    {
+      "page": 7,
+      "rendered_path": "reports/milestone2/build/presentation_page-7.png",
+      "rendered_sha256": "acbc7dc8b5e788ef91c90d318174d4531a0e4b00209680a253544b595e2f02fd",
+      "result": "Legible and unclipped; source/branch labels and illustrative selection limitations retained.",
+      "reviewer": "root_assistant"
+    },
+    {
+      "page": 8,
+      "rendered_path": "reports/milestone2/build/presentation_page-8.png",
+      "rendered_sha256": "cd4e9054cd47f9800c37393e611b613df1904f92b671b7e3b855dcab2c61d5e2",
+      "result": "Legible and unclipped; source/branch labels and illustrative selection limitations retained.",
+      "reviewer": "root_assistant"
+    }
+  ],
+  "pdf": "reports/milestone2/case_atlas/presentation_cases.pdf",
+  "pdf_sha256": "088628a1026455e94676c723342d560fc6cec28885382b94e74ce01fdfe0fdae",
+  "review_type": "assistant_visual_layout_inspection_not_human_output_quality_rating",
+  "reviewed_pdf_sha256_before_final_campaign_append": "e85393391843e6ec103a75142cb20679c18ca8605f92f4ff4aa6e44c6d433623",
+  "status": "passed"
+}

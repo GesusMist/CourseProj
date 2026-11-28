@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independent motion review responses",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "package_id",
+    "usage",
+    "landmark_definition",
+    "tasks"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "package_id": {
+      "const": "motion_review_20261127"
+    },
+    "usage": {
+      "const": "development_evaluation_only"
+    },
+    "landmark_definition": {
+      "const": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location."
+    },
+    "tasks": {
+      "type": "array",
+      "minItems": 30,
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "required": [
+          "task_id",
+          "image_path",
+          "image_size_hw",
+          "usage",
+          "landmark_definition",
+          "review_status",
+          "visibility",
+          "gripper_xy",
+          "uncertainty_radius_pixels",
+          "multiple_grippers",
+          "notes",
+          "reviewer",
+          "reviewed_at",
+          "image_sha256"
+        ],
+        "properties": {
+          "task_id": {
+            "type": "string"
+          },
+          "image_path": {
+            "type": "string"
+          },
+          "image_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "image_size_hw": {
+            "const": [
+              192,
+              320
+            ]
+          },
+          "usage": {
+            "const": "development_evaluation_only"
+          },
+          "landmark_definition": {
+            "const": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location."
+          },
+          "review_status": {
+            "enum": [
+              "unreviewed",
+              "human_reviewed"
+            ]
+          },
+          "visibility": {
+            "enum": [
+              null,
+              "visible",
+              "occluded",
+              "out_of_frame",
+              "ambiguous"
+            ]
+          },
+          "gripper_xy": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              }
+            ]
+          },
+          "uncertainty_radius_pixels": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0
+          },
+          "multiple_grippers": {
+            "enum": [
+              null,
+              "single",
+              "multiple",
+              "unknown"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          },
+          "reviewer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reviewed_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$comment": "The Python validator additionally checks immutable source identity, bounds and conditional response requirements; JSON Schema alone is insufficient."
+}

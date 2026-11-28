@@ -1,0 +1,190 @@
+{
+  "audit_type": "real_asset_metadata_only_not_model_execution",
+  "date": "2026-10-31",
+  "episodes": [
+    {
+      "episode_id": 1799,
+      "state_count": 41,
+      "raw_length": 121,
+      "states_match_every_third_observation_exactly": true,
+      "camera_identity_source": "dataset_example/extract_latent.py:68-71; per-episode serials/calibration absent",
+      "physical_scene_id": null,
+      "videos": [
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 83968,
+          "duration_seconds": 8.2,
+          "sample_count": 41,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/1799/0.mp4",
+          "bytes": 64349,
+          "sha256": "1112d552d13ca44ed9e581b1976574242b29072b25bf21ae6c16c2e158a078f0"
+        },
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 83968,
+          "duration_seconds": 8.2,
+          "sample_count": 41,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/1799/1.mp4",
+          "bytes": 101160,
+          "sha256": "4d242d47344f9a5f1c366cbbd29a26add2d0a86d1cf3b336c5481d32c7f89f17"
+        },
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 83968,
+          "duration_seconds": 8.2,
+          "sample_count": 41,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/1799/2.mp4",
+          "bytes": 82634,
+          "sha256": "353cfd6e1258e9acadfd976ecd8ac1e375ff3a5c0f50d2b2bcf290c723742806"
+        }
+      ]
+    },
+    {
+      "episode_id": 18599,
+      "state_count": 72,
+      "raw_length": 214,
+      "states_match_every_third_observation_exactly": true,
+      "camera_identity_source": "dataset_example/extract_latent.py:68-71; per-episode serials/calibration absent",
+      "physical_scene_id": null,
+      "videos": [
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 147456,
+          "duration_seconds": 14.4,
+          "sample_count": 72,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/18599/0.mp4",
+          "bytes": 187754,
+          "sha256": "246602b3fbfd07c6f43cf13a8e932e77be7e077c125a73d97de1fb2d8c18cf7f"
+        },
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 147456,
+          "duration_seconds": 14.4,
+          "sample_count": 72,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/18599/1.mp4",
+          "bytes": 242589,
+          "sha256": "c82627bc4c73ac1f38071c4df195ca9628d8551ca18da0a7dc4ba5a94ee83777"
+        },
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 147456,
+          "duration_seconds": 14.4,
+          "sample_count": 72,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/18599/2.mp4",
+          "bytes": 315110,
+          "sha256": "7183d4595dcc8d3b1d92a54bbf5f6486574cd8fa4c6b4e1f2ddf4dc1b1958fc2"
+        }
+      ]
+    },
+    {
+      "episode_id": 199,
+      "state_count": 33,
+      "raw_length": 97,
+      "states_match_every_third_observation_exactly": true,
+      "camera_identity_source": "dataset_example/extract_latent.py:68-71; per-episode serials/calibration absent",
+      "physical_scene_id": null,
+      "videos": [
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 67584,
+          "duration_seconds": 6.6,
+          "sample_count": 33,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/199/0.mp4",
+          "bytes": 109284,
+          "sha256": "19fdac19dcac216ef0e2adad62b634f0fcd3f920861aa8b8c8c7e42cb4345d74"
+        },
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 67584,
+          "duration_seconds": 6.6,
+          "sample_count": 33,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/199/1.mp4",
+          "bytes": 97084,
+          "sha256": "20b896eab9638a9ebbf948007dbe8ff3ab42f68dec8d3134d2058119398e3d20"
+        },
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 67584,
+          "duration_seconds": 6.6,
+          "sample_count": 33,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/199/2.mp4",
+          "bytes": 173964,
+          "sha256": "53d68969de14aeb6740ed15c04cfef5d140f62e8515d6011afa7a5972217b8cb"
+        }
+      ]
+    },
+    {
+      "episode_id": 899,
+      "state_count": 121,
+      "raw_length": 361,
+      "states_match_every_third_observation_exactly": true,
+      "camera_identity_source": "dataset_example/extract_latent.py:68-71; per-episode serials/calibration absent",
+      "physical_scene_id": null,
+      "videos": [
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 247808,
+          "duration_seconds": 24.2,
+          "sample_count": 121,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/899/0.mp4",
+          "bytes": 395530,
+          "sha256": "bac822bf28f6dd909dc2cc4db907ac6cdbe9077e9d032f56eedd4b57ab908fda"
+        },
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 247808,
+          "duration_seconds": 24.2,
+          "sample_count": 121,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/899/1.mp4",
+          "bytes": 243368,
+          "sha256": "717635f0d0879fa16d2b737cbcec14afc3cee542ccfb44aad576373e9a3a1308"
+        },
+        {
+          "width": 320.0,
+          "height": 192.0,
+          "timescale": 10240,
+          "duration_ticks": 247808,
+          "duration_seconds": 24.2,
+          "sample_count": 121,
+          "container_fps": 5.0,
+          "path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/899/2.mp4",
+          "bytes": 495977,
+          "sha256": "59ee190f46bced51c615908212c08c50f2603360b2f6aff592812465a2dbac14"
+        }
+      ]
+    }
+  ]
+}

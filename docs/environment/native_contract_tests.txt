@@ -1,0 +1,14 @@
+Executed 2026-10-31, CPU-only adapter contracts; not pretrained model integration.
+Command:
+PYTHONPATH=src /scratch/user/shig/cs689_causal_guidance/env/bin/python -m unittest discover -s tests/integration -v
+
+Passed:
+- test_frozen_digest_detects_buffer_mutation_and_gradients
+- test_missing_or_incomplete_native_metadata_cannot_resume
+- test_no_allocation_refuses_before_model_loading
+- test_sequence_safe_calls_never_cross_cameras
+
+Ran 4 tests in 66.569s. OK.
+The first torch import dominated wall time. A pynvml deprecation FutureWarning was emitted.
+Python 3.11.7 compile checks also passed for both adapter/executor modules and the test module.
+System /usr/bin/python3 is too old for these project modules; use the project environment.

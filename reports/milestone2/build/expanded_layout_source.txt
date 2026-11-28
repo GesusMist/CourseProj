@@ -1,0 +1,267 @@
+                    Training-Free Causal Guidance for
+                     Action-Conditioned Video Diffusion Models
+                                                    Shi Gu
+                                             Texas A&M University
+                                              CSCE 689, Fall 2026
+                                       Milestone 2 — November 1, 2026
+
+
+Expanded development study in progress; author                     Training-free control is established prior work:
+review required.                                                TITAN-Guide uses forward-gradient guidance; World-
+                                                                Forge refines camera control; and WMReward uses a
+                                                                pretrained latent world model without reward training
+1    Introduction               and         Project             [5, 6, 7]. Twin Rollouts studies noise-coupled branches
+                                                                and a minimal deterministic illustration [8]. OneWorld
+     Overview                                                   learns mechanism evidence and uses independent branch
+                                                                noise in its inference formulation [9]. These distinctions
+This individual project tests whether inference-time            motivate measuring pairing’s incremental value rather
+feedback improves predictions from a frozen action-             than claiming novelty from shared noise or absence of
+conditioned robot video model. Starting from the same           training. The current contribution is a reproducible re-
+provided observation and matched random inputs, two             stricted comparison with explicit measurement and nu-
+branches predict short futures under different actions.         merical limits.
+The goal is to preserve content that should remain unaf-
+fected while retaining an appropriate response to the ac-
+tion. No generator, reward model, or tracker is trained.        3    Proposed Method
+   The proposal uses Ctrl-World and DROID, with ap-
+proximately five development scenes and fifteen reserved        Matched branches and variants. Both branches
+evaluation cases. Milestone 2 follows its locality-only         reuse one realized observation/history encoding, initial
+fallback: native unguided denoising, independent back-          Gaussian noise, neutral instruction (“Move the robot
+ground anchoring, and paired locality. Calibrated ac-           gripper.”), conditioning order, and solver settings. Their
+tion feedback remains disabled. The prespecified three-         evolving latents are allowed to differ. Deterministic
+case comparison remains separate from later exploratory         streams derived from each case/seed give different units
+cases, strength/schedule changes, and technical repeats.        distinct noise, matched across methods within a unit.
+New windows and repeated seeds are not new indepen-             The smoke’s diagnostic stream is separate from the ma-
+dent scenes.                                                    trix. Replay uses recorded measured absolute poses;
+   “Causal” in the title means intervention-inspired,           hold repeats the current pose, including orientation and
+model-internal consistency under explicit observation           gripper state. Recorded replay is not relabeled as a fixed-
+and mask assumptions. This study does not demon-                orientation translation. Snapshot-only exploration in-
+strate physical causality, new learned physics, or im-          stead requests opposite native-x translations of 0.03 m
+proved robot control. A negative comparison is infor-           with fixed orientation and gripper. These commanded
+mative: pairing may be redundant or may trade motion            input differences are not calibrated image-motion labels.
+for stability.                                                     For decoded predicted-clean videos Va , Vb , provided
+                                                                initial image I0 , and fixed external-camera mask B, de-
+                                                                fine
+                                                                                P
+2    Literature Review                                                              t,c,u Bu |Xtcu − Ytcu |
+                                                                   dB (X, Y ) =              P              ,           (1)
+                                                                                         T C u Bu
+IRASim and Ctrl-World generate action-conditioned                        LA = 21 {dB (Va , I0 ) + dB (Vb , I0 )},       (2)
+robot video; Ctrl-World supplies the released multi-view
+                                                                         LP = dB (Va , Vb ),      L = λA LA + λP LP .   (3)
+backbone used here [1, 2]. DROID supplies real robot
+observations and states [3]. CoCo motivates examining           Only the four future slots enter the loss; I0 is broadcast
+action-conditioning shortcuts, without assuming they            over time. M0 uses no correction. Independent anchor-
+occur in these particular inputs [4].                           ing Banchor uses (λA , λP ) = (1, 0), and paired locality
+
+
+                                                            1
+M2 uses (1, 1). The planned calibrated action term and             frozen state unchanged. A paired diagnostic matched na-
+corresponding M1/M3 methods are outside this pilot.                tive/adapter and branch-swap arrays under common de-
+M2 here names a method, not the course milestone.                  coding. Legacy seven-frame flattened decoding changed
+  Current-step gradients. For the loaded zero-churn                the same latent’s future pixels by 0.00636–0.00889 mean
+Euler velocity-prediction scheduler,                               absolute RGB; this is decoder sensitivity, not a quality
+                         z        σ                                gain. Exact run IDs and trace hashes remain in the evi-
+              zb0 =          −√        vθ (z).          (4)        dence bundle.
+                      1 + σ2    1 + σ2
+                                                                      The author supplied twelve input-review records.
+The implementation computes the exact current-step                 Their raw bytes are preserved; 25 disclosed normal-
+chain rule in stages: first a decoder vector–Jacobian              izations fix schema/provenance references and one ex-
+product to the clean latent, then a denoiser product to            plicitly clarified polygon corner.      The baseline se-
+the current latent, including the direct clean-latent term.        lects 899/start8, 1799/start23, and 18599/start14. Its
+Decoder and denoiser graphs need not coexist. This                 assistant-restricted, two-pixel-eroded masks cover 1.3–
+is not a stop-gradient-denoiser approximation. Both                2.2% of one external view. These are subsets of human
+branch partial derivatives use the same old states; correc-        proposals, not new human annotations. Initial land-
+tions are applied only after both are computed. Earlier            marks do not establish a tracker or tool-to-image cali-
+steps, observations, and all learned parameters remain             bration. The small replay/hold gap in 18599 limits its
+detached or frozen as appropriate.                                 action separation.
+   At zero-based steps 30, 40, and 45 of 50, a per-                   Added original-data windows receive assistant input-
+branch RMS-normalized negative-gradient update re-                 only review. They include an earlier valid window of
+quests 0.001 max(RMS(z), 0.1). The realized model-                 episode 199; the baseline excluded its start8 window for
+dtype update is capped at that same bound, with backoff            an Euler-angle wrap during descent. Five separate new-
+for bfloat16 quantization; invalid or vanishing gradients          setup inputs are initial snapshots whose future/action
+do not force a correction. Each corrected state receives a         alignment is unverified. They share one apparent setup
+fresh denoiser evaluation at the same timestep, followed           label, not five independent scenes. Their masks and
+by exactly one Euler advance. The differentiable objec-            input judgments are assistant-derived, not human re-
+tive uses unclamped VAE outputs mapped by x/2 + 0.5;               views. The extra-window and snapshot campaigns re-
+final measurements use saved float RGB clamped to                  main pending in this draft; their cohort definitions alone
+[0, 1]. Per-step gradient norms, update sizes, losses, and         do not establish completed evidence.
+solver traces are saved; first-guided-step gradient arrays            Original-trajectory slots align with processed replay
+support independent inspection. Post-baseline strength             states; source containers are 5 FPS, and metadata sup-
+trials request 0.0005 and 0.00025 times the latent RMS             ports nominal 0.2-second spacing. New-setup contain-
+scale, retaining the 0.001 cap. Schedule changes and               ers are 4 FPS, which alone does not establish physical
+technical repeats are separately identified; none retroac-         action timing. Their generated slots have no validated
+tively replaces the baseline.                                      recorded factual future. Saved playback FPS is reported
+   Common decoding and fixed masks. Ctrl-World                     separately. Physical-site and statistical independence re-
+packs three camera views spatially. Each view is de-               main unverified across all setup labels.
+coded as its own five-frame temporal sequence for every
+compared method. The original seven-frame flattened
+                                                                   4.2    Prespecified comparison and ex-
+decoder is retained only for a separate historical repro-
+duction diagnostic. Guidance decodes the selected ex-                     ploratory results
+ternal view; final outputs retain all three views. Wrist           The baseline is three cases × two seeds × three meth-
+cameras receive no fixed-image background constraint.              ods: 18 valid paired runs, 36 multi-view branches, and
+A mask is selected from provided inputs, fixed before              108 camera videos. A separate real-model smoke gate
+new generation, and reused across methods and seeds.               checked zero-strength equality, finite nonzero input gra-
+                                                                   dients, update caps, frozen states, and fifty solver ad-
+                                                                   vances. Frozen-state/native equality are runtime checks;
+4     Preliminary Investigations                                   cap verification uses scalar traces because corrected per-
+                                                                   step states were not saved. Settings were retained after
+4.1    Reproduction and evidence strata
+                                                                   the smoke, without tuning to its outcome.
+The implementation pins Ctrl-World revision 99fb206,                  The     baseline     central    contrast    is   nega-
+released checkpoint-10000.pt, and a hashed Python                  tive.       M0/anchor/M2 mean small-mask drift
+3.11.7 environment (torch 2.7.1, Diffusers 0.34.0, Trans-          is 0.008486/0.007843/0.008213, and pair gap is
+formers 4.48.1). Native settings retain three 320 × 192            0.001325/0.001380/0.002360. M2 worsens both scores
+views, five slots, six repeated initial-history slots, fifty       relative to anchoring in all six case/seed units: mean
+denoising steps, and bfloat16. A historical A100 native            differences +0.00037034 and +0.00098010. All methods
+repeat matched final latent/uint8 arrays exactly with              round to 24.44 dB factual PSNR and 0.8494 SSIM.
+
+
+                                                               2
+Outside-mask change from the initial image stays near                   valid pairs, 18 printable units, and 252 camera videos.
+0.03248. These scores do not establish a paired-guidance                Additional validated campaigns will retain distinct iden-
+or image-quality benefit.                                               tities.
+  At requested strengths 0.0005 and 0.00025, the ob-
+served M2-minus-anchor drift penalties are 0.00032084                   4.4    Limits, cost, and next decisions
+and 0.00013899, with pair-gap penalties 0.00074916 and
+0.00001140. Drift is worse for M2 in all six matched                    Final expanded allocation accounting and CPU-suite
+units at each strength. These descriptive reductions do                 count are pending. The frozen baseline records 0.7644
+not establish a causal strength ranking, because first-                 GPU-hours and 124 passing software tests. Pair tim-
+gradient variability is documented. Additional-case and                 ings cover preparation, sampling, decoding, and CPU
+technical-repeat outcomes remain pending.                               copies, but exclude model loading and artifact export.
+                                                                        Allocation accounting includes those costs and retained
+                                                                        failed/cancelled attempts. Fixed method order and first-
+4.3     Numerics and measurements beyond                                use overhead prevent speedup claims from timing aver-
+        the objective                                                   ages. Software tests validate contracts, not model effi-
+                                                                        cacy.
+All 72 baseline branch corrections were nonzero and
+                                                                           Masks cover small patches; exposure, shadows, un-
+bounded, but same-step total loss rose in 2/18 an-
+                                                                        certain geometry, and weak action separation in 18599
+chor and 10/18 M2 correction steps. A valid gradi-
+                                                                        limit interpretation. Apparent additional setups do not
+ent plus a norm cap therefore does not certify local
+                                                                        establish site independence. No held-out final case is
+descent in the executed dtype. Cached inputs and
+                                                                        used. The negative original result remains intact as ex-
+first-correction scalar losses/RMS match exactly across
+                                                                        ploration adds cases. A locality-only study still lacks cal-
+strengths, but stored pre-correction latent gradients dif-
+                                                                        ibrated action feedback, M1/M3, human output-quality
+fer: median relative RMS discrepancies are 7.9% and
+                                                                        judgments, and a frozen final evaluation protocol. Fur-
+8.0% for half/quarter runs versus baseline. Full interme-
+                                                                        ther work should establish numerical repeatability and
+diate states were not retained, so equal scalars do not
+                                                                        reliable motion measurements before interpreting small
+prove identical forward tensors. A same-setting techni-
+                                                                        score changes as causal benefits.
+cal repeat is pending. No specific numerical kernel or
+precision mechanism has been established as the cause.
+Small sensitivity differences cannot by themselves iden-                Assistance and author review. Codex assisted with
+tify an optimal strength or isolate a numerical mecha-                  implementation, analysis, and this report. Shi Gu must
+nism. The strength plot’s outside-mask panel starts at                  check the actual Fall 2026 course assistance and for-
+zero; differences are only around 10−5 and do not es-                   matting rules and review all claims before submission.
+tablish a large behavioral change. Its M0 reference is                  The supplied proposal and completed baseline report are
+the preserved baseline, not a new unguided run at each                  archived unchanged. No coursework submission is per-
+strength.                                                               formed by this workflow.
+   Final small-mask drift and pair gap reuse the opti-
+mized region and are not independent quality metrics.                   References
+Also, dB (Va , Vb ) ≤ dB (Va , I0 ) + dB (Vb , I0 ) by the trian-
+gle inequality: anchoring already restricts pair disagree-              [1] F. Zhu, H. Wu, S. Guo, Y. Liu, C. Cheang,
+ment, making pairing potentially redundant. Factual re-                     and T. Kong, “IRASim: A fine-grained world
+play PSNR/SSIM compare saved floating RGB to orig-                          model for robot manipulation,” in Proceedings of the
+inal recorded futures, independent of the loss but not                      IEEE/CVF International Conference on Computer
+of dataset assumptions. Hold and synthetic opposite-                        Vision, 2025.
+x branches have no recorded counterfactual reference.
+Snapshot-only rows suppress factual metrics entirely.                   [2] Y. Guo, L. X. Shi, J. Chen, and C. Finn, “Ctrl-
+LPIPS is unavailable. Outside-mask change from I0 is                        World: A controllable generative world model
+a descriptive motion-suppression warning, not calibrated                    for robot manipulation,” in International Confer-
+action adherence; a repeated-image control has zero drift                   ence on Learning Representations, 2026, preprint
+while ignoring actions.                                                     arXiv:2510.10125, first posted 2025.
+   The baseline’s locked blinded assistant review covers                [3] A. Khazatsky, K. Pertsch, S. Nair et al., “DROID:
+nine seed-0 pair sheets, eighteen branches, and only se-                    A Large-Scale In-The-Wild Robot Manipulation
+lected external stills. Broad layout persists with soft-                    Dataset,” in Proceedings of Robotics: Science and
+ened detail. Grippers are insufficiently visible in 899;                    Systems, Delft, Netherlands, July 2024.
+fine deformation, continuous motion, and action correct-
+ness remain unscored. This is not human output review                   [4] Y. Shi, Z. Chu, J. Wei, J. Hao, J. Liu, and J. Fu,
+or inspection of all 108 videos. The local atlas currently                  “Overcoming statistical bias in action-controllable
+contains the baseline and two strength campaigns: 42                        world models,” arXiv:2608.04653v1, 2026.
+
+
+                                                                    3
+                                                               Campaign                                                                 Pairs   Windows          ∆Dbg ∆Dpair       ∆Cout
+                                                                                                                                                                 RGB L1 difference ×104
+                                                               Original (0.001)                                                           18              3    +3.703      +9.801                                            -0.044
+                                                               Requested step 0.0005                                                      12              3    +3.208      +7.492                                           +0.102
+                                                               Requested step 0.00025                                                     12              3    +1.390      +0.114                                           +0.041
+
+        Table 1: Separated development campaigns. Differences are M2 minus independent anchoring; negative small-mask
+        differences favor M2. Case/seed units are averaged within declared setup labels before labels receive equal weight. All
+        displayed differences are scaled by 104 ; outside-mask change is descriptive, not an action-accuracy score. Additional
+        windows and technical repeats are not independent physical scenes. Snapshot-only rows have no factual PSNR/SSIM.
+        Post-baseline settings are exploratory, with no pooled confirmatory test.
+
+                                                                           Exploratory strength sensitivity: same cases and seeds at every setting
+                                                                          First-step backward gradients vary across runs; cause remains unproven
+                                                                                                                                                                                                                                  Image change outside mask
+Mean absolute RGB difference [0,1]
+
+
+
+
+                                                                                         Mean absolute RGB difference [0,1]
+
+
+
+
+                                                                                                                                                                                Mean absolute RGB difference [0,1]
+                                                       Background drift                                                                  Between-branch background difference                                                  (descriptive; not action accuracy)
+                                                                 Independent anchor
+                                                                                                                                                                                                                     0.04
+                                     0.0084                      Paired locality                                              0.00225
+                                                                 M0 baseline reference
+                                                                                                                                                                                                                     0.03
+                                                                                                                              0.00200
+                                     0.0082                                                                                                                                                                          0.02
+                                                                                                                              0.00175
+                                     0.0080                                                                                   0.00150                                                                                0.01
+                                                                                                                              0.00125
+                                                                                                                                                                                                                     0.00
+                                          0.00025 0.0005                      0.001                                                 0.00025 0.0005                      0.001                                           0.00025 0.0005                      0.001
+                                            Requested step size; trust ratio 0.001                                                    Requested step size; trust ratio 0.001                                              Requested step size; trust ratio 0.001
+
+        Figure 1: Exploratory strength trials on the same three baseline cases and two seeds. M0 is the preserved baseline
+        reference, not a new run at each strength. Outside-mask changes differ by only about 10−5 ; its axis starts at
+        zero. These are descriptive stability/change diagnostics, not calibrated action adherence. First-gradient variability
+        prevents treating small cross-run differences as isolated causal strength effects.
+
+
+        [5] C. Simon, M. Ishii, A. Hayakawa et al., “TITAN-
+            Guide: Taming inference-time AligNment for guided
+            text-to-video diffusion models,” in Proceedings of the
+            IEEE/CVF International Conference on Computer
+            Vision, 2025.
+        [6] C. Song, Y. Yang, T. Zhao, R. Li, and C. Zhang,
+            “Taming video models for 3D and 4D genera-
+            tion via zero-shot camera control,” in Proceed-
+            ings of the IEEE/CVF Conference on Computer
+            Vision and Pattern Recognition, 2026, preprint
+            arXiv:2509.15130, first posted 2025.
+        [7] J. Yuan, X. Zhang, F. Friedrich et al., “Inference-
+            time physics alignment of video generative mod-
+            els with latent world models,” arXiv:2601.10553v2,
+            2026.
+        [8] Y. Ma, H. Shi, and X. Xu, “Twin rollouts: Noise-
+            coupled counterfactual branching in interactive video
+            world models,” arXiv:2608.08982v1, 2026.
+
+        [9] K. He, Y. Ding, and B. Yang, “OneWorld: Learning
+            consistent physics across actions in world models,”
+            arXiv:2609.30946v1, 2026.
+
+
+
+
+                                                                                                                                                   4
+

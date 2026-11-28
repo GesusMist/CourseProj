@@ -1,0 +1,27 @@
+{
+  "attempt_id": "30c55319ffbb4c1db04d3a1d8cb35af2",
+  "candidate_job_id": "3285110",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--account=142684268708",
+    "--time=00:10:00",
+    "--export=ALL",
+    "--mem=24G",
+    "--cpus-per-task=4",
+    "--gres=gpu:a100:1",
+    "slurm/guidance_diagnostic.sbatch"
+  ],
+  "config": "configs/milestone2/guidance_diagnostic_strict.yaml",
+  "job_id": "3285110",
+  "name": "cs689-guidance-diag",
+  "reserved_gpu_hours": 0.16666666666666666,
+  "resolution": "accepted",
+  "returncode": 0,
+  "started_utc": "2026-11-27T11:13:42.435552+00:00",
+  "status": "resolved",
+  "stderr": "",
+  "stdout": "3285110\n",
+  "submission_key": "a9d706bebb75f524a7f05cab4eef41c4695eb03f2fb515ae58c9c0da5cb4b6c9",
+  "updated_utc": "2026-11-27T11:13:44.583786+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "cpu_tests_not_model_efficacy",
+  "observed_utc": "2026-11-02T01:34:20.264509+00:00",
+  "status": "passed",
+  "tests": 124,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "suites": [
+    {
+      "log": "docs/environment/milestone2_unit_validation.txt",
+      "tests": 50,
+      "seconds": 86.124,
+      "sha256": "faa92381395824c5b3c6b98e99240352aa66f140d3837b09115099a67c7716b5",
+      "status": "passed"
+    },
+    {
+      "log": "docs/environment/milestone2_integration_validation.txt",
+      "tests": 74,
+      "seconds": 22.217,
+      "sha256": "e72ea32cd7b4f7592937c27d2ed53a0920b4176b14115881f4e9ba82127af4a9",
+      "status": "passed"
+    }
+  ]
+}

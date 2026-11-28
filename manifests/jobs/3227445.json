@@ -1,0 +1,28 @@
+{
+  "accounting": {
+    "accounting_final": true,
+    "allocated_cpus": 8,
+    "allocated_gpu_hours": 0.14833333333333334,
+    "allocated_gpus": 1,
+    "allocated_tres": "billing=8,cpu=8,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1",
+    "application_success": null,
+    "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+    "elapsed_seconds": 534,
+    "ended": "2026-11-01T01:24:51",
+    "exit_code": "0:0",
+    "gpu_hours_interpretation": "final_allocated_elapsed",
+    "job_id": "3227445",
+    "job_name": "cs689-native",
+    "sacct_display_timezone": "UTC",
+    "scheduler_state": "COMPLETED",
+    "scheduler_state_raw": "COMPLETED",
+    "started": "2026-11-01T01:15:57"
+  },
+  "accounting_observed_utc": "2026-11-02T04:04:25.131495+00:00",
+  "job_id": "3227445",
+  "name": "cs689-native",
+  "reserved_gpu_hours": 1.0,
+  "status": "completed_scheduler_only",
+  "submission_key": "7215953abcf709a5d7ca0e4ea9d300d8243517835693acb37d1ad78f4c99efdb",
+  "submission_status": "submitted_not_completed"
+}

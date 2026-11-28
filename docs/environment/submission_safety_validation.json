@@ -1,0 +1,41 @@
+{
+  "command": "PYTHONPATH=src /scratch/user/shig/cs689_causal_guidance/env/bin/python -m unittest discover -s tests/integration -p test_pilot_submission.py -v",
+  "created_utc": "2026-11-02T03:57:22.499122+00:00",
+  "durability": "Atomic attempt JSON plus file/directory fsync before the real sbatch call. In-progress or ambiguous attempts block future submissions.",
+  "duration_seconds": 0.047,
+  "errors": 0,
+  "evidence_type": "mocked CPU submission safety tests; no scheduler mutation or model inference",
+  "failures": 0,
+  "incident_evidence_preserved": "docs/environment/submission_timeout_recovery.json",
+  "new_tests": 10,
+  "numerical_sources_edited": false,
+  "real_jobs_cancelled": 0,
+  "real_jobs_submitted": 0,
+  "reconciliation_protocol": {
+    "accepted": "After verifying scheduler evidence, write/preserve jobs/<numeric-id>.json with matching submission_key/config/reserved_gpu_hours, then set the attempt status=resolved, resolution=accepted and job_id=<numeric string>. Keep reconciliation evidence in the attempt or a linked audit.",
+    "not_accepted": "Only after explicit external verification, set status=resolved, resolution=not_accepted, and nonempty reconciliation_evidence. The helper retains this reservation; no automatic budget release or retry occurs."
+  },
+  "reservation_checks": [
+    "Resolved accepted attempts require matching job manifests and do not double-count their reservation.",
+    "Explicit not_accepted reconciliation requires evidence and conservatively retains the reservation.",
+    "Unresolved attempts block even a changed-config retry."
+  ],
+  "responses_covered": [
+    "numeric ID with optional cluster suffix",
+    "empty stdout with exit zero and timeout stderr",
+    "nonzero return with candidate numeric ID",
+    "TimeoutExpired preserving partial stdout/stderr",
+    "KeyboardInterrupt leaving in-progress journal",
+    "invalid/noisy/unicode/nonallocation job IDs"
+  ],
+  "skips": 0,
+  "source_hashes": {
+    "scripts/run_pilot.py": "5f6b5f831510a35c44334d0dd6e2797a36a1f2fb3045626c26384a032a57b6cb",
+    "scripts/submit_pilot.py": "4f2f90eb5c17c213ace2773cfe4d9871433616510f042e32338b57c79c4fd28b",
+    "src/causal_guidance/data/pilot_inputs.py": "9fb2c35593abbd0935aff15da62e7576a08694a53a07e455f7ae90705e17b043",
+    "src/causal_guidance/sampling/guided.py": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+    "tests/integration/test_pilot_submission.py": "b5853ea975918b164d1db38fd9c8c619c2a109d81c88110bc201f7ead6e76235"
+  },
+  "status": "passed",
+  "tests_run": 10
+}

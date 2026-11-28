@@ -1,0 +1,27 @@
+{
+  "accounting": {
+    "accounting_final": true,
+    "allocated_cpus": 1,
+    "allocated_gpu_hours": 0.0,
+    "allocated_gpus": 0,
+    "allocated_tres": "billing=1,cpu=1,mem=4G,node=1",
+    "application_success": null,
+    "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+    "elapsed_seconds": 653,
+    "ended": "2026-11-01T01:12:45",
+    "exit_code": "0:0",
+    "gpu_hours_interpretation": "final_allocated_elapsed",
+    "job_id": "3227437",
+    "job_name": "cs689-assets",
+    "sacct_display_timezone": "UTC",
+    "scheduler_state": "CANCELLED",
+    "scheduler_state_raw": "CANCELLED by 31231",
+    "started": "2026-11-01T01:01:52"
+  },
+  "accounting_observed_utc": "2026-11-02T04:04:25.131495+00:00",
+  "job_id": "3227437",
+  "name": "cs689-assets",
+  "reserved_gpu_hours": 0,
+  "status": "cancelled",
+  "submission_status": "submitted_not_completed"
+}

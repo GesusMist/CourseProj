@@ -1,0 +1,15 @@
+test_expansion_rejects_clipping_before_encoding (test_expansion_inputs.ExpansionInputContracts.test_expansion_rejects_clipping_before_encoding) ... /scratch/user/shig/cs689_causal_guidance/env/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+ok
+test_initial_source_cannot_be_relabelled_as_factual_in_cohort_alone (test_expansion_inputs.ExpansionInputContracts.test_initial_source_cannot_be_relabelled_as_factual_in_cohort_alone) ... ok
+test_opposite_control_bounds_reject_nonfinite_and_large_requests (test_expansion_inputs.ExpansionInputContracts.test_opposite_control_bounds_reject_nonfinite_and_large_requests) ... ok
+test_opposite_controls_preserve_history_orientation_and_gripper (test_expansion_inputs.ExpansionInputContracts.test_opposite_controls_preserve_history_orientation_and_gripper) ... ok
+test_recorded_window_keeps_original_targets_and_aligned_controls (test_expansion_inputs.ExpansionInputContracts.test_recorded_window_keeps_original_targets_and_aligned_controls) ... ok
+test_snapshot_reads_only_initial_and_never_creates_factual_target (test_expansion_inputs.ExpansionInputContracts.test_snapshot_reads_only_initial_and_never_creates_factual_target) ... ok
+test_snapshot_rejects_later_frame_or_factual_promotion (test_expansion_inputs.ExpansionInputContracts.test_snapshot_rejects_later_frame_or_factual_promotion) ... ok
+test_source_and_review_tampering_are_rejected (test_expansion_inputs.ExpansionInputContracts.test_source_and_review_tampering_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.237s
+
+OK

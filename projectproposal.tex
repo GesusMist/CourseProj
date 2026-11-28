@@ -1,0 +1,58 @@
+% CausalSteer -- CSCE689 individual project proposal
+% CVPR 2026 two-column format; target length: two pages including references.
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[pagenumbers]{cvpr}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\usepackage[breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
+
+\def\paperID{CSCE689}
+\def\confName{CVPR}
+\def\confYear{2026}
+\newcommand{\student}{Shi Gu}
+
+\title{Training-Free Causal Guidance\\for Action-Conditioned Video Diffusion Models}
+\author{\student\\Texas A\&M University}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study whether a pretrained action-conditioned video diffusion model can be improved at inference time without additional training. Starting from the same initial scene, the frozen model generates paired futures under different actions. This project measures whether action-relevant regions respond to the commanded motion while unrelated scene content remains stable, and uses these consistency signals to update the current diffusion latent at a small number of denoising steps. We will evaluate the method on Ctrl-World with a selected DROID subset, focusing on action adherence, background stability, video quality, and inference cost.
+\end{abstract}
+
+\section{Introduction}
+Action-conditioned video generators can predict visual futures from robot controls and are increasingly used as learned simulators. IRASim and Ctrl-World demonstrate fine-grained robot video prediction from action trajectories, with Ctrl-World further supporting multi-view and long-horizon interaction \cite{zhu2025irasim,guo2026ctrlworld}. Yet plausible-looking prediction does not ensure that a generated future responds correctly to the action. Recent work shows that action-conditioned models can exploit visual inertia and produce similar futures even when actions change \cite{shi2026coco}.
+
+This project asks: \emph{Can a frozen action-conditioned video diffusion model be corrected during sampling using feedback from paired futures generated under different actions?} For example, two generations can start from the same scene and the same diffusion noise but receive opposite gripper motions. The robot should respond differently, while static background regions should remain stable. Simply making the videos similar is not enough, because a nearly frozen video could score as consistent while ignoring both actions.
+
+Recent inference-time methods already show that pretrained video diffusion models can be steered without retraining, including memory-efficient latent optimization, camera-trajectory guidance, and physics-reward alignment \cite{simon2025titan,song2026worldforge,yuan2026wmreward}. Meanwhile, Twin Rollouts formalizes same-noise action branching, and OneWorld studies shared physical consistency across actions using a learned mechanism model \cite{ma2026twin,he2026oneworld}. Our narrower research gap is therefore whether \textbf{simple, explicit paired-action feedback} can improve a frozen robot video diffusion model without training a new generator, reward model, or physical-mechanism interpreter.
+
+
+\section{Related Work}
+\textbf{Action-conditioned robot video generation.} IRASim conditions generated robot videos on fine-grained action trajectories, while Ctrl-World supports action-conditioned multi-view prediction and interaction with robot policies \cite{zhu2025irasim,ctrlworldcode}. These works establish the setting but rely on the learned model to internalize action-response behavior during training. CoCo specifically identifies statistical shortcuts in action-controllable models and introduces counterfactual consistency constraints during training \cite{shi2026coco}.
+
+\textbf{Inference-time video guidance.} TITAN-Guide optimizes video-diffusion latents efficiently at inference time, WorldForge performs training-free intra-step refinement for camera control, and WMReward steers candidate denoising trajectories using a learned physics reward \cite{simon2025titan,song2026worldforge,yuan2026wmreward}. Thus, inference-time intervention itself is not new. Closest to our motivation, Twin Rollouts uses matched future noise to isolate action interventions, while OneWorld encourages different action-conditioned futures to share a consistent latent physical mechanism \cite{ma2026twin,he2026oneworld}. Ours instead explores whether directly measurable action response and unaffected-region stability can provide a lightweight sampling-time signal without an additional learned compatibility model.
+
+\section{Proposed Method and Experimental Plan}
+\textbf{Backbone and data.} We will use the released Ctrl-World checkpoint as a frozen backbone and the public DROID robot-manipulation dataset \cite{khazatsky2024droid}. We will first reproduce the official examples, then select episodes with a visible gripper, a static external camera, synchronized state/video, and enough free space for short motions. Approximately five scenes will be used for development and 15 evaluation cases will be held out from our development and tuning. The project will use only a small subset rather than training on the full dataset.
+
+\textbf{Paired sampling.} For each initial observation, two generation branches will share the same observation history and the exact same sampled diffusion noise, but receive different short action trajectories, such as opposite end-effector translations. This controls the stochastic variation so that the intended intervention is the action itself.
+
+\textbf{Inference-time feedback.} At several selected denoising steps, we will inspect the model's current predicted future. First, regions confidently unrelated to the action, such as static background away from the robot motion path, should stay similar across branches and remain close to the initial scene. Second, the robot should move in a way consistent with the commanded action. We will validate a lightweight gripper tracker and either camera calibration or a local mapping between robot motion and image motion before using action-response feedback. These measurements will be differentiated only with respect to the current diffusion latent; Ctrl-World parameters remain frozen. The corrected latent is then returned to the normal denoising process. If reliable image-space action targets cannot be established, the minimum viable version will use locality feedback for guidance and reserve action adherence for evaluation.
+
+\textbf{Comparisons.} The planned study includes native Ctrl-World with shared noise, independent single-branch guidance, paired locality guidance, and our complete variant. The single-branch baseline is important because it tests whether any gain comes specifically from paired cross-action feedback rather than ordinary anchoring. A repeated-initial-frame diagnostic will check whether the metrics accidentally reward motion suppression.
+
+\textbf{Evaluation.} Recorded-action replay provides factual future video, where we will report PSNR, SSIM, and LPIPS \cite{zhang2018lpips}. For modified actions, the recorded future is not valid ground truth, so evaluation will focus on gripper direction/endpoint error, unaffected-region drift, visible artifacts, and tracking failures. Results will be aggregated by initial scene, with wall-clock time and peak GPU memory reported to quantify the cost of inference-time guidance.
+
+
+\section{Individual Work Plan}
+My team consists of only me, so this work will be done alone. 
+
+
+{\small
+\bibliographystyle{IEEEtranN}
+\bibliography{main}
+}
+\end{document}

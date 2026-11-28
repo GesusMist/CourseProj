@@ -1,0 +1,8 @@
+3285107|cs689-grad-diagnostic|COMPLETED|0:0|544|billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1|4|2026-11-27T10:54:16|2026-11-27T11:03:20
+3285107.batch|batch|COMPLETED|0:0|544|cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1|4|2026-11-27T10:54:16|2026-11-27T11:03:20
+3285107.extern|extern|COMPLETED|0:0|544|billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1|4|2026-11-27T10:54:16|2026-11-27T11:03:20
+3285107.0|python|COMPLETED|0:0|522|cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1|4|2026-11-27T10:54:38|2026-11-27T11:03:20
+3285110|cs689-grad-diagnostic|FAILED|1:0|534|billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1|4|2026-11-27T11:13:56|2026-11-27T11:22:50
+3285110.batch|batch|FAILED|1:0|534|cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1|4|2026-11-27T11:13:56|2026-11-27T11:22:50
+3285110.extern|extern|COMPLETED|0:0|518|billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1|4|2026-11-27T11:13:56|2026-11-27T11:22:34
+3285110.0|python|FAILED|1:0|513|cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1|4|2026-11-27T11:14:17|2026-11-27T11:22:50

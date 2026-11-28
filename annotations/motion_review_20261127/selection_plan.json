@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "campaign": "pilot_a7a01624017344a5e44d",
+  "split": "dev",
+  "seed": 0,
+  "selection_rule": "All three original cases, original external views, one observed initial, factual slots1/2/4, and generated replay/hold slot4 for each of three methods. No output-based exclusions.",
+  "selection_frozen_before_export": true,
+  "selection_is_retrospective": true,
+  "prior_aggregate_results_known": true,
+  "selection_uses_new_landmark_measurements": false,
+  "future_images_usage": "evaluation_only_never_guidance_masks_targets_or_calibration",
+  "selected": [
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "view": 1,
+      "start_idx": 8,
+      "method": "M0",
+      "array_key": "initial",
+      "slot": 0,
+      "source_kind": "observed_initial"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "view": 1,
+      "start_idx": 8,
+      "method": "M0",
+      "array_key": "factual_reference",
+      "slot": 1,
+      "source_kind": "recorded_future_evaluation_only"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "view": 1,
+      "start_idx": 8,
+      "method": "M0",
+      "array_key": "factual_reference",
+      "slot": 2,
+      "source_kind": "recorded_future_evaluation_only"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "view": 1,
+      "start_idx": 8,
+      "method": "M0",
+      "array_key": "factual_reference",
+      "slot": 4,
+      "source_kind": "recorded_future_evaluation_only"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "view": 1,
+      "start_idx": 8,
+      "method": "M0",
+      "array_key": "generated_a",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "view": 1,
+      "start_idx": 8,
+      "method": "M0",
+      "array_key": "generated_b",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "view": 1,
+      "start_idx": 8,
+      "method": "B_anchor",
+      "array_key": "generated_a",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "view": 1,
+      "start_idx": 8,
+      "method": "B_anchor",
+      "array_key": "generated_b",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "view": 1,
+      "start_idx": 8,
+      "method": "M2",
+      "array_key": "generated_a",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "view": 1,
+      "start_idx": 8,
+      "method": "M2",
+      "array_key": "generated_b",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 23,
+      "method": "M0",
+      "array_key": "initial",
+      "slot": 0,
+      "source_kind": "observed_initial"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 23,
+      "method": "M0",
+      "array_key": "factual_reference",
+      "slot": 1,
+      "source_kind": "recorded_future_evaluation_only"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 23,
+      "method": "M0",
+      "array_key": "factual_reference",
+      "slot": 2,
+      "source_kind": "recorded_future_evaluation_only"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 23,
+      "method": "M0",
+      "array_key": "factual_reference",
+      "slot": 4,
+      "source_kind": "recorded_future_evaluation_only"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 23,
+      "method": "M0",
+      "array_key": "generated_a",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 23,
+      "method": "M0",
+      "array_key": "generated_b",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 23,
+      "method": "B_anchor",
+      "array_key": "generated_a",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 23,
+      "method": "B_anchor",
+      "array_key": "generated_b",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 23,
+      "method": "M2",
+      "array_key": "generated_a",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 23,
+      "method": "M2",
+      "array_key": "generated_b",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 14,
+      "method": "M0",
+      "array_key": "initial",
+      "slot": 0,
+      "source_kind": "observed_initial"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 14,
+      "method": "M0",
+      "array_key": "factual_reference",
+      "slot": 1,
+      "source_kind": "recorded_future_evaluation_only"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 14,
+      "method": "M0",
+      "array_key": "factual_reference",
+      "slot": 2,
+      "source_kind": "recorded_future_evaluation_only"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 14,
+      "method": "M0",
+      "array_key": "factual_reference",
+      "slot": 4,
+      "source_kind": "recorded_future_evaluation_only"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 14,
+      "method": "M0",
+      "array_key": "generated_a",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 14,
+      "method": "M0",
+      "array_key": "generated_b",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 14,
+      "method": "B_anchor",
+      "array_key": "generated_a",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 14,
+      "method": "B_anchor",
+      "array_key": "generated_b",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 14,
+      "method": "M2",
+      "array_key": "generated_a",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "view": 0,
+      "start_idx": 14,
+      "method": "M2",
+      "array_key": "generated_b",
+      "slot": 4,
+      "source_kind": "generated_future_evaluation_only"
+    }
+  ],
+  "held_out_test_used": false
+}

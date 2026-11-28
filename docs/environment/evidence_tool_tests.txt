@@ -1,0 +1,9 @@
+test_accounting_keeps_only_requested_allocations_and_active_cost_provisional (test_evidence_tools.EvidenceTools.test_accounting_keeps_only_requested_allocations_and_active_cost_provisional) ... ok
+test_decoder_table_excludes_current_and_uses_both_same_latent_decodes (test_evidence_tools.EvidenceTools.test_decoder_table_excludes_current_and_uses_both_same_latent_decodes) ... ok
+test_failed_and_unverified_attempts_survive_ledger (test_evidence_tools.EvidenceTools.test_failed_and_unverified_attempts_survive_ledger) ... ok
+test_gpu_tres_does_not_double_count_typed_and_aggregate_entries (test_evidence_tools.EvidenceTools.test_gpu_tres_does_not_double_count_typed_and_aggregate_entries) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.515s
+
+OK

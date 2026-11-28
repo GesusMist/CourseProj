@@ -1,0 +1,76 @@
+{
+  "G0": {
+    "status": "passed",
+    "run_id": "2bd76594ca8e5b086ea8",
+    "slurm_job_id": "3227445",
+    "evidence": [
+      "results/milestone2/2bd76594ca8e5b086ea8/run.json",
+      "docs/environment/native_review/native_decoder_contact_sheet.png",
+      "docs/native_visual_review.md"
+    ],
+    "visual_reviewer_type": "assistant",
+    "human_review_completed": false,
+    "scope": "Native first-chunk reproduction only; no paired/guidance efficacy claim"
+  },
+  "G1": {
+    "status": "passed",
+    "scope": "locality_only_replay_hold",
+    "run_id": "ea79c011d7c106f54e63",
+    "evidence": [
+      "docs/action_interface.md",
+      "annotations/validated_review/cohort.json",
+      "annotations/expanded_review/cohort.json",
+      "annotations/exploratory_initials/cohort.json",
+      "docs/environment/recorded_expansion_validation.json",
+      "docs/environment/initial_snapshot_validation.json"
+    ],
+    "completed": "Distinct requested/effective replay and current-pose hold; pinned initial-frame alignment checked by runner",
+    "limitations": "No calibrated target projection or verified physical action timing. Initial-only snapshots have no factual future target.",
+    "exploratory_extension": "Validated recorded replay/hold windows plus provided initial snapshots with requested opposite native-x pose ramps; neither calibrated image-plane directions nor action accuracy is established."
+  },
+  "G2": {
+    "status": "passed",
+    "scope": "locality_only_small_fixed_regions",
+    "evidence": [
+      "docs/review_ingestion.md",
+      "docs/measurement_validation.md",
+      "annotations/validated_review/cohort.json",
+      "annotations/expanded_review/cohort.json",
+      "annotations/exploratory_initials/cohort.json",
+      "docs/environment/expanded_input_validation.json",
+      "docs/environment/factual_mask_audit/combined/summary.json"
+    ],
+    "human_input_tasks": 12,
+    "cohort_cases": 15,
+    "action_metrics_validated": false,
+    "physical_site_independence_verified": false,
+    "limitations": "Three baseline masks are assistant-restricted subsets of human polygons; twelve added inputs/masks have assistant review only. Recorded masked pixels vary in a post-selection source audit. Physical invariance, calibration and action guidance remain unvalidated.",
+    "baseline_cohort_cases": 3,
+    "additional_assistant_reviewed_cases": 12,
+    "development_input_cases": 15,
+    "cohort_case_count_scope": "Distinct development inputs across the baseline and two added-input cohorts; settings and repeats excluded."
+  },
+  "G3": {
+    "status": "passed",
+    "scope": "real_model_exact_gradient_implementation_gate",
+    "run_id": "pilot_51a013d45ce306eb7205",
+    "slurm_job_id": "3229193",
+    "evidence": [
+      "docs/environment/guidance_gate.json",
+      "docs/environment/pilot_smoke_validation.json",
+      "docs/environment/pilot_runner_audit.json",
+      "docs/environment/repeat_comparison/summary.json",
+      "docs/environment/schedule_comparison/summary.json",
+      "docs/environment/expanded_final_cpu_validation.json"
+    ],
+    "completed": "Native-loop and zero-strength equivalence; finite nonzero exact current-step gradients; bounded realized updates; 50 scheduler advances per branch; frozen weights",
+    "limitations": "Passing implementation checks does not establish guidance efficacy or action correctness",
+    "numerical_repeatability": {
+      "evidence": "docs/environment/repeat_comparison/summary.json",
+      "scope": "One technical repeat with matched numerical core, settings, input arrays and original method order; runner wrapper differs from the baseline.",
+      "unguided_outputs": "Saved arrays byte-identical in all12 M0 branches.",
+      "guided_outputs": "Saved outputs and first-step gradients differ; cause remains unresolved.",
+      "not_established": "A full numerical variance distribution or calibrated action benefit."
+    }
+  }
+}

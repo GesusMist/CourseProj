@@ -1,0 +1,20 @@
+{
+  "observed_utc": "2026-11-02T03:44:29.210820+00:00",
+  "kind": "presentation_only_label_refinement",
+  "path": "scripts/build_case_atlas.py",
+  "before_sha256": "dd81e93dd33d2a9b6b3476ed43c6550fd24f603bc4c68e37255ca19d32771a69",
+  "after_sha256": "2269327383ad72dd0279107ee48fc26aa96014be52e6aff7aba09e1b6ee05d82",
+  "old_label": "case windows",
+  "new_label": "development inputs",
+  "reason": "The atlas includes trajectory windows and initial-only layouts; the general count must not imply recorded future windows for snapshots.",
+  "unchanged": "Numerical inference, source contracts, metrics, masks, cohort data, and test definitions",
+  "focused_validation": {
+    "suite": "tests/integration/test_case_atlas.py",
+    "tests": 11,
+    "passed": 11,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "new_tests_added": 0
+  }
+}

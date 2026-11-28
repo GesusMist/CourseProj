@@ -1,0 +1,61 @@
+{
+  "all_view_contact_pages_generated": 18,
+  "atlas_manifest_sha256": "ce9599dadf6d536a39799814e69803326a6f3cc18deef4d16e292ba54d779090",
+  "browser_interactive_playback_tested": false,
+  "browser_test_limitation": "No local browser or browser automation tool was available; asset integrity and JavaScript syntax checked separately.",
+  "casebook_sha256": "dcfcad501894071ea9e7d2e91a8804aa028c990b80826e79bf39717b7962461e",
+  "counts": {
+    "campaigns": 1,
+    "case_windows": 3,
+    "comparison_units": 6,
+    "completed_pairs": 18,
+    "declared_setup_labels": 3,
+    "selected_view_pdf_pages": 6
+  },
+  "input_mask_overlay_only": true,
+  "javascript_syntax": "passed_V8_Function_compilation",
+  "kind": "atlas_artifact_and_layout_validation_not_model_efficacy",
+  "layout": "Letter-size printable pages; labels and image rows legible; no footer overflow",
+  "main_report_unchanged_sha256": "eae5a0ddd5cb20d42a491be080f88af67a8a7ceb8dd516668469f790c2c74512",
+  "no_new_human_reviews": true,
+  "observed_utc": "2026-11-02T02:03:12.701375+00:00",
+  "output_hashes_verified": 293,
+  "physical_timing_verified": false,
+  "preserved_baseline_casebook_sha256": "118bbc0d973df401e3cbd88e261c7dc307026e127faf308ca9ef6a3bcebafb1c",
+  "saved_video_fps": 5.0,
+  "selected_contact_pages_visually_inspected": 6,
+  "selected_pages": [
+    {
+      "path": "reports/milestone2/case_atlas/assets/2aca4acb0984ad45cf5cbbc8/contact_view0.png",
+      "sha256": "7492c5cd6d32b86c768cf4fc55da22586f1df5907325a4c113f902ac00623565"
+    },
+    {
+      "path": "reports/milestone2/case_atlas/assets/0e3e49937dc3e4bc4a1f85f2/contact_view0.png",
+      "sha256": "56987320770b9c6b7f9be66a8ead4f667fd12ecb85fd9ef163a027bc84a47f06"
+    },
+    {
+      "path": "reports/milestone2/case_atlas/assets/e3f4a89889753dea8f7f9cae/contact_view0.png",
+      "sha256": "291147c720a9b449814fb8c66ffb2792312b74ad0f687290800f36c6d90cd8ac"
+    },
+    {
+      "path": "reports/milestone2/case_atlas/assets/31f9e4f3a7428f611cd70339/contact_view0.png",
+      "sha256": "e370bc2abe730826d8c8c1ad44f6f94f8128e56914e216f9fd841b1f19f75e85"
+    },
+    {
+      "path": "reports/milestone2/case_atlas/assets/c88c2168c6578d7ff77b6692/contact_view1.png",
+      "sha256": "7fe24669a6155925080fd6471f9f86cd8782d28ea87df3730ab9493e7e6b7a51"
+    },
+    {
+      "path": "reports/milestone2/case_atlas/assets/f4c94790f79cc6db3ef00d63/contact_view1.png",
+      "sha256": "b49fec392e298d461cbf6c8d4e5d00d19a2399d5646365f8848a6c553da5facf"
+    }
+  ],
+  "software_tests": {
+    "status": "passed",
+    "suite": "tests/integration/test_case_atlas.py",
+    "tests": 8
+  },
+  "source_nominal_fps": 5.0,
+  "video_frames_each": 5,
+  "video_hashes_and_container_metadata_verified": 108
+}

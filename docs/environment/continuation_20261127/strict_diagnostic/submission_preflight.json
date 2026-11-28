@@ -1,0 +1,14 @@
+{
+  "cap_gpu_hours": 8.0,
+  "config": "configs/milestone2/guidance_diagnostic_strict.yaml",
+  "config_sha256": "19bc8ec5c4aeed093839e33e6ba4b06ea221dcd1f553b67490f0f7b2d5a289ed",
+  "holdout_consumed": false,
+  "hourly_rate_su": 135.0,
+  "live_account_balance_su": 49.63,
+  "maximum_requested_su": 22.5,
+  "requested_gpu_hours": 0.16666666666666666,
+  "reserved_gpu_hours_before": 7.833333333333333,
+  "slurm_sha256": "1d6db84fe109c086ab59846669cb39a724ab7fcd41d1d37729ff55d48cd21b69",
+  "source_digest": "8b2135946333b7cd74ad9e83c65b9742579dc9781ceb2b56d88f4369b04a5935",
+  "submission_key": "a9d706bebb75f524a7f05cab4eef41c4695eb03f2fb515ae58c9c0da5cb4b6c9"
+}

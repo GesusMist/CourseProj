@@ -1,0 +1,94 @@
+{
+  "artifact_type": "independent_saved_artifact_audit",
+  "audit_operations": [
+    "Read executed sampler and saved metrics/accounting",
+    "Compare saved NPZ inputs with native parent using NumPy",
+    "Recompute pose normalization from pinned percentile statistics",
+    "Compare saved control output arrays using exact equality",
+    "Check saved noninitial RNG hashes and solver traces",
+    "Recompute source digest from archived Python files"
+  ],
+  "checks": {
+    "all_saved_noise_hashes_match_input_arrays": true,
+    "all_six_noninitial_global_rng_before_after_hashes_equal": true,
+    "all_six_pipeline_generator_before_after_hashes_equal": true,
+    "all_six_solver_traces_exact_zero_to_fifty": true,
+    "denoiser_calls_per_control": 50,
+    "effective_replay_hold_max_absolute_difference": 0.16028317143975146,
+    "equivalence": {
+      "branch_swap_hold": {
+        "float01_video_exact": true,
+        "initial_scaled_noise_exact": true,
+        "latent_exact": true,
+        "max_absolute_float01_video_difference": 0.0,
+        "max_absolute_latent_difference": 0.0,
+        "raw_vae_exact": true
+      },
+      "branch_swap_replay_and_same_action": {
+        "float01_video_exact": true,
+        "initial_scaled_noise_exact": true,
+        "latent_exact": true,
+        "max_absolute_float01_video_difference": 0.0,
+        "max_absolute_latent_difference": 0.0,
+        "raw_vae_exact": true
+      },
+      "native_vs_adapter": {
+        "float01_video_exact": true,
+        "initial_scaled_noise_exact": true,
+        "latent_exact": true,
+        "max_absolute_float01_video_difference": 0.0,
+        "max_absolute_latent_difference": 0.0,
+        "raw_vae_exact": true
+      }
+    },
+    "frozen_model_hash_matches_native_parent": true,
+    "frozen_state_unchanged_reported_and_validated_by_run": true,
+    "history_pose_prefix_unchanged": true,
+    "hold_normalization_max_absolute_error": 0.0,
+    "hold_repeats_all_seven_current_pose_coordinates": true,
+    "parent_condition_latents_exact": true,
+    "parent_frame_indices_and_nominal_times_exact": true,
+    "parent_history_latents_exact": true,
+    "parent_recorded_reference_frames_exact": true,
+    "parent_requested_poses_exact": true,
+    "raw_noise_A_B_different": true,
+    "replay_normalization_max_absolute_error": 0.0,
+    "solver_advances_per_control": 50
+  },
+  "created_utc": "2026-11-01T01:56:52.799083+00:00",
+  "evidence_type": "assistant_software_review_not_model_experiment",
+  "human_review": false,
+  "limitations": [
+    "One candidate case and one replay/hold family; physical scene identity is unverified.",
+    "Six sequential unguided controls; not a coupled guidance graph, multi-scene study, zero-guidance path test, or model-gradient validation.",
+    "All diagnostic controls use a fixed neutral instruction. native_vs_adapter compares the new reference inside this diagnostic, not equality to the earlier task-specific native output.",
+    "Initial noise A is shared except for the explicit independent-noise B control. Output differences alone do not establish correct action following or background stability.",
+    "No human annotation, calibrated landmark score, background mask, or guidance benefit was evaluated.",
+    "Model freezing is supported by the saved before/after run hash and parent hash comparison; this audit did not reload model weights.",
+    "Native and paired condition hashes use different hashing conventions; equality was checked on saved arrays directly."
+  ],
+  "model_rerun_performed": false,
+  "paired_metrics_sha256": "859815ea35b83caa8b5c7a8783c605edd1d1605440c2528a14eee5e14959163f",
+  "paired_sampler_bytes_match_archive": true,
+  "parent_run_id": "2bd76594ca8e5b086ea8",
+  "resource_scope": {
+    "combined_allocated_gpu_hours": 0.3422222222222222,
+    "maximum_recorded_call_peak_allocated_GiB": 5.357602596282959,
+    "maximum_recorded_call_peak_reserved_GiB": 10.669921875,
+    "native_allocated_seconds": 534,
+    "native_reference_extra_work": "The first native_reference control also performs six discarded legacy generated/reference decoder calls; timing comparisons are not a speedup estimate.",
+    "paired_allocated_seconds": 698,
+    "peak_memory_window": "Reset before each sampler call; read after sequence-safe decode, float/CPU conversions, array export and video writing. Includes resident model/conditioning; excludes earlier loading and reference-encoding peaks. Not sampler-only or whole-job peak.",
+    "sum_six_sampler_total_seconds": 70.20529198553413,
+    "sum_six_sequence_safe_decode_seconds": 1.598537590354681,
+    "timing_boundary": "sampler_total_seconds excludes subsequent sequence-safe decoding/export. Historical denoising_seconds times the entire latent pipeline call including setup, loop and hooks."
+  },
+  "reviewer": "Codex cpu_foundations agent",
+  "run_id": "ea79c011d7c106f54e63",
+  "slurm_job_id": "3227455",
+  "source_archive_sha256": "dc939944f97ab691f24fc2394576f0768f5dda4c20aa7830be794c372f94f728",
+  "source_digest_match": true,
+  "source_digest_recomputed_from_archive": "4059017b4976c612a3239599849f800b04ceddbbc229178a8e10a4bf66fd9f75",
+  "source_digest_recorded": "4059017b4976c612a3239599849f800b04ceddbbc229178a8e10a4bf66fd9f75",
+  "test_suite_rerun_performed": false
+}

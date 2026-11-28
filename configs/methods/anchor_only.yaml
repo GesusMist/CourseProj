@@ -1,0 +1,8 @@
+method: B_anchor
+status: planned_not_integrated
+decode_policy: sequence_safe
+anchor_enabled: true
+action_enabled: false
+pair_enabled: false
+weights: null
+guidance_steps: null

@@ -1,0 +1,842 @@
+[
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_899_start18",
+    "factual_reference_validated": true,
+    "image": "review_001.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_001",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 1,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_899_start18",
+    "factual_reference_validated": true,
+    "image": "review_002.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_002",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 1,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_199_start6",
+    "factual_reference_validated": true,
+    "image": "review_003.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_003",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_18599_start1",
+    "factual_reference_validated": true,
+    "image": "review_004.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_004",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_18599_start10",
+    "factual_reference_validated": true,
+    "image": "review_005.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_005",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_199_start6",
+    "factual_reference_validated": true,
+    "image": "review_006.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_006",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_18599_start1",
+    "factual_reference_validated": true,
+    "image": "review_007.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_007",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_899_start113",
+    "factual_reference_validated": true,
+    "image": "review_008.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_008",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 1,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_899_start18",
+    "factual_reference_validated": true,
+    "image": "review_009.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_009",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 1,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_199_start6",
+    "factual_reference_validated": true,
+    "image": "review_010.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_010",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_899_start113",
+    "factual_reference_validated": true,
+    "image": "review_011.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_011",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 1,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_1799_start14",
+    "factual_reference_validated": true,
+    "image": "review_012.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_012",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_1799_start6",
+    "factual_reference_validated": true,
+    "image": "review_013.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_013",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_18599_start10",
+    "factual_reference_validated": true,
+    "image": "review_014.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_014",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_18599_start10",
+    "factual_reference_validated": true,
+    "image": "review_015.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_015",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_1799_start6",
+    "factual_reference_validated": true,
+    "image": "review_016.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_016",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_18599_start1",
+    "factual_reference_validated": true,
+    "image": "review_017.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_017",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_1799_start6",
+    "factual_reference_validated": true,
+    "image": "review_018.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_018",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_899_start113",
+    "factual_reference_validated": true,
+    "image": "review_019.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_019",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 1,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_1799_start14",
+    "factual_reference_validated": true,
+    "image": "review_020.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_020",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  },
+  {
+    "action_family": "replay_hold",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "replay",
+      "b": "hold"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_1799_start14",
+    "factual_reference_validated": true,
+    "image": "review_021.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 5.0,
+    "physical_timing_verified": false,
+    "review_id": "review_021",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "recorded_droid_trajectory",
+    "translation_magnitude_m": null
+  }
+]

@@ -1,0 +1,11 @@
+test_ambiguous_landmarks_cannot_invent_coordinates (test_motion_review.MotionReviewIntegrity.test_ambiguous_landmarks_cannot_invent_coordinates) ... ok
+test_fixed_review_keeps_every_original_case_method_and_branch (test_motion_review.MotionReviewIntegrity.test_fixed_review_keeps_every_original_case_method_and_branch) ... ok
+test_review_does_not_promote_unreviewed_coordinates (test_motion_review.MotionReviewIntegrity.test_review_does_not_promote_unreviewed_coordinates) ... ok
+test_review_refuses_changed_identity_and_duplicate_tasks (test_motion_review.MotionReviewIntegrity.test_review_refuses_changed_identity_and_duplicate_tasks) ... ok
+test_review_refuses_holdout_and_wrist (test_motion_review.MotionReviewIntegrity.test_review_refuses_holdout_and_wrist) ... ok
+test_visible_labels_need_human_provenance_bounds_and_uncertainty (test_motion_review.MotionReviewIntegrity.test_visible_labels_need_human_provenance_bounds_and_uncertainty) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK

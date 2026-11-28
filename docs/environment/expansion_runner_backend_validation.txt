@@ -1,0 +1,13 @@
+/scratch/user/shig/cs689_causal_guidance/env/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+test_explicit_dataset_root_routes_to_extended_preparer (test_expansion_runner.ExpansionRunnerContracts.test_explicit_dataset_root_routes_to_extended_preparer) ... ok
+test_ineligible_supplied_target_fails_before_sampling_or_cuda (test_expansion_runner.ExpansionRunnerContracts.test_ineligible_supplied_target_fails_before_sampling_or_cuda) ... ok
+test_main_deduplicates_archived_inputs_and_persists_cache_metadata (test_expansion_runner.ExpansionRunnerContracts.test_main_deduplicates_archived_inputs_and_persists_cache_metadata) ... ok
+test_recorded_pair_preserves_factual_array_and_source_metadata (test_expansion_runner.ExpansionRunnerContracts.test_recorded_pair_preserves_factual_array_and_source_metadata) ... ok
+test_snapshot_pair_omits_factual_arrays_and_preserves_branch_semantics (test_expansion_runner.ExpansionRunnerContracts.test_snapshot_pair_omits_factual_arrays_and_preserves_branch_semantics) ... ok
+test_validated_source_without_target_fails_before_sampling (test_expansion_runner.ExpansionRunnerContracts.test_validated_source_without_target_fails_before_sampling) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.615s
+
+OK

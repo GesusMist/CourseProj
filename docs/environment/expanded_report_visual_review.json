@@ -1,0 +1,46 @@
+{
+  "kind": "assistant_visual_layout_review",
+  "observed_utc": "2026-11-02T04:32:28.949414+00:00",
+  "reviewer": "Codex primary assistant /root",
+  "status": "passed",
+  "report": "reports/milestone2/main.pdf",
+  "report_sha256": "d43c990c8104f59288975fe92bc28bb0708056372eabdb29402596a07d3c2c13",
+  "source_sha256": "d8c4a2b0fb0952b9c52770df84905ec3cece9bc4e72f1b3814f3e83e2a95abb7",
+  "compiled_pages": 4,
+  "inspected_pages": [
+    {
+      "page": 1,
+      "path": "reports/milestone2/build/rendered/page-1.png",
+      "sha256": "ca1452cb53caaf13052709505edd5b41a2c3c1512383994abc703d055a3c15fc"
+    },
+    {
+      "page": 2,
+      "path": "reports/milestone2/build/rendered/page-2.png",
+      "sha256": "fad29183c610e66cdab622edff8434d61554d942b07d7728b52ed82cac1b0a16"
+    },
+    {
+      "page": 3,
+      "path": "reports/milestone2/build/rendered/page-3.png",
+      "sha256": "9dde52ec8107fb5bca8a7baded84cec64fc236ee21abf47c10182af197ee145a"
+    },
+    {
+      "page": 4,
+      "path": "reports/milestone2/build/rendered/page-4.png",
+      "sha256": "b0f5ce2553f364cd0e0c6e159a0d666e9daf2b7b968c2f6ef1cd0807dd2062b6"
+    }
+  ],
+  "checks": [
+    "All four rendered pages visually inspected",
+    "Two-column text and equations legible",
+    "All seven comparison rows and table caption complete",
+    "Repeat plot, axes and caption legible",
+    "References complete within page four",
+    "No observed clipped text, overlap or overflow",
+    "Current report build inputs and scientific core evidence hashes match saved manifests"
+  ],
+  "limitations": [
+    "Assistant layout review, not author approval",
+    "Scientific claims reviewed separately in expanded_report_scientific_audit.json",
+    "Course requirements and final prose remain subject to author review"
+  ]
+}

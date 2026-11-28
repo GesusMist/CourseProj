@@ -1,0 +1,88 @@
+{
+  "run_id": "guidance_diagnostic_strict_retry_20261128_1db5cd58472334106183",
+  "audit_status": "passed",
+  "application_status": "completed",
+  "checks": 68,
+  "problems": [],
+  "record_sha256": "abd152b4ffa33873a931f08d14ad303f5a064536cfd1d3154ad1abad5e9b42be",
+  "source_files_verified": 22,
+  "measurement_counts": {
+    "decoder_vjp_repeats": 6,
+    "denoiser_vjp_repeats": 6,
+    "objective_gradient_decompositions": 6
+  },
+  "saved_tensor_files": 27,
+  "registered_tensor_files": 27,
+  "unregistered_tensor_files": [],
+  "completed_stages": [
+    "model_loaded_frozen_verified",
+    "fixed_state_restored_without_prefix_or_solver_updates",
+    "fixed_state_at_first_guidance_step",
+    "branch0_decoder_repeat0",
+    "branch0_decoder_repeat1",
+    "branch0_decoder_repeat2",
+    "branch0_denoiser_repeat0",
+    "branch0_denoiser_repeat1",
+    "branch0_denoiser_repeat2",
+    "branch0_anchor_decomposition",
+    "branch0_pair_decomposition",
+    "branch0_zero_pair_decomposition",
+    "branch0_core_complete",
+    "branch1_decoder_repeat0",
+    "branch1_decoder_repeat1",
+    "branch1_decoder_repeat2",
+    "branch1_denoiser_repeat0",
+    "branch1_denoiser_repeat1",
+    "branch1_denoiser_repeat2",
+    "branch1_anchor_decomposition",
+    "branch1_pair_decomposition",
+    "branch1_zero_pair_decomposition",
+    "branch1_core_complete"
+  ],
+  "startup_timing": {
+    "import_ready": {
+      "elapsed_seconds": 10.651871085981838,
+      "utc": "2026-11-28T09:39:40.590924+00:00"
+    },
+    "model_constructed": {
+      "elapsed_seconds": 363.9950200280291,
+      "utc": "2026-11-28T09:45:33.935918+00:00"
+    },
+    "model_load_started": {
+      "elapsed_seconds": 11.483036500983872,
+      "utc": "2026-11-28T09:39:41.422087+00:00"
+    },
+    "prehash_finished": {
+      "elapsed_seconds": 370.11778618599055,
+      "utc": "2026-11-28T09:45:40.056840+00:00"
+    },
+    "prehash_started": {
+      "elapsed_seconds": 364.03346559702186,
+      "utc": "2026-11-28T09:45:33.972515+00:00"
+    },
+    "runtime_import_started": {
+      "elapsed_seconds": 2.8879105109954253,
+      "utc": "2026-11-28T09:39:32.826962+00:00"
+    }
+  },
+  "elapsed_seconds": 428.5357639809954,
+  "numerical_backend": {
+    "cublas_workspace_config": ":4096:8",
+    "cuda": "12.6",
+    "cudnn": 90501,
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": true,
+    "float32_matmul_precision": "highest",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "matmul_allow_tf32": false,
+    "torch": "2.7.1+cu126"
+  },
+  "frozen_state_unchanged": true,
+  "reason": null,
+  "failure_category": null,
+  "signal": null,
+  "last_recorded_stage": "fixed_state_diagnostic",
+  "note": "Provenance and saved-file checksum audit only. Derivative arithmetic and repeatability require the separate full numerical auditor. Failed or partial measurements do not establish successful strict reproducibility."
+}

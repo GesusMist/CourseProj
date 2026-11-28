@@ -1,0 +1,8 @@
+{
+  "campaigns": 7,
+  "comparison_units": 49,
+  "completed_pairs": 135,
+  "case_windows": 15,
+  "declared_setup_labels": 5,
+  "selected_view_pdf_pages": 49
+}

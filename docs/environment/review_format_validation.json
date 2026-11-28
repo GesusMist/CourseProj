@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-11-01T22:31:16.909735+00:00",
+  "evidence_type": "targeted_review_software_validation_not_model_experiment",
+  "tests_run": 16,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful": true,
+  "preservation_checks": {
+    "review_tasks": {
+      "original_sha256": "b22f7fc2004802c9208931d7353b21ecea5f2f9a46a8c6e3624bc341557ac0a6",
+      "formatted_sha256": "7ad88104295787e55bb8ec399cac6f94e843fb3d4e87da277699cf5e32354f60",
+      "original_bytes_unchanged": true,
+      "all_values_types_order_and_statuses_preserved": true,
+      "tasks": 12
+    },
+    "reviewed_tasks": {
+      "original_sha256": "b22f7fc2004802c9208931d7353b21ecea5f2f9a46a8c6e3624bc341557ac0a6",
+      "formatted_sha256": "7ad88104295787e55bb8ec399cac6f94e843fb3d4e87da277699cf5e32354f60",
+      "original_bytes_unchanged": true,
+      "all_values_types_order_and_statuses_preserved": true,
+      "tasks": 12
+    }
+  },
+  "human_review_created": false,
+  "gpu_inference_performed": false,
+  "log": "docs/environment/review_format_validation.txt"
+}

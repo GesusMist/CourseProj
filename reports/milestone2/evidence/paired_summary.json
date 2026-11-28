@@ -1,0 +1,118 @@
+{
+  "artifact_type": "paired_unguided_review",
+  "current_slot_excluded_from_table": 0,
+  "equivalence_checks": {
+    "branch_swap_hold": {
+      "first": "paired_hold_A",
+      "latents": {
+        "atol": 1e-05,
+        "exact_equal": true,
+        "max_abs": 0.0,
+        "rtol": 1e-05,
+        "within_tolerance": true
+      },
+      "second": "swapped_hold_A",
+      "sequence_safe_pixels": {
+        "atol": 1e-05,
+        "exact_equal": true,
+        "max_abs": 0.0,
+        "rtol": 1e-05,
+        "within_tolerance": true
+      }
+    },
+    "branch_swap_replay_and_same_action": {
+      "first": "paired_replay_A",
+      "latents": {
+        "atol": 1e-05,
+        "exact_equal": true,
+        "max_abs": 0.0,
+        "rtol": 1e-05,
+        "within_tolerance": true
+      },
+      "second": "swapped_replay_A",
+      "sequence_safe_pixels": {
+        "atol": 1e-05,
+        "exact_equal": true,
+        "max_abs": 0.0,
+        "rtol": 1e-05,
+        "within_tolerance": true
+      }
+    },
+    "native_vs_adapter": {
+      "first": "native_replay_A",
+      "latents": {
+        "atol": 1e-05,
+        "exact_equal": true,
+        "max_abs": 0.0,
+        "rtol": 1e-05,
+        "within_tolerance": true
+      },
+      "second": "paired_replay_A",
+      "sequence_safe_pixels": {
+        "atol": 1e-05,
+        "exact_equal": true,
+        "max_abs": 0.0,
+        "rtol": 1e-05,
+        "within_tolerance": true
+      }
+    }
+  },
+  "future_slots": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "guidance_enabled": false,
+  "instruction": "Move the robot gripper.",
+  "interpretation": "Whole-image differences jointly reflect commanded state changes and sampling noise. They establish neither correct action response nor unaffected-region stability. Six calls are controls on one case, not six independent cases.",
+  "outputs": {
+    "full_image_difference_future_slots.csv": "68d4ce9df74dfb2d4612405e5f6d9c2a162596b53cb20a3a284879c95a6a89e8",
+    "paired_contact_sheet.png": "d398b7a4d7dedc196c92ec213958b273483de60674e8ba8a49b3d0692c3a76fd",
+    "requested_and_effective_actions.csv": "7214abc7d837a35304dc7a96275e09d4f1b82dda90490375a694ba62493d3c08"
+  },
+  "parent_instruction": "Move the banana to the right",
+  "parent_native_run": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/2bd76594ca8e5b086ea8",
+  "review_status": "unreviewed",
+  "run_id": "ea79c011d7c106f54e63",
+  "source_metrics_sha256": "859815ea35b83caa8b5c7a8783c605edd1d1605440c2528a14eee5e14959163f",
+  "source_run": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/ea79c011d7c106f54e63",
+  "whole_image_l1_by_coupling_and_view": [
+    {
+      "camera": "exterior_1_left",
+      "mean_future_full_image_l1_float01": 0.015414209454320371,
+      "noise_coupling": "shared",
+      "view_index": 0
+    },
+    {
+      "camera": "exterior_2_left",
+      "mean_future_full_image_l1_float01": 0.011784593923948705,
+      "noise_coupling": "shared",
+      "view_index": 1
+    },
+    {
+      "camera": "wrist_left",
+      "mean_future_full_image_l1_float01": 0.042941388790495694,
+      "noise_coupling": "shared",
+      "view_index": 2
+    },
+    {
+      "camera": "exterior_1_left",
+      "mean_future_full_image_l1_float01": 0.029793843626976013,
+      "noise_coupling": "independent",
+      "view_index": 0
+    },
+    {
+      "camera": "exterior_2_left",
+      "mean_future_full_image_l1_float01": 0.021846889285370708,
+      "noise_coupling": "independent",
+      "view_index": 1
+    },
+    {
+      "camera": "wrist_left",
+      "mean_future_full_image_l1_float01": 0.04493893147446215,
+      "noise_coupling": "independent",
+      "view_index": 2
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+% Separate completed campaigns; no cross-campaign pooling. Deltas are M2 minus Anchor.
+% RGB L1 deltas are multiplied by 10^4 for display; positive locality deltas are worse.
+% Mean first within declared scene labels, then equal-weight labels. Independence is unverified.
+\begin{tabular}{lrrrrr}
+\toprule
+Campaign & Pairs & Windows & $\Delta D_{\rm bg}$ & $\Delta D_{\rm pair}$ & $\Delta C_{\rm out}$ \\
+ & & & \multicolumn{3}{c}{RGB L1 difference $\times 10^{4}$} \\
+\midrule
+Original (0.001) & 18 & 3 & +3.703 & +9.801 & -0.044 \\
+Requested step 0.0005 & 12 & 3 & +3.208 & +7.492 & +0.102 \\
+Requested step 0.00025 & 12 & 3 & +1.390 & +0.114 & +0.041 \\
+\bottomrule
+\end{tabular}

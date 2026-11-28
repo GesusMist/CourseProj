@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "group_camera_combinations": 147,
+  "frame_seeks": 735,
+  "snapshot_views": 15,
+  "initial_bookmark_restores": 21,
+  "hash_change_restores": 21,
+  "scope": "JavaScript DOM fixture, no browser rendering or media playback"
+}

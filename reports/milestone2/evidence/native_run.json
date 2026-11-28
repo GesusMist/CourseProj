@@ -1,0 +1,283 @@
+{
+  "command": [
+    "/home/shig/CS689Zhengzhong/src/causal_guidance/cli.py",
+    "run",
+    "--config",
+    "configs/milestone2/native_smoke.yaml",
+    "--resume"
+  ],
+  "config": {
+    "active_phase": 2,
+    "asset_manifest_hash": "474da6c5cf6b955e2962d823a6a1d595e63964392c6799c7797b454c82193d94",
+    "case_id": "official_899_start8",
+    "config_path": "configs/milestone2/native_smoke.yaml",
+    "decode_policy": "legacy_upstream",
+    "decoder_diagnostic": "sequence_safe",
+    "environment_lock_sha256": "73e0c5911f984f2c6544d048f37523818d929490ceff6c572c945fc2609abd86",
+    "episode_id": "899",
+    "experiment": "native_smoke",
+    "future_slots": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "gpu_walltime_hours": 1.0,
+    "gradient_mode": "none",
+    "method": "legacy_upstream",
+    "num_frames": 5,
+    "num_inference_steps": 50,
+    "phase2_gpu_hours_cap": 8.0,
+    "precision": "bfloat16",
+    "project_storage": "/scratch/user/shig/cs689_causal_guidance",
+    "repetitions": 2,
+    "required_assets": "manifests/assets.jsonl",
+    "results_root": "/scratch/user/shig/cs689_causal_guidance/results/milestone2",
+    "seeds": [
+      20261031
+    ],
+    "source_digest": "44206a402e16f6c37ae014ea1a142b16d1b405718824e8505ce8ad405076de3f",
+    "split": "dev",
+    "start_idx": 8,
+    "upstream_commit": "99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d",
+    "upstream_root": "third_party/Ctrl-World"
+  },
+  "evidence_type": "model_native_smoke",
+  "finished_utc": "2026-11-01T01:24:31.535731+00:00",
+  "host": "fc024",
+  "human_review": "unreviewed",
+  "metrics": {
+    "artifacts": [
+      {
+        "bytes": 6901286,
+        "path": "repeat_00/decoder_diagnostic.npz",
+        "sha256": "9602e6c52c81870071460c30afcf0c02562356bd0fa98647742fb42fb5ffc2d7"
+      },
+      {
+        "bytes": 29995,
+        "path": "repeat_00/diagnostic_sequence_safe_view0.mp4",
+        "sha256": "9f4d3af2bad82513c05adfc7e22e0461c96ec7a4dfe638bfd7d1a199a6bdb60b"
+      },
+      {
+        "bytes": 19700,
+        "path": "repeat_00/diagnostic_sequence_safe_view1.mp4",
+        "sha256": "09fe0ec844ab7b1b4bd4ae374a9addd56282bdd88f9d169f21e474fd68ea6508"
+      },
+      {
+        "bytes": 24903,
+        "path": "repeat_00/diagnostic_sequence_safe_view2.mp4",
+        "sha256": "7ef921a38de437af74f8561906265ea80f8bfff621ea1bb485dc475b0fff65fd"
+      },
+      {
+        "bytes": 31096,
+        "path": "repeat_00/generated_legacy_view0.mp4",
+        "sha256": "89796964e7e6282f9a36f548f7f55d369a736a8aba5b2a078659f91c0e53482f"
+      },
+      {
+        "bytes": 24567,
+        "path": "repeat_00/generated_legacy_view1.mp4",
+        "sha256": "117a90e8fad219b3ccc03c9be138c12edabf0a2317642b08f98211deb6bf6a98"
+      },
+      {
+        "bytes": 25923,
+        "path": "repeat_00/generated_legacy_view2.mp4",
+        "sha256": "0fbff6586f05f4fe0c84ad19707ce21cdb7a7ba4b363cab8d519d6746ef33bb2"
+      },
+      {
+        "bytes": 68544,
+        "path": "repeat_00/legacy_mosaic.mp4",
+        "sha256": "147271c94e254af368ab628f593a064939c84398fedadec9247f1e110e45053f"
+      },
+      {
+        "bytes": 986,
+        "path": "repeat_00/metrics.json",
+        "sha256": "8a3d7f8fc0ffb8d679689adf8fcd92b160ebabfa6b80c7ec7c59dffa26886ffe"
+      },
+      {
+        "bytes": 6041067,
+        "path": "repeat_00/native_arrays.npz",
+        "sha256": "37aaf5c71390ee414a5936c6fd3dc6b38227bd6b10d4ae14ce2138b1f3eee1db"
+      },
+      {
+        "bytes": 6901286,
+        "path": "repeat_01/decoder_diagnostic.npz",
+        "sha256": "9602e6c52c81870071460c30afcf0c02562356bd0fa98647742fb42fb5ffc2d7"
+      },
+      {
+        "bytes": 29995,
+        "path": "repeat_01/diagnostic_sequence_safe_view0.mp4",
+        "sha256": "9f4d3af2bad82513c05adfc7e22e0461c96ec7a4dfe638bfd7d1a199a6bdb60b"
+      },
+      {
+        "bytes": 19700,
+        "path": "repeat_01/diagnostic_sequence_safe_view1.mp4",
+        "sha256": "09fe0ec844ab7b1b4bd4ae374a9addd56282bdd88f9d169f21e474fd68ea6508"
+      },
+      {
+        "bytes": 24903,
+        "path": "repeat_01/diagnostic_sequence_safe_view2.mp4",
+        "sha256": "7ef921a38de437af74f8561906265ea80f8bfff621ea1bb485dc475b0fff65fd"
+      },
+      {
+        "bytes": 31096,
+        "path": "repeat_01/generated_legacy_view0.mp4",
+        "sha256": "89796964e7e6282f9a36f548f7f55d369a736a8aba5b2a078659f91c0e53482f"
+      },
+      {
+        "bytes": 24567,
+        "path": "repeat_01/generated_legacy_view1.mp4",
+        "sha256": "117a90e8fad219b3ccc03c9be138c12edabf0a2317642b08f98211deb6bf6a98"
+      },
+      {
+        "bytes": 25923,
+        "path": "repeat_01/generated_legacy_view2.mp4",
+        "sha256": "0fbff6586f05f4fe0c84ad19707ce21cdb7a7ba4b363cab8d519d6746ef33bb2"
+      },
+      {
+        "bytes": 68544,
+        "path": "repeat_01/legacy_mosaic.mp4",
+        "sha256": "147271c94e254af368ab628f593a064939c84398fedadec9247f1e110e45053f"
+      },
+      {
+        "bytes": 984,
+        "path": "repeat_01/metrics.json",
+        "sha256": "d080f090fb63002b06fb697e186c86ab333476bd643ea1733e032749d6051774"
+      },
+      {
+        "bytes": 6041067,
+        "path": "repeat_01/native_arrays.npz",
+        "sha256": "37aaf5c71390ee414a5936c6fd3dc6b38227bd6b10d4ae14ce2138b1f3eee1db"
+      }
+    ],
+    "camera_identity_evidence": "upstream extract_latent.py lines 68-71; serials unverified",
+    "camera_order": [
+      "exterior_1_left",
+      "exterior_2_left",
+      "wrist_left"
+    ],
+    "cuda_visible_devices": "0",
+    "cudnn_benchmark": false,
+    "decoder_policy": "legacy_upstream",
+    "deterministic_algorithms": false,
+    "diagnostic_decoder_policy": "sequence_safe",
+    "episode_id": "899",
+    "experiment_kind": "native_reproduction_smoke",
+    "frozen_parameter_count": 2319978217,
+    "frozen_state_sha256": "4b8600e12583de12b93c12ca4be8f3b795c1e1b462d28bef70e56c49c1f1c5bf",
+    "frozen_state_unchanged": true,
+    "future_metric_slots": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "gate_g0": "awaiting_visual_review",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "initial_noise_sigma": 700.000732421875,
+    "initial_state_hash_seconds": 6.285312918946147,
+    "model_loading_seconds": 318.7873451728374,
+    "nominal_sampling_interval_seconds": 0.2,
+    "physical_scene_count": null,
+    "physical_scene_count_reason": "Scene/setup identity is absent from processed example metadata",
+    "precision": "torch.bfloat16",
+    "prediction_slots": 5,
+    "repeats": 2,
+    "reproducibility_atol": 1e-05,
+    "reproducibility_rtol": 1e-05,
+    "review_status": "unreviewed",
+    "runs": [
+      {
+        "condition_latents_sha256_float32": "1ce62d369980a568f728b341587a6ee882f5bba934bc6bdfdf09bdf4d25e01ba",
+        "decoder_diagnostic_seconds": 0.48144446313381195,
+        "decoder_only_raw_max_abs_difference": 0.865234375,
+        "decoder_only_raw_mean_abs_difference": 0.01567053236067295,
+        "denoiser_evaluations": 50,
+        "denoising_seconds": 12.688182415440679,
+        "diagnostic_decoder_evaluations": 6,
+        "encoding_seconds": 24.05091808922589,
+        "generation_peak_allocated_bytes": 7771419648,
+        "generation_peak_reserved_bytes": 13279166464,
+        "initial_scaled_latents_sha256_float32": "80899f5776d3a4710c1861fefa531dcb268fc291da9ae52c214f5108e3cf64eb",
+        "instruction": "Move the banana to the right",
+        "native_decoder_evaluations": 6,
+        "native_forward_total_seconds": 18.123411322012544,
+        "process_peak_rss_kib": 13458916,
+        "repeat": 0,
+        "review_status": "unreviewed",
+        "same_seed_latent_max_abs": 0.0,
+        "same_seed_latents_match": true,
+        "same_seed_pixels_max_abs": 0,
+        "seed": 20261031
+      },
+      {
+        "condition_latents_sha256_float32": "1ce62d369980a568f728b341587a6ee882f5bba934bc6bdfdf09bdf4d25e01ba",
+        "decoder_diagnostic_seconds": 0.3972586411982775,
+        "decoder_only_raw_max_abs_difference": 0.865234375,
+        "decoder_only_raw_mean_abs_difference": 0.01567053236067295,
+        "denoiser_evaluations": 50,
+        "denoising_seconds": 6.9136922508478165,
+        "diagnostic_decoder_evaluations": 6,
+        "encoding_seconds": 0.8275097943842411,
+        "generation_peak_allocated_bytes": 7771420672,
+        "generation_peak_reserved_bytes": 13279166464,
+        "initial_scaled_latents_sha256_float32": "80899f5776d3a4710c1861fefa531dcb268fc291da9ae52c214f5108e3cf64eb",
+        "instruction": "Move the banana to the right",
+        "native_decoder_evaluations": 6,
+        "native_forward_total_seconds": 7.32452904433012,
+        "process_peak_rss_kib": 13458916,
+        "repeat": 1,
+        "review_status": "unreviewed",
+        "same_seed_latent_max_abs": 0.0,
+        "same_seed_latents_match": true,
+        "same_seed_pixels_max_abs": 0,
+        "seed": 20261031
+      }
+    ],
+    "scheduler_config": {
+      "_class_name": "EulerDiscreteScheduler",
+      "_diffusers_version": "0.24.0.dev0",
+      "_use_default_values": [
+        "rescale_betas_zero_snr",
+        "use_beta_sigmas",
+        "final_sigmas_type",
+        "use_exponential_sigmas"
+      ],
+      "beta_end": 0.012,
+      "beta_schedule": "scaled_linear",
+      "beta_start": 0.00085,
+      "clip_sample": false,
+      "final_sigmas_type": "zero",
+      "interpolation_type": "linear",
+      "num_train_timesteps": 1000,
+      "prediction_type": "v_prediction",
+      "rescale_betas_zero_snr": false,
+      "set_alpha_to_one": false,
+      "sigma_max": 700.0,
+      "sigma_min": 0.002,
+      "skip_prk_steps": true,
+      "steps_offset": 1,
+      "timestep_spacing": "leading",
+      "timestep_type": "continuous",
+      "trained_betas": null,
+      "use_beta_sigmas": false,
+      "use_exponential_sigmas": false,
+      "use_karras_sigmas": true
+    },
+    "seeds": [
+      20261031
+    ],
+    "slurm_job_id": "3227445",
+    "start_idx": 8,
+    "status": "completed",
+    "timestamp_evidence": "source preprocessing plus MP4; absolute acquisition timestamps unavailable",
+    "torch": "2.7.1+cu126",
+    "torch_cuda": "12.6",
+    "unique_cases": 1,
+    "upstream_revision": "99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d",
+    "warmup_policy": "No discarded warmup; first and second repeat timings reported separately"
+  },
+  "run_id": "2bd76594ca8e5b086ea8",
+  "slurm_job_id": "3227445",
+  "started_utc": "2026-11-01T01:17:38.501278+00:00",
+  "status": "completed"
+}

@@ -1,0 +1,19 @@
+{
+  "accounting_final": true,
+  "allocated_cpus": 4,
+  "allocated_gpu_hours": 0.14833333333333334,
+  "allocated_gpus": 1,
+  "allocated_tres": "billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1",
+  "application_success": null,
+  "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+  "elapsed_seconds": 534,
+  "ended": "2026-11-27T11:22:50",
+  "exit_code": "1:0",
+  "gpu_hours_interpretation": "final_allocated_elapsed",
+  "job_id": "3285110",
+  "job_name": "cs689-grad-diagnostic",
+  "sacct_display_timezone": "UTC",
+  "scheduler_state": "FAILED",
+  "scheduler_state_raw": "FAILED",
+  "started": "2026-11-27T11:13:56"
+}

@@ -1,0 +1,12 @@
+active_phase: 2
+cluster: faster
+account: null
+partition: gpu
+requested_gpu_type: a100
+requested_gpus: 1
+max_concurrent_project_gpus: 1
+max_outstanding_project_jobs: 2
+phase2_gpu_hours_cap: 8.0
+phase3_gpu_hours_cap: null
+allow_weight_updates: false
+allow_full_dataset_download: false

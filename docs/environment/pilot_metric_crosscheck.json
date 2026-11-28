@@ -1,0 +1,174 @@
+{
+  "kind": "independent_numpy_metric_recomputation",
+  "status": "passed",
+  "run_id": "pilot_a7a01624017344a5e44d",
+  "observed_utc": "2026-11-02T01:27:11.739880+00:00",
+  "scope": "18 balanced pairs; masked future-slot RGB L1 independently recomputed without importing evaluator",
+  "summary_sha256": "b2ec4ff3d0a8ccd65ee48e8ed9a18c82cbb97d23ed882fd960c33e69ca9164ca",
+  "checks": {
+    "M0": {
+      "drift": {
+        "recomputed": 0.008486307068745168,
+        "evaluator": 0.008486307068745168,
+        "absolute_difference": 0.0
+      },
+      "gap": {
+        "recomputed": 0.0013254700817332066,
+        "evaluator": 0.0013254700817332066,
+        "absolute_difference": 0.0
+      }
+    },
+    "B_anchor": {
+      "drift": {
+        "recomputed": 0.007843122004417741,
+        "evaluator": 0.007843122004417743,
+        "absolute_difference": 1.734723475976807e-18
+      },
+      "gap": {
+        "recomputed": 0.0013797263605348862,
+        "evaluator": 0.0013797263605348862,
+        "absolute_difference": 0.0
+      }
+    },
+    "M2": {
+      "drift": {
+        "recomputed": 0.00821346286883498,
+        "evaluator": 0.008213462868834977,
+        "absolute_difference": 1.734723475976807e-18
+      },
+      "gap": {
+        "recomputed": 0.002359822206731891,
+        "evaluator": 0.002359822206731891,
+        "absolute_difference": 0.0
+      }
+    }
+  },
+  "rows": [
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "method": "B_anchor",
+      "drift": 0.003856981513345954,
+      "gap": 0.0008335972691441442
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "method": "M0",
+      "drift": 0.004249203294198305,
+      "gap": 0.0009359723715192465
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "method": "M2",
+      "drift": 0.0038682456379245285,
+      "gap": 0.0012612932534807535
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 1,
+      "method": "B_anchor",
+      "drift": 0.003428512499236748,
+      "gap": 0.0013456727323914823
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 1,
+      "method": "M0",
+      "drift": 0.00392871957812321,
+      "gap": 0.0013022832847051596
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 1,
+      "method": "M2",
+      "drift": 0.003636325856733283,
+      "gap": 0.002878499948812449
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "method": "B_anchor",
+      "drift": 0.011614414404454994,
+      "gap": 0.0013246899825736574
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "method": "M0",
+      "drift": 0.01242304770303262,
+      "gap": 0.0014914664588249558
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "method": "M2",
+      "drift": 0.0122269117514642,
+      "gap": 0.002618030835223454
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 1,
+      "method": "B_anchor",
+      "drift": 0.010864279170102738,
+      "gap": 0.002198725501812798
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 1,
+      "method": "M0",
+      "drift": 0.011843455200678034,
+      "gap": 0.0012998273295740928
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 1,
+      "method": "M2",
+      "drift": 0.01144176083575945,
+      "gap": 0.0032639396272213695
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "method": "B_anchor",
+      "drift": 0.008676111278635962,
+      "gap": 0.001526812870286417
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "method": "M0",
+      "drift": 0.009425240047631372,
+      "gap": 0.001776302562040441
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "method": "M2",
+      "drift": 0.009249694173574196,
+      "gap": 0.002351794220116256
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 1,
+      "method": "B_anchor",
+      "drift": 0.008618433160730058,
+      "gap": 0.0010488598070008198
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 1,
+      "method": "M0",
+      "drift": 0.009048176588807463,
+      "gap": 0.0011469684837353438
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 1,
+      "method": "M2",
+      "drift": 0.008857838957554206,
+      "gap": 0.0017853753555370628
+    }
+  ]
+}

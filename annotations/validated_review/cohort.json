@@ -1,0 +1,954 @@
+{
+  "action_guidance_validated": false,
+  "artifact_type": "development_locality_cohort",
+  "case_count": 3,
+  "cases": [
+    {
+      "action_guidance_validated": false,
+      "action_pair": {
+        "calibrated_swept_projection_available": false,
+        "conditioning_semantics": "recorded_measured_absolute_poses_vs_repeated_current_pose",
+        "future_slots": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gripper_state_constant": true,
+        "max_normalized_difference": 0.16028317143975146,
+        "normalization_statistics_sha256": "1e6fa202c87d6295f8b988dfd2764dec88796c910846cecdf684670fb818f208",
+        "normalized_hold": [
+          [
+            -0.8571844175228487,
+            0.3954275290032976,
+            0.23524554245543272,
+            0.9768858292408209,
+            0.15085461719604765,
+            0.12886365929209576,
+            -1.0
+          ],
+          [
+            -0.8571844175228487,
+            0.3954275290032976,
+            0.23524554245543272,
+            0.9768858292408209,
+            0.15085461719604765,
+            0.12886365929209576,
+            -1.0
+          ],
+          [
+            -0.8571844175228487,
+            0.3954275290032976,
+            0.23524554245543272,
+            0.9768858292408209,
+            0.15085461719604765,
+            0.12886365929209576,
+            -1.0
+          ],
+          [
+            -0.8571844175228487,
+            0.3954275290032976,
+            0.23524554245543272,
+            0.9768858292408209,
+            0.15085461719604765,
+            0.12886365929209576,
+            -1.0
+          ],
+          [
+            -0.8571844175228487,
+            0.3954275290032976,
+            0.23524554245543272,
+            0.9768858292408209,
+            0.15085461719604765,
+            0.12886365929209576,
+            -1.0
+          ]
+        ],
+        "normalized_replay": [
+          [
+            -0.8571844175228487,
+            0.3954275290032976,
+            0.23524554245543272,
+            0.9768858292408209,
+            0.15085461719604765,
+            0.12886365929209576,
+            -1.0
+          ],
+          [
+            -0.8563289838381077,
+            0.39500423772773363,
+            0.23450861251365152,
+            0.976687262274542,
+            0.1516649376172905,
+            0.12883703064329088,
+            -1.0
+          ],
+          [
+            -0.8402374728077856,
+            0.38666486352969964,
+            0.21961379346547405,
+            0.977794388999272,
+            0.16157920236999535,
+            0.12591716665090535,
+            -1.0
+          ],
+          [
+            -0.7829389734917254,
+            0.3761550867268386,
+            0.17759754584614118,
+            0.9846050915579376,
+            0.16328913531000477,
+            0.12901744518076597,
+            -1.0
+          ],
+          [
+            -0.6969012460830972,
+            0.37922815560181444,
+            0.11292144110429558,
+            0.9927364582218323,
+            0.16536629945536996,
+            0.1449526163423711,
+            -1.0
+          ]
+        ],
+        "pair_id": "replay_hold",
+        "prediction_indices": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "replay_endpoint_xyz_displacement": [
+          0.0411435067653656,
+          -0.00711466372013092,
+          -0.050592273473739624
+        ],
+        "requested_hold": [
+          [
+            0.30432525277137756,
+            0.17114725708961487,
+            0.46810340881347656,
+            3.064946413040161,
+            0.004539744928479195,
+            0.20253178477287292,
+            0.0
+          ],
+          [
+            0.30432525277137756,
+            0.17114725708961487,
+            0.46810340881347656,
+            3.064946413040161,
+            0.004539744928479195,
+            0.20253178477287292,
+            0.0
+          ],
+          [
+            0.30432525277137756,
+            0.17114725708961487,
+            0.46810340881347656,
+            3.064946413040161,
+            0.004539744928479195,
+            0.20253178477287292,
+            0.0
+          ],
+          [
+            0.30432525277137756,
+            0.17114725708961487,
+            0.46810340881347656,
+            3.064946413040161,
+            0.004539744928479195,
+            0.20253178477287292,
+            0.0
+          ],
+          [
+            0.30432525277137756,
+            0.17114725708961487,
+            0.46810340881347656,
+            3.064946413040161,
+            0.004539744928479195,
+            0.20253178477287292,
+            0.0
+          ]
+        ],
+        "requested_replay": [
+          [
+            0.30432525277137756,
+            0.17114725708961487,
+            0.46810340881347656,
+            3.064946413040161,
+            0.004539744928479195,
+            0.20253178477287292,
+            0.0
+          ],
+          [
+            0.3045448362827301,
+            0.17096135020256042,
+            0.4677986204624176,
+            3.0643234252929688,
+            0.005397997796535492,
+            0.2024770975112915,
+            0.0
+          ],
+          [
+            0.3086754083633423,
+            0.16729874908924103,
+            0.4616382420063019,
+            3.0677969455718994,
+            0.01589871570467949,
+            0.19648057222366333,
+            0.0
+          ],
+          [
+            0.32338351011276245,
+            0.1626829206943512,
+            0.4442606568336487,
+            3.089164972305298,
+            0.017709795385599136,
+            0.20284761488437653,
+            0.0
+          ],
+          [
+            0.34546875953674316,
+            0.16403259336948395,
+            0.41751113533973694,
+            3.1146764755249023,
+            0.019909828901290894,
+            0.2355736792087555,
+            0.0
+          ]
+        ]
+      },
+      "allowed_history_mask_mean_absolute_difference_rgb01": 0.007209285162389278,
+      "allowed_history_mask_p95_absolute_difference_rgb01": 0.023529410362243652,
+      "assistant_subset_polygon": [
+        [
+          30,
+          5
+        ],
+        [
+          70,
+          5
+        ],
+        [
+          70,
+          42
+        ],
+        [
+          30,
+          42
+        ]
+      ],
+      "camera_id": "local_899_exterior2",
+      "case_id": "official_899_start8",
+      "eligibility_scope": "development_locality_only_observational_mask_assumptions",
+      "episode_id": "899",
+      "erosion_pixels": 2,
+      "human_polygon": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            140
+          ],
+          [
+            0,
+            140
+          ]
+        ]
+      ],
+      "initial_image_path": "annotations/initial_views/official_899_start8__view1.png",
+      "initial_image_sha256": "6ac482abea9328cb61ba037723ec76ceb07ab5d076216e5f48ed5508fee6f6ab",
+      "input_overlay": "annotations/validated_review/official_899_start8__view1__input_overlay.png",
+      "mask_coverage": 0.020475260416666665,
+      "mask_dtype": "uint8",
+      "mask_path": "annotations/validated_review/official_899_start8__view1__mask.npy",
+      "mask_png_path": "annotations/validated_review/official_899_start8__view1__mask.png",
+      "mask_review_type": "assistant_audited_subset_of_human_proposal",
+      "mask_selection_rationale": "Small fixed wall patch above the side desk, away from the visible arm, cups, trays, and tabletop manipulation area. The larger human polygon contains movable objects and is not used in full.",
+      "mask_sha256": "edcc84be3a7db260a528ce90ec45ba9b69759f0529662c0f745397601fbb4c0c",
+      "mask_shape_hw": [
+        192,
+        320
+      ],
+      "mask_values": [
+        0,
+        1
+      ],
+      "scene_id": "scene_899",
+      "selected_task_id": "official_899_start8__view1",
+      "selected_view": 1,
+      "source_task_ids": [
+        "official_899_start8__view0",
+        "official_899_start8__view1",
+        "official_899_start8__view2"
+      ],
+      "start_idx": 8,
+      "static_camera_evidence": {
+        "frame_indices": [
+          0,
+          8
+        ],
+        "kind": "observed_history",
+        "reference": "annotations/observed_prefix_sheets/official_899_start8__view1.png"
+      },
+      "swept_region_review": {
+        "generated_or_future_images_used": false,
+        "limitations": "Two observations cannot guarantee absence of all future shadows or occlusions; background scores apply only to this small fixed patch.",
+        "recorded_inputs_only": true,
+        "requested_and_normalized_pair_checked": true,
+        "reviewer_type": "assistant",
+        "scope": "Conservative image-space subset outside visible arms, objects and plausible short replay/hold activity; no calibrated geometric proof."
+      }
+    },
+    {
+      "action_guidance_validated": false,
+      "action_pair": {
+        "calibrated_swept_projection_available": false,
+        "conditioning_semantics": "recorded_measured_absolute_poses_vs_repeated_current_pose",
+        "future_slots": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gripper_state_constant": true,
+        "max_normalized_difference": 0.2118693398376732,
+        "normalization_statistics_sha256": "1e6fa202c87d6295f8b988dfd2764dec88796c910846cecdf684670fb818f208",
+        "normalized_hold": [
+          [
+            0.517338803507482,
+            -0.5254631676949408,
+            -0.5364623837157365,
+            0.9639751008432149,
+            0.04317918594827419,
+            -0.23140450167291515,
+            -1.0
+          ],
+          [
+            0.517338803507482,
+            -0.5254631676949408,
+            -0.5364623837157365,
+            0.9639751008432149,
+            0.04317918594827419,
+            -0.23140450167291515,
+            -1.0
+          ],
+          [
+            0.517338803507482,
+            -0.5254631676949408,
+            -0.5364623837157365,
+            0.9639751008432149,
+            0.04317918594827419,
+            -0.23140450167291515,
+            -1.0
+          ],
+          [
+            0.517338803507482,
+            -0.5254631676949408,
+            -0.5364623837157365,
+            0.9639751008432149,
+            0.04317918594827419,
+            -0.23140450167291515,
+            -1.0
+          ],
+          [
+            0.517338803507482,
+            -0.5254631676949408,
+            -0.5364623837157365,
+            0.9639751008432149,
+            0.04317918594827419,
+            -0.23140450167291515,
+            -1.0
+          ]
+        ],
+        "normalized_replay": [
+          [
+            0.517338803507482,
+            -0.5254631676949408,
+            -0.5364623837157365,
+            0.9639751008432149,
+            0.04317918594827419,
+            -0.23140450167291515,
+            -1.0
+          ],
+          [
+            0.5398127461272808,
+            -0.5207001908483967,
+            -0.5943440441138919,
+            0.9668124122936399,
+            0.0752612769961889,
+            -0.23821774983955202,
+            -1.0
+          ],
+          [
+            0.5609029945756976,
+            -0.5268686195864892,
+            -0.6514482963855789,
+            0.976818500372806,
+            0.09685938123062265,
+            -0.23986652031361821,
+            -1.0
+          ],
+          [
+            0.574232574019931,
+            -0.5573385343105994,
+            -0.7023360218226762,
+            0.9871498339994937,
+            0.10186657620082662,
+            -0.23759683069782844,
+            -1.0
+          ],
+          [
+            0.5841784999207207,
+            -0.5972070014181039,
+            -0.7483317235534097,
+            0.994061985811884,
+            0.09856348610880517,
+            -0.23682284398793385,
+            -1.0
+          ]
+        ],
+        "pair_id": "replay_hold",
+        "prediction_indices": [
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "replay_endpoint_xyz_displacement": [
+          0.017157256603240967,
+          -0.03150944411754608,
+          -0.08762747049331665
+        ],
+        "requested_hold": [
+          [
+            0.6571552157402039,
+            -0.23330219089984894,
+            0.14893116056919098,
+            3.024440050125122,
+            -0.10950495302677155,
+            -0.5373510122299194,
+            0.0
+          ],
+          [
+            0.6571552157402039,
+            -0.23330219089984894,
+            0.14893116056919098,
+            3.024440050125122,
+            -0.10950495302677155,
+            -0.5373510122299194,
+            0.0
+          ],
+          [
+            0.6571552157402039,
+            -0.23330219089984894,
+            0.14893116056919098,
+            3.024440050125122,
+            -0.10950495302677155,
+            -0.5373510122299194,
+            0.0
+          ],
+          [
+            0.6571552157402039,
+            -0.23330219089984894,
+            0.14893116056919098,
+            3.024440050125122,
+            -0.10950495302677155,
+            -0.5373510122299194,
+            0.0
+          ],
+          [
+            0.6571552157402039,
+            -0.23330219089984894,
+            0.14893116056919098,
+            3.024440050125122,
+            -0.10950495302677155,
+            -0.5373510122299194,
+            0.0
+          ]
+        ],
+        "requested_replay": [
+          [
+            0.6571552157402039,
+            -0.23330219089984894,
+            0.14893116056919098,
+            3.024440050125122,
+            -0.10950495302677155,
+            -0.5373510122299194,
+            0.0
+          ],
+          [
+            0.6629241108894348,
+            -0.23121032118797302,
+            0.1249917671084404,
+            3.033341884613037,
+            -0.07552512735128403,
+            -0.5513433814048767,
+            0.0
+          ],
+          [
+            0.6683378219604492,
+            -0.23391945660114288,
+            0.10137390345335007,
+            3.064735174179077,
+            -0.05264944210648537,
+            -0.5547294616699219,
+            0.0
+          ],
+          [
+            0.6717594265937805,
+            -0.24730165302753448,
+            0.08032714575529099,
+            3.097148895263672,
+            -0.04734605923295021,
+            -0.550068199634552,
+            0.0
+          ],
+          [
+            0.6743124723434448,
+            -0.264811635017395,
+            0.06130369007587433,
+            3.118835210800171,
+            -0.05084453523159027,
+            -0.5484786629676819,
+            0.0
+          ]
+        ]
+      },
+      "allowed_history_mask_mean_absolute_difference_rgb01": 0.028273193165659904,
+      "allowed_history_mask_p95_absolute_difference_rgb01": 0.03529411554336548,
+      "assistant_subset_polygon": [
+        [
+          82,
+          3
+        ],
+        [
+          122,
+          3
+        ],
+        [
+          122,
+          28
+        ],
+        [
+          82,
+          28
+        ]
+      ],
+      "camera_id": "local_1799_exterior_1_left",
+      "case_id": "official_1799_start23",
+      "eligibility_scope": "development_locality_only_observational_mask_assumptions",
+      "episode_id": "1799",
+      "erosion_pixels": 2,
+      "human_polygon": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            125,
+            0
+          ],
+          [
+            125,
+            191
+          ],
+          [
+            0,
+            191
+          ]
+        ]
+      ],
+      "initial_image_path": "annotations/initial_views/official_1799_start23__view0.png",
+      "initial_image_sha256": "8b6d8b8219bff389d6d12585be1328b4e5d2bd466128a5602367ba2b8b8f120b",
+      "input_overlay": "annotations/validated_review/official_1799_start23__view0__input_overlay.png",
+      "mask_coverage": 0.013248697916666666,
+      "mask_dtype": "uint8",
+      "mask_path": "annotations/validated_review/official_1799_start23__view0__mask.npy",
+      "mask_png_path": "annotations/validated_review/official_1799_start23__view0__mask.png",
+      "mask_review_type": "assistant_audited_subset_of_human_proposal",
+      "mask_selection_rationale": "Fixed white-wall patch above the green cloth, left of the arm in both permitted views. Excludes cloth, table, target cup, and hanging arm cable rather than using the full human band.",
+      "mask_sha256": "e6b82af58a38d3e5d8eb032fcdaf2adf8ac554f4d6db68c5c9dfaf4bb7610ced",
+      "mask_shape_hw": [
+        192,
+        320
+      ],
+      "mask_values": [
+        0,
+        1
+      ],
+      "scene_id": "scene_1799",
+      "selected_task_id": "official_1799_start23__view0",
+      "selected_view": 0,
+      "source_task_ids": [
+        "official_1799_start23__view0",
+        "official_1799_start23__view1",
+        "official_1799_start23__view2"
+      ],
+      "start_idx": 23,
+      "static_camera_evidence": {
+        "frame_indices": [
+          0,
+          23
+        ],
+        "kind": "observed_history",
+        "reference": "annotations/observed_prefix_sheets/official_1799_start23__view0.png"
+      },
+      "swept_region_review": {
+        "generated_or_future_images_used": false,
+        "limitations": "Two observations cannot guarantee absence of all future shadows or occlusions; background scores apply only to this small fixed patch.",
+        "recorded_inputs_only": true,
+        "requested_and_normalized_pair_checked": true,
+        "reviewer_type": "assistant",
+        "scope": "Conservative image-space subset outside visible arms, objects and plausible short replay/hold activity; no calibrated geometric proof."
+      }
+    },
+    {
+      "action_guidance_validated": false,
+      "action_pair": {
+        "calibrated_swept_projection_available": false,
+        "conditioning_semantics": "recorded_measured_absolute_poses_vs_repeated_current_pose",
+        "future_slots": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gripper_state_constant": true,
+        "max_normalized_difference": 0.021205769148242792,
+        "normalization_statistics_sha256": "1e6fa202c87d6295f8b988dfd2764dec88796c910846cecdf684670fb818f208",
+        "normalized_hold": [
+          [
+            -0.3587023808679566,
+            -0.04299115499412409,
+            -0.11936497259218237,
+            -0.9587179809049514,
+            0.35321360260516665,
+            -0.5558664173715282,
+            -1.0
+          ],
+          [
+            -0.3587023808679566,
+            -0.04299115499412409,
+            -0.11936497259218237,
+            -0.9587179809049514,
+            0.35321360260516665,
+            -0.5558664173715282,
+            -1.0
+          ],
+          [
+            -0.3587023808679566,
+            -0.04299115499412409,
+            -0.11936497259218237,
+            -0.9587179809049514,
+            0.35321360260516665,
+            -0.5558664173715282,
+            -1.0
+          ],
+          [
+            -0.3587023808679566,
+            -0.04299115499412409,
+            -0.11936497259218237,
+            -0.9587179809049514,
+            0.35321360260516665,
+            -0.5558664173715282,
+            -1.0
+          ],
+          [
+            -0.3587023808679566,
+            -0.04299115499412409,
+            -0.11936497259218237,
+            -0.9587179809049514,
+            0.35321360260516665,
+            -0.5558664173715282,
+            -1.0
+          ]
+        ],
+        "normalized_replay": [
+          [
+            -0.3587023808679566,
+            -0.04299115499412409,
+            -0.11936497259218237,
+            -0.9587179809049514,
+            0.35321360260516665,
+            -0.5558664173715282,
+            -1.0
+          ],
+          [
+            -0.3374966117197138,
+            -0.037872349343164635,
+            -0.10790224243879709,
+            -0.9564812338381862,
+            0.3525762651789359,
+            -0.5628920852445441,
+            -1.0
+          ],
+          [
+            -0.3376899202274627,
+            -0.03792605807105964,
+            -0.10378683422867185,
+            -0.9554874111114363,
+            0.3515151147545865,
+            -0.5633941840176495,
+            -1.0
+          ],
+          [
+            -0.3376771490948186,
+            -0.03738159135539665,
+            -0.10378596954114849,
+            -0.955604666690835,
+            0.35079876611479066,
+            -0.5626889238912645,
+            -1.0
+          ],
+          [
+            -0.3376117841159221,
+            -0.04763487335769223,
+            -0.1244975415589501,
+            -0.9607686236852959,
+            0.3615445162628137,
+            -0.5734724382928436,
+            -1.0
+          ]
+        ],
+        "pair_id": "replay_hold",
+        "prediction_indices": [
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "replay_endpoint_xyz_displacement": [
+          0.005413800477981567,
+          -0.002039492130279541,
+          -0.0021227896213531494
+        ],
+        "requested_hold": [
+          [
+            0.4322819113731384,
+            -0.021403493359684944,
+            0.32143932580947876,
+            -3.0078535079956055,
+            0.21886876225471497,
+            -1.2036985158920288,
+            0.0
+          ],
+          [
+            0.4322819113731384,
+            -0.021403493359684944,
+            0.32143932580947876,
+            -3.0078535079956055,
+            0.21886876225471497,
+            -1.2036985158920288,
+            0.0
+          ],
+          [
+            0.4322819113731384,
+            -0.021403493359684944,
+            0.32143932580947876,
+            -3.0078535079956055,
+            0.21886876225471497,
+            -1.2036985158920288,
+            0.0
+          ],
+          [
+            0.4322819113731384,
+            -0.021403493359684944,
+            0.32143932580947876,
+            -3.0078535079956055,
+            0.21886876225471497,
+            -1.2036985158920288,
+            0.0
+          ],
+          [
+            0.4322819113731384,
+            -0.021403493359684944,
+            0.32143932580947876,
+            -3.0078535079956055,
+            0.21886876225471497,
+            -1.2036985158920288,
+            0.0
+          ]
+        ],
+        "requested_replay": [
+          [
+            0.4322819113731384,
+            -0.021403493359684944,
+            0.32143932580947876,
+            -3.0078535079956055,
+            0.21886876225471497,
+            -1.2036985158920288,
+            0.0
+          ],
+          [
+            0.4377252757549286,
+            -0.019155345857143402,
+            0.32618021965026855,
+            -3.00083589553833,
+            0.21819372475147247,
+            -1.2181271314620972,
+            0.0
+          ],
+          [
+            0.4376756548881531,
+            -0.019178934395313263,
+            0.327882319688797,
+            -2.99771785736084,
+            0.2170698046684265,
+            -1.2191582918167114,
+            0.0
+          ],
+          [
+            0.4376789331436157,
+            -0.018939808011054993,
+            0.32788267731666565,
+            -2.9980857372283936,
+            0.21631108224391937,
+            -1.2177098989486694,
+            0.0
+          ],
+          [
+            0.43769571185112,
+            -0.023442985489964485,
+            0.3193165361881256,
+            -3.014287233352661,
+            0.22769246995449066,
+            -1.2398560047149658,
+            0.0
+          ]
+        ]
+      },
+      "allowed_history_mask_mean_absolute_difference_rgb01": 0.010260095819830894,
+      "allowed_history_mask_p95_absolute_difference_rgb01": 0.027450978755950928,
+      "assistant_subset_polygon": [
+        [
+          105,
+          100
+        ],
+        [
+          130,
+          100
+        ],
+        [
+          130,
+          165
+        ],
+        [
+          105,
+          165
+        ]
+      ],
+      "camera_id": "local_18599_exterior_1_left",
+      "case_id": "official_18599_start14",
+      "eligibility_scope": "development_locality_only_observational_mask_assumptions",
+      "episode_id": "18599",
+      "erosion_pixels": 2,
+      "human_polygon": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            140,
+            0
+          ],
+          [
+            140,
+            191
+          ],
+          [
+            0,
+            191
+          ]
+        ]
+      ],
+      "initial_image_path": "annotations/initial_views/official_18599_start14__view0.png",
+      "initial_image_sha256": "3a0cf01e38fa2201bbd1e7a0adfe566273437ec437fa938670568e3d9346ba74",
+      "input_overlay": "annotations/validated_review/official_18599_start14__view0__input_overlay.png",
+      "mask_coverage": 0.022200520833333334,
+      "mask_dtype": "uint8",
+      "mask_path": "annotations/validated_review/official_18599_start14__view0__mask.npy",
+      "mask_png_path": "annotations/validated_review/official_18599_start14__view0__mask.png",
+      "mask_review_type": "assistant_audited_subset_of_human_proposal",
+      "mask_selection_rationale": "Bare wooden tabletop patch between the visible robot base and dish rack. Excludes the robot, cable, dishes, and reflective/cluttered upper background. The requested replay differs little from hold; remaining uncalibrated shadow/swept-region uncertainty is disclosed.",
+      "mask_sha256": "b10bb1fae4583bbac333125ca9917665d3d5bb02300d8f194b8b2446f5055a1b",
+      "mask_shape_hw": [
+        192,
+        320
+      ],
+      "mask_values": [
+        0,
+        1
+      ],
+      "scene_id": "scene_18599",
+      "selected_task_id": "official_18599_start14__view0",
+      "selected_view": 0,
+      "source_task_ids": [
+        "official_18599_start14__view0",
+        "official_18599_start14__view1",
+        "official_18599_start14__view2"
+      ],
+      "start_idx": 14,
+      "static_camera_evidence": {
+        "frame_indices": [
+          0,
+          14
+        ],
+        "kind": "observed_history",
+        "reference": "annotations/observed_prefix_sheets/official_18599_start14__view0.png"
+      },
+      "swept_region_review": {
+        "generated_or_future_images_used": false,
+        "limitations": "Two observations cannot guarantee absence of all future shadows or occlusions; background scores apply only to this small fixed patch.",
+        "recorded_inputs_only": true,
+        "requested_and_normalized_pair_checked": true,
+        "reviewer_type": "assistant",
+        "scope": "Conservative image-space subset outside visible arms, objects and plausible short replay/hold activity; no calibrated geometric proof."
+      }
+    }
+  ],
+  "created_at": "2026-11-02T00:56:09.315132+00:00",
+  "excluded_cases": [
+    {
+      "case_id": "official_199_start8",
+      "reason": "Native recorded orientation crosses the -pi/+pi representation boundary and the replay descends substantially; preserve for separate diagnostic rather than the initial three-case locality pilot."
+    }
+  ],
+  "held_out_test_used": false,
+  "human_assigned_scene_label_count": 3,
+  "human_review_validation": {
+    "action_guidance_validated": false,
+    "eligible_cases_created": 0,
+    "human_reviewed_tasks": 12,
+    "tasks": 12,
+    "unreviewed_tasks": 0
+  },
+  "limitations": [
+    "Only small conservative patches are measured, not whole-scene background stability.",
+    "No calibrated action targets or validated gripper tracker; action adherence remains unmeasured.",
+    "Original human landmark definitions and coordinates are preserved, including unresolved precision of the center definition.",
+    "Assistant mask restrictions and visual checks are not represented as additional human review."
+  ],
+  "mask_frozen_before_new_generation": true,
+  "normalized_review": "annotations/validated_review/reviewed_tasks.normalized.json",
+  "normalized_review_sha256": "92fd993e65750fbbe4a26f81955d8bf1f45083b72eb30e3a6fa5811ef4ae4cd4",
+  "physical_site_independence_verified": false,
+  "review_sha256": "a14b11cb8e3986351c3cc2877fb69bc1442f20f0cfc740027fefa3105d1d8429",
+  "review_source": "annotations/reviewed_tasks.json",
+  "scene_grouping_status": "Human-assigned setup labels with visually different work surfaces/backgrounds; hardware/site identities and statistical independence are not established.",
+  "schema_version": 1,
+  "source_backup": "annotations/validated_review/source_reviewed_tasks_a14b11cb8e398635.json",
+  "split": "dev"
+}

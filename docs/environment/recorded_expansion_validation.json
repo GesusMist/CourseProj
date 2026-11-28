@@ -1,0 +1,30 @@
+{
+  "all_artifact_hashes_verified": true,
+  "applied_branch_corrections": 168,
+  "artifact_validation": "passed",
+  "branches": 84,
+  "cases": 7,
+  "declared_scene_labels": 4,
+  "display_videos_redecoded": true,
+  "equivalence_controls": 0,
+  "frozen_state_unchanged": true,
+  "methods": [
+    "M0",
+    "B_anchor",
+    "M2"
+  ],
+  "pairs": 42,
+  "physical_scene_independence_verified": false,
+  "run_id": "pilot_d113f4377475af3cc0c2",
+  "run_record_sha256": "9502ffdd3a4cdfea1ea6d5e6bac818822aeed4818d38280af143932b4b7c65d3",
+  "seeds": [
+    0,
+    1
+  ],
+  "skipped_branch_corrections": 0,
+  "source_digest": "0c266f06f83c882f5bc58b9087140208be8df205793b279e6ea1ce743186a0f6",
+  "source_snapshot_sha256": "6938e4fcc5091b6ac94dff61798a2a89296ba905691d496ffc17533c34b436a8",
+  "status": "completed",
+  "validated_at_utc": "2026-11-02T03:15:57.430482+00:00",
+  "validator_sha256": "fd329b13e9b3d1f944c2c442a029bf915c46222aa447af05f22eaf3da32d687a"
+}

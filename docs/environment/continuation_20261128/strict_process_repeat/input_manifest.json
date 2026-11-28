@@ -1,0 +1,136 @@
+{
+  "branches": 2,
+  "budget_policy": "strict_retry_20261128",
+  "case_id": "official_899_start8",
+  "fixed_state_source": {
+    "path": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/guidance_diagnostic_20261127_89ed5fbd821f44120b3a/fixed_state.pt",
+    "run": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/guidance_diagnostic_20261127_89ed5fbd821f44120b3a",
+    "run_sha256": "4f7ecf269c025daecf8684b62b5b2b15c78e0169b296af68ade3d0b7fa298194",
+    "sha256": "3828f3d2e751e4a954d520b0332feaa85bb6c244b39f5b3500b95073da00c54a",
+    "sigma": 4.521136283874512,
+    "tensor_manifest": {
+      "branch0_clean": {
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "rms": 0.8777037030058683,
+        "sha256": "697105d7bb7da123ba690e68b0bba5f2f7638fc504b95f29c033f3bc59d80ce9",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      },
+      "branch0_current_latent": {
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "rms": 4.624980331599639,
+        "sha256": "f09661194d0e916cf82f39396a198d45d3ae3297751fbccbdca6fbbda054de45",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      },
+      "branch0_decoded_view1": {
+        "dtype": "torch.float32",
+        "elements": 921600,
+        "rms": 0.47246668584671303,
+        "sha256": "960f115d5efe4f5dbede004fe1bae4e436e422c597469489b801ddb23fc7b535",
+        "shape": [
+          5,
+          3,
+          192,
+          320
+        ]
+      },
+      "branch0_model_output": {
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "rms": 0.881121164737301,
+        "sha256": "15c9d62098308b79fdab09778a4ba3c87a036d42fd3fceca0ed1712f1de7233c",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      },
+      "branch1_clean": {
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "rms": 0.880292915811946,
+        "sha256": "00d1a80ab8117f8ef763bef1b12dccbef7828537a504de2cbd88e315a1500eb3",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      },
+      "branch1_current_latent": {
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "rms": 4.6259490647929145,
+        "sha256": "4023783808980e9d556c5981d4af14308efbfa4d700b2ebfbfc36c5f3a2ef959",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      },
+      "branch1_decoded_view1": {
+        "dtype": "torch.float32",
+        "elements": 921600,
+        "rms": 0.4753209634232735,
+        "sha256": "0a401598b52e93a854e8bf00d0c7c4931109ae78f58e8a12499c6e0a9b369738",
+        "shape": [
+          5,
+          3,
+          192,
+          320
+        ]
+      },
+      "branch1_model_output": {
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "rms": 0.8838248327205006,
+        "sha256": "1c64739b590c377f59cac28b38176c86d60ab2a900a40cd17788abca18a72f16",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      }
+    }
+  },
+  "holdout_consumed": false,
+  "inference_updates_applied": 0,
+  "inputs": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d/inputs/official_899_start8_seed0",
+  "inputs_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+  "provenance_sha256": "1e738e746de3894ac1585f1ca9e8021b4e7ba71fea877eee88053835bf27c6e1",
+  "reference": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d",
+  "reference_run_sha256": "466df11c12259a90fabf29ade8368cafc206111d8784fec57f3f73c39fab1e91",
+  "repeats": 3,
+  "retry_source": {
+    "reason": "RuntimeError('Error(s) in loading state_dict for UNetSpatioTemporalConditionModel:\\n\\tWhile copying the parameter named \"up_blocks.1.resnets.2.temporal_res_block.conv2.weight\", whose dimensions in the model are torch.Size([1280, 1280, 3, 1, 1]) and whose dimensions in the checkpoint are torch.Size([1280, 1280, 3, 1, 1]), an exception occurred : (\\'Signal 15\\',).')",
+    "run": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/guidance_diagnostic_strict_20261127_0ef3464485cbfdd23c1c",
+    "run_sha256": "4ad3354e8d3760b2335b4a4c3f7c091c2776643adbd25240d5a52cd12b9a340f",
+    "scientific_settings_unchanged": true,
+    "status": "failed"
+  },
+  "seed": 0,
+  "selected_view": 1,
+  "soft_budget_seconds": 1500,
+  "status": "planned",
+  "step": 30
+}

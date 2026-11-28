@@ -1,0 +1,15 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+Method & Valid/attempted & BG drift $\downarrow$ & Pair gap $\downarrow$ & PSNR $\uparrow$ & SSIM $\uparrow$ & Pair s & Peak GiB \\
+\midrule
+Unguided & 14/14 & 0.0079 & 0.0020 & 24.23 & 0.8363 & 17.6 & 5.09 \\
+Independent anchor & 14/14 & 0.0071 & 0.0018 & 24.24 & 0.8364 & 22.1 & 11.14 \\
+Paired locality & 14/14 & 0.0074 & 0.0020 & 24.24 & 0.8364 & 20.1 & 11.14 \\
+\bottomrule
+\end{tabular}
+% Metrics are equal-weight means over user-declared scene labels; their physical independence is unverified.
+% BG drift and pair gap: RGB float01 L1, selected fixed mask, future slots1--4 only.
+% PSNR/SSIM require validated recorded-action branch A factual frames; snapshot-only and counterfactual targets are unavailable.
+% Pair seconds include branch preparation, sampling, final decoding and CPU copies; exclude model loading and exports.
+% Peak GiB is maximum allocated GPU memory across valid runs of that method (not host RSS).
+% No calibrated action error, LPIPS, or completed human output rating is implied.

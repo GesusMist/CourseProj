@@ -1,0 +1,46 @@
+{
+  "kind": "assistant_rendered_CVPR_bibliography_check",
+  "reviewer": "Codex assistant /root/verify_references_a",
+  "observed_utc": "2026-11-02T05:48:10.811490+00:00",
+  "review_date_local": "2026-11-01",
+  "timezone": "America/Chicago",
+  "status": "passed",
+  "report_pdf_sha256": "7974a902a1acab840fbb2cde04826907c562f9a31b580ea8cde09c039bdf13b8",
+  "report_source_sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1",
+  "references_bib_sha256": "f2c24b8ec3c19f5f3f47543029cbdbab0319c770887b562663777d7fc3cec658",
+  "rendered_bibliography_bbl_sha256": "1d5506c2aaad962af8425192968b996f8226ee78091906617dff4ea084ad66d2",
+  "page4_render_sha256": "65ebc666bbdeeddfb60826f9374f2e078d47c76d1762762e2f1d8019342ae978",
+  "references_rendered": 10,
+  "citation_keys": [
+    "ctrlworld2026",
+    "oneworld2026",
+    "droid2024",
+    "twin2026",
+    "coco2026",
+    "titan2025",
+    "worldforge2026",
+    "wmreward2026",
+    "lpips2018",
+    "irasim2025"
+  ],
+  "all_ten_cited_and_rendered": true,
+  "DROID_full_author_count": 98,
+  "DROID_all_rendered_names_match_bib": true,
+  "Siddharth_Karamcheti_correct": true,
+  "Roberto_Martin_Martin_accents_correct": true,
+  "verified_publisher_page_ranges_present": true,
+  "unresolved_citation_markers": false,
+  "LaTeX_BibTeX_reference_or_overflow_issues": [],
+  "visual_inspection": {
+    "page": 4,
+    "all_reference_entries_complete": true,
+    "text_legible": true,
+    "no_observed_clipping_or_overlaps": true,
+    "DROID_author_list_continues_normally_across_columns": true,
+    "normal_TeX_word_hyphenation_not_truncation": true
+  },
+  "limits": [
+    "Assistant bibliography layout check, not author approval.",
+    "Primary existence, spelling and publication metadata checks are recorded separately in reference_recheck_a.json and reference_recheck_b.json."
+  ]
+}

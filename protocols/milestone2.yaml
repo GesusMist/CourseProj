@@ -1,0 +1,19 @@
+version: 1
+active_phase: 2
+status: development_not_frozen
+minimum_target_scenes: 3
+target_scenes: 5
+pair_families: [replay_hold, opposite_translation]
+minimum_pair_families: 1
+seeds: [0, 1]
+locality_methods: [M0, B_anchor, M2]
+primary_locality_contrast: M2_minus_B_anchor
+final_holdout_allowed: false
+human_review: completed_12_input_tasks
+human_generated_output_review: unavailable
+locality_cohort: annotations/validated_review/cohort.json
+physical_site_independence_verified: false
+executed_pair_family: replay_hold
+mask_requirement: fixed_initial_history_only_static_external_camera
+calibrated_action_guidance: disabled_until_validated
+future_slots: [1, 2, 3, 4]

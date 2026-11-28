@@ -1,0 +1,2032 @@
+{
+  "branches": {
+    "0": {
+      "anchor_pair_geometry": {
+        "anchor_l2": 0.00020661768539427655,
+        "cosine": 0.7534828630776811,
+        "joint_nonzero_fraction": 0.9987673611111111,
+        "opposite_sign_fraction_all": 0.22145833333333334,
+        "opposite_sign_fraction_joint_nonzero": 0.2217316483860314,
+        "pair_l2": 0.0006553182595815691
+      },
+      "cotangents": {
+        "anchor": {
+          "path": "b0_anchor_cotangent.pt",
+          "sha256": "985a5020e5b6e4023ed89541a8b234501734302d8b29b93a818273171d55f3ce",
+          "tensors": {
+            "view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 4.2390429668692224e-06,
+              "sha256": "699b289d40d5de777b3e58e5fdb84e22492393abef1275a3cbfee78342b9a354",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        },
+        "combined": {
+          "path": "b0_combined_cotangent.pt",
+          "sha256": "69cc8627b2514462f52eb432446956a507a896eef25a4e062f640f21e10a37cc",
+          "tensors": {
+            "view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 7.830528845141701e-06,
+              "sha256": "55da1fb0fdf468b6dea15c1731924a32a24988c1b4b29c831c0637d8431147ae",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        },
+        "pair": {
+          "path": "b0_pair_cotangent.pt",
+          "sha256": "0ff0b98c6f9dc4d2c45fedc18244626a7eaf00ff4ee905b9f9458267830b5303",
+          "tensors": {
+            "view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 6.087910852939839e-06,
+              "sha256": "9b001502c240149ffd591057878317975fde5d83c948a33df5a18df7e7ffaa24",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        },
+        "zero_pair": {
+          "path": "b0_zero_pair_cotangent.pt",
+          "sha256": "9cf95b8be772231e8ae8eb603fb78df6c38e552fef53f1feaa4e2cd0b835c97b",
+          "tensors": {
+            "view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 4.2390429668692224e-06,
+              "sha256": "6e0baf1345781d2669fcfaab8e4815341d6d262787f7b5baa89a06067a06262b",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        }
+      },
+      "current_latent_unchanged": true,
+      "decoder_repeats": [
+        {
+          "forward_vs_snapshot": {
+            "1": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          },
+          "gradient_vs_first": {
+            "exact_equal": true,
+            "fraction_different": 0.0,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "rms_difference": 0.0
+          },
+          "path": "b0_decoder_repeat0.pt",
+          "sha256": "504e845e038d61bd4d9c30838f16f5f637e17e06b99c047fd03f7bbc92e49800",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 0.00013171646929749194,
+              "sha256": "600308ca9e765234e515311d8cce20f24fec9de03c3b8bdbb326a12b60c66ccc",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "decoded_view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 0.47246668584671303,
+              "sha256": "960f115d5efe4f5dbede004fe1bae4e436e422c597469489b801ddb23fc7b535",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        },
+        {
+          "forward_vs_snapshot": {
+            "1": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          },
+          "gradient_vs_first": {
+            "exact_equal": false,
+            "fraction_different": 0.028350694444444446,
+            "max_abs": 3.814697265625e-06,
+            "relative_l2": 0.0001472666225975186,
+            "rms_difference": 1.939743957391139e-08
+          },
+          "path": "b0_decoder_repeat1.pt",
+          "sha256": "6f4ef8ff8ce871f875fab86e71ba0ad9804c70732948c069fca6082c7fdc197c",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 0.00013171622373486593,
+              "sha256": "17007de5fa55498b75fbc0d87f3f026a9e9871b2d7cf2fd9b1493a26f34df193",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "decoded_view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 0.47246668584671303,
+              "sha256": "960f115d5efe4f5dbede004fe1bae4e436e422c597469489b801ddb23fc7b535",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        },
+        {
+          "forward_vs_snapshot": {
+            "1": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          },
+          "gradient_vs_first": {
+            "exact_equal": false,
+            "fraction_different": 0.03467013888888889,
+            "max_abs": 3.814697265625e-06,
+            "relative_l2": 0.00021903056239396118,
+            "rms_difference": 2.8849932346776577e-08
+          },
+          "path": "b0_decoder_repeat2.pt",
+          "sha256": "d43799446a5811bccc37978923ec48a1c0d9cf6e4b42cf89a1e4f5302fd069ad",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 0.00013171652927983416,
+              "sha256": "044948ed50aac1802b87c8d4994c90813722bf02ec3b8ee711114e3ee4361bb3",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "decoded_view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 0.47246668584671303,
+              "sha256": "960f115d5efe4f5dbede004fe1bae4e436e422c597469489b801ddb23fc7b535",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        }
+      ],
+      "denoiser_repeats": [
+        {
+          "forward_vs_snapshot": {
+            "exact_equal": true,
+            "fraction_different": 0.0,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "rms_difference": 0.0
+          },
+          "path": "b0_denoiser_repeat0.pt",
+          "sha256": "ae551c444093760b83f4398d6d981fac1fa203c7ba65281e7a3b655d34f367f6",
+          "tensors": {
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 6.1417781546950045e-06,
+              "sha256": "fd195fbdf6b6f2c9021ed7c0474a6a23f5acb947eb367fb8623d050f3ca270dc",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 3.1417786593070875e-06,
+              "sha256": "e0a66bac2d25361520c9e08a20fd32c760569224db588a0abd2c6511b540c2b1",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 6.640558231861714e-06,
+              "sha256": "f4c5469279a1418b9caa1dcc1a2f87de26e1943dd75f37a430b0700924e57a46",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.881121164737301,
+              "sha256": "15c9d62098308b79fdab09778a4ba3c87a036d42fd3fceca0ed1712f1de7233c",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          },
+          "vs_first": {
+            "direct_gradient": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            },
+            "latent_gradient": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            },
+            "model_gradient": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            },
+            "model_output": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          }
+        },
+        {
+          "forward_vs_snapshot": {
+            "exact_equal": true,
+            "fraction_different": 0.0,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "rms_difference": 0.0
+          },
+          "path": "b0_denoiser_repeat1.pt",
+          "sha256": "1618f080147f861f9a6b43b3942604bdd03e247d7729049b1f4dcdcddfc4be52",
+          "tensors": {
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 6.1417781546950045e-06,
+              "sha256": "fd195fbdf6b6f2c9021ed7c0474a6a23f5acb947eb367fb8623d050f3ca270dc",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 3.0923842309569588e-06,
+              "sha256": "b8c890525483c9c5e7fb1feaa9303b219c1795b2df513fe27bc66d52c33e9095",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 6.618834063880345e-06,
+              "sha256": "55e0f83839632a98597c80e6a5cd8531f4800e09702ebef7584290e366c12977",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.881121164737301,
+              "sha256": "15c9d62098308b79fdab09778a4ba3c87a036d42fd3fceca0ed1712f1de7233c",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          },
+          "vs_first": {
+            "direct_gradient": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            },
+            "latent_gradient": {
+              "exact_equal": false,
+              "fraction_different": 0.9523958333333333,
+              "max_abs": 3.814697265625e-06,
+              "relative_l2": 0.03234302173079296,
+              "rms_difference": 1.0161461545131072e-07
+            },
+            "model_gradient": {
+              "exact_equal": false,
+              "fraction_different": 0.9548263888888889,
+              "max_abs": 3.814697265625e-06,
+              "relative_l2": 0.015285964993692353,
+              "rms_difference": 1.0150734067081374e-07
+            },
+            "model_output": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          }
+        },
+        {
+          "forward_vs_snapshot": {
+            "exact_equal": true,
+            "fraction_different": 0.0,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "rms_difference": 0.0
+          },
+          "path": "b0_denoiser_repeat2.pt",
+          "sha256": "0dcf68ac8469c8ca77ad5de6cd6757b8321e4158c2020f6d634ed2b03823c2b6",
+          "tensors": {
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 6.1417781546950045e-06,
+              "sha256": "fd195fbdf6b6f2c9021ed7c0474a6a23f5acb947eb367fb8623d050f3ca270dc",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 3.0370753760396383e-06,
+              "sha256": "bd0c54dd3382f5f3ac7872bc85de933ac1ccb1890cc5b25a040c47e515270762",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 6.597202034406662e-06,
+              "sha256": "7f273df1e32ac5d9a2656bffc0a043638a715c43f05d82fb1b736431538d76c7",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.881121164737301,
+              "sha256": "15c9d62098308b79fdab09778a4ba3c87a036d42fd3fceca0ed1712f1de7233c",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          },
+          "vs_first": {
+            "direct_gradient": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            },
+            "latent_gradient": {
+              "exact_equal": false,
+              "fraction_different": 0.9630381944444445,
+              "max_abs": 5.7220458984375e-06,
+              "relative_l2": 0.049267337080325616,
+              "rms_difference": 1.5478706823985578e-07
+            },
+            "model_gradient": {
+              "exact_equal": false,
+              "fraction_different": 0.9650694444444444,
+              "max_abs": 5.7220458984375e-06,
+              "relative_l2": 0.02327934978970105,
+              "rms_difference": 1.5458787787838755e-07
+            },
+            "model_output": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          }
+        }
+      ],
+      "historical_first_gradient_comparison": {
+        "B_anchor": {
+          "clean": {
+            "exact_equal": false,
+            "fraction_different": 0.04732638888888889,
+            "max_abs": 3.814697265625e-06,
+            "relative_l2": 0.00044423634000936293,
+            "rms_difference": 2.5599420888640987e-08
+          },
+          "forward_check": {
+            "diagnostics_sha256": "92385e57020d735bbf662aa8f56eec3c81bf40d776d1d89ae6fc5373e811083a",
+            "historical_sigma": 4.521136283874512,
+            "historical_step": 30,
+            "loss_difference": {
+              "anchor": 0.0,
+              "pair": 0.0,
+              "total": 0.0
+            }
+          },
+          "latent": {
+            "exact_equal": false,
+            "fraction_different": 0.9809895833333333,
+            "max_abs": 3.516674041748047e-06,
+            "relative_l2": 0.12217295937392632,
+            "rms_difference": 9.903660625520122e-08
+          },
+          "source_sha256": "72e6d8b7b8977c3d1296e804b03a890bfbd718511d9e1ee6dbee673e0f0ec18e"
+        },
+        "M2": {
+          "clean": {
+            "exact_equal": false,
+            "fraction_different": 0.04255208333333333,
+            "max_abs": 7.62939453125e-06,
+            "relative_l2": 0.0005105055230449061,
+            "rms_difference": 6.724282308647659e-08
+          },
+          "forward_check": {
+            "diagnostics_sha256": "89827739051bf6c29b9caf460992d9f4127cc696374a55294ff31a058a146f55",
+            "historical_sigma": 4.521136283874512,
+            "historical_step": 30,
+            "loss_difference": {
+              "anchor": 0.0,
+              "pair": 0.0,
+              "total": 0.0
+            }
+          },
+          "latent": {
+            "exact_equal": false,
+            "fraction_different": 0.9600173611111111,
+            "max_abs": 6.67572021484375e-06,
+            "relative_l2": 0.046160733739620693,
+            "rms_difference": 1.4519326301793915e-07
+          },
+          "source_sha256": "d66892aaf82c84e5404f2ba7c080d069ff94c223872794b24995da53d68effdc"
+        }
+      },
+      "interpretation": "Fixed state only; no final video efficacy inference",
+      "linearity_residual": {
+        "clean": {
+          "exact_equal": false,
+          "fraction_different": 0.32022569444444443,
+          "max_abs": 3.814697265625e-05,
+          "relative_l2": 0.00776123288675379,
+          "rms_difference": 1.0244538981703398e-06
+        },
+        "latent": {
+          "exact_equal": false,
+          "fraction_different": 0.9960243055555555,
+          "max_abs": 1.5735626220703125e-05,
+          "relative_l2": 0.09692837870473821,
+          "rms_difference": 3.3210067923912385e-07
+        },
+        "note": "Separate BF16/backward calls may differ; residual is measured, not assumed zero"
+      },
+      "losses": {
+        "anchor": 0.009193439967930317,
+        "combined": 0.01076646987348795,
+        "pair": 0.0015730299055576324,
+        "zero_pair": 0.009193439967930317
+      },
+      "objective_gradients": {
+        "anchor": {
+          "path": "b0_anchor_gradient.pt",
+          "sha256": "03ceb92629add0dd65c13bf56cbac65d4241621aeb2b332ca804c0b11b273a54",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 5.76245670970586e-05,
+              "sha256": "32c81a460afc32cd4cba62106faa1c49117327e80218c7ffd2ee8a2bc99f3ba8",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 2.6876921559820163e-06,
+              "sha256": "37a3d92547a9b4be08b2d6a7bc7d3d6da704ba152e5b25150f46cfe05b0e5b7d",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 8.609070224761523e-07,
+              "sha256": "6c68f0bf491e67b25a44163e8a0d495de33e8ad2fdf8fdc6a342a8e74474b7f2",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 2.753993099856151e-06,
+              "sha256": "ee655b11af3a43b8a5c97593ccb3d63289c090e193babd536a154600f4bcdbde",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.881121164737301,
+              "sha256": "15c9d62098308b79fdab09778a4ba3c87a036d42fd3fceca0ed1712f1de7233c",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          }
+        },
+        "pair": {
+          "path": "b0_pair_gradient.pt",
+          "sha256": "3ad05a788d4c4d10c59894c3d3bce9a4dc6e43257906e3499f6e9ab6aaf8c7ea",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 9.109810143318406e-05,
+              "sha256": "369c6958ec6908263c402ec340fa6d183d13ba17ffb487b3bd95f156f77a6e9d",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 4.247454565304374e-06,
+              "sha256": "96b11a93ef34b3ec51cd78617d27ab5edbf0ea6d4c523c7b4ac8ad1f2fc186aa",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 2.730492748256538e-06,
+              "sha256": "a633f63370c4a00f207f2254a47c534870233e8660ae41dededf441ad622e193",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 4.8375943605454485e-06,
+              "sha256": "e1ce968e31e332e561fab29393658a1a45c9f2ded0e20cd4a7fc7f3a4f221292",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.881121164737301,
+              "sha256": "15c9d62098308b79fdab09778a4ba3c87a036d42fd3fceca0ed1712f1de7233c",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          }
+        },
+        "zero_pair": {
+          "path": "b0_zero_pair_gradient.pt",
+          "sha256": "0ee2c57afbcf5dd5b16d131a9588513e77e1941cf8bb6d83461fee1b90965c35",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 5.76246056412402e-05,
+              "sha256": "c68877a09734cf097afa87c85a21ac476ffd088c2da4a56529944579e23b626b",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 2.6876953473053277e-06,
+              "sha256": "e073edfa0a55df2dcecd342dff3f1008568e4ab8107ace59ffebf9c88f22c2a7",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 8.219457960099382e-07,
+              "sha256": "6560873efe7cbd4f8465e61715fa4a5d39291c92b735ee3d617cd3ffdb67ad81",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 2.7437618238039596e-06,
+              "sha256": "2724e30aabe5206d62d9b52d9bd97cfa2f4e18964e4a974785f60eeab1018ff9",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.881121164737301,
+              "sha256": "15c9d62098308b79fdab09778a4ba3c87a036d42fd3fceca0ed1712f1de7233c",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          }
+        }
+      },
+      "projected_update_diagnostics": {
+        "anchor": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.9397910427282604,
+          "first_order_anchor_loss_change": -0.0002148593791710951,
+          "first_order_pair_loss_change": -0.0005066184014601571,
+          "fraction_latents_changed": 0.054999999701976776,
+          "gradient_nonzero": true,
+          "gradient_rms": 8.609070505372074e-07,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.004610460717231035,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        },
+        "combined": {
+          "applied_to_sampler": false,
+          "backoffs": 1,
+          "cosine_update_with_negative_anchor": 0.7449652942144682,
+          "first_order_anchor_loss_change": -8.29659857193299e-05,
+          "first_order_pair_loss_change": -0.0003050148596868141,
+          "fraction_latents_changed": 0.03241319581866264,
+          "gradient_nonzero": true,
+          "gradient_rms": 3.1417787340615178e-06,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.0022458734456449747,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        },
+        "pair": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.7163555344339896,
+          "first_order_anchor_loss_change": -0.0001641764305668203,
+          "first_order_pair_loss_change": -0.0006801139658341171,
+          "fraction_latents_changed": 0.059930555522441864,
+          "gradient_nonzero": true,
+          "gradient_rms": 2.7304927243676502e-06,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.0046217180788517,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        },
+        "zero_pair": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.937617967638307,
+          "first_order_anchor_loss_change": -0.00021443093501638533,
+          "first_order_pair_loss_change": -0.0004893543436741421,
+          "fraction_latents_changed": 0.055086806416511536,
+          "gradient_nonzero": true,
+          "gradient_rms": 8.219457754421455e-07,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.004611930809915066,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        }
+      },
+      "scheduler_step_index": 30,
+      "status": "completed",
+      "zero_pair_vs_anchor": {
+        "clean": {
+          "exact_equal": false,
+          "fraction_different": 0.032725694444444446,
+          "max_abs": 9.5367431640625e-07,
+          "relative_l2": 0.00012657219993989614,
+          "rms_difference": 7.293668228058859e-09
+        },
+        "latent": {
+          "exact_equal": false,
+          "fraction_different": 0.9736805555555555,
+          "max_abs": 3.0994415283203125e-06,
+          "relative_l2": 0.0811425735460046,
+          "rms_difference": 6.985621138754302e-08
+        }
+      }
+    },
+    "1": {
+      "anchor_pair_geometry": {
+        "anchor_l2": 0.0003819736388888849,
+        "cosine": -0.6982665829381627,
+        "joint_nonzero_fraction": 0.9982465277777778,
+        "opposite_sign_fraction_all": 0.7028645833333333,
+        "opposite_sign_fraction_joint_nonzero": 0.7040992017252474,
+        "pair_l2": 0.0004025140593141663
+      },
+      "cotangents": {
+        "anchor": {
+          "path": "b1_anchor_cotangent.pt",
+          "sha256": "3e51dae29d299cc3ce9ace1edacb2c8fbb3a799f7df151ecfca79d65e379d780",
+          "tensors": {
+            "view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 4.2390429668692224e-06,
+              "sha256": "8c3223f1ecc5910693b106b8fe43862ec9c58433632fc1d73ffa05add2ec7dcd",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        },
+        "combined": {
+          "path": "b1_combined_cotangent.pt",
+          "sha256": "6a9ba35f3d7f07a7b769f74d6f73ce0dd699e6328d98bd0fa1adab5dcf3e70b7",
+          "tensors": {
+            "view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 7.556360912795328e-06,
+              "sha256": "73830e1c1e9d8053118858de322dc2640e53014d6945cf41f4a683e51b436fe6",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        },
+        "pair": {
+          "path": "b1_pair_cotangent.pt",
+          "sha256": "92ca67ffe6721fb230e326d7343f29f7c88377b1960b8c6f1e9f5f18b8dbe56f",
+          "tensors": {
+            "view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 6.087910852939839e-06,
+              "sha256": "19495540031c3353f3c7fc6a72214b4ded78b3b01bf694fc4bf2dad7e4e1681f",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        },
+        "zero_pair": {
+          "path": "b1_zero_pair_cotangent.pt",
+          "sha256": "6e1b6f5dc8463ce41112df90e31efbd83f511c23238fd896e6b9c59a3477d444",
+          "tensors": {
+            "view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 4.2390429668692224e-06,
+              "sha256": "6722665c68ddaa81847180f355c8604eee7b2d2a2e6bc079935236e99e06a9f0",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        }
+      },
+      "current_latent_unchanged": true,
+      "decoder_repeats": [
+        {
+          "forward_vs_snapshot": {
+            "1": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          },
+          "gradient_vs_first": {
+            "exact_equal": true,
+            "fraction_different": 0.0,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "rms_difference": 0.0
+          },
+          "path": "b1_decoder_repeat0.pt",
+          "sha256": "79aa726a1e7f881934e7b84f9006cf4578dc4a96ba7e6de8e1da99f94fb936d7",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 8.90140248423816e-05,
+              "sha256": "f5faaba089d29b5398e25e16b8a0cb29077d82bac2a5a970d698f245fdca55b8",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "decoded_view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 0.4753209634232735,
+              "sha256": "0a401598b52e93a854e8bf00d0c7c4931109ae78f58e8a12499c6e0a9b369738",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        },
+        {
+          "forward_vs_snapshot": {
+            "1": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          },
+          "gradient_vs_first": {
+            "exact_equal": false,
+            "fraction_different": 0.03560763888888889,
+            "max_abs": 3.814697265625e-06,
+            "relative_l2": 0.0005246493552176816,
+            "rms_difference": 4.6701150738886206e-08
+          },
+          "path": "b1_decoder_repeat1.pt",
+          "sha256": "9cde18fd2bc590020d3917e65d1ff842ddcc087cfd35977eaf518b8b608f58c6",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 8.901507005274017e-05,
+              "sha256": "314771d1ac626d12642f79f012197c76cbb85c51d1df41ded418e4c8fe86c625",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "decoded_view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 0.4753209634232735,
+              "sha256": "0a401598b52e93a854e8bf00d0c7c4931109ae78f58e8a12499c6e0a9b369738",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        },
+        {
+          "forward_vs_snapshot": {
+            "1": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          },
+          "gradient_vs_first": {
+            "exact_equal": false,
+            "fraction_different": 0.035902777777777777,
+            "max_abs": 3.814697265625e-06,
+            "relative_l2": 0.00046690828761228336,
+            "rms_difference": 4.156138591263364e-08
+          },
+          "path": "b1_decoder_repeat2.pt",
+          "sha256": "162260d616c973d4b85e0529038a2a6f69338d4a68af0a61e7582439bf4eabb1",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 8.901467754918918e-05,
+              "sha256": "d000541149499a3654d78da67e0dec105ed48532f6a5f2d9db0a11a675d35767",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "decoded_view1": {
+              "dtype": "torch.float32",
+              "elements": 921600,
+              "rms": 0.4753209634232735,
+              "sha256": "0a401598b52e93a854e8bf00d0c7c4931109ae78f58e8a12499c6e0a9b369738",
+              "shape": [
+                5,
+                3,
+                192,
+                320
+              ]
+            }
+          }
+        }
+      ],
+      "denoiser_repeats": [
+        {
+          "forward_vs_snapshot": {
+            "exact_equal": true,
+            "fraction_different": 0.0,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "rms_difference": 0.0
+          },
+          "path": "b1_denoiser_repeat0.pt",
+          "sha256": "6ccdb57b68b337ea39e31187f1d9e37b24c0871293ca684892a9e0b4ff57bea4",
+          "tensors": {
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 4.15060530979056e-06,
+              "sha256": "325587eafd35b0029003ad2ff17f92832d8d35e95be3d553b282ba8a3df95897",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 1.2950836239050984e-06,
+              "sha256": "c0afed7586cd97dc401be05bcbfc374215ef37ca06a61b43f03ec78b912bbede",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 4.274462999483903e-06,
+              "sha256": "59300b67ff620de8dd8a143016eaa55da00fe79ed53a6f5a647e8ff3d4537739",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.8838248327205006,
+              "sha256": "1c64739b590c377f59cac28b38176c86d60ab2a900a40cd17788abca18a72f16",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          },
+          "vs_first": {
+            "direct_gradient": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            },
+            "latent_gradient": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            },
+            "model_gradient": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            },
+            "model_output": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          }
+        },
+        {
+          "forward_vs_snapshot": {
+            "exact_equal": true,
+            "fraction_different": 0.0,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "rms_difference": 0.0
+          },
+          "path": "b1_denoiser_repeat1.pt",
+          "sha256": "3145402506fd5069e7bbadd94a520289984cd629aa0d3cfb2858643708d75912",
+          "tensors": {
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 4.15060530979056e-06,
+              "sha256": "325587eafd35b0029003ad2ff17f92832d8d35e95be3d553b282ba8a3df95897",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 1.325454523918595e-06,
+              "sha256": "3f9c4c65e7fa12d9eb0f7955c5980470891fc24b314f6864ff4d4c50c043836f",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 4.281370724288516e-06,
+              "sha256": "ddcdc44877d5edbd764efd32a0c12ee42c6b8f493cadc6b423116babdc8b4bb7",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.8838248327205006,
+              "sha256": "1c64739b590c377f59cac28b38176c86d60ab2a900a40cd17788abca18a72f16",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          },
+          "vs_first": {
+            "direct_gradient": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            },
+            "latent_gradient": {
+              "exact_equal": false,
+              "fraction_different": 0.9711111111111111,
+              "max_abs": 4.4405460357666016e-06,
+              "relative_l2": 0.09574139237071133,
+              "rms_difference": 1.239931093891808e-07
+            },
+            "model_gradient": {
+              "exact_equal": false,
+              "fraction_different": 0.9723611111111111,
+              "max_abs": 4.453584551811218e-06,
+              "relative_l2": 0.02902151668539501,
+              "rms_difference": 1.2405139926062568e-07
+            },
+            "model_output": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          }
+        },
+        {
+          "forward_vs_snapshot": {
+            "exact_equal": true,
+            "fraction_different": 0.0,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "rms_difference": 0.0
+          },
+          "path": "b1_denoiser_repeat2.pt",
+          "sha256": "241ea97475ca39699610f66aab08ad76a4d5eeb2a391b6a0a2c3929550956798",
+          "tensors": {
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 4.15060530979056e-06,
+              "sha256": "325587eafd35b0029003ad2ff17f92832d8d35e95be3d553b282ba8a3df95897",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 1.2874804444346778e-06,
+              "sha256": "5ed1a1279651bf134a138766f1fa4e7ee01e1b5fd7d6ab792fe7a50db393cc52",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 4.2706416971331606e-06,
+              "sha256": "27d3f4a6835e098115e65cc47ee7bf1f885bb5214d26852bed04e7203dc08299",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.8838248327205006,
+              "sha256": "1c64739b590c377f59cac28b38176c86d60ab2a900a40cd17788abca18a72f16",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          },
+          "vs_first": {
+            "direct_gradient": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            },
+            "latent_gradient": {
+              "exact_equal": false,
+              "fraction_different": 0.9609895833333333,
+              "max_abs": 1.9073486328125e-06,
+              "relative_l2": 0.04914115302769144,
+              "rms_difference": 6.364190254597765e-08
+            },
+            "model_gradient": {
+              "exact_equal": false,
+              "fraction_different": 0.9622916666666667,
+              "max_abs": 1.9073486328125e-06,
+              "relative_l2": 0.014904326476511581,
+              "rms_difference": 6.370799205607704e-08
+            },
+            "model_output": {
+              "exact_equal": true,
+              "fraction_different": 0.0,
+              "max_abs": 0.0,
+              "relative_l2": 0.0,
+              "rms_difference": 0.0
+            }
+          }
+        }
+      ],
+      "historical_first_gradient_comparison": {
+        "B_anchor": {
+          "clean": {
+            "exact_equal": false,
+            "fraction_different": 0.043819444444444446,
+            "max_abs": 1.9073486328125e-06,
+            "relative_l2": 0.0003593587462840764,
+            "rms_difference": 2.304766117903765e-08
+          },
+          "forward_check": {
+            "diagnostics_sha256": "92385e57020d735bbf662aa8f56eec3c81bf40d776d1d89ae6fc5373e811083a",
+            "historical_sigma": 4.521136283874512,
+            "historical_step": 30,
+            "loss_difference": {
+              "anchor": 0.0,
+              "pair": 0.0,
+              "total": 0.0
+            }
+          },
+          "latent": {
+            "exact_equal": false,
+            "fraction_different": 0.9911458333333333,
+            "max_abs": 1.811981201171875e-05,
+            "relative_l2": 0.3277202919167955,
+            "rms_difference": 4.2084365181244214e-07
+          },
+          "source_sha256": "72e6d8b7b8977c3d1296e804b03a890bfbd718511d9e1ee6dbee673e0f0ec18e"
+        },
+        "M2": {
+          "clean": {
+            "exact_equal": false,
+            "fraction_different": 0.035694444444444445,
+            "max_abs": 3.814697265625e-06,
+            "relative_l2": 0.00048553367371241584,
+            "rms_difference": 4.321878579088065e-08
+          },
+          "forward_check": {
+            "diagnostics_sha256": "89827739051bf6c29b9caf460992d9f4127cc696374a55294ff31a058a146f55",
+            "historical_sigma": 4.521136283874512,
+            "historical_step": 30,
+            "loss_difference": {
+              "anchor": 0.0,
+              "pair": 0.0,
+              "total": 0.0
+            }
+          },
+          "latent": {
+            "exact_equal": false,
+            "fraction_different": 0.9673090277777778,
+            "max_abs": 5.811452865600586e-06,
+            "relative_l2": 0.10355048447451487,
+            "rms_difference": 1.3129198851150257e-07
+          },
+          "source_sha256": "d66892aaf82c84e5404f2ba7c080d069ff94c223872794b24995da53d68effdc"
+        }
+      },
+      "interpretation": "Fixed state only; no final video efficacy inference",
+      "linearity_residual": {
+        "clean": {
+          "exact_equal": false,
+          "fraction_different": 0.31852430555555555,
+          "max_abs": 4.76837158203125e-05,
+          "relative_l2": 0.010327448996406275,
+          "rms_difference": 9.197154512766488e-07
+        },
+        "latent": {
+          "exact_equal": false,
+          "fraction_different": 0.9917013888888889,
+          "max_abs": 6.198883056640625e-06,
+          "relative_l2": 0.09293185084977937,
+          "rms_difference": 1.1821496570759814e-07
+        },
+        "note": "Separate BF16/backward calls may differ; residual is measured, not assumed zero"
+      },
+      "losses": {
+        "anchor": 0.009193439967930317,
+        "combined": 0.01076646987348795,
+        "pair": 0.0015730299055576324,
+        "zero_pair": 0.009193439967930317
+      },
+      "objective_gradients": {
+        "anchor": {
+          "path": "b1_anchor_gradient.pt",
+          "sha256": "949bfa7708dbb0bb446f545e4adef0369a1a149cf74d188030a61a11819c3e04",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 6.413580428506858e-05,
+              "sha256": "969d3d9ea62e5ab5961f3571fc7dcbdd13e335441492eaa0dfe6852edc9d0217",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 2.9902664229862525e-06,
+              "sha256": "2e5a3019dc389faaee2194048c656c6f16ea137efd1da5867a07a7dbb4e5c967",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 1.5915568287036873e-06,
+              "sha256": "5c6d2a8c38eeee12a45f198d4cc7ed928cff4daafd2371712fae60afbe905d3d",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 3.357263388729569e-06,
+              "sha256": "a05b3223be92de982d3473ce89f36e4feed46ef58ad8b159855b7890e4a48750",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.8838248327205006,
+              "sha256": "1c64739b590c377f59cac28b38176c86d60ab2a900a40cd17788abca18a72f16",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          }
+        },
+        "pair": {
+          "path": "b1_pair_gradient.pt",
+          "sha256": "05056fd2f4e05f9cbd2a1f8dcf5f927a8e3ee81217a10b900ae9d97e67a23684",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 9.854697105195582e-05,
+              "sha256": "5be1402411800b423cda2fffd84c4f15108678733548900317559d681aef9260",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 4.595622376243789e-06,
+              "sha256": "b98762bce00e5a0c5460dcdf6d43693fc8d91512e778334412399e1261f7ccc6",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 1.677141913809026e-06,
+              "sha256": "69ec4ff7834e14515da1b5ec4183a6a7f049d799a4cd57c8133a4a60cc48c276",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 4.858033123878308e-06,
+              "sha256": "9b65bbc9bf683fb75f5741e837c4153a893599a6469c062790f4a05f7ec2bc3c",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.8838248327205006,
+              "sha256": "1c64739b590c377f59cac28b38176c86d60ab2a900a40cd17788abca18a72f16",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          }
+        },
+        "zero_pair": {
+          "path": "b1_zero_pair_gradient.pt",
+          "sha256": "6ae43547706b06566b099b8dd0163d4c76a773b2768217f7c3678c3ef4149945",
+          "tensors": {
+            "clean_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 6.413556432424912e-05,
+              "sha256": "04c9c09848068ea63b0b22bd0ff0c22254a3d6cd45b8c531a9d629163a77c06b",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "direct_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 2.9902512700778216e-06,
+              "sha256": "be631fe2210781d9128b1ee4e5eb7efda332271eb454bfa7b53d1bf81be7c297",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "latent_gradient": {
+              "dtype": "torch.float32",
+              "elements": 57600,
+              "rms": 1.6017058037730453e-06,
+              "sha256": "b52b15852c13f4cde9693fbb9df4cc5d15c87e78d6765112e747b1b4554c2906",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_gradient": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 3.362461891820775e-06,
+              "sha256": "12961f55b1ffd917dfdef4943d5095749e916fe9f73d6251f1832219918a9c1c",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            },
+            "model_output": {
+              "dtype": "torch.bfloat16",
+              "elements": 57600,
+              "rms": 0.8838248327205006,
+              "sha256": "1c64739b590c377f59cac28b38176c86d60ab2a900a40cd17788abca18a72f16",
+              "shape": [
+                1,
+                5,
+                4,
+                72,
+                40
+              ]
+            }
+          }
+        }
+      },
+      "projected_update_diagnostics": {
+        "anchor": {
+          "applied_to_sampler": false,
+          "backoffs": 1,
+          "cosine_update_with_negative_anchor": 0.9152940718177476,
+          "first_order_anchor_loss_change": -0.00018851851188061985,
+          "first_order_pair_loss_change": 0.00014515022539596245,
+          "fraction_latents_changed": 0.02614583447575569,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.5915569520075223e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.002246718853712082,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        },
+        "combined": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.29036586079444104,
+          "first_order_anchor_loss_change": -0.00012266460334128815,
+          "first_order_pair_loss_change": -0.0001898728791360771,
+          "fraction_latents_changed": 0.06633681058883667,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.295083620789228e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.0046081761829555035,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        },
+        "pair": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": -0.6802263808717208,
+          "first_order_anchor_loss_change": 0.0002875773131208459,
+          "first_order_pair_loss_change": -0.00042191863339269275,
+          "fraction_latents_changed": 0.05763889104127884,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.677141995060083e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.004611651878803968,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        },
+        "zero_pair": {
+          "applied_to_sampler": false,
+          "backoffs": 1,
+          "cosine_update_with_negative_anchor": 0.9153515893207667,
+          "first_order_anchor_loss_change": -0.00018947164050489573,
+          "first_order_pair_loss_change": 0.0001458263846276786,
+          "fraction_latents_changed": 0.026076389476656914,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.601705776010931e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.002257936168462038,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        }
+      },
+      "scheduler_step_index": 30,
+      "status": "completed",
+      "zero_pair_vs_anchor": {
+        "clean": {
+          "exact_equal": false,
+          "fraction_different": 0.039878472222222225,
+          "max_abs": 1.9073486328125e-06,
+          "relative_l2": 0.0003006803336933498,
+          "rms_difference": 1.9284375034125796e-08
+        },
+        "latent": {
+          "exact_equal": false,
+          "fraction_different": 0.9544444444444444,
+          "max_abs": 1.8551945686340332e-06,
+          "relative_l2": 0.029675303073657622,
+          "rms_difference": 4.722993125073131e-08
+        }
+      }
+    }
+  },
+  "completed_stages": [
+    "model_loaded_frozen_verified",
+    "fixed_state_at_first_guidance_step",
+    "branch0_decoder_repeat0",
+    "branch0_decoder_repeat1",
+    "branch0_decoder_repeat2",
+    "branch0_denoiser_repeat0",
+    "branch0_denoiser_repeat1",
+    "branch0_denoiser_repeat2",
+    "branch0_anchor_decomposition",
+    "branch0_pair_decomposition",
+    "branch0_zero_pair_decomposition",
+    "branch0_core_complete",
+    "branch1_decoder_repeat0",
+    "branch1_decoder_repeat1",
+    "branch1_decoder_repeat2",
+    "branch1_denoiser_repeat0",
+    "branch1_denoiser_repeat1",
+    "branch1_denoiser_repeat2",
+    "branch1_anchor_decomposition",
+    "branch1_pair_decomposition",
+    "branch1_zero_pair_decomposition",
+    "branch1_core_complete",
+    "deterministic_decoder_error_preserved",
+    "deterministic_denoiser_error_preserved",
+    "optional_deterministic_probe_finished"
+  ],
+  "config": {
+    "active_phase": 2,
+    "case_id": "official_899_start8",
+    "deterministic_probe": true,
+    "experiment": "fixed_state_guidance_diagnostic",
+    "gpu_type": "a100",
+    "gpu_walltime_hours": 0.3333333333333333,
+    "host_memory": "24G",
+    "output_prefix": "guidance_diagnostic_20261127",
+    "phase2_gpu_hours_cap": 8.0,
+    "reference_campaign": "pilot_a7a01624017344a5e44d",
+    "reference_inputs_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+    "repeats": 3,
+    "seed": 0,
+    "soft_budget_seconds": 1000,
+    "split": "dev",
+    "step": 30
+  },
+  "elapsed_seconds": 506.7618774549919,
+  "euler_clean_coefficients": [
+    0.04664032636152435,
+    -0.9764013896131425
+  ],
+  "evidence_type": "model_fixed_state_guidance_diagnostic",
+  "finished_utc": "2026-11-27T11:03:07.645042+00:00",
+  "frozen_state_after_sha256": "4b8600e12583de12b93c12ca4be8f3b795c1e1b462d28bef70e56c49c1f1c5bf",
+  "frozen_state_before_sha256": "4b8600e12583de12b93c12ca4be8f3b795c1e1b462d28bef70e56c49c1f1c5bf",
+  "frozen_state_unchanged": true,
+  "holdout_consumed": false,
+  "host": "fc026",
+  "inference_updates_applied": 0,
+  "launch_config_sha256": "8c22c2d48cca1e007fc921af0dd5caa1c19a53d6f5e6ea81c7639497bd73bf7c",
+  "launch_source_digest": "5f86d9cd4bbe8a3a7e9d7c1703105a654404095dde23e5908dbd8ffdbaa0ba09",
+  "numerical_backend": {
+    "cublas_workspace_config": null,
+    "cuda": "12.6",
+    "cudnn": 90501,
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "deterministic_algorithms": false,
+    "float32_matmul_precision": "highest",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "matmul_allow_tf32": false,
+    "torch": "2.7.1+cu126"
+  },
+  "observed_inputs_sha256": "0fe1abc93b16b7eced4befb85fdbacfd755a2267d351de46fbaea7dd8fc18a27",
+  "optional_probe": {
+    "branch": 0,
+    "decoder_repeats": [],
+    "denoiser_repeats": [],
+    "errors": [
+      {
+        "error": "RuntimeError('Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility')",
+        "stage": "decoder"
+      },
+      {
+        "error": "RuntimeError('Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility')",
+        "stage": "denoiser"
+      }
+    ],
+    "status": "partial_or_unsupported"
+  },
+  "peak_allocated_bytes": 12010333696,
+  "peak_reserved_bytes": 15346958336,
+  "run_id": "guidance_diagnostic_20261127_89ed5fbd821f44120b3a",
+  "sigma": 4.521136283874512,
+  "slurm_job_id": "3285107",
+  "source_manifest": {
+    "configs/milestone2/guidance_diagnostic.yaml": "8c22c2d48cca1e007fc921af0dd5caa1c19a53d6f5e6ea81c7639497bd73bf7c",
+    "scripts/activate_env.sh": "340aa31a20ad2d882f36eb6ff4014896d8c284f777b499be8b449f2cc7b573e9",
+    "scripts/diagnose_guidance.py": "f8c6329f54d551335e227faadfe890bb294f7a988547319045ab72395472a90a",
+    "scripts/env_paths.sh": "33dac31619d1f8e7d79d7b9a77d129b276eec35ca45875c687d7e96510aa4335",
+    "slurm/guidance_diagnostic.sbatch": "1d6db84fe109c086ab59846669cb39a724ab7fcd41d1d37729ff55d48cd21b69",
+    "src/causal_guidance/backbone/ctrl_world_adapter.py": "b522c46224cc7b61027bd0c65bf76435bdb0b514dff6df3efe29b712403d349a",
+    "src/causal_guidance/cli.py": "8debae868e5a1f955b6d679218b91e7cf6ceff40ad7029cff24f2ce3141c8fbd",
+    "src/causal_guidance/config.py": "6257dbf9b9e52aa9435c8706b68dcfba421d1c148215ff1a277b8ab8fd38ee05",
+    "src/causal_guidance/data/actions.py": "dbf422f88509f6b07fd05f5bc4b17c0561c354b2d4becabdc359c926e8e58b27",
+    "src/causal_guidance/data/cases.py": "b278259a20dc726f8a3bdfba59e60542e7ea7f64960364df52b7e5ba74000562",
+    "src/causal_guidance/data/pilot_inputs.py": "9fb2c35593abbd0935aff15da62e7576a08694a53a07e455f7ae90705e17b043",
+    "src/causal_guidance/diagnostics/__init__.py": "eed126f8a0d115b3521d4a156487db544b2d4e8dce38888a4d82ebd16a204798",
+    "src/causal_guidance/diagnostics/guidance.py": "b976cd9b5af8c31d2de662fcbd3f69d7865e228f0c9d494f8ff2580ad4064c79",
+    "src/causal_guidance/measurements/losses.py": "c69a03719b1022ee3fb3ffe9fa3b59b3834262580eb9e0ac3268b2752e3cb5bf",
+    "src/causal_guidance/measurements/masks.py": "96d4896ba841bb2130cc1417bc4e9b67b771c3513956cab93ad95b170ff20b5c",
+    "src/causal_guidance/measurements/metrics.py": "d98666f3f6b4005151c69e5d046c4e475f6310ebc2ab6a95027485b6818a1cc1",
+    "src/causal_guidance/sampling/decode_layout.py": "d8ba9e4e20092630e0a1a937455ecc9a4c739c2ce0af3aa5f5293eaad08955ab",
+    "src/causal_guidance/sampling/guided.py": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+    "src/causal_guidance/sampling/native.py": "a3f8175591d63207d57f525f503710b7217eaa358b54a1e761968a3820c9c79c",
+    "src/causal_guidance/sampling/paired.py": "c00fa3cc2df5d532b971e12c4165afbaa726f1e4289057fd6f0335cdb7ec4e82",
+    "src/causal_guidance/sampling/scheduler_adapter.py": "cfac5a2fe573362d4b342acc20c56bf181d398dfd5655278f7a43aaead31c91b",
+    "src/causal_guidance/utils/provenance.py": "210537953e34988b00d171fb743c23a497524224e5aacb9cd5cb6bcf7f34b0e3"
+  },
+  "sources_unchanged": true,
+  "specification": {
+    "branches": 2,
+    "case_id": "official_899_start8",
+    "holdout_consumed": false,
+    "inference_updates_applied": 0,
+    "inputs": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d/inputs/official_899_start8_seed0",
+    "inputs_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+    "provenance_sha256": "1e738e746de3894ac1585f1ca9e8021b4e7ba71fea877eee88053835bf27c6e1",
+    "reference": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d",
+    "reference_run_sha256": "466df11c12259a90fabf29ade8368cafc206111d8784fec57f3f73c39fab1e91",
+    "repeats": 3,
+    "seed": 0,
+    "selected_view": 1,
+    "soft_budget_seconds": 1000,
+    "status": "planned",
+    "step": 30
+  },
+  "started_utc": "2026-11-27T10:54:43.599196+00:00",
+  "state_snapshot": {
+    "path": "fixed_state.pt",
+    "sha256": "3828f3d2e751e4a954d520b0332feaa85bb6c244b39f5b3500b95073da00c54a",
+    "tensors": {
+      "branch0_clean": {
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "rms": 0.8777037030058683,
+        "sha256": "697105d7bb7da123ba690e68b0bba5f2f7638fc504b95f29c033f3bc59d80ce9",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      },
+      "branch0_current_latent": {
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "rms": 4.624980331599639,
+        "sha256": "f09661194d0e916cf82f39396a198d45d3ae3297751fbccbdca6fbbda054de45",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      },
+      "branch0_decoded_view1": {
+        "dtype": "torch.float32",
+        "elements": 921600,
+        "rms": 0.47246668584671303,
+        "sha256": "960f115d5efe4f5dbede004fe1bae4e436e422c597469489b801ddb23fc7b535",
+        "shape": [
+          5,
+          3,
+          192,
+          320
+        ]
+      },
+      "branch0_model_output": {
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "rms": 0.881121164737301,
+        "sha256": "15c9d62098308b79fdab09778a4ba3c87a036d42fd3fceca0ed1712f1de7233c",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      },
+      "branch1_clean": {
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "rms": 0.880292915811946,
+        "sha256": "00d1a80ab8117f8ef763bef1b12dccbef7828537a504de2cbd88e315a1500eb3",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      },
+      "branch1_current_latent": {
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "rms": 4.6259490647929145,
+        "sha256": "4023783808980e9d556c5981d4af14308efbfa4d700b2ebfbfc36c5f3a2ef959",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      },
+      "branch1_decoded_view1": {
+        "dtype": "torch.float32",
+        "elements": 921600,
+        "rms": 0.4753209634232735,
+        "sha256": "0a401598b52e93a854e8bf00d0c7c4931109ae78f58e8a12499c6e0a9b369738",
+        "shape": [
+          5,
+          3,
+          192,
+          320
+        ]
+      },
+      "branch1_model_output": {
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "rms": 0.8838248327205006,
+        "sha256": "1c64739b590c377f59cac28b38176c86d60ab2a900a40cd17788abca18a72f16",
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ]
+      }
+    }
+  },
+  "status": "completed",
+  "warmup_policy": "Common unguided prefix only; no full historical M0 warmup/order reproduction"
+}

@@ -1,0 +1,4 @@
+This is BibTeX, Version 0.99d (TeX Live 2023)
+The top-level auxiliary file: build/main.aux
+The style file: ieeenat_fullname.bst
+Database file #1: references.bib

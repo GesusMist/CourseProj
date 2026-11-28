@@ -1,0 +1,74 @@
+[
+  {
+    "case_id": "official_18599_start14",
+    "metadata_sha256": "aad0ecc71dbde7c207de65a1eddb5ee2d4a31bbdea69f5daba0b8f9c3c4e0aa3",
+    "method": "M0",
+    "review_id": "review_001",
+    "run_id": "official_18599_start14_seed0_M0",
+    "seed": 0
+  },
+  {
+    "case_id": "official_1799_start23",
+    "metadata_sha256": "d077745ec507d2186064f4eca333d66c82cdfc630fe1b6476d2fcfa74a6000d9",
+    "method": "B_anchor",
+    "review_id": "review_002",
+    "run_id": "official_1799_start23_seed0_B_anchor",
+    "seed": 0
+  },
+  {
+    "case_id": "official_18599_start14",
+    "metadata_sha256": "33249086a86982e2b76efa07ff6451bbf649f0ab287e99270b3e203c81be7ac8",
+    "method": "B_anchor",
+    "review_id": "review_003",
+    "run_id": "official_18599_start14_seed0_B_anchor",
+    "seed": 0
+  },
+  {
+    "case_id": "official_899_start8",
+    "metadata_sha256": "9512843af221b514c45d60b3b3294aa3edaf0b25468e70456d4bf3bc33b58d2a",
+    "method": "M0",
+    "review_id": "review_004",
+    "run_id": "official_899_start8_seed0_M0",
+    "seed": 0
+  },
+  {
+    "case_id": "official_899_start8",
+    "metadata_sha256": "6aba211ef6245e07b6c8b0d1c74462b54d981ab239813c342699722dfc543770",
+    "method": "B_anchor",
+    "review_id": "review_005",
+    "run_id": "official_899_start8_seed0_B_anchor",
+    "seed": 0
+  },
+  {
+    "case_id": "official_18599_start14",
+    "metadata_sha256": "ae097cf5ccbac84fd183dfa42d8da3b8287e9e9703fac8d8dc4c12a2cca44e74",
+    "method": "M2",
+    "review_id": "review_006",
+    "run_id": "official_18599_start14_seed0_M2",
+    "seed": 0
+  },
+  {
+    "case_id": "official_899_start8",
+    "metadata_sha256": "532cd87a1051c737c5bcef5691af431a138c6a681b886412751dc780e5f4a0ab",
+    "method": "M2",
+    "review_id": "review_007",
+    "run_id": "official_899_start8_seed0_M2",
+    "seed": 0
+  },
+  {
+    "case_id": "official_1799_start23",
+    "metadata_sha256": "a9c007f8823ad9ce2a78080e0d5765a79e883af4447a306348b26944f4598ee0",
+    "method": "M2",
+    "review_id": "review_008",
+    "run_id": "official_1799_start23_seed0_M2",
+    "seed": 0
+  },
+  {
+    "case_id": "official_1799_start23",
+    "metadata_sha256": "3a844c3a9d967174597ef8408921da77c0a1cf8ec87da8f88f9c45ed52c60dc0",
+    "method": "M0",
+    "review_id": "review_009",
+    "run_id": "official_1799_start23_seed0_M0",
+    "seed": 0
+  }
+]

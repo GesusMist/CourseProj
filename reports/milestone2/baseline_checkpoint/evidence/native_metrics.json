@@ -1,0 +1,230 @@
+{
+  "status": "completed",
+  "experiment_kind": "native_reproduction_smoke",
+  "gate_g0": "awaiting_visual_review",
+  "review_status": "unreviewed",
+  "upstream_revision": "99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d",
+  "episode_id": "899",
+  "start_idx": 8,
+  "unique_cases": 1,
+  "physical_scene_count": null,
+  "physical_scene_count_reason": "Scene/setup identity is absent from processed example metadata",
+  "seeds": [
+    20261031
+  ],
+  "repeats": 2,
+  "prediction_slots": 5,
+  "future_metric_slots": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "nominal_sampling_interval_seconds": 0.2,
+  "timestamp_evidence": "source preprocessing plus MP4; absolute acquisition timestamps unavailable",
+  "camera_order": [
+    "exterior_1_left",
+    "exterior_2_left",
+    "wrist_left"
+  ],
+  "camera_identity_evidence": "upstream extract_latent.py lines 68-71; serials unverified",
+  "decoder_policy": "legacy_upstream",
+  "diagnostic_decoder_policy": "sequence_safe",
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "torch": "2.7.1+cu126",
+  "torch_cuda": "12.6",
+  "slurm_job_id": "3227445",
+  "precision": "torch.bfloat16",
+  "cuda_visible_devices": "0",
+  "scheduler_config": {
+    "num_train_timesteps": 1000,
+    "beta_start": 0.00085,
+    "beta_end": 0.012,
+    "beta_schedule": "scaled_linear",
+    "trained_betas": null,
+    "prediction_type": "v_prediction",
+    "interpolation_type": "linear",
+    "use_karras_sigmas": true,
+    "use_exponential_sigmas": false,
+    "use_beta_sigmas": false,
+    "sigma_min": 0.002,
+    "sigma_max": 700.0,
+    "timestep_spacing": "leading",
+    "timestep_type": "continuous",
+    "steps_offset": 1,
+    "rescale_betas_zero_snr": false,
+    "final_sigmas_type": "zero",
+    "_use_default_values": [
+      "rescale_betas_zero_snr",
+      "use_beta_sigmas",
+      "final_sigmas_type",
+      "use_exponential_sigmas"
+    ],
+    "_class_name": "EulerDiscreteScheduler",
+    "_diffusers_version": "0.24.0.dev0",
+    "clip_sample": false,
+    "set_alpha_to_one": false,
+    "skip_prk_steps": true
+  },
+  "initial_noise_sigma": 700.000732421875,
+  "model_loading_seconds": 318.7873451728374,
+  "initial_state_hash_seconds": 6.285312918946147,
+  "frozen_parameter_count": 2319978217,
+  "frozen_state_sha256": "4b8600e12583de12b93c12ca4be8f3b795c1e1b462d28bef70e56c49c1f1c5bf",
+  "frozen_state_unchanged": true,
+  "cudnn_benchmark": false,
+  "deterministic_algorithms": false,
+  "reproducibility_atol": 1e-05,
+  "reproducibility_rtol": 1e-05,
+  "warmup_policy": "No discarded warmup; first and second repeat timings reported separately",
+  "runs": [
+    {
+      "repeat": 0,
+      "seed": 20261031,
+      "encoding_seconds": 24.05091808922589,
+      "native_forward_total_seconds": 18.123411322012544,
+      "denoising_seconds": 12.688182415440679,
+      "decoder_diagnostic_seconds": 0.48144446313381195,
+      "generation_peak_allocated_bytes": 7771419648,
+      "generation_peak_reserved_bytes": 13279166464,
+      "process_peak_rss_kib": 13458916,
+      "denoiser_evaluations": 50,
+      "native_decoder_evaluations": 6,
+      "diagnostic_decoder_evaluations": 6,
+      "initial_scaled_latents_sha256_float32": "80899f5776d3a4710c1861fefa531dcb268fc291da9ae52c214f5108e3cf64eb",
+      "condition_latents_sha256_float32": "1ce62d369980a568f728b341587a6ee882f5bba934bc6bdfdf09bdf4d25e01ba",
+      "same_seed_latent_max_abs": 0.0,
+      "same_seed_pixels_max_abs": 0,
+      "same_seed_latents_match": true,
+      "decoder_only_raw_mean_abs_difference": 0.01567053236067295,
+      "decoder_only_raw_max_abs_difference": 0.865234375,
+      "instruction": "Move the banana to the right",
+      "review_status": "unreviewed"
+    },
+    {
+      "repeat": 1,
+      "seed": 20261031,
+      "encoding_seconds": 0.8275097943842411,
+      "native_forward_total_seconds": 7.32452904433012,
+      "denoising_seconds": 6.9136922508478165,
+      "decoder_diagnostic_seconds": 0.3972586411982775,
+      "generation_peak_allocated_bytes": 7771420672,
+      "generation_peak_reserved_bytes": 13279166464,
+      "process_peak_rss_kib": 13458916,
+      "denoiser_evaluations": 50,
+      "native_decoder_evaluations": 6,
+      "diagnostic_decoder_evaluations": 6,
+      "initial_scaled_latents_sha256_float32": "80899f5776d3a4710c1861fefa531dcb268fc291da9ae52c214f5108e3cf64eb",
+      "condition_latents_sha256_float32": "1ce62d369980a568f728b341587a6ee882f5bba934bc6bdfdf09bdf4d25e01ba",
+      "same_seed_latent_max_abs": 0.0,
+      "same_seed_pixels_max_abs": 0,
+      "same_seed_latents_match": true,
+      "decoder_only_raw_mean_abs_difference": 0.01567053236067295,
+      "decoder_only_raw_max_abs_difference": 0.865234375,
+      "instruction": "Move the banana to the right",
+      "review_status": "unreviewed"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "repeat_00/decoder_diagnostic.npz",
+      "bytes": 6901286,
+      "sha256": "9602e6c52c81870071460c30afcf0c02562356bd0fa98647742fb42fb5ffc2d7"
+    },
+    {
+      "path": "repeat_00/diagnostic_sequence_safe_view0.mp4",
+      "bytes": 29995,
+      "sha256": "9f4d3af2bad82513c05adfc7e22e0461c96ec7a4dfe638bfd7d1a199a6bdb60b"
+    },
+    {
+      "path": "repeat_00/diagnostic_sequence_safe_view1.mp4",
+      "bytes": 19700,
+      "sha256": "09fe0ec844ab7b1b4bd4ae374a9addd56282bdd88f9d169f21e474fd68ea6508"
+    },
+    {
+      "path": "repeat_00/diagnostic_sequence_safe_view2.mp4",
+      "bytes": 24903,
+      "sha256": "7ef921a38de437af74f8561906265ea80f8bfff621ea1bb485dc475b0fff65fd"
+    },
+    {
+      "path": "repeat_00/generated_legacy_view0.mp4",
+      "bytes": 31096,
+      "sha256": "89796964e7e6282f9a36f548f7f55d369a736a8aba5b2a078659f91c0e53482f"
+    },
+    {
+      "path": "repeat_00/generated_legacy_view1.mp4",
+      "bytes": 24567,
+      "sha256": "117a90e8fad219b3ccc03c9be138c12edabf0a2317642b08f98211deb6bf6a98"
+    },
+    {
+      "path": "repeat_00/generated_legacy_view2.mp4",
+      "bytes": 25923,
+      "sha256": "0fbff6586f05f4fe0c84ad19707ce21cdb7a7ba4b363cab8d519d6746ef33bb2"
+    },
+    {
+      "path": "repeat_00/legacy_mosaic.mp4",
+      "bytes": 68544,
+      "sha256": "147271c94e254af368ab628f593a064939c84398fedadec9247f1e110e45053f"
+    },
+    {
+      "path": "repeat_00/metrics.json",
+      "bytes": 986,
+      "sha256": "8a3d7f8fc0ffb8d679689adf8fcd92b160ebabfa6b80c7ec7c59dffa26886ffe"
+    },
+    {
+      "path": "repeat_00/native_arrays.npz",
+      "bytes": 6041067,
+      "sha256": "37aaf5c71390ee414a5936c6fd3dc6b38227bd6b10d4ae14ce2138b1f3eee1db"
+    },
+    {
+      "path": "repeat_01/decoder_diagnostic.npz",
+      "bytes": 6901286,
+      "sha256": "9602e6c52c81870071460c30afcf0c02562356bd0fa98647742fb42fb5ffc2d7"
+    },
+    {
+      "path": "repeat_01/diagnostic_sequence_safe_view0.mp4",
+      "bytes": 29995,
+      "sha256": "9f4d3af2bad82513c05adfc7e22e0461c96ec7a4dfe638bfd7d1a199a6bdb60b"
+    },
+    {
+      "path": "repeat_01/diagnostic_sequence_safe_view1.mp4",
+      "bytes": 19700,
+      "sha256": "09fe0ec844ab7b1b4bd4ae374a9addd56282bdd88f9d169f21e474fd68ea6508"
+    },
+    {
+      "path": "repeat_01/diagnostic_sequence_safe_view2.mp4",
+      "bytes": 24903,
+      "sha256": "7ef921a38de437af74f8561906265ea80f8bfff621ea1bb485dc475b0fff65fd"
+    },
+    {
+      "path": "repeat_01/generated_legacy_view0.mp4",
+      "bytes": 31096,
+      "sha256": "89796964e7e6282f9a36f548f7f55d369a736a8aba5b2a078659f91c0e53482f"
+    },
+    {
+      "path": "repeat_01/generated_legacy_view1.mp4",
+      "bytes": 24567,
+      "sha256": "117a90e8fad219b3ccc03c9be138c12edabf0a2317642b08f98211deb6bf6a98"
+    },
+    {
+      "path": "repeat_01/generated_legacy_view2.mp4",
+      "bytes": 25923,
+      "sha256": "0fbff6586f05f4fe0c84ad19707ce21cdb7a7ba4b363cab8d519d6746ef33bb2"
+    },
+    {
+      "path": "repeat_01/legacy_mosaic.mp4",
+      "bytes": 68544,
+      "sha256": "147271c94e254af368ab628f593a064939c84398fedadec9247f1e110e45053f"
+    },
+    {
+      "path": "repeat_01/metrics.json",
+      "bytes": 984,
+      "sha256": "d080f090fb63002b06fb697e186c86ab333476bd643ea1733e032749d6051774"
+    },
+    {
+      "path": "repeat_01/native_arrays.npz",
+      "bytes": 6041067,
+      "sha256": "37aaf5c71390ee414a5936c6fd3dc6b38227bd6b10d4ae14ce2138b1f3eee1db"
+    }
+  ]
+}

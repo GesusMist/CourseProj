@@ -1,0 +1,8 @@
+method: M2
+status: planned_not_integrated
+decode_policy: sequence_safe
+anchor_enabled: true
+action_enabled: false
+pair_enabled: true
+weights: null
+guidance_steps: null

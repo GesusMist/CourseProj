@@ -1,0 +1,213 @@
+{
+  "branches": {},
+  "completed_stages": [],
+  "config": {
+    "active_phase": 2,
+    "case_id": "official_899_start8",
+    "cleanup_reserve_seconds": 20,
+    "cublas_workspace_config": ":4096:8",
+    "deterministic_probe": false,
+    "experiment": "fixed_state_guidance_diagnostic",
+    "fixed_state_run": "guidance_diagnostic_20261127_89ed5fbd821f44120b3a",
+    "fixed_state_run_sha256": "4f7ecf269c025daecf8684b62b5b2b15c78e0169b296af68ade3d0b7fa298194",
+    "fixed_state_sha256": "3828f3d2e751e4a954d520b0332feaa85bb6c244b39f5b3500b95073da00c54a",
+    "gpu_type": "a100",
+    "gpu_walltime_hours": 0.16666666666666666,
+    "host_memory": "24G",
+    "numerical_mode": "strict_deterministic",
+    "output_prefix": "guidance_diagnostic_strict_20261127",
+    "phase2_gpu_hours_cap": 8.0,
+    "reference_campaign": "pilot_a7a01624017344a5e44d",
+    "reference_inputs_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+    "repeats": 3,
+    "seed": 0,
+    "soft_budget_seconds": 500,
+    "split": "dev",
+    "step": 30
+  },
+  "elapsed_seconds": 497.046281094983,
+  "evidence_type": "model_fixed_state_guidance_diagnostic",
+  "finished_utc": "2026-11-27T11:22:37.028431+00:00",
+  "holdout_consumed": false,
+  "host": "fc026",
+  "inference_updates_applied": 0,
+  "launch_config_sha256": "19bc8ec5c4aeed093839e33e6ba4b06ea221dcd1f553b67490f0f7b2d5a289ed",
+  "launch_source_digest": "8b2135946333b7cd74ad9e83c65b9742579dc9781ceb2b56d88f4369b04a5935",
+  "numerical_backend": {
+    "cublas_workspace_config": ":4096:8",
+    "cuda": "12.6",
+    "cudnn": 90501,
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": true,
+    "float32_matmul_precision": "highest",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "matmul_allow_tf32": false,
+    "torch": "2.7.1+cu126"
+  },
+  "observed_inputs_sha256": "0fe1abc93b16b7eced4befb85fdbacfd755a2267d351de46fbaea7dd8fc18a27",
+  "optional_probe": {
+    "status": "not_started"
+  },
+  "reason": "RuntimeError('Error(s) in loading state_dict for UNetSpatioTemporalConditionModel:\\n\\tWhile copying the parameter named \"up_blocks.1.resnets.2.temporal_res_block.conv2.weight\", whose dimensions in the model are torch.Size([1280, 1280, 3, 1, 1]) and whose dimensions in the checkpoint are torch.Size([1280, 1280, 3, 1, 1]), an exception occurred : (\\'Signal 15\\',).')",
+  "run_id": "guidance_diagnostic_strict_20261127_0ef3464485cbfdd23c1c",
+  "slurm_job_id": "3285110",
+  "source_manifest": {
+    "configs/milestone2/guidance_diagnostic_strict.yaml": "19bc8ec5c4aeed093839e33e6ba4b06ea221dcd1f553b67490f0f7b2d5a289ed",
+    "scripts/activate_env.sh": "340aa31a20ad2d882f36eb6ff4014896d8c284f777b499be8b449f2cc7b573e9",
+    "scripts/diagnose_guidance.py": "97abe5d4602fc0419f2d89640e7bca1d8840c06253d691d299875f2edf324d16",
+    "scripts/env_paths.sh": "33dac31619d1f8e7d79d7b9a77d129b276eec35ca45875c687d7e96510aa4335",
+    "slurm/guidance_diagnostic.sbatch": "1d6db84fe109c086ab59846669cb39a724ab7fcd41d1d37729ff55d48cd21b69",
+    "src/causal_guidance/backbone/ctrl_world_adapter.py": "b522c46224cc7b61027bd0c65bf76435bdb0b514dff6df3efe29b712403d349a",
+    "src/causal_guidance/cli.py": "8debae868e5a1f955b6d679218b91e7cf6ceff40ad7029cff24f2ce3141c8fbd",
+    "src/causal_guidance/config.py": "6257dbf9b9e52aa9435c8706b68dcfba421d1c148215ff1a277b8ab8fd38ee05",
+    "src/causal_guidance/data/actions.py": "dbf422f88509f6b07fd05f5bc4b17c0561c354b2d4becabdc359c926e8e58b27",
+    "src/causal_guidance/data/cases.py": "b278259a20dc726f8a3bdfba59e60542e7ea7f64960364df52b7e5ba74000562",
+    "src/causal_guidance/data/pilot_inputs.py": "9fb2c35593abbd0935aff15da62e7576a08694a53a07e455f7ae90705e17b043",
+    "src/causal_guidance/diagnostics/__init__.py": "eed126f8a0d115b3521d4a156487db544b2d4e8dce38888a4d82ebd16a204798",
+    "src/causal_guidance/diagnostics/guidance.py": "40e4c67a5dae00650f7e35f247bd6296c3a439b5b03e680e938860a5e01a1c1e",
+    "src/causal_guidance/measurements/losses.py": "c69a03719b1022ee3fb3ffe9fa3b59b3834262580eb9e0ac3268b2752e3cb5bf",
+    "src/causal_guidance/measurements/masks.py": "96d4896ba841bb2130cc1417bc4e9b67b771c3513956cab93ad95b170ff20b5c",
+    "src/causal_guidance/measurements/metrics.py": "d98666f3f6b4005151c69e5d046c4e475f6310ebc2ab6a95027485b6818a1cc1",
+    "src/causal_guidance/sampling/decode_layout.py": "d8ba9e4e20092630e0a1a937455ecc9a4c739c2ce0af3aa5f5293eaad08955ab",
+    "src/causal_guidance/sampling/guided.py": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+    "src/causal_guidance/sampling/native.py": "a3f8175591d63207d57f525f503710b7217eaa358b54a1e761968a3820c9c79c",
+    "src/causal_guidance/sampling/paired.py": "c00fa3cc2df5d532b971e12c4165afbaa726f1e4289057fd6f0335cdb7ec4e82",
+    "src/causal_guidance/sampling/scheduler_adapter.py": "cfac5a2fe573362d4b342acc20c56bf181d398dfd5655278f7a43aaead31c91b",
+    "src/causal_guidance/utils/provenance.py": "210537953e34988b00d171fb743c23a497524224e5aacb9cd5cb6bcf7f34b0e3"
+  },
+  "sources_unchanged": true,
+  "specification": {
+    "branches": 2,
+    "case_id": "official_899_start8",
+    "fixed_state_source": {
+      "path": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/guidance_diagnostic_20261127_89ed5fbd821f44120b3a/fixed_state.pt",
+      "run": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/guidance_diagnostic_20261127_89ed5fbd821f44120b3a",
+      "run_sha256": "4f7ecf269c025daecf8684b62b5b2b15c78e0169b296af68ade3d0b7fa298194",
+      "sha256": "3828f3d2e751e4a954d520b0332feaa85bb6c244b39f5b3500b95073da00c54a",
+      "sigma": 4.521136283874512,
+      "tensor_manifest": {
+        "branch0_clean": {
+          "dtype": "torch.float32",
+          "elements": 57600,
+          "rms": 0.8777037030058683,
+          "sha256": "697105d7bb7da123ba690e68b0bba5f2f7638fc504b95f29c033f3bc59d80ce9",
+          "shape": [
+            1,
+            5,
+            4,
+            72,
+            40
+          ]
+        },
+        "branch0_current_latent": {
+          "dtype": "torch.bfloat16",
+          "elements": 57600,
+          "rms": 4.624980331599639,
+          "sha256": "f09661194d0e916cf82f39396a198d45d3ae3297751fbccbdca6fbbda054de45",
+          "shape": [
+            1,
+            5,
+            4,
+            72,
+            40
+          ]
+        },
+        "branch0_decoded_view1": {
+          "dtype": "torch.float32",
+          "elements": 921600,
+          "rms": 0.47246668584671303,
+          "sha256": "960f115d5efe4f5dbede004fe1bae4e436e422c597469489b801ddb23fc7b535",
+          "shape": [
+            5,
+            3,
+            192,
+            320
+          ]
+        },
+        "branch0_model_output": {
+          "dtype": "torch.bfloat16",
+          "elements": 57600,
+          "rms": 0.881121164737301,
+          "sha256": "15c9d62098308b79fdab09778a4ba3c87a036d42fd3fceca0ed1712f1de7233c",
+          "shape": [
+            1,
+            5,
+            4,
+            72,
+            40
+          ]
+        },
+        "branch1_clean": {
+          "dtype": "torch.float32",
+          "elements": 57600,
+          "rms": 0.880292915811946,
+          "sha256": "00d1a80ab8117f8ef763bef1b12dccbef7828537a504de2cbd88e315a1500eb3",
+          "shape": [
+            1,
+            5,
+            4,
+            72,
+            40
+          ]
+        },
+        "branch1_current_latent": {
+          "dtype": "torch.bfloat16",
+          "elements": 57600,
+          "rms": 4.6259490647929145,
+          "sha256": "4023783808980e9d556c5981d4af14308efbfa4d700b2ebfbfc36c5f3a2ef959",
+          "shape": [
+            1,
+            5,
+            4,
+            72,
+            40
+          ]
+        },
+        "branch1_decoded_view1": {
+          "dtype": "torch.float32",
+          "elements": 921600,
+          "rms": 0.4753209634232735,
+          "sha256": "0a401598b52e93a854e8bf00d0c7c4931109ae78f58e8a12499c6e0a9b369738",
+          "shape": [
+            5,
+            3,
+            192,
+            320
+          ]
+        },
+        "branch1_model_output": {
+          "dtype": "torch.bfloat16",
+          "elements": 57600,
+          "rms": 0.8838248327205006,
+          "sha256": "1c64739b590c377f59cac28b38176c86d60ab2a900a40cd17788abca18a72f16",
+          "shape": [
+            1,
+            5,
+            4,
+            72,
+            40
+          ]
+        }
+      }
+    },
+    "holdout_consumed": false,
+    "inference_updates_applied": 0,
+    "inputs": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d/inputs/official_899_start8_seed0",
+    "inputs_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+    "provenance_sha256": "1e738e746de3894ac1585f1ca9e8021b4e7ba71fea877eee88053835bf27c6e1",
+    "reference": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d",
+    "reference_run_sha256": "466df11c12259a90fabf29ade8368cafc206111d8784fec57f3f73c39fab1e91",
+    "repeats": 3,
+    "seed": 0,
+    "selected_view": 1,
+    "soft_budget_seconds": 500,
+    "status": "planned",
+    "step": 30
+  },
+  "started_utc": "2026-11-27T11:14:23.026593+00:00",
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/shig/CS689Zhengzhong/scripts/diagnose_guidance.py\", line 232, in main\n    agent, _ = load_native_agent({\"upstream_path\": str(ROOT / \"third_party/Ctrl-World\"),\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/shig/CS689Zhengzhong/src/causal_guidance/backbone/ctrl_world_adapter.py\", line 53, in load_native_agent\n    agent = replay.agent(args)\n            ^^^^^^^^^^^^^^^^^^\n  File \"/home/shig/CS689Zhengzhong/third_party/Ctrl-World/scripts/rollout_replay_traj.py\", line 63, in __init__\n    self.model = CrtlWorld(args)\n                 ^^^^^^^^^^^^^^^\n  File \"/home/shig/CS689Zhengzhong/third_party/Ctrl-World/models/ctrl_world.py\", line 121, in __init__\n    unet.load_state_dict(self.pipeline.unet.state_dict(), strict=False)\n  File \"/scratch/user/shig/cs689_causal_guidance/env/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 2593, in load_state_dict\n    raise RuntimeError(\nRuntimeError: Error(s) in loading state_dict for UNetSpatioTemporalConditionModel:\n\tWhile copying the parameter named \"up_blocks.1.resnets.2.temporal_res_block.conv2.weight\", whose dimensions in the model are torch.Size([1280, 1280, 3, 1, 1]) and whose dimensions in the checkpoint are torch.Size([1280, 1280, 3, 1, 1]), an exception occurred : ('Signal 15',).\n",
+  "warmup_policy": "Saved identical pre-step30 latents; no prefix replay"
+}

@@ -1,0 +1,269 @@
+{
+  "kind": "cvpr_proposal_style_rewrite_scientific_consistency_audit",
+  "reviewer": "Codex assistant /root/verify_references_b",
+  "observed_utc": "2026-11-02T05:37:28.666043+00:00",
+  "user_review_date": "2026-11-01",
+  "user_timezone": "America/Chicago",
+  "status": "passed",
+  "report_source_sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1",
+  "source_files": [
+    {
+      "path": "reports/milestone2/main.tex",
+      "bytes": 17400,
+      "sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1"
+    },
+    {
+      "path": "reports/milestone2/tables/expanded_status.tex",
+      "bytes": 111,
+      "sha256": "d719ff27f092c696540a713ec4d332a10cb91889bd7cd2152e86c4abf7deef24"
+    },
+    {
+      "path": "reports/milestone2/tables/expanded_comparison.tex",
+      "bytes": 922,
+      "sha256": "ade111d8c94c0db1af4b6183ce6b3745e3faee057b9d6f5ab494d1eb37a89d51"
+    },
+    {
+      "path": "projectproposal.tex",
+      "bytes": 7574,
+      "sha256": "834f114a0c524a3d856f35e00d5befe10afebda33568e29eda5bfd3748f6af75"
+    },
+    {
+      "path": "docs/environment/expanded_report_scientific_audit.json",
+      "bytes": 11283,
+      "sha256": "84d9afdff543eee470888f01a948012635cb2aefc3bc7fba67de5b9b193c9f25"
+    },
+    {
+      "path": "annotations/reviewed_tasks.json",
+      "bytes": 50711,
+      "sha256": "a14b11cb8e3986351c3cc2877fb69bc1442f20f0cfc740027fefa3105d1d8429"
+    },
+    {
+      "path": "protocols/final.yaml",
+      "bytes": 169,
+      "sha256": "ec1cc0c63ae09a9c0c8ada412172bc0e97d5df0756b5a26011c9fc16ff3f0ef9"
+    },
+    {
+      "path": "manifests/test_cases.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "core_evidence": [
+    {
+      "bytes": 77255,
+      "path": "docs/environment/campaign_comparison/campaign_comparison.json",
+      "sha256": "579a65655362d7c577dacdade272384efd6e31cde5aa1393e7b2f209a84006c1"
+    },
+    {
+      "bytes": 781403,
+      "path": "reports/milestone2/case_atlas/atlas_data.json",
+      "sha256": "568fcd28876c04e266e44f13e0a9daec5090a1f94b8f37f30bd1180846064140"
+    },
+    {
+      "bytes": 5206,
+      "path": "docs/environment/all_campaign_metric_crosschecks.json",
+      "sha256": "86b04d46179d51f70015965cea100112d70269c08a1724ded3880673e4dd26eb"
+    },
+    {
+      "bytes": 50093,
+      "path": "docs/environment/repeat_comparison/summary.json",
+      "sha256": "49bec493c4436d75d6f846efb46f19132bb116f63eded57b104141a208d8cc64"
+    },
+    {
+      "bytes": 4498,
+      "path": "docs/environment/repeat_comparison/repeat_reproducibility_details.json",
+      "sha256": "9b7c43a3b754e0dbd9c67e0b8dbe87aa9c41d0df6fe8652a13d851677f26b0de"
+    },
+    {
+      "bytes": 17461,
+      "path": "docs/environment/repeat_comparison/repeat_forward_array_hash_checks.json",
+      "sha256": "1698a553de2446cd498136763e3f997382104efb64aaec919fb0a0c7e216310c"
+    },
+    {
+      "bytes": 50194,
+      "path": "docs/environment/schedule_comparison/summary.json",
+      "sha256": "1a9dfec60043e32786c27f4fe2ba125f1511d783f055b0366a28a164d844c2b4"
+    },
+    {
+      "bytes": 13294,
+      "path": "docs/environment/schedule_reference_sensitivity.json",
+      "sha256": "a9cb2162344da97f254502a65c78015974c1c373d63d4f86ff50b799ee780694"
+    },
+    {
+      "bytes": 51616,
+      "path": "docs/environment/schedule_vs_repeat/summary.json",
+      "sha256": "caf381f8c8a9532ccc3e2709b694333f956d9b855c0c815dab07bd39bba1f692"
+    },
+    {
+      "bytes": 20286,
+      "path": "docs/environment/job_accounting.json",
+      "sha256": "fa6aecd5d638b4f071f5a6cf8871c26a9691adba4a719b545d6fa70367cbd1e3"
+    },
+    {
+      "bytes": 4311,
+      "path": "docs/environment/expanded_final_cpu_validation.json",
+      "sha256": "e8cbf8e8f78229dce1b759c98fdaf9695ced20d6b2ac044c80d9ae7964478c55"
+    },
+    {
+      "bytes": 38232,
+      "path": "docs/environment/factual_mask_audit/combined/summary.json",
+      "sha256": "d004daa66999ec36c531782aa54209efe06fbc162608cf812f6da5e2a9ececa2"
+    },
+    {
+      "bytes": 113983,
+      "path": "docs/environment/pilot_analysis/summary.json",
+      "sha256": "b2ec4ff3d0a8ccd65ee48e8ed9a18c82cbb97d23ed882fd960c33e69ca9164ca"
+    },
+    {
+      "bytes": 254505,
+      "path": "docs/environment/recorded_expansion_analysis/summary.json",
+      "sha256": "47a705ef6c60be80757743019e524c9d5698812270c84df46e97085e69a4c60a"
+    },
+    {
+      "bytes": 100857,
+      "path": "docs/environment/initial_snapshot_analysis/summary.json",
+      "sha256": "e83bf145a876eb16312902261036852f4e0593910d478cd68ff7c9f22cacdd78"
+    },
+    {
+      "bytes": 24468,
+      "path": "docs/environment/pilot_analysis/figures/blinded_review/assistant_visual_review.json",
+      "sha256": "0a84716f9bc5e3c4ff93d92a45ba6645a6fb3d398f7f0a5e20cbdd19c6f2fed0"
+    },
+    {
+      "bytes": 59397,
+      "path": "docs/environment/recorded_expansion_analysis/figures/blinded_review/assistant_visual_review.json",
+      "sha256": "b8481316d27a684e311f799ac2eb9787ecca72a5f3818eda5edc8c96f06385b2"
+    },
+    {
+      "bytes": 51702,
+      "path": "docs/environment/initial_snapshot_analysis/figures/blinded_review/assistant_visual_review.json",
+      "sha256": "50fbf037c5fb95a0e57b1d2cd4fb14cc4702c0ba1d322f4443959e048242033a"
+    },
+    {
+      "bytes": 31264,
+      "path": "docs/environment/pilot_analysis/assistant_visual_review_summary.json",
+      "sha256": "98b4fe2bab8ed1d3a091c2b2e4d568b178796afb93358ff75175aeb877dc85cc"
+    },
+    {
+      "bytes": 69806,
+      "path": "docs/environment/recorded_expansion_analysis/assistant_visual_review_summary.json",
+      "sha256": "33101b5297d1dce8220ec3b1ec3fc6b9b4b271e81529d6880bf7fbe0056ccc77"
+    },
+    {
+      "bytes": 60542,
+      "path": "docs/environment/initial_snapshot_analysis/assistant_visual_review_summary.json",
+      "sha256": "da829e046b6f12af8856a111fb0b5f999a88cf2e8c6a8b621986e927b5a96650"
+    },
+    {
+      "bytes": 2734,
+      "path": "reports/milestone2/case_atlas/presentation_selection_plan.json",
+      "sha256": "27a1cb96118747ea091d612327c00585c79876d8c3496ffbf04d7ac85ffb1bd8"
+    },
+    {
+      "bytes": 1951,
+      "path": "reports/milestone2/case_atlas/presentation_selection.json",
+      "sha256": "0abea9e99ff6e8ad4e760a7b420628d90a28041548ed778a7c4d8273a0391308"
+    },
+    {
+      "bytes": 2577,
+      "path": "reports/milestone2/figures/locality_diagnostic.json",
+      "sha256": "3f074dd127c7699930a957ee3c1c1e6c6f3406fb6ae69b61d831d5396032e5e5"
+    },
+    {
+      "bytes": 7031,
+      "path": "reports/milestone2/case_atlas/presentation_visual_review.json",
+      "sha256": "5952a0dcc9b581ccff25c811d3b3649a8b5e7f34f5a49acb3b53d89cd55db2cd"
+    }
+  ],
+  "core_evidence_unchanged_count": 25,
+  "confirmed_counts": {
+    "allocated_gpu_hours": 2.558333333333333,
+    "allocated_gpu_seconds": 9210,
+    "attempted_model_runs": 11,
+    "blinded_pair_sheets_by_cohort": {
+      "initial_snapshot_analysis": 15,
+      "pilot_analysis": 9,
+      "recorded_expansion_analysis": 21
+    },
+    "blinded_seed0_pair_sheets": 45,
+    "blinded_selected_view_branches": 90,
+    "blinded_slots_per_branch": 5,
+    "blinded_views_per_pair": 1,
+    "campaign_case_seed_comparison_units": 49,
+    "campaigns": 7,
+    "cpu_test_errors": 0,
+    "cpu_test_failures": 0,
+    "cpu_test_skips": 0,
+    "cpu_tests": 192,
+    "declared_setup_labels": 5,
+    "distinct_case_seed_identities": 25,
+    "distinct_development_inputs": 15,
+    "factual_score_eligible_pairs": 120,
+    "factual_score_unavailable_pairs": 15,
+    "initial_only_snapshots": 5,
+    "integration_tests": 142,
+    "multi_view_branches": 270,
+    "recorded_source_episodes": 4,
+    "recorded_windows": 10,
+    "saved_camera_videos": 810,
+    "terminal_project_jobs": 16,
+    "unit_tests": 50,
+    "valid_method_pairs": 135,
+    "verified_completed_model_runs": 10,
+    "verified_independent_physical_sites": null
+  },
+  "confirmed_scientific_points": [
+    "All seven campaigns retain separate identities; 135 paired runs cover 15 distinct development inputs, 10 recorded windows from 4 episodes and 5 initial-only layouts from one apparent setup. Repeats and settings add no independent cases.",
+    "Original paired-versus-anchor contrast remains negative; both drift and pair gap worsen in all six baseline case/seed units. Mean drift ranking Anchor<M2<M0 is limited to selected optimized regions in the three main input cohorts.",
+    "Additional recorded and initial-layout cases retain mixed pair-gap results and worse paired drift; late-step omission is described as a drift/disagreement tradeoff, with no causal schedule or strength ranking.",
+    "Repeat exact equality is limited to saved M0 outputs and latents from twelve branches; no guided branch matches. Matching inputs/settings/numerical core versus differing wrapper, matching first-step scalars but differing retained gradients, unsaved-tensor limits and one-repeat uncertainty limitations remain explicit. The detailed 84-scalar/48-gradient counts are retained in the supporting evidence rather than repeated in the shortened main text.",
+    "Factual PSNR/SSIM apply only to recorded replay, are not used by guidance, and are unavailable for snapshots and modified-action counterfactual branches. Action accuracy and LPIPS remain unvalidated/unavailable.",
+    "Masks are input-derived and fixed before generation; additional reviews are assistant-derived. Later source-mask audit uses unchanged masks and finds nonzero recorded variation, so anchoring is not proof of invariant physical pixels.",
+    "Assistant visual inspection remains 45 seed 0 pair sheets/90 branches/one external view/five stills; no human quality ratings or all-video review is claimed. Fine deformation, action correctness and snapshot motion remain unscored.",
+    "192 software tests, 120 factual-eligible pairs, 16 terminal jobs, 11 attempted/10 completed model campaigns and 9210 allocated GPU-seconds are consistent with saved evidence.",
+    "Final holdout remains unused; planned M1/M3, reliable action measurements, full action-guided evaluation and human output review remain future work.",
+    "Proposal title, author, frozen Ctrl-World/small DROID setting, paired feedback research question and locality fallback are preserved. The rewrite restores the proposal first-person explanatory voice and several original introduction/method sentences while updating future plans to completed findings."
+  ],
+  "recommendations": [
+    {
+      "item": "Make update-bound evidence scope explicit again",
+      "suggested_sentence": "Correction bounds were checked from scalar traces; corrected per-step states were not saved.",
+      "reason": "The condensed rewrite retained bounded-update findings but omitted the earlier qualification about how bounds were verified.",
+      "severity": "nonblocking_clarity",
+      "status": "resolved",
+      "resolution": "Suggested sentence restored verbatim in Section4.3, Repeatability and measurement limits."
+    },
+    {
+      "item": "Twelve is the number of M0 branches, each with saved output and latent arrays.",
+      "suggestion": "One 18-pair repeat exactly matches saved outputs/latents of all twelve M0 branches; no guided branch matches.",
+      "status": "resolved",
+      "resolution": "One 18-pair repeat exactly matches all twelve M0 branches' outputs and latents; no guided branch matches."
+    }
+  ],
+  "material_issues_remaining": [],
+  "limits": [
+    "Read-only assistant consistency audit; no report source edited by this task.",
+    "Checked rewritten source against prior scientific audit and definitive stored campaign, repeat, schedule, mask and arithmetic evidence. No GPU rerun or fresh pixel recomputation.",
+    "No fresh literature research in this second audit; reference identity audit is stored separately in reference_recheck_b.json.",
+    "Rendered PDF/layout and final citation rendering require separate checks.",
+    "If main.tex changes after the captured hash, the audit must be refreshed for the final source."
+  ],
+  "final_source_refresh": {
+    "previous_source_sha256": "3a2dc0384da5e8e11645aa7982aaef751bf4911cbab0b51f0fce223f533f3b87",
+    "final_source_sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1",
+    "change_reviewed": "Clarified that twelve counts M0 branches, each with saved outputs and latents. Parent confirms no other prose changes since prior full shortened-source audit.",
+    "branch_count_clarification_present_verbatim": true,
+    "scalar_trace_clarification_retained": true,
+    "all_previously_checked_evidence_hashes_still_match": true
+  },
+  "refresh_history": [
+    {
+      "previous_source_sha256": "6e34e92485d11bbde46396b911ddaeb9e85f660d7ea1d021eabbc9b0fc315283",
+      "final_source_sha256": "3a2dc0384da5e8e11645aa7982aaef751bf4911cbab0b51f0fce223f533f3b87",
+      "change_reviewed": "Shortened result, accounting, repeatability and atlas macros; shorter table and figure captions; removed redundant decoder/conclusion sentences. Numeric table remains unchanged. Essential scientific limits retained.",
+      "scalar_trace_clarification_retained": true,
+      "all_previously_checked_evidence_hashes_still_match": true,
+      "caption_scope_verified": "Figure measures between-execution whole-selected-view future RGB, branch averaged; six case/seed points and equal-setup means, not masked scores or method contrasts. One-repeat limits remain in body/title."
+    }
+  ]
+}

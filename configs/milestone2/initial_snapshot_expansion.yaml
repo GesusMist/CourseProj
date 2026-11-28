@@ -1,0 +1,30 @@
+active_phase: 2
+experiment: locality_pilot
+split: dev
+stage: pilot
+cohort: annotations/exploratory_initials/cohort.json
+case_ids:
+- exploratory_0001_start0
+- exploratory_0007_start0
+- exploratory_0008_start0
+- exploratory_0010_start0
+- exploratory_0012_start0
+methods:
+- M0
+- B_anchor
+- M2
+seeds:
+- 0
+guidance:
+  guidance_steps:
+  - 30
+  - 40
+  - 45
+  step_size: 0.001
+  trust_ratio: 0.001
+  anchor_weight: 1.0
+  pair_weight: 1.0
+  gradient_mode: exact_current_step
+gpu_walltime_hours: 0.75
+phase2_gpu_hours_cap: 8.0
+campaign_kind: exploratory_initial_conditions

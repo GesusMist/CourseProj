@@ -1,0 +1,406 @@
+{
+  "additional_case_windows": 0,
+  "additional_model_runs": 0,
+  "analysis_role": "exploratory_reference_sensitivity",
+  "candidate_pair_count": 18,
+  "candidate_run_id": "pilot_0663059a0dd859e13d45",
+  "direction_agreement": {
+    "B_anchor": {
+      "background_drift_mean": {
+        "aggregate_direction_agrees": true,
+        "opposite_directions": 0,
+        "same_direction": 6,
+        "units": 6,
+        "zero_in_either": 0
+      },
+      "outside_mask_change_mean": {
+        "aggregate_direction_agrees": true,
+        "opposite_directions": 3,
+        "same_direction": 3,
+        "units": 6,
+        "zero_in_either": 0
+      },
+      "pair_background_difference": {
+        "aggregate_direction_agrees": true,
+        "opposite_directions": 0,
+        "same_direction": 6,
+        "units": 6,
+        "zero_in_either": 0
+      }
+    },
+    "M2": {
+      "background_drift_mean": {
+        "aggregate_direction_agrees": true,
+        "opposite_directions": 0,
+        "same_direction": 6,
+        "units": 6,
+        "zero_in_either": 0
+      },
+      "outside_mask_change_mean": {
+        "aggregate_direction_agrees": false,
+        "opposite_directions": 1,
+        "same_direction": 5,
+        "units": 6,
+        "zero_in_either": 0
+      },
+      "pair_background_difference": {
+        "aggregate_direction_agrees": true,
+        "opposite_directions": 0,
+        "same_direction": 6,
+        "units": 6,
+        "zero_in_either": 0
+      }
+    }
+  },
+  "interpretation": [
+    "Primary schedule reference remains the preserved original baseline",
+    "Secondary reference is one same-setting repeat, not a new independent replication of the schedule",
+    "Both analyses reuse the same late-step outputs; no pooling or extra run/case count",
+    "Observed gradient variability remains present under both references; causal attribution to schedule alone is not established"
+  ],
+  "late_within_campaign_contrast": {
+    "case_seed_units": 6,
+    "case_windows": 3,
+    "contrast_case_rows": [
+      {
+        "background_drift_mean": 1.5869773283637813e-05,
+        "case_id": "official_1799_start23",
+        "case_seed_units": 2,
+        "outside_mask_change_mean": 1.6921635183820075e-05,
+        "pair_background_difference": 9.497690161752693e-06
+      },
+      {
+        "background_drift_mean": 6.822762484657609e-05,
+        "case_id": "official_18599_start14",
+        "case_seed_units": 2,
+        "outside_mask_change_mean": -1.5125837758027394e-05,
+        "pair_background_difference": -4.5994509699757167e-05
+      },
+      {
+        "background_drift_mean": 2.6613150372366452e-05,
+        "case_id": "official_899_start8",
+        "case_seed_units": 2,
+        "outside_mask_change_mean": 1.2814587272067662e-05,
+        "pair_background_difference": -2.9099448749358298e-05
+      }
+    ],
+    "contrast_scene_equal_weight": {
+      "background_drift_mean": 3.6903516167526787e-05,
+      "outside_mask_change_mean": 4.870128232620115e-06,
+      "pair_background_difference": -2.1865422762454257e-05
+    },
+    "contrast_scene_rows": [
+      {
+        "background_drift_mean": 1.5869773283637813e-05,
+        "case_seed_units": 2,
+        "outside_mask_change_mean": 1.6921635183820075e-05,
+        "pair_background_difference": 9.497690161752693e-06,
+        "scene_id": "scene_1799"
+      },
+      {
+        "background_drift_mean": 6.822762484657609e-05,
+        "case_seed_units": 2,
+        "outside_mask_change_mean": -1.5125837758027394e-05,
+        "pair_background_difference": -4.5994509699757167e-05,
+        "scene_id": "scene_18599"
+      },
+      {
+        "background_drift_mean": 2.6613150372366452e-05,
+        "case_seed_units": 2,
+        "outside_mask_change_mean": 1.2814587272067662e-05,
+        "pair_background_difference": -2.9099448749358298e-05,
+        "scene_id": "scene_899"
+      }
+    ],
+    "contrast_unit_rows": [
+      {
+        "background_drift_mean": -4.716798431262086e-05,
+        "case_id": "official_1799_start23",
+        "outside_mask_change_mean": 2.905692699060533e-05,
+        "pair_background_difference": 3.359183046683053e-05,
+        "scene_id": "scene_1799",
+        "seed": 0
+      },
+      {
+        "background_drift_mean": 7.890753087989649e-05,
+        "case_id": "official_1799_start23",
+        "outside_mask_change_mean": 4.7863433770348185e-06,
+        "pair_background_difference": -1.4596450143325142e-05,
+        "scene_id": "scene_1799",
+        "seed": 1
+      },
+      {
+        "background_drift_mean": 6.31033414692575e-05,
+        "case_id": "official_18599_start14",
+        "outside_mask_change_mean": -1.3482856511801145e-05,
+        "pair_background_difference": -1.981740822889935e-05,
+        "scene_id": "scene_18599",
+        "seed": 0
+      },
+      {
+        "background_drift_mean": 7.335190822389467e-05,
+        "case_id": "official_18599_start14",
+        "outside_mask_change_mean": -1.6768819004253643e-05,
+        "pair_background_difference": -7.217161117061498e-05,
+        "scene_id": "scene_18599",
+        "seed": 1
+      },
+      {
+        "background_drift_mean": 7.650636039796717e-05,
+        "case_id": "official_899_start8",
+        "outside_mask_change_mean": 1.0427183577427918e-05,
+        "pair_background_difference": -0.00019531573450748537,
+        "scene_id": "scene_899",
+        "seed": 0
+      },
+      {
+        "background_drift_mean": -2.3280059653234264e-05,
+        "case_id": "official_899_start8",
+        "outside_mask_change_mean": 1.5201990966707407e-05,
+        "pair_background_difference": 0.00013711683700876878,
+        "scene_id": "scene_899",
+        "seed": 1
+      }
+    ],
+    "declared_scene_labels": 3,
+    "direction_counts": {
+      "background_drift_mean": {
+        "case_means": {
+          "n": 3,
+          "negative": 0,
+          "positive": 3,
+          "zero": 0
+        },
+        "case_seed_units": {
+          "n": 6,
+          "negative": 2,
+          "positive": 4,
+          "zero": 0
+        },
+        "declared_scene_means": {
+          "n": 3,
+          "negative": 0,
+          "positive": 3,
+          "zero": 0
+        }
+      },
+      "outside_mask_change_mean": {
+        "case_means": {
+          "n": 3,
+          "negative": 1,
+          "positive": 2,
+          "zero": 0
+        },
+        "case_seed_units": {
+          "n": 6,
+          "negative": 2,
+          "positive": 4,
+          "zero": 0
+        },
+        "declared_scene_means": {
+          "n": 3,
+          "negative": 1,
+          "positive": 2,
+          "zero": 0
+        }
+      },
+      "pair_background_difference": {
+        "case_means": {
+          "n": 3,
+          "negative": 2,
+          "positive": 1,
+          "zero": 0
+        },
+        "case_seed_units": {
+          "n": 6,
+          "negative": 4,
+          "positive": 2,
+          "zero": 0
+        },
+        "declared_scene_means": {
+          "n": 3,
+          "negative": 2,
+          "positive": 1,
+          "zero": 0
+        }
+      }
+    }
+  },
+  "primary_reference": "original",
+  "references": {
+    "original": {
+      "M2_minus_Anchor_contrast_shift": {
+        "background_drift_mean": -0.0003334373482497081,
+        "outside_mask_change_mean": 9.257789415066664e-06,
+        "pair_background_difference": -0.0010019612689594587
+      },
+      "executed_source_comparison": {
+        "numerical_core_subset_identical": true,
+        "runner_wrapper_identical": false,
+        "scope": "Full archived digests and runner-wrapper hashes are recorded separately; only the declared numerical-core subset must be byte-identical",
+        "source_digest_identical": false
+      },
+      "first_forward_scalar_checks": {
+        "comparisons": 84,
+        "exactly_equal": 84,
+        "interpretation": "Equality of these scalar diagnostics does not establish equality of every intermediate tensor",
+        "maximum_absolute_difference": 0.0,
+        "scalar_fields": [
+          "loss_before_anchor",
+          "loss_before_anchor_a",
+          "loss_before_anchor_b",
+          "loss_before_pair",
+          "loss_before_total",
+          "branch0_latent_rms",
+          "branch1_latent_rms"
+        ],
+        "step": 30
+      },
+      "first_step_gradients": {
+        "arrays_compared": 48,
+        "atol": 1e-10,
+        "exactly_equal": 0,
+        "rtol": 1e-05,
+        "within_tolerance": 0
+      },
+      "methods": {
+        "B_anchor": {
+          "background_drift_mean": {
+            "late_minus_reference_scene_equal_mean": 0.0005294413732281955,
+            "negative_units": 0,
+            "positive_units": 6,
+            "units": 6,
+            "zero_units": 0
+          },
+          "outside_mask_change_mean": {
+            "late_minus_reference_scene_equal_mean": -1.044428894272515e-05,
+            "negative_units": 5,
+            "positive_units": 1,
+            "units": 6,
+            "zero_units": 0
+          },
+          "pair_background_difference": {
+            "late_minus_reference_scene_equal_mean": -0.00015945040028772907,
+            "negative_units": 5,
+            "positive_units": 1,
+            "units": 6,
+            "zero_units": 0
+          }
+        },
+        "M2": {
+          "background_drift_mean": {
+            "late_minus_reference_scene_equal_mean": 0.00019600402497848735,
+            "negative_units": 0,
+            "positive_units": 6,
+            "units": 6,
+            "zero_units": 0
+          },
+          "outside_mask_change_mean": {
+            "late_minus_reference_scene_equal_mean": -1.1864995276584845e-06,
+            "negative_units": 4,
+            "positive_units": 2,
+            "units": 6,
+            "zero_units": 0
+          },
+          "pair_background_difference": {
+            "late_minus_reference_scene_equal_mean": -0.0011614116692471876,
+            "negative_units": 6,
+            "positive_units": 0,
+            "units": 6,
+            "zero_units": 0
+          }
+        }
+      },
+      "summary_path": "/home/shig/CS689Zhengzhong/docs/environment/schedule_comparison/summary.json",
+      "summary_sha256": "1a9dfec60043e32786c27f4fe2ba125f1511d783f055b0366a28a164d844c2b4"
+    },
+    "repeat": {
+      "M2_minus_Anchor_contrast_shift": {
+        "background_drift_mean": -0.0003519113143961301,
+        "outside_mask_change_mean": 5.190479868363042e-06,
+        "pair_background_difference": -0.0006559474751750812
+      },
+      "executed_source_comparison": {
+        "numerical_core_subset_identical": true,
+        "runner_wrapper_identical": true,
+        "scope": "Full archived digests and runner-wrapper hashes are recorded separately; only the declared numerical-core subset must be byte-identical",
+        "source_digest_identical": false
+      },
+      "first_forward_scalar_checks": {
+        "comparisons": 84,
+        "exactly_equal": 84,
+        "interpretation": "Equality of these scalar diagnostics does not establish equality of every intermediate tensor",
+        "maximum_absolute_difference": 0.0,
+        "scalar_fields": [
+          "loss_before_anchor",
+          "loss_before_anchor_a",
+          "loss_before_anchor_b",
+          "loss_before_pair",
+          "loss_before_total",
+          "branch0_latent_rms",
+          "branch1_latent_rms"
+        ],
+        "step": 30
+      },
+      "first_step_gradients": {
+        "arrays_compared": 48,
+        "atol": 1e-10,
+        "exactly_equal": 0,
+        "rtol": 1e-05,
+        "within_tolerance": 0
+      },
+      "methods": {
+        "B_anchor": {
+          "background_drift_mean": {
+            "late_minus_reference_scene_equal_mean": 0.0005121517137417661,
+            "negative_units": 0,
+            "positive_units": 6,
+            "units": 6,
+            "zero_units": 0
+          },
+          "outside_mask_change_mean": {
+            "late_minus_reference_scene_equal_mean": -4.6923055808447784e-06,
+            "negative_units": 4,
+            "positive_units": 2,
+            "units": 6,
+            "zero_units": 0
+          },
+          "pair_background_difference": {
+            "late_minus_reference_scene_equal_mean": -0.00024775345010856167,
+            "negative_units": 5,
+            "positive_units": 1,
+            "units": 6,
+            "zero_units": 0
+          }
+        },
+        "M2": {
+          "background_drift_mean": {
+            "late_minus_reference_scene_equal_mean": 0.00016024039934563598,
+            "negative_units": 0,
+            "positive_units": 6,
+            "units": 6,
+            "zero_units": 0
+          },
+          "outside_mask_change_mean": {
+            "late_minus_reference_scene_equal_mean": 4.981742875182632e-07,
+            "negative_units": 3,
+            "positive_units": 3,
+            "units": 6,
+            "zero_units": 0
+          },
+          "pair_background_difference": {
+            "late_minus_reference_scene_equal_mean": -0.0009037009252836427,
+            "negative_units": 6,
+            "positive_units": 0,
+            "units": 6,
+            "zero_units": 0
+          }
+        }
+      },
+      "summary_path": "/home/shig/CS689Zhengzhong/docs/environment/schedule_vs_repeat/summary.json",
+      "summary_sha256": "caf381f8c8a9532ccc3e2709b694333f956d9b855c0c815dab07bd39bba1f692"
+    }
+  },
+  "same_candidate_rows_and_source_provenance_verified": true,
+  "status": "completed"
+}

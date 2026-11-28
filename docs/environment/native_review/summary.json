@@ -1,0 +1,49 @@
+{
+  "artifact_type": "native_decoder_only_review",
+  "episode_id": "899",
+  "excluded_current_slot": 0,
+  "gate_g0": "awaiting_visual_review",
+  "included_future_slots": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "interpretation": "Absolute difference between two decoding policies applied to identical unguided latents. It measures decoding sensitivity, not guidance gains, predictive accuracy or visual superiority.",
+  "outputs": {
+    "decoder_future_slot_mae.csv": "25cacf1bf8cdbe57d2907e7039bc53f2ac1dccf0b57a03cb9cf75ba555431b3d",
+    "native_decoder_contact_sheet.png": "d5db5b08179e38cd994c20bf3c544fab1a21ccdb30e41e51077fa0a2d2fe8f40"
+  },
+  "rendering": "Generated rows use identical FP32 (raw VAE/2+.5), clamp[0,1], uint8 truncation. This may differ slightly from native BF16 display rounding. Original reference rows are kept separate.",
+  "repeat": 0,
+  "review_status": "unreviewed",
+  "seed": 20261031,
+  "source_files": {
+    "decoder_diagnostic.npz": "9602e6c52c81870071460c30afcf0c02562356bd0fa98647742fb42fb5ffc2d7",
+    "native_arrays.npz": "37aaf5c71390ee414a5936c6fd3dc6b38227bd6b10d4ae14ce2138b1f3eee1db"
+  },
+  "source_run": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/2bd76594ca8e5b086ea8",
+  "view_means": [
+    {
+      "camera": "exterior_1_left",
+      "future_slot_count": 4,
+      "mean_mae_clamped_float01": 0.008893287158571184,
+      "mean_mae_raw_vae": 0.017795825377106667,
+      "view_index": 0
+    },
+    {
+      "camera": "exterior_2_left",
+      "future_slot_count": 4,
+      "mean_mae_clamped_float01": 0.008417175034992397,
+      "mean_mae_raw_vae": 0.016866658115759492,
+      "view_index": 1
+    },
+    {
+      "camera": "wrist_left",
+      "future_slot_count": 4,
+      "mean_mae_clamped_float01": 0.0063557534595020115,
+      "mean_mae_raw_vae": 0.01289660471957177,
+      "view_index": 2
+    }
+  ]
+}

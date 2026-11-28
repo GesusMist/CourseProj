@@ -1,0 +1,43 @@
+{
+  "artifact_type": "development_locality_pilot_figures",
+  "blinded_review_identity_key": "/home/shig/CS689Zhengzhong/docs/environment/pilot_smoke_analysis/figures/blinded_review/identity_key.json",
+  "blinded_review_tasks": "/home/shig/CS689Zhengzhong/docs/environment/pilot_smoke_analysis/figures/blinded_review/review_tasks.json",
+  "blinding_seed": 689,
+  "compact_contact_sheet_selection": {
+    "case_id": "official_899_start8",
+    "future_slot": 4,
+    "mask_overlay": "Contour on initial image only; generated images unmarked",
+    "seed": 0,
+    "selected_view": 1,
+    "selection_rule": "Prespecified case899 seed0; no metric-rank selection"
+  },
+  "gallery_files": [
+    "official_899_start8__seed0.png"
+  ],
+  "gallery_selection": [
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "selected_view": 1,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    }
+  ],
+  "independent_human_output_review": "pending",
+  "interpretation": "Image-change diagnostics are not action adherence; declared scenes are not established independent physical setups",
+  "outputs": {
+    "blinded_review/identity_key.json": "f984fb5fd1c2c037d52ef0d0169a62c4741022e2659772861eb604e630a70152",
+    "blinded_review/review_001.png": "93724a19e79ba8714b70010272a97d4ac7060d1cd77a8df103a529fb959de3e9",
+    "blinded_review/review_002.png": "f70c89f7bc088b5c99bcbe0770854a74618252424e9f70d0f1202bbad1680dc6",
+    "blinded_review/review_003.png": "abefd7c678ffc2e2575926bd90a97b47d6600cea2df206050ec5b8bd310db9db",
+    "blinded_review/review_tasks.json": "01be62b90fbf63e2e905dbd6ce2528256553f2892593a49dec7b2ae623d6bd45",
+    "official_899_start8__seed0.png": "a63523a11551c82b178a3e6d8b219b5e915ba4ef4fd0b06ebbc3546804130835",
+    "pilot_comparison.tex": "990c392f9410d376be9eae05b6b9fc0b790c95e0bfc40a9c1be9593c0e622a3c",
+    "pilot_contact_sheet.png": "d8a8ce465265faa41d397d2847ad207a1e9dd94498aa2eef4af4e0e74c1ff7d1",
+    "pilot_metrics.pdf": "0b5f14c33be1581a4822bcc26ec3570687ce6a182e1e7069b8e6889ea10073b4",
+    "pilot_metrics.png": "4e067222b3589ab7d45fc13a939842afd85a56cdd4a5a5baefe1c1e7a5c9a289",
+    "pilot_stability_change.pdf": "700fb7551591e8ad2ca344a3ecceef2a0a52a2cb99e82c3185dbe91b09e0d28c",
+    "pilot_stability_change.png": "bef96b1d75b17c7c90c6defb44eb56898d04d3979f62d9ac06887434e5781423"
+  },
+  "source_summary": "/home/shig/CS689Zhengzhong/docs/environment/pilot_smoke_analysis/summary.json",
+  "source_summary_sha256": "83801359eb31003ae8f842cd54464918fefa4b87a80b6e6592abf257d774bfd6"
+}

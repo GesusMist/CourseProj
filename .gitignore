@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+configs/local.yaml
+results
+logs/
+third_party/
+.venv/
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+artifacts/*.zip
+artifacts/*.tar.gz
+
+# Large generated bundles stay local; retain compact source snapshots and manifests.
+/artifacts/*.tar.gz
+!/artifacts/*_source_*.tar.gz
+/artifacts/*.zip
+/artifacts/CS689Zhengzhong_20261128.*
+
+# Generated presentation galleries and rendered report build previews.
+/reports/milestone2/case_atlas/
+/reports/milestone2/build/*.png
+/reports/milestone2/build/*.jpg

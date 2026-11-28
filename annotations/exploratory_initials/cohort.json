@@ -1,0 +1,1883 @@
+{
+  "action_guidance_validated": false,
+  "artifact_type": "assistant_derived_development_cohort",
+  "candidate_manifest": "annotations/exploratory_initials/candidates.jsonl",
+  "candidate_manifest_sha256": "d80c3910a1906de6970c76d9baad0226cd2d81e97a393ec3a922cb52d8f15b78",
+  "case_count": 5,
+  "cases": [
+    {
+      "action_axis_semantics": "Opposite native pose coordinate zero; no calibrated image-space direction or physical outcome claimed.",
+      "action_family": "opposite_native_x",
+      "action_guidance_validated": false,
+      "action_pair": {
+        "branch_labels": {
+          "a": "positive native x",
+          "b": "negative native x"
+        },
+        "calibrated_action_guidance_validated": false,
+        "constant_gripper": true,
+        "endpoint_xyz_delta_a": [
+          0.030000000000000027,
+          0.0,
+          0.0
+        ],
+        "endpoint_xyz_delta_b": [
+          -0.030000000000000027,
+          0.0,
+          0.0
+        ],
+        "explicit_workspace_clipping_applied": false,
+        "family": "opposite_native_x",
+        "max_normalized_difference": 0.2337426010191389,
+        "normalized_a": [
+          [
+            -0.23799915541508876,
+            0.04427983633860744,
+            0.18767540687357642,
+            0.9959341673584379,
+            0.17710164098867254,
+            0.04010901247488796,
+            -1.0
+          ],
+          [
+            -0.2087813302876964,
+            0.04427983633860744,
+            0.18767540687357642,
+            0.9959341673584379,
+            0.17710164098867254,
+            0.04010901247488796,
+            -1.0
+          ],
+          [
+            -0.17956350516030406,
+            0.04427983633860744,
+            0.18767540687357642,
+            0.9959341673584379,
+            0.17710164098867254,
+            0.04010901247488796,
+            -1.0
+          ],
+          [
+            -0.1503456800329117,
+            0.04427983633860744,
+            0.18767540687357642,
+            0.9959341673584379,
+            0.17710164098867254,
+            0.04010901247488796,
+            -1.0
+          ],
+          [
+            -0.12112785490551936,
+            0.04427983633860744,
+            0.18767540687357642,
+            0.9959341673584379,
+            0.17710164098867254,
+            0.04010901247488796,
+            -1.0
+          ]
+        ],
+        "normalized_b": [
+          [
+            -0.23799915541508876,
+            0.04427983633860744,
+            0.18767540687357642,
+            0.9959341673584379,
+            0.17710164098867254,
+            0.04010901247488796,
+            -1.0
+          ],
+          [
+            -0.2672169805424811,
+            0.04427983633860744,
+            0.18767540687357642,
+            0.9959341673584379,
+            0.17710164098867254,
+            0.04010901247488796,
+            -1.0
+          ],
+          [
+            -0.29643480566987357,
+            0.04427983633860744,
+            0.18767540687357642,
+            0.9959341673584379,
+            0.17710164098867254,
+            0.04010901247488796,
+            -1.0
+          ],
+          [
+            -0.3256526307972659,
+            0.04427983633860744,
+            0.18767540687357642,
+            0.9959341673584379,
+            0.17710164098867254,
+            0.04010901247488796,
+            -1.0
+          ],
+          [
+            -0.35487045592465827,
+            0.04427983633860744,
+            0.18767540687357642,
+            0.9959341673584379,
+            0.17710164098867254,
+            0.04010901247488796,
+            -1.0
+          ]
+        ],
+        "orientation_wrap": false,
+        "requested_a": [
+          [
+            0.4632655382156372,
+            0.016925381496548653,
+            0.44842877984046936,
+            3.1247090285145616,
+            0.032339344762597255,
+            0.02025634816972446,
+            0.0
+          ],
+          [
+            0.4707655382156372,
+            0.016925381496548653,
+            0.44842877984046936,
+            3.1247090285145616,
+            0.032339344762597255,
+            0.02025634816972446,
+            0.0
+          ],
+          [
+            0.4782655382156372,
+            0.016925381496548653,
+            0.44842877984046936,
+            3.1247090285145616,
+            0.032339344762597255,
+            0.02025634816972446,
+            0.0
+          ],
+          [
+            0.4857655382156372,
+            0.016925381496548653,
+            0.44842877984046936,
+            3.1247090285145616,
+            0.032339344762597255,
+            0.02025634816972446,
+            0.0
+          ],
+          [
+            0.49326553821563723,
+            0.016925381496548653,
+            0.44842877984046936,
+            3.1247090285145616,
+            0.032339344762597255,
+            0.02025634816972446,
+            0.0
+          ]
+        ],
+        "requested_b": [
+          [
+            0.4632655382156372,
+            0.016925381496548653,
+            0.44842877984046936,
+            3.1247090285145616,
+            0.032339344762597255,
+            0.02025634816972446,
+            0.0
+          ],
+          [
+            0.4557655382156372,
+            0.016925381496548653,
+            0.44842877984046936,
+            3.1247090285145616,
+            0.032339344762597255,
+            0.02025634816972446,
+            0.0
+          ],
+          [
+            0.4482655382156372,
+            0.016925381496548653,
+            0.44842877984046936,
+            3.1247090285145616,
+            0.032339344762597255,
+            0.02025634816972446,
+            0.0
+          ],
+          [
+            0.4407655382156372,
+            0.016925381496548653,
+            0.44842877984046936,
+            3.1247090285145616,
+            0.032339344762597255,
+            0.02025634816972446,
+            0.0
+          ],
+          [
+            0.4332655382156372,
+            0.016925381496548653,
+            0.44842877984046936,
+            3.1247090285145616,
+            0.032339344762597255,
+            0.02025634816972446,
+            0.0
+          ]
+        ],
+        "xyz_orientation_percentile_clipping": false
+      },
+      "allowed_observed_history": [
+        {
+          "decoded_rgb_sha256": "97a6483140cd360f647091851043dcf2f320ca171b5d72878e91db1cc49c7f76",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0001_start0__view0__frame0.png",
+          "image_sha256": "41854a24564240213616fd8c0a0f5eb3f29be018e78a2fe7f9aa8f244bd5b827",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0001/0.mp4",
+          "source_video_sha256": "132d9f7a467c5422bbebf7735671756e64b58f02f01304b54c95f797734d7261",
+          "view_index": 0
+        },
+        {
+          "decoded_rgb_sha256": "261346aaf87aa0d08a425f4551e98e49fd910a511c1b71ad2ac1022c5afa665b",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0001_start0__view1__frame0.png",
+          "image_sha256": "d38054c8ea658a9a697750515ac602e9599cde6927a14de557bf2d6664955ef7",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0001/1.mp4",
+          "source_video_sha256": "94da639a2bd6e3af87b95fa812d2ce3d732a519faf230f556b6db7ca3baf42be",
+          "view_index": 1
+        },
+        {
+          "decoded_rgb_sha256": "96ed2a25d2c79c6d26490d4efa0bbd4bee5ab36766353f528de40e7112a000f9",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0001_start0__view2__frame0.png",
+          "image_sha256": "3a78a938729cfe84e54823bcb3ae2ad2230c8911b289b91a40c3cdb81c658f2f",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0001/2.mp4",
+          "source_video_sha256": "6525c87da30655f231a2bcacdf95f85b29e3fbe861882b72a1fb12ae38567751",
+          "view_index": 2
+        }
+      ],
+      "annotation_path": "annotation/val/0001.json",
+      "annotation_sha256": "402daefba07b9ac13b2acb515bda45fdabe5372f1de6302299f69e5835dba260",
+      "assistant_subset_polygon": [
+        [
+          5,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          160
+        ],
+        [
+          5,
+          160
+        ]
+      ],
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "candidate_manifest": "annotations/exploratory_initials/candidates.jsonl",
+      "case_id": "exploratory_0001_start0",
+      "dataset_root": "third_party/Ctrl-World/dataset_example/droid_new_setup",
+      "episode_id": "0001",
+      "erosion_pixels": 2,
+      "factual_reference_indices": [],
+      "factual_reference_reason": "Official snapshot only; later images/states not consumed for target construction or factual evaluation.",
+      "factual_reference_validated": false,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "human_reviewed": false,
+      "initial_image_path": "annotations/exploratory_initials/inputs/exploratory_0001_start0__view0__frame0.png",
+      "initial_image_paths": [
+        "annotations/exploratory_initials/inputs/exploratory_0001_start0__view0__frame0.png",
+        "annotations/exploratory_initials/inputs/exploratory_0001_start0__view1__frame0.png",
+        "annotations/exploratory_initials/inputs/exploratory_0001_start0__view2__frame0.png"
+      ],
+      "initial_image_sha256": "41854a24564240213616fd8c0a0f5eb3f29be018e78a2fe7f9aa8f244bd5b827",
+      "initial_image_sha256s": [
+        "41854a24564240213616fd8c0a0f5eb3f29be018e78a2fe7f9aa8f244bd5b827",
+        "d38054c8ea658a9a697750515ac602e9599cde6927a14de557bf2d6664955ef7",
+        "3a78a938729cfe84e54823bcb3ae2ad2230c8911b289b91a40c3cdb81c658f2f"
+      ],
+      "initial_snapshot_evidence": {
+        "configuration_caveat": "Frame zero is our explicit exploratory choice. The stack demonstration configuration mentions start five; this is not a reproduction of that per-task configuration.",
+        "later_video_and_state_provenance_validated": false,
+        "loader_lines": [
+          94,
+          104,
+          111,
+          112,
+          128,
+          330,
+          336,
+          340,
+          342
+        ],
+        "loader_path": "third_party/Ctrl-World/scripts/rollout_interact_pi.py",
+        "loader_sha256": "cb270ebefdbe102ee78d3f6b1b0947345388d9d64a2403205515ffba66b38663",
+        "physical_recording_origin_independently_verified": false,
+        "readme_path": "third_party/Ctrl-World/readme.md",
+        "readme_sha256": "8240c328dfa3dbf8f24b641eb933f628f0366eaca7bd3248852189f771693278",
+        "verified_scope": "Official published initial-condition snapshot; same-index pose and image selection; loader permits start zero."
+      },
+      "input_overlay": "annotations/exploratory_initials/masks/exploratory_0001_start0__input_overlay.png",
+      "input_review_type": "assistant_visual_inspection_of_official_inputs_only",
+      "input_sheet": "annotations/exploratory_initials/inputs/exploratory_0001_start0__input_sheet.png",
+      "input_sheet_sha256": "5d74bd4fe2f2a471e8b81e23d077d264cc982e4f16bf2054b09620360c85f9c0",
+      "mask_coverage": 0.044596354166666664,
+      "mask_dtype": "uint8",
+      "mask_path": "annotations/exploratory_initials/masks/exploratory_0001_start0__view0__mask.npy",
+      "mask_png_path": "annotations/exploratory_initials/masks/exploratory_0001_start0__view0__mask.png",
+      "mask_review_type": "assistant_derived_exploratory_input_mask",
+      "mask_selection_rationale": "Left fixed-wall patch, separated from the table, curtain seam, visible robot, and task objects.",
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "mask_shape_hw": [
+        192,
+        320
+      ],
+      "native_history_conditioning_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nominal_relative_prediction_seconds": null,
+      "nominal_source_fps": 4.0,
+      "parent_human_review_applies_to_current_window": false,
+      "parent_human_review_path": null,
+      "parent_human_review_sha256": null,
+      "parent_human_task_ids": [],
+      "physical_site_independence_verified": false,
+      "physical_timing_verified": false,
+      "prediction_indices": null,
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant",
+      "scene_id": "assistant_observed_new_setup_shared_01",
+      "selected_view": 0,
+      "source_role": "official_new_setup_initial_snapshot",
+      "split": "dev",
+      "stage": "exploratory_development",
+      "start_idx": 0,
+      "static_camera_evidence": {
+        "frame_indices": [
+          0
+        ],
+        "geometrically_verified": false,
+        "kind": "single_snapshot_assumption",
+        "reference": "annotations/exploratory_initials/inputs/exploratory_0001_start0__input_sheet.png"
+      },
+      "swept_region_review": {
+        "calibrated_projection_available": false,
+        "generated_or_future_images_used": false,
+        "input_only": true,
+        "limitations": "Conservative visible patch; future robot shadows, occlusions, or camera movement are not geometrically excluded.",
+        "reviewer_type": "assistant"
+      },
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_axis_semantics": "Opposite native pose coordinate zero; no calibrated image-space direction or physical outcome claimed.",
+      "action_family": "opposite_native_x",
+      "action_guidance_validated": false,
+      "action_pair": {
+        "branch_labels": {
+          "a": "positive native x",
+          "b": "negative native x"
+        },
+        "calibrated_action_guidance_validated": false,
+        "constant_gripper": true,
+        "endpoint_xyz_delta_a": [
+          0.030000000000000027,
+          0.0,
+          0.0
+        ],
+        "endpoint_xyz_delta_b": [
+          -0.030000000000000027,
+          0.0,
+          0.0
+        ],
+        "explicit_workspace_clipping_applied": false,
+        "family": "opposite_native_x",
+        "max_normalized_difference": 0.2337426010191389,
+        "normalized_a": [
+          [
+            -0.2262417023993406,
+            0.04994760846520285,
+            0.08704638754076632,
+            -0.9967880110263977,
+            0.15610634407445256,
+            0.03851169729653159,
+            -1.0
+          ],
+          [
+            -0.19702387727194814,
+            0.04994760846520285,
+            0.08704638754076632,
+            -0.9967880110263977,
+            0.15610634407445256,
+            0.03851169729653159,
+            -1.0
+          ],
+          [
+            -0.1678060521445558,
+            0.04994760846520285,
+            0.08704638754076632,
+            -0.9967880110263977,
+            0.15610634407445256,
+            0.03851169729653159,
+            -1.0
+          ],
+          [
+            -0.13858822701716345,
+            0.04994760846520285,
+            0.08704638754076632,
+            -0.9967880110263977,
+            0.15610634407445256,
+            0.03851169729653159,
+            -1.0
+          ],
+          [
+            -0.1093704018897711,
+            0.04994760846520285,
+            0.08704638754076632,
+            -0.9967880110263977,
+            0.15610634407445256,
+            0.03851169729653159,
+            -1.0
+          ]
+        ],
+        "normalized_b": [
+          [
+            -0.2262417023993406,
+            0.04994760846520285,
+            0.08704638754076632,
+            -0.9967880110263977,
+            0.15610634407445256,
+            0.03851169729653159,
+            -1.0
+          ],
+          [
+            -0.25545952752673295,
+            0.04994760846520285,
+            0.08704638754076632,
+            -0.9967880110263977,
+            0.15610634407445256,
+            0.03851169729653159,
+            -1.0
+          ],
+          [
+            -0.2846773526541253,
+            0.04994760846520285,
+            0.08704638754076632,
+            -0.9967880110263977,
+            0.15610634407445256,
+            0.03851169729653159,
+            -1.0
+          ],
+          [
+            -0.31389517778151765,
+            0.04994760846520285,
+            0.08704638754076632,
+            -0.9967880110263977,
+            0.15610634407445256,
+            0.03851169729653159,
+            -1.0
+          ],
+          [
+            -0.34311300290891,
+            0.04994760846520285,
+            0.08704638754076632,
+            -0.9967880110263977,
+            0.15610634407445256,
+            0.03851169729653159,
+            -1.0
+          ]
+        ],
+        "orientation_wrap": false,
+        "requested_a": [
+          [
+            0.4662835896015167,
+            0.0194146316498518,
+            0.40680941939353943,
+            -3.1272951389241666,
+            0.010102124374287591,
+            0.01697594165616636,
+            0.0
+          ],
+          [
+            0.47378358960151673,
+            0.0194146316498518,
+            0.40680941939353943,
+            -3.1272951389241666,
+            0.010102124374287591,
+            0.01697594165616636,
+            0.0
+          ],
+          [
+            0.48128358960151674,
+            0.0194146316498518,
+            0.40680941939353943,
+            -3.1272951389241666,
+            0.010102124374287591,
+            0.01697594165616636,
+            0.0
+          ],
+          [
+            0.48878358960151674,
+            0.0194146316498518,
+            0.40680941939353943,
+            -3.1272951389241666,
+            0.010102124374287591,
+            0.01697594165616636,
+            0.0
+          ],
+          [
+            0.49628358960151675,
+            0.0194146316498518,
+            0.40680941939353943,
+            -3.1272951389241666,
+            0.010102124374287591,
+            0.01697594165616636,
+            0.0
+          ]
+        ],
+        "requested_b": [
+          [
+            0.4662835896015167,
+            0.0194146316498518,
+            0.40680941939353943,
+            -3.1272951389241666,
+            0.010102124374287591,
+            0.01697594165616636,
+            0.0
+          ],
+          [
+            0.4587835896015167,
+            0.0194146316498518,
+            0.40680941939353943,
+            -3.1272951389241666,
+            0.010102124374287591,
+            0.01697594165616636,
+            0.0
+          ],
+          [
+            0.4512835896015167,
+            0.0194146316498518,
+            0.40680941939353943,
+            -3.1272951389241666,
+            0.010102124374287591,
+            0.01697594165616636,
+            0.0
+          ],
+          [
+            0.4437835896015167,
+            0.0194146316498518,
+            0.40680941939353943,
+            -3.1272951389241666,
+            0.010102124374287591,
+            0.01697594165616636,
+            0.0
+          ],
+          [
+            0.4362835896015167,
+            0.0194146316498518,
+            0.40680941939353943,
+            -3.1272951389241666,
+            0.010102124374287591,
+            0.01697594165616636,
+            0.0
+          ]
+        ],
+        "xyz_orientation_percentile_clipping": false
+      },
+      "allowed_observed_history": [
+        {
+          "decoded_rgb_sha256": "6a6bfd99c97beb36f1572d764b0ae62988aa49f8215b377515045f0314f1b98d",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0007_start0__view0__frame0.png",
+          "image_sha256": "c38d8df6a710bab04fffe985300c56c37caa9e35f26294174e7e9ec9ed7d41f3",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0007/0.mp4",
+          "source_video_sha256": "98eaa354f2b6e66a7b8e2ff3ee6e739a62087b3de6f4543acc3a412f1c51bab5",
+          "view_index": 0
+        },
+        {
+          "decoded_rgb_sha256": "bb7468f2dcf091277714c54e98e23e064b09bea6014b21d3b97c63dde31ebc7a",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0007_start0__view1__frame0.png",
+          "image_sha256": "03245ca86770ac0baf1a635ba79e930a1f1b7168dd60a74e3e39f9d52cb07d7b",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0007/1.mp4",
+          "source_video_sha256": "e6fe58cd301383c3f7affc5c026e45d5f71ababbe512a76acb39d5d1e80a5a24",
+          "view_index": 1
+        },
+        {
+          "decoded_rgb_sha256": "40f9cbc234dd16e050033e1897c60512b19fe02bb51a375524496d4801d1a99b",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0007_start0__view2__frame0.png",
+          "image_sha256": "9b98d8b42001df8979a6ade4244fd00089da92f4def7948da70393fa47784e8c",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0007/2.mp4",
+          "source_video_sha256": "907b6018e02c90f626b9d0ed4d82435937f62cac614c670043b1d5a9716fad8a",
+          "view_index": 2
+        }
+      ],
+      "annotation_path": "annotation/val/0007.json",
+      "annotation_sha256": "8247b27286d6ad97aa0ac6608d2d5af644298d69b1f41f125bdbde2653255b15",
+      "assistant_subset_polygon": [
+        [
+          5,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          160
+        ],
+        [
+          5,
+          160
+        ]
+      ],
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "candidate_manifest": "annotations/exploratory_initials/candidates.jsonl",
+      "case_id": "exploratory_0007_start0",
+      "dataset_root": "third_party/Ctrl-World/dataset_example/droid_new_setup",
+      "episode_id": "0007",
+      "erosion_pixels": 2,
+      "factual_reference_indices": [],
+      "factual_reference_reason": "Official snapshot only; later images/states not consumed for target construction or factual evaluation.",
+      "factual_reference_validated": false,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "human_reviewed": false,
+      "initial_image_path": "annotations/exploratory_initials/inputs/exploratory_0007_start0__view0__frame0.png",
+      "initial_image_paths": [
+        "annotations/exploratory_initials/inputs/exploratory_0007_start0__view0__frame0.png",
+        "annotations/exploratory_initials/inputs/exploratory_0007_start0__view1__frame0.png",
+        "annotations/exploratory_initials/inputs/exploratory_0007_start0__view2__frame0.png"
+      ],
+      "initial_image_sha256": "c38d8df6a710bab04fffe985300c56c37caa9e35f26294174e7e9ec9ed7d41f3",
+      "initial_image_sha256s": [
+        "c38d8df6a710bab04fffe985300c56c37caa9e35f26294174e7e9ec9ed7d41f3",
+        "03245ca86770ac0baf1a635ba79e930a1f1b7168dd60a74e3e39f9d52cb07d7b",
+        "9b98d8b42001df8979a6ade4244fd00089da92f4def7948da70393fa47784e8c"
+      ],
+      "initial_snapshot_evidence": {
+        "configuration_caveat": "Frame zero is our explicit exploratory choice. The stack demonstration configuration mentions start five; this is not a reproduction of that per-task configuration.",
+        "later_video_and_state_provenance_validated": false,
+        "loader_lines": [
+          94,
+          104,
+          111,
+          112,
+          128,
+          330,
+          336,
+          340,
+          342
+        ],
+        "loader_path": "third_party/Ctrl-World/scripts/rollout_interact_pi.py",
+        "loader_sha256": "cb270ebefdbe102ee78d3f6b1b0947345388d9d64a2403205515ffba66b38663",
+        "physical_recording_origin_independently_verified": false,
+        "readme_path": "third_party/Ctrl-World/readme.md",
+        "readme_sha256": "8240c328dfa3dbf8f24b641eb933f628f0366eaca7bd3248852189f771693278",
+        "verified_scope": "Official published initial-condition snapshot; same-index pose and image selection; loader permits start zero."
+      },
+      "input_overlay": "annotations/exploratory_initials/masks/exploratory_0007_start0__input_overlay.png",
+      "input_review_type": "assistant_visual_inspection_of_official_inputs_only",
+      "input_sheet": "annotations/exploratory_initials/inputs/exploratory_0007_start0__input_sheet.png",
+      "input_sheet_sha256": "f38e80b5ef1a9b8b6f5b27edf8097aa0140d158286f7f82fcdf8a13afd865fb8",
+      "mask_coverage": 0.044596354166666664,
+      "mask_dtype": "uint8",
+      "mask_path": "annotations/exploratory_initials/masks/exploratory_0007_start0__view0__mask.npy",
+      "mask_png_path": "annotations/exploratory_initials/masks/exploratory_0007_start0__view0__mask.png",
+      "mask_review_type": "assistant_derived_exploratory_input_mask",
+      "mask_selection_rationale": "Left fixed-wall patch, separated from the table, curtain seam, visible robot, and task objects.",
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "mask_shape_hw": [
+        192,
+        320
+      ],
+      "native_history_conditioning_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nominal_relative_prediction_seconds": null,
+      "nominal_source_fps": 4.0,
+      "parent_human_review_applies_to_current_window": false,
+      "parent_human_review_path": null,
+      "parent_human_review_sha256": null,
+      "parent_human_task_ids": [],
+      "physical_site_independence_verified": false,
+      "physical_timing_verified": false,
+      "prediction_indices": null,
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant",
+      "scene_id": "assistant_observed_new_setup_shared_01",
+      "selected_view": 0,
+      "source_role": "official_new_setup_initial_snapshot",
+      "split": "dev",
+      "stage": "exploratory_development",
+      "start_idx": 0,
+      "static_camera_evidence": {
+        "frame_indices": [
+          0
+        ],
+        "geometrically_verified": false,
+        "kind": "single_snapshot_assumption",
+        "reference": "annotations/exploratory_initials/inputs/exploratory_0007_start0__input_sheet.png"
+      },
+      "swept_region_review": {
+        "calibrated_projection_available": false,
+        "generated_or_future_images_used": false,
+        "input_only": true,
+        "limitations": "Conservative visible patch; future robot shadows, occlusions, or camera movement are not geometrically excluded.",
+        "reviewer_type": "assistant"
+      },
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_axis_semantics": "Opposite native pose coordinate zero; no calibrated image-space direction or physical outcome claimed.",
+      "action_family": "opposite_native_x",
+      "action_guidance_validated": false,
+      "action_pair": {
+        "branch_labels": {
+          "a": "positive native x",
+          "b": "negative native x"
+        },
+        "calibrated_action_guidance_validated": false,
+        "constant_gripper": true,
+        "endpoint_xyz_delta_a": [
+          0.030000000000000027,
+          0.0,
+          0.0
+        ],
+        "endpoint_xyz_delta_b": [
+          -0.030000000000000027,
+          0.0,
+          0.0
+        ],
+        "explicit_workspace_clipping_applied": false,
+        "family": "opposite_native_x",
+        "max_normalized_difference": 0.2337426010191389,
+        "normalized_a": [
+          [
+            -0.2432559858137996,
+            0.058938370631186565,
+            0.0826384267185718,
+            0.9959901961971998,
+            0.14528195323987547,
+            0.027967925058219878,
+            -1.0
+          ],
+          [
+            -0.21403816068640724,
+            0.058938370631186565,
+            0.0826384267185718,
+            0.9959901961971998,
+            0.14528195323987547,
+            0.027967925058219878,
+            -1.0
+          ],
+          [
+            -0.1848203355590149,
+            0.058938370631186565,
+            0.0826384267185718,
+            0.9959901961971998,
+            0.14528195323987547,
+            0.027967925058219878,
+            -1.0
+          ],
+          [
+            -0.15560251043162254,
+            0.058938370631186565,
+            0.0826384267185718,
+            0.9959901961971998,
+            0.14528195323987547,
+            0.027967925058219878,
+            -1.0
+          ],
+          [
+            -0.1263846853042302,
+            0.058938370631186565,
+            0.0826384267185718,
+            0.9959901961971998,
+            0.14528195323987547,
+            0.027967925058219878,
+            -1.0
+          ]
+        ],
+        "normalized_b": [
+          [
+            -0.2432559858137996,
+            0.058938370631186565,
+            0.0826384267185718,
+            0.9959901961971998,
+            0.14528195323987547,
+            0.027967925058219878,
+            -1.0
+          ],
+          [
+            -0.27247381094119205,
+            0.058938370631186565,
+            0.0826384267185718,
+            0.9959901961971998,
+            0.14528195323987547,
+            0.027967925058219878,
+            -1.0
+          ],
+          [
+            -0.3016916360685844,
+            0.058938370631186565,
+            0.0826384267185718,
+            0.9959901961971998,
+            0.14528195323987547,
+            0.027967925058219878,
+            -1.0
+          ],
+          [
+            -0.33090946119597675,
+            0.058938370631186565,
+            0.0826384267185718,
+            0.9959901961971998,
+            0.14528195323987547,
+            0.027967925058219878,
+            -1.0
+          ],
+          [
+            -0.3601272863233691,
+            0.058938370631186565,
+            0.0826384267185718,
+            0.9959901961971998,
+            0.14528195323987547,
+            0.027967925058219878,
+            -1.0
+          ]
+        ],
+        "orientation_wrap": false,
+        "requested_a": [
+          [
+            0.46191614866256714,
+            0.023363318294286728,
+            0.40498632192611694,
+            3.1248848144506227,
+            -0.0013625558129530813,
+            -0.004677805579632973,
+            0.0
+          ],
+          [
+            0.46941614866256715,
+            0.023363318294286728,
+            0.40498632192611694,
+            3.1248848144506227,
+            -0.0013625558129530813,
+            -0.004677805579632973,
+            0.0
+          ],
+          [
+            0.47691614866256715,
+            0.023363318294286728,
+            0.40498632192611694,
+            3.1248848144506227,
+            -0.0013625558129530813,
+            -0.004677805579632973,
+            0.0
+          ],
+          [
+            0.48441614866256716,
+            0.023363318294286728,
+            0.40498632192611694,
+            3.1248848144506227,
+            -0.0013625558129530813,
+            -0.004677805579632973,
+            0.0
+          ],
+          [
+            0.49191614866256717,
+            0.023363318294286728,
+            0.40498632192611694,
+            3.1248848144506227,
+            -0.0013625558129530813,
+            -0.004677805579632973,
+            0.0
+          ]
+        ],
+        "requested_b": [
+          [
+            0.46191614866256714,
+            0.023363318294286728,
+            0.40498632192611694,
+            3.1248848144506227,
+            -0.0013625558129530813,
+            -0.004677805579632973,
+            0.0
+          ],
+          [
+            0.45441614866256713,
+            0.023363318294286728,
+            0.40498632192611694,
+            3.1248848144506227,
+            -0.0013625558129530813,
+            -0.004677805579632973,
+            0.0
+          ],
+          [
+            0.4469161486625671,
+            0.023363318294286728,
+            0.40498632192611694,
+            3.1248848144506227,
+            -0.0013625558129530813,
+            -0.004677805579632973,
+            0.0
+          ],
+          [
+            0.4394161486625671,
+            0.023363318294286728,
+            0.40498632192611694,
+            3.1248848144506227,
+            -0.0013625558129530813,
+            -0.004677805579632973,
+            0.0
+          ],
+          [
+            0.4319161486625671,
+            0.023363318294286728,
+            0.40498632192611694,
+            3.1248848144506227,
+            -0.0013625558129530813,
+            -0.004677805579632973,
+            0.0
+          ]
+        ],
+        "xyz_orientation_percentile_clipping": false
+      },
+      "allowed_observed_history": [
+        {
+          "decoded_rgb_sha256": "73a157464bb1d4c247efc6e419db3a064b26e5b1aabfcf9972854c67b899ed45",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0008_start0__view0__frame0.png",
+          "image_sha256": "f75a5d719cca4cd8b3528ce14ca2f0321666400122ecff22e297f7952b6a1f3d",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0008/0.mp4",
+          "source_video_sha256": "309dcea352efdf9a22c04d14f48f1727de8529eadd010dfc9522ba5873a0366f",
+          "view_index": 0
+        },
+        {
+          "decoded_rgb_sha256": "a87e533e5901d694decfe518ed0f53c88c7060e0bb35572255db930a841f1156",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0008_start0__view1__frame0.png",
+          "image_sha256": "140e3224e587438e696585ebd3f8361bd0f3768c1e82025a9421ae5d4960f31e",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0008/1.mp4",
+          "source_video_sha256": "66481dd2413cfb4e9e854394e4a8d55254eded1a83f89ce5c03e955d84ba37df",
+          "view_index": 1
+        },
+        {
+          "decoded_rgb_sha256": "97a1ea17acd191ab94315fee3f0aa0793e4822541bbe32fcb7cd73a04bce5408",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0008_start0__view2__frame0.png",
+          "image_sha256": "df89309fe515f1381285a229f1201dc089b1a7cc911faa5338df275ebdb4bd20",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0008/2.mp4",
+          "source_video_sha256": "936cd92ac132b3bc12d0bac449f15e7fcc99108912b871608cb4e8c0a49b4f12",
+          "view_index": 2
+        }
+      ],
+      "annotation_path": "annotation/val/0008.json",
+      "annotation_sha256": "174ce4a500a73da8f05c4fcba21f9873f53f16020226f449e42fd8238f9b98ea",
+      "assistant_subset_polygon": [
+        [
+          5,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          160
+        ],
+        [
+          5,
+          160
+        ]
+      ],
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "candidate_manifest": "annotations/exploratory_initials/candidates.jsonl",
+      "case_id": "exploratory_0008_start0",
+      "dataset_root": "third_party/Ctrl-World/dataset_example/droid_new_setup",
+      "episode_id": "0008",
+      "erosion_pixels": 2,
+      "factual_reference_indices": [],
+      "factual_reference_reason": "Official snapshot only; later images/states not consumed for target construction or factual evaluation.",
+      "factual_reference_validated": false,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "human_reviewed": false,
+      "initial_image_path": "annotations/exploratory_initials/inputs/exploratory_0008_start0__view0__frame0.png",
+      "initial_image_paths": [
+        "annotations/exploratory_initials/inputs/exploratory_0008_start0__view0__frame0.png",
+        "annotations/exploratory_initials/inputs/exploratory_0008_start0__view1__frame0.png",
+        "annotations/exploratory_initials/inputs/exploratory_0008_start0__view2__frame0.png"
+      ],
+      "initial_image_sha256": "f75a5d719cca4cd8b3528ce14ca2f0321666400122ecff22e297f7952b6a1f3d",
+      "initial_image_sha256s": [
+        "f75a5d719cca4cd8b3528ce14ca2f0321666400122ecff22e297f7952b6a1f3d",
+        "140e3224e587438e696585ebd3f8361bd0f3768c1e82025a9421ae5d4960f31e",
+        "df89309fe515f1381285a229f1201dc089b1a7cc911faa5338df275ebdb4bd20"
+      ],
+      "initial_snapshot_evidence": {
+        "configuration_caveat": "Frame zero is our explicit exploratory choice. The stack demonstration configuration mentions start five; this is not a reproduction of that per-task configuration.",
+        "later_video_and_state_provenance_validated": false,
+        "loader_lines": [
+          94,
+          104,
+          111,
+          112,
+          128,
+          330,
+          336,
+          340,
+          342
+        ],
+        "loader_path": "third_party/Ctrl-World/scripts/rollout_interact_pi.py",
+        "loader_sha256": "cb270ebefdbe102ee78d3f6b1b0947345388d9d64a2403205515ffba66b38663",
+        "physical_recording_origin_independently_verified": false,
+        "readme_path": "third_party/Ctrl-World/readme.md",
+        "readme_sha256": "8240c328dfa3dbf8f24b641eb933f628f0366eaca7bd3248852189f771693278",
+        "verified_scope": "Official published initial-condition snapshot; same-index pose and image selection; loader permits start zero."
+      },
+      "input_overlay": "annotations/exploratory_initials/masks/exploratory_0008_start0__input_overlay.png",
+      "input_review_type": "assistant_visual_inspection_of_official_inputs_only",
+      "input_sheet": "annotations/exploratory_initials/inputs/exploratory_0008_start0__input_sheet.png",
+      "input_sheet_sha256": "229667ec5f99cedc95dadaf348c6d48c956dc25ee364fbc9a8764f5d83ea16dc",
+      "mask_coverage": 0.044596354166666664,
+      "mask_dtype": "uint8",
+      "mask_path": "annotations/exploratory_initials/masks/exploratory_0008_start0__view0__mask.npy",
+      "mask_png_path": "annotations/exploratory_initials/masks/exploratory_0008_start0__view0__mask.png",
+      "mask_review_type": "assistant_derived_exploratory_input_mask",
+      "mask_selection_rationale": "Left fixed-wall patch, separated from the table, curtain seam, visible robot, and task objects.",
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "mask_shape_hw": [
+        192,
+        320
+      ],
+      "native_history_conditioning_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nominal_relative_prediction_seconds": null,
+      "nominal_source_fps": 4.0,
+      "parent_human_review_applies_to_current_window": false,
+      "parent_human_review_path": null,
+      "parent_human_review_sha256": null,
+      "parent_human_task_ids": [],
+      "physical_site_independence_verified": false,
+      "physical_timing_verified": false,
+      "prediction_indices": null,
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant",
+      "scene_id": "assistant_observed_new_setup_shared_01",
+      "selected_view": 0,
+      "source_role": "official_new_setup_initial_snapshot",
+      "split": "dev",
+      "stage": "exploratory_development",
+      "start_idx": 0,
+      "static_camera_evidence": {
+        "frame_indices": [
+          0
+        ],
+        "geometrically_verified": false,
+        "kind": "single_snapshot_assumption",
+        "reference": "annotations/exploratory_initials/inputs/exploratory_0008_start0__input_sheet.png"
+      },
+      "swept_region_review": {
+        "calibrated_projection_available": false,
+        "generated_or_future_images_used": false,
+        "input_only": true,
+        "limitations": "Conservative visible patch; future robot shadows, occlusions, or camera movement are not geometrically excluded.",
+        "reviewer_type": "assistant"
+      },
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_axis_semantics": "Opposite native pose coordinate zero; no calibrated image-space direction or physical outcome claimed.",
+      "action_family": "opposite_native_x",
+      "action_guidance_validated": false,
+      "action_pair": {
+        "branch_labels": {
+          "a": "positive native x",
+          "b": "negative native x"
+        },
+        "calibrated_action_guidance_validated": false,
+        "constant_gripper": true,
+        "endpoint_xyz_delta_a": [
+          0.030000000000000027,
+          0.0,
+          0.0
+        ],
+        "endpoint_xyz_delta_b": [
+          -0.030000000000000027,
+          0.0,
+          0.0
+        ],
+        "explicit_workspace_clipping_applied": false,
+        "family": "opposite_native_x",
+        "max_normalized_difference": 0.2337426010191389,
+        "normalized_a": [
+          [
+            -0.24550463396880273,
+            -0.013632360783618847,
+            0.09798259504972062,
+            0.9981978156154858,
+            0.17511891837724902,
+            0.024826453954980066,
+            -1.0
+          ],
+          [
+            -0.21628680884141038,
+            -0.013632360783618847,
+            0.09798259504972062,
+            0.9981978156154858,
+            0.17511891837724902,
+            0.024826453954980066,
+            -1.0
+          ],
+          [
+            -0.18706898371401803,
+            -0.013632360783618847,
+            0.09798259504972062,
+            0.9981978156154858,
+            0.17511891837724902,
+            0.024826453954980066,
+            -1.0
+          ],
+          [
+            -0.15785115858662568,
+            -0.013632360783618847,
+            0.09798259504972062,
+            0.9981978156154858,
+            0.17511891837724902,
+            0.024826453954980066,
+            -1.0
+          ],
+          [
+            -0.12863333345923333,
+            -0.013632360783618847,
+            0.09798259504972062,
+            0.9981978156154858,
+            0.17511891837724902,
+            0.024826453954980066,
+            -1.0
+          ]
+        ],
+        "normalized_b": [
+          [
+            -0.24550463396880273,
+            -0.013632360783618847,
+            0.09798259504972062,
+            0.9981978156154858,
+            0.17511891837724902,
+            0.024826453954980066,
+            -1.0
+          ],
+          [
+            -0.2747224590961951,
+            -0.013632360783618847,
+            0.09798259504972062,
+            0.9981978156154858,
+            0.17511891837724902,
+            0.024826453954980066,
+            -1.0
+          ],
+          [
+            -0.30394028422358754,
+            -0.013632360783618847,
+            0.09798259504972062,
+            0.9981978156154858,
+            0.17511891837724902,
+            0.024826453954980066,
+            -1.0
+          ],
+          [
+            -0.3331581093509799,
+            -0.013632360783618847,
+            0.09798259504972062,
+            0.9981978156154858,
+            0.17511891837724902,
+            0.024826453954980066,
+            -1.0
+          ],
+          [
+            -0.36237593447837224,
+            -0.013632360783618847,
+            0.09798259504972062,
+            0.9981978156154858,
+            0.17511891837724902,
+            0.024826453954980066,
+            -1.0
+          ]
+        ],
+        "orientation_wrap": false,
+        "requested_a": [
+          [
+            0.46133893728256226,
+            -0.008509294129908085,
+            0.41133254766464233,
+            3.131811041273887,
+            0.030239339229965356,
+            -0.011129445436850776,
+            0.0
+          ],
+          [
+            0.46883893728256226,
+            -0.008509294129908085,
+            0.41133254766464233,
+            3.131811041273887,
+            0.030239339229965356,
+            -0.011129445436850776,
+            0.0
+          ],
+          [
+            0.47633893728256227,
+            -0.008509294129908085,
+            0.41133254766464233,
+            3.131811041273887,
+            0.030239339229965356,
+            -0.011129445436850776,
+            0.0
+          ],
+          [
+            0.4838389372825623,
+            -0.008509294129908085,
+            0.41133254766464233,
+            3.131811041273887,
+            0.030239339229965356,
+            -0.011129445436850776,
+            0.0
+          ],
+          [
+            0.4913389372825623,
+            -0.008509294129908085,
+            0.41133254766464233,
+            3.131811041273887,
+            0.030239339229965356,
+            -0.011129445436850776,
+            0.0
+          ]
+        ],
+        "requested_b": [
+          [
+            0.46133893728256226,
+            -0.008509294129908085,
+            0.41133254766464233,
+            3.131811041273887,
+            0.030239339229965356,
+            -0.011129445436850776,
+            0.0
+          ],
+          [
+            0.45383893728256225,
+            -0.008509294129908085,
+            0.41133254766464233,
+            3.131811041273887,
+            0.030239339229965356,
+            -0.011129445436850776,
+            0.0
+          ],
+          [
+            0.44633893728256224,
+            -0.008509294129908085,
+            0.41133254766464233,
+            3.131811041273887,
+            0.030239339229965356,
+            -0.011129445436850776,
+            0.0
+          ],
+          [
+            0.43883893728256224,
+            -0.008509294129908085,
+            0.41133254766464233,
+            3.131811041273887,
+            0.030239339229965356,
+            -0.011129445436850776,
+            0.0
+          ],
+          [
+            0.43133893728256223,
+            -0.008509294129908085,
+            0.41133254766464233,
+            3.131811041273887,
+            0.030239339229965356,
+            -0.011129445436850776,
+            0.0
+          ]
+        ],
+        "xyz_orientation_percentile_clipping": false
+      },
+      "allowed_observed_history": [
+        {
+          "decoded_rgb_sha256": "d4b7d07c9aead734137f40920f50579cdf261591c3246e6549b2b20c3c59414c",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0010_start0__view0__frame0.png",
+          "image_sha256": "1c2d3876a18c0edc486868007422488371bce9514c9c397004c7180db53d1c12",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0010/0.mp4",
+          "source_video_sha256": "8f9ccb252b6b17c08c5a7e167651109ef92a857a0d59893b239af74c883a04ef",
+          "view_index": 0
+        },
+        {
+          "decoded_rgb_sha256": "7a6b45fe1308cf4f3a5e7c56e39580c61a940b40fa907bda905e5f6e497b3181",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0010_start0__view1__frame0.png",
+          "image_sha256": "954829b938c2aa2d13f3b9d8f3108c2a4dd08fa8dbe60150072e315793080c68",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0010/1.mp4",
+          "source_video_sha256": "1dafafe1dcb026d13ca9f42b546754edfbdc5b82a2b69fe78c1935ab44fc58aa",
+          "view_index": 1
+        },
+        {
+          "decoded_rgb_sha256": "9b95f1ded31feb25789458d230f6b3ebe5df3379270956c5f8dbdd10843b9d9b",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0010_start0__view2__frame0.png",
+          "image_sha256": "89febd019240119a281423b11468101d53f2ea92c785a006ec86032d3bbff3e6",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0010/2.mp4",
+          "source_video_sha256": "37d6a86993053fb4f562f8f9a27a4286690423614c7dce1eaba2e29751cd7423",
+          "view_index": 2
+        }
+      ],
+      "annotation_path": "annotation/val/0010.json",
+      "annotation_sha256": "47734d79f173c5c9bf5e027f22eda66f0f4f51a1af7ce2f515b6d7885ce320e6",
+      "assistant_subset_polygon": [
+        [
+          5,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          160
+        ],
+        [
+          5,
+          160
+        ]
+      ],
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "candidate_manifest": "annotations/exploratory_initials/candidates.jsonl",
+      "case_id": "exploratory_0010_start0",
+      "dataset_root": "third_party/Ctrl-World/dataset_example/droid_new_setup",
+      "episode_id": "0010",
+      "erosion_pixels": 2,
+      "factual_reference_indices": [],
+      "factual_reference_reason": "Official snapshot only; later images/states not consumed for target construction or factual evaluation.",
+      "factual_reference_validated": false,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "human_reviewed": false,
+      "initial_image_path": "annotations/exploratory_initials/inputs/exploratory_0010_start0__view0__frame0.png",
+      "initial_image_paths": [
+        "annotations/exploratory_initials/inputs/exploratory_0010_start0__view0__frame0.png",
+        "annotations/exploratory_initials/inputs/exploratory_0010_start0__view1__frame0.png",
+        "annotations/exploratory_initials/inputs/exploratory_0010_start0__view2__frame0.png"
+      ],
+      "initial_image_sha256": "1c2d3876a18c0edc486868007422488371bce9514c9c397004c7180db53d1c12",
+      "initial_image_sha256s": [
+        "1c2d3876a18c0edc486868007422488371bce9514c9c397004c7180db53d1c12",
+        "954829b938c2aa2d13f3b9d8f3108c2a4dd08fa8dbe60150072e315793080c68",
+        "89febd019240119a281423b11468101d53f2ea92c785a006ec86032d3bbff3e6"
+      ],
+      "initial_snapshot_evidence": {
+        "configuration_caveat": "Frame zero is our explicit exploratory choice. The stack demonstration configuration mentions start five; this is not a reproduction of that per-task configuration.",
+        "later_video_and_state_provenance_validated": false,
+        "loader_lines": [
+          94,
+          104,
+          111,
+          112,
+          128,
+          330,
+          336,
+          340,
+          342
+        ],
+        "loader_path": "third_party/Ctrl-World/scripts/rollout_interact_pi.py",
+        "loader_sha256": "cb270ebefdbe102ee78d3f6b1b0947345388d9d64a2403205515ffba66b38663",
+        "physical_recording_origin_independently_verified": false,
+        "readme_path": "third_party/Ctrl-World/readme.md",
+        "readme_sha256": "8240c328dfa3dbf8f24b641eb933f628f0366eaca7bd3248852189f771693278",
+        "verified_scope": "Official published initial-condition snapshot; same-index pose and image selection; loader permits start zero."
+      },
+      "input_overlay": "annotations/exploratory_initials/masks/exploratory_0010_start0__input_overlay.png",
+      "input_review_type": "assistant_visual_inspection_of_official_inputs_only",
+      "input_sheet": "annotations/exploratory_initials/inputs/exploratory_0010_start0__input_sheet.png",
+      "input_sheet_sha256": "b7647c33ea68ce0752ecf893cc604421cbb97b7632b17c91123c3a9b88beef3a",
+      "mask_coverage": 0.044596354166666664,
+      "mask_dtype": "uint8",
+      "mask_path": "annotations/exploratory_initials/masks/exploratory_0010_start0__view0__mask.npy",
+      "mask_png_path": "annotations/exploratory_initials/masks/exploratory_0010_start0__view0__mask.png",
+      "mask_review_type": "assistant_derived_exploratory_input_mask",
+      "mask_selection_rationale": "Left fixed-wall patch, separated from the table, curtain seam, visible robot, and task objects.",
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "mask_shape_hw": [
+        192,
+        320
+      ],
+      "native_history_conditioning_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nominal_relative_prediction_seconds": null,
+      "nominal_source_fps": 4.0,
+      "parent_human_review_applies_to_current_window": false,
+      "parent_human_review_path": null,
+      "parent_human_review_sha256": null,
+      "parent_human_task_ids": [],
+      "physical_site_independence_verified": false,
+      "physical_timing_verified": false,
+      "prediction_indices": null,
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant",
+      "scene_id": "assistant_observed_new_setup_shared_01",
+      "selected_view": 0,
+      "source_role": "official_new_setup_initial_snapshot",
+      "split": "dev",
+      "stage": "exploratory_development",
+      "start_idx": 0,
+      "static_camera_evidence": {
+        "frame_indices": [
+          0
+        ],
+        "geometrically_verified": false,
+        "kind": "single_snapshot_assumption",
+        "reference": "annotations/exploratory_initials/inputs/exploratory_0010_start0__input_sheet.png"
+      },
+      "swept_region_review": {
+        "calibrated_projection_available": false,
+        "generated_or_future_images_used": false,
+        "input_only": true,
+        "limitations": "Conservative visible patch; future robot shadows, occlusions, or camera movement are not geometrically excluded.",
+        "reviewer_type": "assistant"
+      },
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_axis_semantics": "Opposite native pose coordinate zero; no calibrated image-space direction or physical outcome claimed.",
+      "action_family": "opposite_native_x",
+      "action_guidance_validated": false,
+      "action_pair": {
+        "branch_labels": {
+          "a": "positive native x",
+          "b": "negative native x"
+        },
+        "calibrated_action_guidance_validated": false,
+        "constant_gripper": true,
+        "endpoint_xyz_delta_a": [
+          0.030000000000000027,
+          0.0,
+          0.0
+        ],
+        "endpoint_xyz_delta_b": [
+          -0.030000000000000027,
+          0.0,
+          0.0
+        ],
+        "explicit_workspace_clipping_applied": false,
+        "family": "opposite_native_x",
+        "max_normalized_difference": 0.2337426010191389,
+        "normalized_a": [
+          [
+            -0.23999110380394617,
+            0.01774290797961564,
+            0.1946380869835298,
+            -0.9980864020268705,
+            0.14920281378285916,
+            0.019265537187099335,
+            -1.0
+          ],
+          [
+            -0.2107732786765537,
+            0.01774290797961564,
+            0.1946380869835298,
+            -0.9980864020268705,
+            0.14920281378285916,
+            0.019265537187099335,
+            -1.0
+          ],
+          [
+            -0.18155545354916136,
+            0.01774290797961564,
+            0.1946380869835298,
+            -0.9980864020268705,
+            0.14920281378285916,
+            0.019265537187099335,
+            -1.0
+          ],
+          [
+            -0.152337628421769,
+            0.01774290797961564,
+            0.1946380869835298,
+            -0.9980864020268705,
+            0.14920281378285916,
+            0.019265537187099335,
+            -1.0
+          ],
+          [
+            -0.12311980329437666,
+            0.01774290797961564,
+            0.1946380869835298,
+            -0.9980864020268705,
+            0.14920281378285916,
+            0.019265537187099335,
+            -1.0
+          ]
+        ],
+        "normalized_b": [
+          [
+            -0.23999110380394617,
+            0.01774290797961564,
+            0.1946380869835298,
+            -0.9980864020268705,
+            0.14920281378285916,
+            0.019265537187099335,
+            -1.0
+          ],
+          [
+            -0.2692089289313385,
+            0.01774290797961564,
+            0.1946380869835298,
+            -0.9980864020268705,
+            0.14920281378285916,
+            0.019265537187099335,
+            -1.0
+          ],
+          [
+            -0.29842675405873087,
+            0.01774290797961564,
+            0.1946380869835298,
+            -0.9980864020268705,
+            0.14920281378285916,
+            0.019265537187099335,
+            -1.0
+          ],
+          [
+            -0.3276445791861232,
+            0.01774290797961564,
+            0.1946380869835298,
+            -0.9980864020268705,
+            0.14920281378285916,
+            0.019265537187099335,
+            -1.0
+          ],
+          [
+            -0.35686240431351557,
+            0.01774290797961564,
+            0.1946380869835298,
+            -0.9980864020268705,
+            0.14920281378285916,
+            0.019265537187099335,
+            -1.0
+          ]
+        ],
+        "orientation_wrap": false,
+        "requested_a": [
+          [
+            0.4627542197704315,
+            0.005270528141409159,
+            0.4513084888458252,
+            -3.131368735351191,
+            0.0027902332789269124,
+            -0.022549901358069238,
+            0.0
+          ],
+          [
+            0.4702542197704315,
+            0.005270528141409159,
+            0.4513084888458252,
+            -3.131368735351191,
+            0.0027902332789269124,
+            -0.022549901358069238,
+            0.0
+          ],
+          [
+            0.47775421977043153,
+            0.005270528141409159,
+            0.4513084888458252,
+            -3.131368735351191,
+            0.0027902332789269124,
+            -0.022549901358069238,
+            0.0
+          ],
+          [
+            0.48525421977043154,
+            0.005270528141409159,
+            0.4513084888458252,
+            -3.131368735351191,
+            0.0027902332789269124,
+            -0.022549901358069238,
+            0.0
+          ],
+          [
+            0.49275421977043155,
+            0.005270528141409159,
+            0.4513084888458252,
+            -3.131368735351191,
+            0.0027902332789269124,
+            -0.022549901358069238,
+            0.0
+          ]
+        ],
+        "requested_b": [
+          [
+            0.4627542197704315,
+            0.005270528141409159,
+            0.4513084888458252,
+            -3.131368735351191,
+            0.0027902332789269124,
+            -0.022549901358069238,
+            0.0
+          ],
+          [
+            0.4552542197704315,
+            0.005270528141409159,
+            0.4513084888458252,
+            -3.131368735351191,
+            0.0027902332789269124,
+            -0.022549901358069238,
+            0.0
+          ],
+          [
+            0.4477542197704315,
+            0.005270528141409159,
+            0.4513084888458252,
+            -3.131368735351191,
+            0.0027902332789269124,
+            -0.022549901358069238,
+            0.0
+          ],
+          [
+            0.4402542197704315,
+            0.005270528141409159,
+            0.4513084888458252,
+            -3.131368735351191,
+            0.0027902332789269124,
+            -0.022549901358069238,
+            0.0
+          ],
+          [
+            0.4327542197704315,
+            0.005270528141409159,
+            0.4513084888458252,
+            -3.131368735351191,
+            0.0027902332789269124,
+            -0.022549901358069238,
+            0.0
+          ]
+        ],
+        "xyz_orientation_percentile_clipping": false
+      },
+      "allowed_observed_history": [
+        {
+          "decoded_rgb_sha256": "83fc36854bfe173e2d88241b19ce8d37c4a06df1bcc5311a41a78294f9d8b44d",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0012_start0__view0__frame0.png",
+          "image_sha256": "d98f76a9618b409c86daa768513bb28d5a3c0998516db880ec68ba39847e159a",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0012/0.mp4",
+          "source_video_sha256": "4309356c27a094862b567dc880385e69c762bffd3d9883d5603f6b191fd7d7d3",
+          "view_index": 0
+        },
+        {
+          "decoded_rgb_sha256": "a9e3a41e00e58da515364d4d9150ae4b7fa76ff611e8970bd5ed607d2bc66d21",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0012_start0__view1__frame0.png",
+          "image_sha256": "f2bcba949a57cbe86da1ecba56d952aaa362249571ca25a5d115895503f199ef",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0012/1.mp4",
+          "source_video_sha256": "75bd10b7c39de99cd38735faf7908f4b60abb8ca4ffa8674fbb9452cae275f86",
+          "view_index": 1
+        },
+        {
+          "decoded_rgb_sha256": "04f957316738cb1bb7d711c59f9097fe8b1474fd6357aa82bab38a8c80283bad",
+          "image_path": "annotations/exploratory_initials/inputs/exploratory_0012_start0__view2__frame0.png",
+          "image_sha256": "fa85ca50680df956bef1bd36e494e21ca076732a3b2c8fdac911d5315c102a5d",
+          "processed_frame_index": 0,
+          "source_video_path": "third_party/Ctrl-World/dataset_example/droid_new_setup/videos/val/0012/2.mp4",
+          "source_video_sha256": "f85e42daa2cdbe8696fe435b39920a7842ebc312d35c2b9bf9b16691834beac3",
+          "view_index": 2
+        }
+      ],
+      "annotation_path": "annotation/val/0012.json",
+      "annotation_sha256": "b7eb65635ff0bdc7da1ab8df04248d1ec6b96e6b184b166c59e87e19fde4a74d",
+      "assistant_subset_polygon": [
+        [
+          5,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          160
+        ],
+        [
+          5,
+          160
+        ]
+      ],
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "candidate_manifest": "annotations/exploratory_initials/candidates.jsonl",
+      "case_id": "exploratory_0012_start0",
+      "dataset_root": "third_party/Ctrl-World/dataset_example/droid_new_setup",
+      "episode_id": "0012",
+      "erosion_pixels": 2,
+      "factual_reference_indices": [],
+      "factual_reference_reason": "Official snapshot only; later images/states not consumed for target construction or factual evaluation.",
+      "factual_reference_validated": false,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "human_reviewed": false,
+      "initial_image_path": "annotations/exploratory_initials/inputs/exploratory_0012_start0__view0__frame0.png",
+      "initial_image_paths": [
+        "annotations/exploratory_initials/inputs/exploratory_0012_start0__view0__frame0.png",
+        "annotations/exploratory_initials/inputs/exploratory_0012_start0__view1__frame0.png",
+        "annotations/exploratory_initials/inputs/exploratory_0012_start0__view2__frame0.png"
+      ],
+      "initial_image_sha256": "d98f76a9618b409c86daa768513bb28d5a3c0998516db880ec68ba39847e159a",
+      "initial_image_sha256s": [
+        "d98f76a9618b409c86daa768513bb28d5a3c0998516db880ec68ba39847e159a",
+        "f2bcba949a57cbe86da1ecba56d952aaa362249571ca25a5d115895503f199ef",
+        "fa85ca50680df956bef1bd36e494e21ca076732a3b2c8fdac911d5315c102a5d"
+      ],
+      "initial_snapshot_evidence": {
+        "configuration_caveat": "Frame zero is our explicit exploratory choice. The stack demonstration configuration mentions start five; this is not a reproduction of that per-task configuration.",
+        "later_video_and_state_provenance_validated": false,
+        "loader_lines": [
+          94,
+          104,
+          111,
+          112,
+          128,
+          330,
+          336,
+          340,
+          342
+        ],
+        "loader_path": "third_party/Ctrl-World/scripts/rollout_interact_pi.py",
+        "loader_sha256": "cb270ebefdbe102ee78d3f6b1b0947345388d9d64a2403205515ffba66b38663",
+        "physical_recording_origin_independently_verified": false,
+        "readme_path": "third_party/Ctrl-World/readme.md",
+        "readme_sha256": "8240c328dfa3dbf8f24b641eb933f628f0366eaca7bd3248852189f771693278",
+        "verified_scope": "Official published initial-condition snapshot; same-index pose and image selection; loader permits start zero."
+      },
+      "input_overlay": "annotations/exploratory_initials/masks/exploratory_0012_start0__input_overlay.png",
+      "input_review_type": "assistant_visual_inspection_of_official_inputs_only",
+      "input_sheet": "annotations/exploratory_initials/inputs/exploratory_0012_start0__input_sheet.png",
+      "input_sheet_sha256": "d5937c185e47199f1179ab484d98f954a48a9b10031fc874947e2fd2583e1cfd",
+      "mask_coverage": 0.044596354166666664,
+      "mask_dtype": "uint8",
+      "mask_path": "annotations/exploratory_initials/masks/exploratory_0012_start0__view0__mask.npy",
+      "mask_png_path": "annotations/exploratory_initials/masks/exploratory_0012_start0__view0__mask.png",
+      "mask_review_type": "assistant_derived_exploratory_input_mask",
+      "mask_selection_rationale": "Left fixed-wall patch, separated from the table, curtain seam, visible robot, and task objects.",
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "mask_shape_hw": [
+        192,
+        320
+      ],
+      "native_history_conditioning_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nominal_relative_prediction_seconds": null,
+      "nominal_source_fps": 4.0,
+      "parent_human_review_applies_to_current_window": false,
+      "parent_human_review_path": null,
+      "parent_human_review_sha256": null,
+      "parent_human_task_ids": [],
+      "physical_site_independence_verified": false,
+      "physical_timing_verified": false,
+      "prediction_indices": null,
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant",
+      "scene_id": "assistant_observed_new_setup_shared_01",
+      "selected_view": 0,
+      "source_role": "official_new_setup_initial_snapshot",
+      "split": "dev",
+      "stage": "exploratory_development",
+      "start_idx": 0,
+      "static_camera_evidence": {
+        "frame_indices": [
+          0
+        ],
+        "geometrically_verified": false,
+        "kind": "single_snapshot_assumption",
+        "reference": "annotations/exploratory_initials/inputs/exploratory_0012_start0__input_sheet.png"
+      },
+      "swept_region_review": {
+        "calibrated_projection_available": false,
+        "generated_or_future_images_used": false,
+        "input_only": true,
+        "limitations": "Conservative visible patch; future robot shadows, occlusions, or camera movement are not geometrically excluded.",
+        "reviewer_type": "assistant"
+      },
+      "translation_magnitude_m": 0.03
+    }
+  ],
+  "created_utc": "2026-11-02T01:48:19.022063+00:00",
+  "holdout_consumed": false,
+  "human_review_scope": "Parent human reviews remain restricted to their original task images; all additional judgments are assistant-derived.",
+  "input_reviewer_type": "assistant",
+  "normalization_statistics_sha256": "1e6fa202c87d6295f8b988dfd2764dec88796c910846cecdf684670fb818f208",
+  "physical_site_independence_verified": false,
+  "schema_version": 1,
+  "source_role": "official_new_setup_initial_snapshot",
+  "upstream_revision": "99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d"
+}

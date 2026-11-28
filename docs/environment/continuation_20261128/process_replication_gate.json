@@ -1,0 +1,23 @@
+{
+  "changed_config_fields": [
+    "process_repetition",
+    "study_role",
+    "reference_completed_run",
+    "reference_completed_run_sha256"
+  ],
+  "cumulative_reservations_after_replication": 9.0,
+  "decision": "one independent fresh process with identical scientific settings and source",
+  "first_job_allocated_seconds": 441,
+  "first_job_estimated_su": 16.5375,
+  "holdout_consumed": false,
+  "independent_audit_sha256": "0bb96922c7195e45707878cd217c38a582e94c71e53b9df4e1b334f660e1cc12",
+  "latent_linearity_residual_unresolved": true,
+  "new_gpu_reservation_hours": 0.5,
+  "reference_metadata_validated_by": "this parent audit; descriptive fields are not enforced by the diagnostic runner",
+  "replication_config": "configs/milestone2/guidance_diagnostic_strict_process_repeat_20261128.yaml",
+  "run_id": "guidance_diagnostic_strict_retry_20261128_1db5cd58472334106183",
+  "run_sha256": "abd152b4ffa33873a931f08d14ad303f5a064536cfd1d3154ad1abad5e9b42be",
+  "scientific_settings_unchanged": true,
+  "source_digest": "3ef508f5975fb0ae648ace079c23d8ca73b95656158c7c0277006dd634413519",
+  "status": "passed"
+}

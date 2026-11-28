@@ -1,0 +1,66 @@
+{
+  "artifact_type": "development_locality_pilot_figures",
+  "blinded_review_identity_key": "/home/shig/CS689Zhengzhong/docs/environment/pilot_analysis/figures/blinded_review/identity_key.json",
+  "blinded_review_tasks": "/home/shig/CS689Zhengzhong/docs/environment/pilot_analysis/figures/blinded_review/review_tasks.json",
+  "blinding_seed": 689,
+  "compact_contact_sheet_selection": {
+    "case_id": "official_899_start8",
+    "future_slot": 4,
+    "mask_overlay": "Contour on initial image only; generated images unmarked",
+    "seed": 0,
+    "selected_view": 1,
+    "selection_rule": "Prespecified case899 seed0; no metric-rank selection"
+  },
+  "gallery_files": [
+    "official_1799_start23__seed0.png",
+    "official_18599_start14__seed0.png",
+    "official_899_start8__seed0.png"
+  ],
+  "gallery_selection": [
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "selected_view": 0,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "selected_view": 0,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "selected_view": 1,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    }
+  ],
+  "independent_human_output_review": "pending",
+  "interpretation": "Image-change diagnostics are not action adherence; declared scenes are not established independent physical setups",
+  "outputs": {
+    "blinded_review/identity_key.json": "4cf97ebf5c4d31a1aafdbcda0d50f06c0771e716a1e873880be57c901c02e9a6",
+    "blinded_review/review_001.png": "b35792f4c2448edb3de1aeed8f1697950efb7ce335df4133af57225ef07d2951",
+    "blinded_review/review_002.png": "1ad3accb59cbaa4c11f0d964966219cc8de78432f959845819f25507c1d06e00",
+    "blinded_review/review_003.png": "7fa3229baab0fe297c6e7fdabbc89e23e40ccad56874b011b478e8627ab8ec67",
+    "blinded_review/review_004.png": "8de4b4afa1c4f7f54c4f746534682f6fae0038e6733e1f2bf8902e92985f36ef",
+    "blinded_review/review_005.png": "7389f8e032e2f0dfec82d143487250f38e560572ed16a54620ed67dab2f9b72e",
+    "blinded_review/review_006.png": "2613b1bcb5b6b05bfa01e33a3f23d546309376076b9c63ace6afa897cb6533bb",
+    "blinded_review/review_007.png": "f28b6537e06b4fc629d1d5a35b0b1664b51b58ebc2f6e3d75a992e5762e356f2",
+    "blinded_review/review_008.png": "1f24da60843066d8aed1e9d73efdd3e545d1e803f7da6cc5902670180c44912e",
+    "blinded_review/review_009.png": "5af5a5f0264c59b70077141e6e024cecc69e41647e476bb394da215b2aab6dee",
+    "blinded_review/review_tasks.json": "cbb548b01866fcba8209eec0fda14e9125ac5c7793a4b8dec23726298627ae24",
+    "official_1799_start23__seed0.png": "8a1aeecbcf066290da0995c45c865f85586cd573ae86d60f8cda0281d3a9b888",
+    "official_18599_start14__seed0.png": "e66ca590ad4d64927a029974a1c68f149834f0e9b07b6f7f4524ae8fbc10e17d",
+    "official_899_start8__seed0.png": "65c85190c43358fd15bc2ed5edb8e8507ed999089d57937787bb872fc2349ceb",
+    "pilot_comparison.tex": "649859922dde22d14024a5363e432c78f571f79585499cab55f3ab436d5ab455",
+    "pilot_contact_sheet.png": "c2dd9f7ac5054373f8fe604bf27bf806cec3fb3fe5954252ffc55f62bea7d970",
+    "pilot_metrics.pdf": "16b21aa487d71a7dfc8c7476481b97155387cec16aa7e64fb6b958c022d5e6c2",
+    "pilot_metrics.png": "d30294122d852ce40d556e48ca404618722844b3041ccf769a0d47b6c78b9aea",
+    "pilot_stability_change.pdf": "4fc283a539c34500020e76b3ed862cacb4605773e25807b1f109b4ef1a53fa62",
+    "pilot_stability_change.png": "a3899b56a52a03d1d8122e4f6c330163bf47483f31ebf1316c1c4ff0db0b699c"
+  },
+  "source_summary": "/home/shig/CS689Zhengzhong/docs/environment/pilot_analysis/summary.json",
+  "source_summary_sha256": "b2ec4ff3d0a8ccd65ee48e8ed9a18c82cbb97d23ed882fd960c33e69ca9164ca",
+  "stability_plot_code_sha256": "1e3148e6619057cf54e2ce75d3d4a09f149683f22d8c76f748708c6789f5f7f7"
+}

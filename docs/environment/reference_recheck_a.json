@@ -1,0 +1,255 @@
+{
+  "kind": "primary_source_bibliography_recheck",
+  "reviewer": "Codex reference verification agent /root/verify_references_a",
+  "checked_local_date": "2026-11-01",
+  "timezone": "America/Chicago",
+  "scope": [
+    "irasim2025",
+    "ctrlworld2026",
+    "droid2024",
+    "titan2025",
+    "lpips2018"
+  ],
+  "status": "all_five_works_exist_and_author_spellings_verified",
+  "note": "This audit verifies bibliographic identity and publication metadata, not empirical claims or experimental validity. Live web records were consulted; indexed publisher content was used when direct CVF requests returned HTTP403.",
+  "entries": [
+    {
+      "key": "irasim2025",
+      "exists": true,
+      "title": "IRASim: A Fine-Grained World Model for Robot Manipulation",
+      "authors": [
+        "Fangqi Zhu",
+        "Hongtao Wu",
+        "Song Guo",
+        "Yuxiao Liu",
+        "Chilam Cheang",
+        "Tao Kong"
+      ],
+      "author_spellings_match": true,
+      "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "year": 2025,
+      "pages": "9834--9844",
+      "month": "October",
+      "sources": [
+        {
+          "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_IRASim_A_Fine-Grained_World_Model_for_Robot_Manipulation_ICCV_2025_paper.html",
+          "kind": "publisher_page_indexed_content",
+          "supports": [
+            "title",
+            "all_authors",
+            "venue",
+            "year",
+            "pages"
+          ]
+        },
+        {
+          "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhu_IRASim_A_Fine-Grained_World_Model_for_Robot_Manipulation_ICCV_2025_paper.pdf",
+          "kind": "publisher_paper",
+          "supports": [
+            "title",
+            "all_authors",
+            "starting_page"
+          ]
+        }
+      ],
+      "recommendations": [
+        "Add pages={9834--9844}.",
+        "Use the publisher page as bibliography URL.",
+        "The older arXiv 2406.14540 title differs; retain the verified final ICCV title."
+      ],
+      "misspellings_found": []
+    },
+    {
+      "key": "ctrlworld2026",
+      "exists": true,
+      "title": "Ctrl-World: A Controllable Generative World Model for Robot Manipulation",
+      "authors": [
+        "Yanjiang Guo",
+        "Lucy Xiaoyang Shi",
+        "Jianyu Chen",
+        "Chelsea Finn"
+      ],
+      "author_spellings_match": true,
+      "venue": "International Conference on Learning Representations",
+      "year": 2026,
+      "arxiv": "2510.10125",
+      "arxiv_first_posted_year": 2025,
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0ae94013da7cd459402fd77874e09ee3-Abstract-Conference.html",
+          "kind": "official_proceedings",
+          "supports": [
+            "title",
+            "venue",
+            "year",
+            "authors_with_second_author_short_form"
+          ]
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0ae94013da7cd459402fd77874e09ee3-Paper-Conference.pdf",
+          "kind": "published_final_pdf",
+          "supports": [
+            "title",
+            "full_author_names",
+            "ICLR2026_publication_header"
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/2510.10125v3",
+          "kind": "primary_preprint",
+          "supports": [
+            "title",
+            "full_author_names",
+            "arxiv_id",
+            "first_posted_year"
+          ]
+        }
+      ],
+      "recommendations": [
+        "Keep full author name Lucy Xiaoyang Shi, printed in the final published PDF; proceedings website short form Lucy Shi is not a spelling error.",
+        "Use official proceedings URL for the proceedings citation.",
+        "The optional first-posted preprint note can be removed from the formatted proceedings entry for consistent CVPR style; retain arXiv ID in metadata if desired."
+      ],
+      "misspellings_found": []
+    },
+    {
+      "key": "droid2024",
+      "exists": true,
+      "title": "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset",
+      "authors_checked": "All 98 authors compared programmatically in order with a fresh official RSS HTML fetch; exact match after whitespace and TeX-accent normalization.",
+      "author_count": 98,
+      "author_spellings_match": true,
+      "sixth_author": "Siddharth Karamcheti",
+      "venue": "Proceedings of Robotics: Science and Systems",
+      "year": 2024,
+      "month": "July",
+      "address": "Delft, Netherlands",
+      "doi": "10.15607/RSS.2024.XX.120",
+      "sources": [
+        {
+          "url": "https://www.roboticsproceedings.org/rss20/p120.html",
+          "kind": "official_proceedings_and_BibTeX",
+          "supports": [
+            "title",
+            "all_98_author_names",
+            "venue",
+            "year",
+            "month",
+            "address",
+            "doi"
+          ],
+          "fresh_html_sha256": "c4c340e7102b2564683f31abc8933e23d7e8eaa224ea751024e6e541dfcbb0b4"
+        }
+      ],
+      "recommendations": [
+        "Preserve the full verified author metadata in references.bib or a separate canonical bibliography.",
+        "Keep Siddharth Karamcheti, correcting the original proposal's S. Singh error in the new report.",
+        "If a compact displayed reference uses et al., record the display abbreviation separately from full author metadata; do not substitute or invent names."
+      ],
+      "misspellings_found": []
+    },
+    {
+      "key": "titan2025",
+      "exists": true,
+      "title": "TITAN-Guide: Taming Inference-Time Alignment for Guided Text-to-Video Diffusion Models",
+      "authors": [
+        "Christian Simon",
+        "Masato Ishii",
+        "Akio Hayakawa",
+        "Zhi Zhong",
+        "Shusuke Takahashi",
+        "Takashi Shibuya",
+        "Yuki Mitsufuji"
+      ],
+      "author_spellings_match": true,
+      "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "year": 2025,
+      "month": "October",
+      "pages": "16662--16671",
+      "arxiv": "2508.00289",
+      "sources": [
+        {
+          "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Simon_TITAN-Guide_Taming_Inference-Time_Alignment_for_Guided_Text-to-Video_Diffusion_Models_ICCV_2025_paper.html",
+          "kind": "publisher_page_indexed_content",
+          "supports": [
+            "publisher_title",
+            "all_authors",
+            "venue",
+            "year",
+            "pages",
+            "month"
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/2508.00289v1",
+          "kind": "primary_preprint",
+          "supports": [
+            "preprint_title_stylization",
+            "all_authors",
+            "ICCV2025_acceptance",
+            "arxiv_id"
+          ]
+        }
+      ],
+      "recommendations": [
+        "Use publisher title Alignment rather than the arXiv stylization AligNment in the proceedings entry.",
+        "Add pages={16662--16671}.",
+        "Use publisher URL and consistent proceedings booktitle."
+      ],
+      "misspellings_found": [],
+      "title_variant_note": "AligNment is an intentional arXiv title stylization, not evidence of a misspelled or nonexistent paper."
+    },
+    {
+      "key": "lpips2018",
+      "exists": true,
+      "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
+      "authors": [
+        "Richard Zhang",
+        "Phillip Isola",
+        "Alexei A. Efros",
+        "Eli Shechtman",
+        "Oliver Wang"
+      ],
+      "author_spellings_match": true,
+      "venue": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "year": 2018,
+      "month": "June",
+      "pages": "586--595",
+      "arxiv": "1801.03924",
+      "sources": [
+        {
+          "url": "https://openaccess.thecvf.com/content_cvpr_2018/html/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.html",
+          "kind": "publisher_page_indexed_content",
+          "supports": [
+            "title",
+            "all_authors",
+            "venue",
+            "year",
+            "pages",
+            "month"
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/1801.03924v2",
+          "kind": "primary_preprint",
+          "supports": [
+            "title",
+            "all_authors",
+            "CVPR2018_acceptance",
+            "arxiv_id"
+          ]
+        }
+      ],
+      "recommendations": [
+        "Existing title, names, year and page range are correct.",
+        "Use the publisher URL for consistency; retain the historical official booktitle IEEE Conference on Computer Vision and Pattern Recognition (CVPR)."
+      ],
+      "misspellings_found": []
+    }
+  ],
+  "proposed_changed_bibtex": {
+    "irasim2025": "@inproceedings{irasim2025,\n  author = {Fangqi Zhu and Hongtao Wu and Song Guo and Yuxiao Liu and Chilam Cheang and Tao Kong},\n  title = {{IRASim}: A Fine-Grained World Model for Robot Manipulation},\n  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},\n  year = {2025},\n  month = {October},\n  pages = {9834--9844},\n  url = {https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_IRASim_A_Fine-Grained_World_Model_for_Robot_Manipulation_ICCV_2025_paper.html}\n}",
+    "ctrlworld2026": "@inproceedings{ctrlworld2026,\n  author = {Yanjiang Guo and Lucy Xiaoyang Shi and Jianyu Chen and Chelsea Finn},\n  title = {{Ctrl-World}: A Controllable Generative World Model for Robot Manipulation},\n  booktitle = {International Conference on Learning Representations},\n  year = {2026},\n  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/0ae94013da7cd459402fd77874e09ee3-Abstract-Conference.html}\n}",
+    "titan2025": "@inproceedings{titan2025,\n  author = {Christian Simon and Masato Ishii and Akio Hayakawa and Zhi Zhong and Shusuke Takahashi and Takashi Shibuya and Yuki Mitsufuji},\n  title = {{TITAN-Guide}: Taming Inference-Time Alignment for Guided Text-to-Video Diffusion Models},\n  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},\n  year = {2025},\n  month = {October},\n  pages = {16662--16671},\n  url = {https://openaccess.thecvf.com/content/ICCV2025/html/Simon_TITAN-Guide_Taming_Inference-Time_Alignment_for_Guided_Text-to-Video_Diffusion_Models_ICCV_2025_paper.html}\n}"
+  }
+}

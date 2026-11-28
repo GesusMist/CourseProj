@@ -1,0 +1,28 @@
+{
+  "display_videos_redecoded": 6,
+  "factual_metrics_all_unavailable": true,
+  "factual_reference_arrays_absent": true,
+  "observed_frame_indices": [
+    0
+  ],
+  "opposite_native_x_controls_verified": true,
+  "pair_metadata_path": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_df65187a49d6b9719443/exploratory_0001_start0_seed0_B_anchor/pair.json",
+  "pair_metadata_sha256": "50d2e46a18b64ebe53260559b42ae68b5d5fba1de5024e581fd09f4d39126c0a",
+  "scope": "One completed snapshot pair only; campaign active, full validation pending",
+  "source_contract": {
+    "action_family": "opposite_native_x",
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "factual_reference_validated": false,
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  "source_digest": "ad031cb5c067c28a829d1e6ed4fc123acd5443bffc1b84c975ddc95f42fee85a",
+  "source_snapshot_sha256": "5ea6f2b59c0bb52455e453e84892ee1be1733bcd7b1a1c0b0e347e80ef2e8882",
+  "status": "passed"
+}

@@ -1,0 +1,152 @@
+{
+  "cached_case_seed_units": 6,
+  "campaigns": [
+    "pilot_a7a01624017344a5e44d",
+    "pilot_d423ed55c70ad62139ce",
+    "pilot_a2d00e0b7627c30764be"
+  ],
+  "first_correction_forward_scalar_checks": [
+    {
+      "comparisons": 84,
+      "exactly_equal": 84,
+      "max_absolute_difference": 0.0,
+      "scalar_fields": [
+        "loss_before_anchor",
+        "loss_before_anchor_a",
+        "loss_before_anchor_b",
+        "loss_before_pair",
+        "loss_before_total",
+        "branch0_latent_rms",
+        "branch1_latent_rms"
+      ],
+      "variant": "half"
+    },
+    {
+      "comparisons": 84,
+      "exactly_equal": 84,
+      "max_absolute_difference": 0.0,
+      "scalar_fields": [
+        "loss_before_anchor",
+        "loss_before_anchor_a",
+        "loss_before_anchor_b",
+        "loss_before_pair",
+        "loss_before_total",
+        "branch0_latent_rms",
+        "branch1_latent_rms"
+      ],
+      "variant": "quarter"
+    }
+  ],
+  "interpretation": "All cached arrays (including initial and factual RGB) match, and pre-correction scalar losses/RMS match; this does not prove backward numerical reproducibility",
+  "status": "matched",
+  "units": [
+    {
+      "all_cached_arrays_exactly_matched": true,
+      "array_hashes": {
+        "condition_latents": "2acb56c2089f2b09d8bed84932b74b94489c81aaea841056644fc4888ad384c9",
+        "factual_reference": "51f3d69ceb95ea6c3d00b203ed3345204fe71e666d35852e4d2827162f977503",
+        "frame_indices": "a6f83fe893bc1b0e3f395f09115266e18e302974d3236d77f2e111d2a88da56a",
+        "history_latents": "40cbaa9f15fa28e05a45f8c09c1244110abaf0dc96b76e947eabcf976e3787a4",
+        "hold_effective_poses": "2712d09d462eb4c568653d7e490964de19b43647c14972075cca4287ce983443",
+        "hold_requested_poses": "2dd17b1561b5356ca0baaddc6b3cfc42f538324a396e84a04804ceaa809bdfb6",
+        "initial": "330b0807c36417345e8f9044682e1b5545cef2cf96cb6002f20d735cfbe65752",
+        "mask": "858b97ac66ac9d373fb7071cbed7badd241e1a3ccf872e0070f68b9139c30d9d",
+        "raw_noise": "3d0504e349720b9f0496de2feb699dbb4555e26f2859e91c6998dd29afa0fa5a",
+        "reference_original_uint8": "abe221b59ee810690eb46d5be24080c31926ff6f74b37b7216ef5ea5999d247f",
+        "replay_effective_poses": "a51ec0e120c10cfe9a8db6b6868a484afceaf29f17b907b35ad550bdee17d25d",
+        "replay_requested_poses": "2da6c25b8395e4ea8e631f0e491297df73977506e16d64fae1e61400adee4fbb"
+      },
+      "case_seed": "official_1799_start23_seed0"
+    },
+    {
+      "all_cached_arrays_exactly_matched": true,
+      "array_hashes": {
+        "condition_latents": "b50a69b95b5dd0c51fa1873a2bcbc75725760d10f8337cd1b3a4fb34fbc3b089",
+        "factual_reference": "51f3d69ceb95ea6c3d00b203ed3345204fe71e666d35852e4d2827162f977503",
+        "frame_indices": "a6f83fe893bc1b0e3f395f09115266e18e302974d3236d77f2e111d2a88da56a",
+        "history_latents": "3b66baed9cadf75be3cd6b9c5551ff00b749a87130d5783bc5d647e3d2a3b3ed",
+        "hold_effective_poses": "2712d09d462eb4c568653d7e490964de19b43647c14972075cca4287ce983443",
+        "hold_requested_poses": "2dd17b1561b5356ca0baaddc6b3cfc42f538324a396e84a04804ceaa809bdfb6",
+        "initial": "330b0807c36417345e8f9044682e1b5545cef2cf96cb6002f20d735cfbe65752",
+        "mask": "858b97ac66ac9d373fb7071cbed7badd241e1a3ccf872e0070f68b9139c30d9d",
+        "raw_noise": "78d38c6ee81568df405ae18bd5fc0d3565af7d70a9f799ea0a88a30bc99b92d8",
+        "reference_original_uint8": "abe221b59ee810690eb46d5be24080c31926ff6f74b37b7216ef5ea5999d247f",
+        "replay_effective_poses": "a51ec0e120c10cfe9a8db6b6868a484afceaf29f17b907b35ad550bdee17d25d",
+        "replay_requested_poses": "2da6c25b8395e4ea8e631f0e491297df73977506e16d64fae1e61400adee4fbb"
+      },
+      "case_seed": "official_1799_start23_seed1"
+    },
+    {
+      "all_cached_arrays_exactly_matched": true,
+      "array_hashes": {
+        "condition_latents": "92b1ee1099da78594c391582dbc383ed58fbc26166cc4a91f7bc9a9aa5feb6f7",
+        "factual_reference": "6d3c1a20f4f6d97ece285ecd4d93e397d5699aaa1c2243f754be221103f6b33b",
+        "frame_indices": "be97587c88c572dd4aee15419694f99f70a47eec4076b48416a623d9041eb845",
+        "history_latents": "f39dca4535212f5ca5a0118be902364a27c79f23e24ad54cddb4ed0de098b31a",
+        "hold_effective_poses": "040f1a2a57b26c630af52524c84370578f7b5a10d950c9a77ba519e977f97d37",
+        "hold_requested_poses": "71ff26f90d5b5598e5b326a3d2445c8b66f5cfc08b0ebe644ab83f310b4878a1",
+        "initial": "1e60174ba328488eb4e1bea5ac4055def6cfbecf6169037d26090dfde6048c05",
+        "mask": "76d6f2bbc8f431c73b186dad6d5745a12637cb0828198af1cde1514b2e8243b1",
+        "raw_noise": "a2941b3709b487779ccc110e248e043698f5f1cf8b7d18eccec2f221758bc2b2",
+        "reference_original_uint8": "f9b9349a8cb24c9f4797e9f695b12e63d9b520e076878b04568117b91b1a0fe1",
+        "replay_effective_poses": "7fe8d2a0acf17a61741450c3b2008c47578c316799697e2b550291b12e7c62ad",
+        "replay_requested_poses": "8ef6bb286fbec7f2f255ebb0946f982b37ffd2450ee15766953ebb8f21ab38e1"
+      },
+      "case_seed": "official_18599_start14_seed0"
+    },
+    {
+      "all_cached_arrays_exactly_matched": true,
+      "array_hashes": {
+        "condition_latents": "8253314a4d03fa996090b3535de9bde6882288b3c87a5685adf6db52a8031590",
+        "factual_reference": "6d3c1a20f4f6d97ece285ecd4d93e397d5699aaa1c2243f754be221103f6b33b",
+        "frame_indices": "be97587c88c572dd4aee15419694f99f70a47eec4076b48416a623d9041eb845",
+        "history_latents": "4e0b5434941f09c5a501fe606c6194f0f99caf8c34f6be4efc7d4a7d0a3d75b2",
+        "hold_effective_poses": "040f1a2a57b26c630af52524c84370578f7b5a10d950c9a77ba519e977f97d37",
+        "hold_requested_poses": "71ff26f90d5b5598e5b326a3d2445c8b66f5cfc08b0ebe644ab83f310b4878a1",
+        "initial": "1e60174ba328488eb4e1bea5ac4055def6cfbecf6169037d26090dfde6048c05",
+        "mask": "76d6f2bbc8f431c73b186dad6d5745a12637cb0828198af1cde1514b2e8243b1",
+        "raw_noise": "c1bbc89b4c33118373d0a0353bab00c557f1e8e7e13dd30fed98356d4233c336",
+        "reference_original_uint8": "f9b9349a8cb24c9f4797e9f695b12e63d9b520e076878b04568117b91b1a0fe1",
+        "replay_effective_poses": "7fe8d2a0acf17a61741450c3b2008c47578c316799697e2b550291b12e7c62ad",
+        "replay_requested_poses": "8ef6bb286fbec7f2f255ebb0946f982b37ffd2450ee15766953ebb8f21ab38e1"
+      },
+      "case_seed": "official_18599_start14_seed1"
+    },
+    {
+      "all_cached_arrays_exactly_matched": true,
+      "array_hashes": {
+        "condition_latents": "739267455fdcd037a63101c50f7430190d8ab2de29c970b3d1b6a0105db96607",
+        "factual_reference": "473c25f4b80283e76eb6db821a693225fbca6f4065203361b3beb78d272a9c04",
+        "frame_indices": "fcf2b0ab0354f0cf76f4504f578dc0dc050c2f072f1e60470331196f7bdfef4d",
+        "history_latents": "1db31628c6f603774d21ae0bd70c83adcbfdb97bf78f2e14f3956b01e199e5f9",
+        "hold_effective_poses": "cfbdf1e465356cbaafd6eca615a3d4355eb08e36ea67b9566444c1d72bb11709",
+        "hold_requested_poses": "9d3e8ec6c579401be350fce4735e77757fc60a3e30e3a70f9d9ea43f3f4d388b",
+        "initial": "355c51a854446ac78e142f175f2cddffb58275f94712c8ed09818f32215d2c2f",
+        "mask": "6313e238198e362f606dbbc7afd1026558f0c3b5bb6fd574894ca32ac92d5dca",
+        "raw_noise": "888a9756421b0e57c6b35712a3bd584c01d6dab247c813176f549cb5e1e17586",
+        "reference_original_uint8": "5154c71d422742791d72d3a4b0b4ad907a51f43fa4354dc9135a71dde4ccc615",
+        "replay_effective_poses": "7e6d52bd90de894b541718a72776f8a205441d84d4c81097c16116105e390e0c",
+        "replay_requested_poses": "271eb0389a1bdf1ec9805f463f02605585d78d7733330c38b6d4d5731b569ed9"
+      },
+      "case_seed": "official_899_start8_seed0"
+    },
+    {
+      "all_cached_arrays_exactly_matched": true,
+      "array_hashes": {
+        "condition_latents": "28325be3ab6036b2a980927c8af869d611ce1ea1b01fa6bdfc153825444d3cd2",
+        "factual_reference": "473c25f4b80283e76eb6db821a693225fbca6f4065203361b3beb78d272a9c04",
+        "frame_indices": "fcf2b0ab0354f0cf76f4504f578dc0dc050c2f072f1e60470331196f7bdfef4d",
+        "history_latents": "466d8966f0c95d151ece256fb2a7870bd2b57bc842c5d295044cee308525397f",
+        "hold_effective_poses": "cfbdf1e465356cbaafd6eca615a3d4355eb08e36ea67b9566444c1d72bb11709",
+        "hold_requested_poses": "9d3e8ec6c579401be350fce4735e77757fc60a3e30e3a70f9d9ea43f3f4d388b",
+        "initial": "355c51a854446ac78e142f175f2cddffb58275f94712c8ed09818f32215d2c2f",
+        "mask": "6313e238198e362f606dbbc7afd1026558f0c3b5bb6fd574894ca32ac92d5dca",
+        "raw_noise": "e415fe159166110e70e7eeb135da0b5b2309074056fb15b82e96863dbc66ca2b",
+        "reference_original_uint8": "5154c71d422742791d72d3a4b0b4ad907a51f43fa4354dc9135a71dde4ccc615",
+        "replay_effective_poses": "7e6d52bd90de894b541718a72776f8a205441d84d4c81097c16116105e390e0c",
+        "replay_requested_poses": "271eb0389a1bdf1ec9805f463f02605585d78d7733330c38b6d4d5731b569ed9"
+      },
+      "case_seed": "official_899_start8_seed1"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "candidate_guidance_steps": [
+    30,
+    40
+  ],
+  "candidate_run_id": "pilot_0663059a0dd859e13d45",
+  "candidate_run_record_sha256_at_preflight": "d971e81a919ac8f1a5ba799ebc533e2422e74b19a31720b14998d9d599bf0b31",
+  "late_runner_wrapper_matches_repeat": true,
+  "numerical_core_subset_identical": true,
+  "only_guidance_setting_changed": "guidance_steps",
+  "original_method_case_seed_order_declared": true,
+  "reference_guidance_steps": [
+    30,
+    40,
+    45
+  ],
+  "reference_run_id": "pilot_a7a01624017344a5e44d",
+  "scope": "Archived numerical-core and declared schedule plan only; completed input/output checks remain pending",
+  "secondary_analysis_role": "Exploratory reference sensitivity using the same late outputs; no additional run/case count",
+  "secondary_reference": "pilot_0bf51c4b98cda6481e88",
+  "source_digest": "bc61e04a182fc9fc2d2e9feeb163a0d01a9836c2f2f9e531da9ee8decb3875b9",
+  "status": "passed"
+}

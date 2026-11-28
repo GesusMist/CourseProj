@@ -1,0 +1,578 @@
+{
+  "schema_version": 1,
+  "package_id": "motion_review_20261127",
+  "usage": "development_evaluation_only",
+  "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+  "tasks": [
+    {
+      "task_id": "frame_400bfb0de303b690",
+      "image_path": "frames/frame_400bfb0de303b690.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "7d5f0f78b59e3a722191117496c2f72e9da592fbc563cf4c0ff8efc2bfc5b7df"
+    },
+    {
+      "task_id": "frame_f3c124d7d9cce810",
+      "image_path": "frames/frame_f3c124d7d9cce810.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "7b3d2dfb7ae7143a2b3aafcdf9fee00cfb96727810d4c34dc10d718b2031db09"
+    },
+    {
+      "task_id": "frame_4cf7edb207f30efb",
+      "image_path": "frames/frame_4cf7edb207f30efb.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "a13f500e6bc81ee2a7b3e4e8db01b98816974bc68e50b5d608f53a34d37db8d2"
+    },
+    {
+      "task_id": "frame_4589a5e33d50d90d",
+      "image_path": "frames/frame_4589a5e33d50d90d.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "6ac482abea9328cb61ba037723ec76ceb07ab5d076216e5f48ed5508fee6f6ab"
+    },
+    {
+      "task_id": "frame_82ac4f5e7bbb959d",
+      "image_path": "frames/frame_82ac4f5e7bbb959d.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "d54017058afdf165b21fe837967384f5c9cdfe79cbdc9401adce171bd444899a"
+    },
+    {
+      "task_id": "frame_631deac4f7604da7",
+      "image_path": "frames/frame_631deac4f7604da7.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "5a0cceb8bd9a268ac3cd6d68461161122a0d70e5686e129e0f8f802bcfba2dd3"
+    },
+    {
+      "task_id": "frame_1c20d37fd57d56ff",
+      "image_path": "frames/frame_1c20d37fd57d56ff.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "d5add4d79ff3a974132a33f00929a04a60337a8b24bc5c960853ca6246564e5d"
+    },
+    {
+      "task_id": "frame_ae83e0188c2cef8a",
+      "image_path": "frames/frame_ae83e0188c2cef8a.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "d68e2b3e5fdee8377fda61a76a134fe1a95c0e4e5c9de2652d30085083d59480"
+    },
+    {
+      "task_id": "frame_09feefee956a9b70",
+      "image_path": "frames/frame_09feefee956a9b70.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "3a0cf01e38fa2201bbd1e7a0adfe566273437ec437fa938670568e3d9346ba74"
+    },
+    {
+      "task_id": "frame_4dd5ca179d12e9c1",
+      "image_path": "frames/frame_4dd5ca179d12e9c1.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "eb530cc8edf42e9a138b647096d004ba184c2eca3919bce1a373fd2c936d1503"
+    },
+    {
+      "task_id": "frame_bb5810fe54ff6812",
+      "image_path": "frames/frame_bb5810fe54ff6812.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "1ab016d3b678652d6f00ff4b90f66aa004f72f33313b0c309a12f03275f53bc3"
+    },
+    {
+      "task_id": "frame_01e64074d6e77e71",
+      "image_path": "frames/frame_01e64074d6e77e71.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "56f9fe81567e995686f9c0881273e743a645b05707e0ec77c5fa660e2d9683b8"
+    },
+    {
+      "task_id": "frame_f601a793cc8ca6c9",
+      "image_path": "frames/frame_f601a793cc8ca6c9.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "77c9c2b2e96aa7dbbdf5c6957a0abf378250ca45f1855cdd13e2dab9130bfd16"
+    },
+    {
+      "task_id": "frame_5bdaeb48c2c7a6da",
+      "image_path": "frames/frame_5bdaeb48c2c7a6da.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "de3da83bf566c2cadc26036b4918d8c4298be39e9a9e37961f604f2f0a157be7"
+    },
+    {
+      "task_id": "frame_82635fc7c5aa397b",
+      "image_path": "frames/frame_82635fc7c5aa397b.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "81f47e636bbb26506686492dee6f3b92974698af105e8a1063b4d8f83ae16c5f"
+    },
+    {
+      "task_id": "frame_aea39e1cf7824953",
+      "image_path": "frames/frame_aea39e1cf7824953.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "ffc0c154534a7db2c7b75426c1fe6fb335691374a6a7d7914d392d567fe554bf"
+    },
+    {
+      "task_id": "frame_309db970de4c6790",
+      "image_path": "frames/frame_309db970de4c6790.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "f2117b759b3a95bd09507b6edbcff54c67d72049d793bf16ab8e1b3832b40be3"
+    },
+    {
+      "task_id": "frame_ac108ea45d5720b2",
+      "image_path": "frames/frame_ac108ea45d5720b2.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "62de47efd1439c4dab38190c79af68492687bfba290e8ffd63417f9b4b8570c3"
+    },
+    {
+      "task_id": "frame_31a5c864cee03c27",
+      "image_path": "frames/frame_31a5c864cee03c27.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "b73b409b9ae7d54c914275a80d9881d05a0d4ffe918e678ccbc1b18af3273b16"
+    },
+    {
+      "task_id": "frame_0364ef9944acf0da",
+      "image_path": "frames/frame_0364ef9944acf0da.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "2bafb07971bdf30b9ebfe3506367dec19865cecdef22d4dceab08fd01510103d"
+    },
+    {
+      "task_id": "frame_a68729a92ba6f883",
+      "image_path": "frames/frame_a68729a92ba6f883.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "b74e87c0889ee8c0fd567d5536c83eb1b45b79c2566bf63dbcc11cf4905d8200"
+    },
+    {
+      "task_id": "frame_ae9b4bccef7cbab3",
+      "image_path": "frames/frame_ae9b4bccef7cbab3.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "47a29ab6e9d8a292638eb5e7e8f442d212612921ec757d6fce1da884a603d644"
+    },
+    {
+      "task_id": "frame_3476b7c4e74c5b0e",
+      "image_path": "frames/frame_3476b7c4e74c5b0e.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "22ca34acc02c1b6e4edb0b38b57e3e6bb61e8da33a20039284833f0d87453744"
+    },
+    {
+      "task_id": "frame_1b27b4011c49a408",
+      "image_path": "frames/frame_1b27b4011c49a408.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "243a57c15f0e70aa7b8f7082a112f99c5bf3bf3dd764292225dc4248fa5f672e"
+    },
+    {
+      "task_id": "frame_3e1c09f9133c32ca",
+      "image_path": "frames/frame_3e1c09f9133c32ca.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "7db02c0ae91dd2e90643a5be3d841ed4411a024a8c157476a8ade309b9e8f2e6"
+    },
+    {
+      "task_id": "frame_8d60786dfd55d38d",
+      "image_path": "frames/frame_8d60786dfd55d38d.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "8b6d8b8219bff389d6d12585be1328b4e5d2bd466128a5602367ba2b8b8f120b"
+    },
+    {
+      "task_id": "frame_1096e518d55f890d",
+      "image_path": "frames/frame_1096e518d55f890d.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "85f999c6b269d0495f7e4cb2c7dab7f02c79dd350974b28f9c09519f0405d1f8"
+    },
+    {
+      "task_id": "frame_03c149bb76a6442d",
+      "image_path": "frames/frame_03c149bb76a6442d.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "e4a226664762a44deb2b2f670167a191f8687b8d1d1cae45f1dae826513809f7"
+    },
+    {
+      "task_id": "frame_e1dec45fd58f4f29",
+      "image_path": "frames/frame_e1dec45fd58f4f29.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "cef19233d9c9a7ffcc4135d06a820ac11a54f67d4b0ec71d0eb05a9a5141aeb7"
+    },
+    {
+      "task_id": "frame_9ff3f85f60eae966",
+      "image_path": "frames/frame_9ff3f85f60eae966.png",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "usage": "development_evaluation_only",
+      "landmark_definition": "Center of the visible gripper jaws/pinch region. Use the same anatomical point across images; mark ambiguous if this point cannot be identified reliably. Do not click the arm wrist or an expected target location.",
+      "review_status": "unreviewed",
+      "visibility": null,
+      "gripper_xy": null,
+      "uncertainty_radius_pixels": null,
+      "multiple_grippers": null,
+      "notes": "",
+      "reviewer": null,
+      "reviewed_at": null,
+      "image_sha256": "f6bde85acc5583910f5583e816e17fae8d85c8ca9dd1dd0c9cbd5a5de31c6e11"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "assistant_document_layout_review_not_human_approval",
+  "reviewed_utc": "2026-11-02T01:37:35.005301+00:00",
+  "pdf_sha256": "eae5a0ddd5cb20d42a491be080f88af67a8a7ceb8dd516668469f790c2c74512",
+  "pages": 4,
+  "all_pages_inspected": true,
+  "checks": {
+    "four_required_sections": true,
+    "references_resolved": true,
+    "no_overflow_or_clipping": true,
+    "table_readable": true,
+    "figures_readable": true,
+    "plot_y_label_unclipped": true,
+    "negative_result_and_limitations_explicit": true,
+    "cpu_count_124_confirmed": true,
+    "author_review_required": true
+  },
+  "human_review": "unreviewed",
+  "rendered_pages": [
+    {
+      "path": "build/rendered/page-1.png",
+      "sha256": "bf1c37c17246f90fd6362716c478e1952ddd0247641a414c0c3446e6b7c43442"
+    },
+    {
+      "path": "build/rendered/page-2.png",
+      "sha256": "7261ae850e738b9cd05134d987b4de69c7a400ae68e1a54f5e1233055870e93b"
+    },
+    {
+      "path": "build/rendered/page-3.png",
+      "sha256": "7c6ea98a837166e861cdbbfccdbc304d409a6949e65f9d839e182743d81da997"
+    },
+    {
+      "path": "build/rendered/page-4.png",
+      "sha256": "280aadf74efa8dbfc6483218940274aa88342ffce2df524731b2c3b31c6fcc0b"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "kind": "primary_source_reference_recheck",
+  "reviewer": "Codex assistant /root/verify_references_b",
+  "observed_utc": "2026-11-02T05:16:32.130210+00:00",
+  "user_facing_review_date": "2026-11-01",
+  "user_timezone": "America/Chicago",
+  "scope": "Five assigned references and directly attributed literature claims; no experiment or report edits",
+  "status": "passed_with_publication_metadata_updates",
+  "missing_or_nonexistent_references": [],
+  "author_or_title_misspellings_found": [],
+  "records": [
+    {
+      "key": "coco2026",
+      "title": "Overcoming Statistical Bias in Action-Controllable World Models",
+      "authors": [
+        "Yuhong Shi",
+        "Zhenhao Chu",
+        "Jie Wei",
+        "Jun Hao",
+        "Jianyi Liu",
+        "Jingwen Fu"
+      ],
+      "year": 2026,
+      "arxiv": "2608.04653v1",
+      "type": "misc",
+      "status": "identity_title_authors_year_version_verified",
+      "sources": [
+        "https://arxiv.org/abs/2608.04653v1",
+        "https://arxiv.org/html/2608.04653v1"
+      ],
+      "claim_check": "Statistical action-conditioning shortcuts and training-time counterfactual consistency constraints supported; this paper is not evidence of failures in our checkpoint.",
+      "corrections": []
+    },
+    {
+      "key": "worldforge2026",
+      "title": "Taming Video Models for 3D and 4D Generation via Zero-Shot Camera Control",
+      "authors": [
+        "Chenxi Song",
+        "Yanming Yang",
+        "Tong Zhao",
+        "Ruibo Li",
+        "Chi Zhang"
+      ],
+      "year": 2026,
+      "arxiv": "2509.15130v3",
+      "type": "inproceedings",
+      "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "month": "June",
+      "pages": "40352--40363",
+      "status": "identity_title_authors_year_venue_pages_version_verified",
+      "sources": [
+        "https://arxiv.org/abs/2509.15130v3",
+        "https://worldforge-agi.github.io/",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Song_Taming_Video_Models_for_3D_and_4D_Generation_via_Zero-Shot_CVPR_2026_paper.html"
+      ],
+      "claim_check": "Training-free intra-step camera-motion refinement supported.",
+      "corrections": [
+        "Add official publisher page range 40352--40363 and month June.",
+        "Use the CVPR publisher record as publication URL; retain arXiv v3 only as provenance if desired.",
+        "The title begins Taming Video Models; WorldForge is the method name, not a missing title prefix."
+      ]
+    },
+    {
+      "key": "wmreward2026",
+      "title": "Inference-time Physics Alignment of Video Generative Models with Latent World Models",
+      "authors": [
+        "Jianhao Yuan",
+        "Xiaofeng Zhang",
+        "Felix Friedrich",
+        "Nicolas Beltran-Velez",
+        "Melissa Hall",
+        "Reyhane Askari-Hemmat",
+        "Xiaochuang Han",
+        "Nicolas Ballas",
+        "Michal Drozdzal",
+        "Adriana Romero-Soriano"
+      ],
+      "year": 2026,
+      "arxiv": "2601.10553v2",
+      "type": "inproceedings",
+      "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "month": "June",
+      "pages": "16118--16129",
+      "status": "identity_title_authors_year_venue_pages_version_verified",
+      "sources": [
+        "https://arxiv.org/abs/2601.10553v2",
+        "https://arxiv.org/html/2601.10553v2",
+        "https://github.com/facebookresearch/WMReward",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Inference-time_Physics_Alignment_of_Video_Generative_Models_with_Latent_World_CVPR_2026_paper.html"
+      ],
+      "claim_check": "Uses pretrained VJEPA-2 as a physics reward and requires no further training. Do not describe it as training a new reward model for this method.",
+      "corrections": [
+        "Update @misc arXiv-only citation to @inproceedings CVPR2026, pages16118--16129, month June.",
+        "Use official title capitalization Inference-time; exact names agree across arXiv and CVF."
+      ]
+    },
+    {
+      "key": "twin2026",
+      "title": "Twin Rollouts: Noise-Coupled Counterfactual Branching in Interactive Video World Models",
+      "authors": [
+        "Yu Ma",
+        "Hongli Shi",
+        "Xinran Xu"
+      ],
+      "year": 2026,
+      "arxiv": "2608.08982v1",
+      "type": "misc",
+      "status": "identity_title_authors_year_version_verified",
+      "sources": [
+        "https://arxiv.org/abs/2608.08982v1",
+        "https://arxiv.org/html/2608.08982v1"
+      ],
+      "claim_check": "Noise-coupled branching and Section3 small deterministic illustration supported; full interactive-video campaign is deferred. The HTML heading joins Branching/in due line rendering; bibliography correctly retains the space.",
+      "corrections": []
+    },
+    {
+      "key": "oneworld2026",
+      "title": "OneWorld: Learning Consistent Physics Across Actions in World Models",
+      "authors": [
+        "Ke He",
+        "Yichen Ding",
+        "Bin Yang"
+      ],
+      "year": 2026,
+      "arxiv": "2609.30946v1",
+      "type": "misc",
+      "status": "identity_title_authors_year_version_verified",
+      "sources": [
+        "https://arxiv.org/abs/2609.30946v1",
+        "https://arxiv.org/html/2609.30946v1"
+      ],
+      "claim_check": "Learned physical-mechanism interpreter and shared-evidence guidance supported; AppendixD.5 inference explicitly starts branches from independent Gaussian noise. The HTML heading line break is not a missing title space.",
+      "corrections": []
+    }
+  ],
+  "access_notes": [
+    "All five exact arXiv version pages and cited HTML method passages fetched successfully.",
+    "Official CVF HTML direct opens returned HTTP403. Their complete primary metadata/BibTeX records were retrieved through web search results. These are indexed primary publisher records, not third-party metadata.",
+    "CVPR2026 status also supported by WorldForge project page/arXiv acceptance comment and WMReward author repository."
+  ],
+  "input_sha256": {
+    "reports/milestone2/references.bib": "6e3fc09e96039bc1cbbbb1eebaa4a1254cccf63b97c33e300ada8bc85c45ca5d",
+    "projectproposal.tex": "834f114a0c524a3d856f35e00d5befe10afebda33568e29eda5bfd3748f6af75",
+    "docs/literature.md": "1c346ea6a792390a2ed5316df310d9c216f1fa97a81a0c4ecbf1629d2ce701c3"
+  },
+  "style_recommendations": [
+    "Let the chosen CVPR bibliography style control author display, numbering, capitalization and punctuation.",
+    "Retain complete correctly spelled author metadata; do not hand-insert et al. into the canonical BibTeX author list.",
+    "Use consistent CVPR/ICCV venue names and official page ranges for published entries; retain arXiv records for genuinely preprint-only works."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "kind": "verified_report_evidence_copies",
+  "files": [
+    {
+      "source": "docs/environment/pilot_analysis/figures/pilot_comparison.tex",
+      "report_path": "tables/pilot_comparison.tex",
+      "sha256": "649859922dde22d14024a5363e432c78f571f79585499cab55f3ab436d5ab455"
+    },
+    {
+      "source": "docs/environment/pilot_analysis/figures/pilot_contact_sheet.png",
+      "report_path": "figures/pilot_contact_sheet.png",
+      "sha256": "c2dd9f7ac5054373f8fe604bf27bf806cec3fb3fe5954252ffc55f62bea7d970"
+    },
+    {
+      "source": "docs/environment/pilot_analysis/summary.json",
+      "report_path": "evidence/pilot_summary.json",
+      "sha256": "b2ec4ff3d0a8ccd65ee48e8ed9a18c82cbb97d23ed882fd960c33e69ca9164ca"
+    },
+    {
+      "source": "docs/environment/pilot_matrix_validation.json",
+      "report_path": "evidence/pilot_matrix_validation.json",
+      "sha256": "4ac27f8e8633755f1abb896c6d82f5dc18fea2baffbec472d831113f6e072f00"
+    },
+    {
+      "source": "docs/environment/guidance_gate.json",
+      "report_path": "evidence/guidance_gate.json",
+      "sha256": "27201e9362db317f4ed0582a46dd72cdc8dbfacd546c1b785af70fd2194db892"
+    },
+    {
+      "source": "docs/environment/job_accounting.json",
+      "report_path": "evidence/pilot_job_accounting.json",
+      "sha256": "432e926ae9dc1f5e3d382488a1a85491d2f6a5d534b07cc7fa48abfc6aaa7345"
+    },
+    {
+      "source": "docs/environment/pilot_analysis/guidance_step_traces.csv",
+      "report_path": "evidence/guidance_step_traces.csv",
+      "sha256": "1ae97d817506f8ac819fe8acf46fa00955388450f5f415b5ac4c5a921e35ecb7"
+    },
+    {
+      "source": "docs/environment/pilot_analysis/figures/blinded_review/assistant_visual_review.json",
+      "report_path": "evidence/pilot_assistant_visual_review.json",
+      "sha256": "0a84716f9bc5e3c4ff93d92a45ba6645a6fb3d398f7f0a5e20cbdd19c6f2fed0"
+    },
+    {
+      "source": "docs/environment/pilot_analysis/figures/pilot_stability_change.pdf",
+      "report_path": "figures/pilot_stability_change.pdf",
+      "sha256": "4fc283a539c34500020e76b3ed862cacb4605773e25807b1f109b4ef1a53fa62"
+    },
+    {
+      "source": "docs/environment/pilot_analysis/figures/figure_manifest.json",
+      "report_path": "evidence/pilot_figure_manifest.json",
+      "sha256": "fde1b179c217a85d630f9189a55c331bebc4ce8ef52b8601964e8baeb0c91a1c"
+    },
+    {
+      "source": "docs/environment/pilot_analysis/assistant_visual_review_summary.json",
+      "report_path": "evidence/pilot_assistant_visual_review_summary.json",
+      "sha256": "98b4fe2bab8ed1d3a091c2b2e4d568b178796afb93358ff75175aeb877dc85cc"
+    },
+    {
+      "source": "docs/environment/milestone2_cpu_validation.json",
+      "report_path": "evidence/milestone2_cpu_validation.json",
+      "sha256": "6b777aba8780c7b06fbcbf278549d9d83228edef2df7112fb267f813540ce042"
+    }
+  ],
+  "human_output_review": "unreviewed"
+}

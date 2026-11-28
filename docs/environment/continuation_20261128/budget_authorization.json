@@ -1,0 +1,21 @@
+{
+  "account": "142684264336",
+  "authorization": "User: we have enough budget: about 9000 Sus, so continue; first pack ZIP. ZIP completed and verified before this change.",
+  "client_date": "2026-11-28",
+  "first_retry_cumulative_reserved_gpu_hours": 8.5,
+  "first_retry_hours": 0.5,
+  "first_retry_maximum_estimated_su": 67.5,
+  "holdout_authorized": false,
+  "live_balance_su": 9303.45,
+  "maximum_incremental_estimated_su": 270,
+  "maximum_new_reserved_gpu_hours": 2,
+  "observed_utc": "2026-11-28T09:31:18.796772+00:00",
+  "phase": 2,
+  "prior_account": "142684268708",
+  "prior_local_config_sha256": "d3bb81732c5f6727cd3820754f14f7e35819f210c431c91d5ab2240695923d7d",
+  "prior_reservation_cap_gpu_hours": 8,
+  "reservation_cap_gpu_hours": 10,
+  "updated_local_config_sha256": "4aecd96bb01ade548e212d772d7ea35e01cdd103642a396595e1107e922970de",
+  "verified_rate_su_per_hour": 135.0,
+  "zip_sha256": "45a1049cd4dd738ef38bb650cbfbc17b62186d061b7d93c6dd372e60c65e1f44"
+}

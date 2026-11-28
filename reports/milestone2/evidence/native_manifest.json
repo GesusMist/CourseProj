@@ -1,0 +1,60 @@
+{
+  "kind": "completed_native_smoke_report_snapshot",
+  "run_id": "2bd76594ca8e5b086ea8",
+  "slurm_job_id": "3227445",
+  "sources": [
+    {
+      "source": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/2bd76594ca8e5b086ea8/run.json",
+      "report_copy": "evidence/native_run.json",
+      "sha256": "81c3ed4869b49d0dd3aa272923069b10d0a3a671ab788f70f46d4fa21f704e2f"
+    },
+    {
+      "source": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/2bd76594ca8e5b086ea8/native_metrics.json",
+      "report_copy": "evidence/native_metrics.json",
+      "sha256": "4ca56c2534e4a16b21b9d2678689401ff5f196bff3b48d4ee7adef27bc2e0aa5"
+    },
+    {
+      "source": "docs/environment/native_review/summary.json",
+      "report_copy": "evidence/native_decoder_summary.json",
+      "sha256": "b8914f1b101f2a5a800f460638965df986458840efcf7f3956a6914c98a851ff"
+    },
+    {
+      "source": "docs/environment/native_review/decoder_future_slot_mae.csv",
+      "report_copy": "tables/decoder_future_slot_mae.csv",
+      "sha256": "25cacf1bf8cdbe57d2907e7039bc53f2ac1dccf0b57a03cb9cf75ba555431b3d"
+    },
+    {
+      "source": "manifests/jobs/3227445.json",
+      "report_copy": "evidence/native_job_accounting.json",
+      "sha256": "bfdee0e289f8a26899cfe2be73e6a68e67239f06bebc60a1c7223303753105ed"
+    },
+    {
+      "source": "manifests/assets.jsonl",
+      "report_copy": "evidence/assets.jsonl",
+      "sha256": "01dc3c0d263361589b751fce106a3f744a68b225e5c35136ac1226686418817e"
+    }
+  ],
+  "figure": {
+    "path": "figures/native_decoder_compact.png",
+    "sha256": "851a5819feb69e5458098e7ff995e0413283e6c49aae8048b9971094d2283859",
+    "view_index": 0,
+    "slots": [
+      1,
+      4
+    ],
+    "processed_frame_indices": [
+      9,
+      12
+    ],
+    "repeat": 0,
+    "selection_rule": "Fixed presentation subset: exterior1, first and last future slots; full gallery retains all views and slots",
+    "display": "Original uint8; generated FP32 rawVAE/2+0.5 clamped to [0,1], multiplied255 then uint8 truncation; no image resizing"
+  },
+  "human_review": "unreviewed",
+  "timing_scope": {
+    "encoding_seconds": "get_traj_info: replay video/state loading and VAE encoding 68 slots per view, not solely the initial conditioning image",
+    "native_forward_total_seconds": "forward_wm: latent pipeline plus legacy decoding of generated/reference frames",
+    "denoising_seconds": "Historical metric name: entire latent pipeline call, including conditioning preparation, added time IDs, scheduler setup, latent initialization, denoising loop and final hooks; not pure denoising-loop time"
+  },
+  "supports": "Native execution and decoder sensitivity only; not guidance gains or calibrated action correctness"
+}

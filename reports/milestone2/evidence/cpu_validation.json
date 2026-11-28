@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-11-01T01:43:57.216846+00:00",
+  "evidence_type": "cpu_software_validation_not_model_experiment",
+  "tests_run": 67,
+  "passed": 67,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful": true,
+  "log": "docs/environment/latest_cpu_validation.txt",
+  "gpu_inference_performed": false,
+  "harness_note": "Use a fresh TestLoader for each directory; an earlier combined discovery attempt stopped before running tests."
+}

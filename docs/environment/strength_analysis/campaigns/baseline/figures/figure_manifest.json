@@ -1,0 +1,65 @@
+{
+  "artifact_type": "development_locality_pilot_figures",
+  "blinded_review_identity_key": "/home/shig/CS689Zhengzhong/docs/environment/strength_analysis/campaigns/baseline/figures/blinded_review/identity_key.json",
+  "blinded_review_tasks": "/home/shig/CS689Zhengzhong/docs/environment/strength_analysis/campaigns/baseline/figures/blinded_review/review_tasks.json",
+  "blinding_seed": 689,
+  "compact_contact_sheet_selection": {
+    "case_id": "official_899_start8",
+    "future_slot": 4,
+    "mask_overlay": "Contour on initial image only; generated images unmarked",
+    "seed": 0,
+    "selected_view": 1,
+    "selection_rule": "Prespecified case899 seed0; no metric-rank selection"
+  },
+  "gallery_files": [
+    "official_1799_start23__seed0.png",
+    "official_18599_start14__seed0.png",
+    "official_899_start8__seed0.png"
+  ],
+  "gallery_selection": [
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "selected_view": 0,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "selected_view": 0,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "selected_view": 1,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    }
+  ],
+  "independent_human_output_review": "pending",
+  "interpretation": "Image-change diagnostics are not action adherence; declared scenes are not established independent physical setups",
+  "outputs": {
+    "blinded_review/identity_key.json": "4cf97ebf5c4d31a1aafdbcda0d50f06c0771e716a1e873880be57c901c02e9a6",
+    "blinded_review/review_001.png": "241a497c0e33b2220e6216e601a72ab12af461fffb5a523389fc0af0d46b934d",
+    "blinded_review/review_002.png": "610ab4a73825e4a41e0b0ff4d5183d57641d2941cc697328488fd62a56c3d09c",
+    "blinded_review/review_003.png": "de5f4d417d333842cf408a80e71bbfd2770cde73bd60b39384091720ad787ecd",
+    "blinded_review/review_004.png": "d9be36ef38496f7cb42fabaace88665a7dc756c075d17fb9ca1e84ae1845b876",
+    "blinded_review/review_005.png": "67ed0ba361620058aa0226832b8547766f4702145f49754bbecefec401e77d36",
+    "blinded_review/review_006.png": "ba0e321ffd581a3dc9beedac2344cf65ed83ba97c9d01993be0b8a0550614f92",
+    "blinded_review/review_007.png": "a713348a4fa522bbcd1f1ba41a67e7891536d53528aaeaa257fc7ddec266af41",
+    "blinded_review/review_008.png": "7b803f3ca7f220f1a8178e3010ad6d4dac43e1e51b9a6cf86c7ba9c11fcbaca0",
+    "blinded_review/review_009.png": "2eae35ab7c2fc5f22fb6d064c3268340edf76a0228b518502a2f3240d8d82160",
+    "blinded_review/review_tasks.json": "2ff4a24c800d9450f8e4b69435ffc962d0f4bf3b1d998f8523ffd4536f5f0eeb",
+    "official_1799_start23__seed0.png": "04d22289cd59085c1ee068e929b73c9067a265590a7e27d6bbc1b0d48e109051",
+    "official_18599_start14__seed0.png": "a85c5f48ac2ede35480bd8afca63215cfa8363dd87cd41e460c96d7553a52fcb",
+    "official_899_start8__seed0.png": "ef13296a48c75992d232f909309ec0f75b981f3f4c9c658457cb15cc0688f5ce",
+    "pilot_comparison.tex": "711e859efdfe6ded14130ca32706231a63bd2aad014ee2b2265d89dd51c431a0",
+    "pilot_contact_sheet.png": "c2dd9f7ac5054373f8fe604bf27bf806cec3fb3fe5954252ffc55f62bea7d970",
+    "pilot_metrics.pdf": "965df7dae71bb914d6f633e755fd4a72d8ee0b10fd1cc26f8ba87a4c4301ebc5",
+    "pilot_metrics.png": "d30294122d852ce40d556e48ca404618722844b3041ccf769a0d47b6c78b9aea",
+    "pilot_stability_change.pdf": "038103bdc463dab9c877a626c6f2413cc55d128e11e2b57e31eccdfd90a5c55c",
+    "pilot_stability_change.png": "a3899b56a52a03d1d8122e4f6c330163bf47483f31ebf1316c1c4ff0db0b699c"
+  },
+  "source_summary": "/home/shig/CS689Zhengzhong/docs/environment/strength_analysis/campaigns/baseline/summary.json",
+  "source_summary_sha256": "0a53cbe313c84ae93a176a4ef1db0e17237e40c70b7fc03a0ad98c583cb95ac0"
+}

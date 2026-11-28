@@ -1,0 +1,471 @@
+{
+  "analysis_source_sha256": "e574a468c9a66ea2b2b6cdb59ed7a1c7ec04cff8dadabb7d0b6dfc20714cddf0",
+  "audit_version": "post_selection_source_mask_v1",
+  "baseline_summary_changed": false,
+  "campaigns": [
+    {
+      "path": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d",
+      "run_id": "pilot_a7a01624017344a5e44d",
+      "run_metadata_sha256": "466df11c12259a90fabf29ade8368cafc206111d8784fec57f3f73c39fab1e91",
+      "source_snapshot_sha256": "e5ff9509c72e026190de5a6a628a23838f86db3561c839330fb4a71a6c4d1111"
+    }
+  ],
+  "case_equal_weight_mean_source_l1_rgb01": 0.004249470375712144,
+  "cohort_or_mask_changed": false,
+  "created_utc": "2026-11-02T02:06:54.350655+00:00",
+  "dependence": "Seed/method replicas are deduplicated by case, recorded source RGB, camera and fixed-mask identity. Multiple windows within an episode remain dependent. Scene labels do not establish independent physical sites; no confidence interval or causal attribution is reported.",
+  "episode_equal_weight_mean_source_l1_rgb01": 0.004249470375712144,
+  "episode_summaries": [
+    {
+      "case_ids": [
+        "official_1799_start23"
+      ],
+      "episode_id": "1799",
+      "mean_source_l1_rgb01": 0.0018957460133930723,
+      "scene_labels": [
+        "scene_1799"
+      ],
+      "unique_windows": 1
+    },
+    {
+      "case_ids": [
+        "official_18599_start14"
+      ],
+      "episode_id": "18599",
+      "mean_source_l1_rgb01": 0.007294002645046289,
+      "scene_labels": [
+        "scene_18599"
+      ],
+      "unique_windows": 1
+    },
+    {
+      "case_ids": [
+        "official_899_start8"
+      ],
+      "episode_id": "899",
+      "mean_source_l1_rgb01": 0.0035586624686970705,
+      "scene_labels": [
+        "scene_899"
+      ],
+      "unique_windows": 1
+    }
+  ],
+  "generated_images_used": false,
+  "input_validator_source_sha256": "fd329b13e9b3d1f944c2c442a029bf915c46222aa447af05f22eaf3da32d687a",
+  "interpretation": "Nonzero source changes can challenge an unaffected-region approximation. The measurement cannot identify exposure, shadows, physical motion, compression, or other causes, and does not establish counterfactual invariance.",
+  "masked_region_physical_cause_verified": false,
+  "measurement": "Mean absolute recorded future RGB minus recorded current RGB, over selected mask pixels and3 channels; original uint8 converted to RGB01 units; slots1\u20134 only.",
+  "recorded_episodes": 3,
+  "rows": [
+    {
+      "action_family": "opposite_native_x",
+      "case_id": "exploratory_0001_start0",
+      "episode_id": "0001",
+      "evaluation_scope": "post_selection_fixed_mask_diagnostic",
+      "factual_reference_validated": false,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mask_coverage": 0.044596354166666664,
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "masked_pixel_count": 2740,
+      "maximum_slot_source_l1_rgb01": null,
+      "mean_source_l1_rgb01": null,
+      "origins": [
+        {
+          "cohort": "/home/shig/CS689Zhengzhong/annotations/exploratory_initials/cohort.json",
+          "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+          "future_images_or_states_consumed": false,
+          "source_video_opened": false
+        }
+      ],
+      "per_slot_source_l1_rgb01": null,
+      "physical_site_independence_verified": false,
+      "scene_id": "assistant_observed_new_setup_shared_01",
+      "selected_view": 0,
+      "source_frame_indices": [
+        0
+      ],
+      "source_rgb_sha256": "963ed29f9ba0ddcb1bc5281f47ee4a5d8a4718d23630c266e2af98764bd9e7bb",
+      "source_role": "official_new_setup_initial_snapshot",
+      "start_idx": 0,
+      "status": "unavailable",
+      "unavailable_reason": "No validated recorded future: official initial snapshot only.",
+      "unit_id": "0d01710d4a8a0bd6afed2a5c828185f1738da2ac7c4d5bfa315fb31f07c9c3ed"
+    },
+    {
+      "action_family": "opposite_native_x",
+      "case_id": "exploratory_0007_start0",
+      "episode_id": "0007",
+      "evaluation_scope": "post_selection_fixed_mask_diagnostic",
+      "factual_reference_validated": false,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mask_coverage": 0.044596354166666664,
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "masked_pixel_count": 2740,
+      "maximum_slot_source_l1_rgb01": null,
+      "mean_source_l1_rgb01": null,
+      "origins": [
+        {
+          "cohort": "/home/shig/CS689Zhengzhong/annotations/exploratory_initials/cohort.json",
+          "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+          "future_images_or_states_consumed": false,
+          "source_video_opened": false
+        }
+      ],
+      "per_slot_source_l1_rgb01": null,
+      "physical_site_independence_verified": false,
+      "scene_id": "assistant_observed_new_setup_shared_01",
+      "selected_view": 0,
+      "source_frame_indices": [
+        0
+      ],
+      "source_rgb_sha256": "02294d8b2d939a1e94a1bd07c93c25e04a2152d4b554a36e042a2c7db65979cb",
+      "source_role": "official_new_setup_initial_snapshot",
+      "start_idx": 0,
+      "status": "unavailable",
+      "unavailable_reason": "No validated recorded future: official initial snapshot only.",
+      "unit_id": "41500490b1beed7d161133a12376587d31dd94cf39e74a743e66ee82ca95d493"
+    },
+    {
+      "action_family": "opposite_native_x",
+      "case_id": "exploratory_0008_start0",
+      "episode_id": "0008",
+      "evaluation_scope": "post_selection_fixed_mask_diagnostic",
+      "factual_reference_validated": false,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mask_coverage": 0.044596354166666664,
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "masked_pixel_count": 2740,
+      "maximum_slot_source_l1_rgb01": null,
+      "mean_source_l1_rgb01": null,
+      "origins": [
+        {
+          "cohort": "/home/shig/CS689Zhengzhong/annotations/exploratory_initials/cohort.json",
+          "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+          "future_images_or_states_consumed": false,
+          "source_video_opened": false
+        }
+      ],
+      "per_slot_source_l1_rgb01": null,
+      "physical_site_independence_verified": false,
+      "scene_id": "assistant_observed_new_setup_shared_01",
+      "selected_view": 0,
+      "source_frame_indices": [
+        0
+      ],
+      "source_rgb_sha256": "20d2e31a6e488859687c1cd708dcede1c02e9f5d0ebcbcef17bb1a2a2e194c5e",
+      "source_role": "official_new_setup_initial_snapshot",
+      "start_idx": 0,
+      "status": "unavailable",
+      "unavailable_reason": "No validated recorded future: official initial snapshot only.",
+      "unit_id": "95dd4f2bcc7f474dac58c94688a140bc4f933fd68fa5388a8aa379395c4dd9af"
+    },
+    {
+      "action_family": "opposite_native_x",
+      "case_id": "exploratory_0010_start0",
+      "episode_id": "0010",
+      "evaluation_scope": "post_selection_fixed_mask_diagnostic",
+      "factual_reference_validated": false,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mask_coverage": 0.044596354166666664,
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "masked_pixel_count": 2740,
+      "maximum_slot_source_l1_rgb01": null,
+      "mean_source_l1_rgb01": null,
+      "origins": [
+        {
+          "cohort": "/home/shig/CS689Zhengzhong/annotations/exploratory_initials/cohort.json",
+          "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+          "future_images_or_states_consumed": false,
+          "source_video_opened": false
+        }
+      ],
+      "per_slot_source_l1_rgb01": null,
+      "physical_site_independence_verified": false,
+      "scene_id": "assistant_observed_new_setup_shared_01",
+      "selected_view": 0,
+      "source_frame_indices": [
+        0
+      ],
+      "source_rgb_sha256": "5b8ef56882a716c42298457108afd2510247792e31280b6f991e5bb6518694be",
+      "source_role": "official_new_setup_initial_snapshot",
+      "start_idx": 0,
+      "status": "unavailable",
+      "unavailable_reason": "No validated recorded future: official initial snapshot only.",
+      "unit_id": "67447b0c3122b87561fbdbc6710495e9fdb69b4cffbc95b4a205a0955835ab69"
+    },
+    {
+      "action_family": "opposite_native_x",
+      "case_id": "exploratory_0012_start0",
+      "episode_id": "0012",
+      "evaluation_scope": "post_selection_fixed_mask_diagnostic",
+      "factual_reference_validated": false,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mask_coverage": 0.044596354166666664,
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "masked_pixel_count": 2740,
+      "maximum_slot_source_l1_rgb01": null,
+      "mean_source_l1_rgb01": null,
+      "origins": [
+        {
+          "cohort": "/home/shig/CS689Zhengzhong/annotations/exploratory_initials/cohort.json",
+          "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+          "future_images_or_states_consumed": false,
+          "source_video_opened": false
+        }
+      ],
+      "per_slot_source_l1_rgb01": null,
+      "physical_site_independence_verified": false,
+      "scene_id": "assistant_observed_new_setup_shared_01",
+      "selected_view": 0,
+      "source_frame_indices": [
+        0
+      ],
+      "source_rgb_sha256": "e8b9c50b4e3b91da19332b328e97e256b807ec85e174cac15e8ef315dbe11704",
+      "source_role": "official_new_setup_initial_snapshot",
+      "start_idx": 0,
+      "status": "unavailable",
+      "unavailable_reason": "No validated recorded future: official initial snapshot only.",
+      "unit_id": "45061febadae71981497b6a5a4176d279690877dcab3412a8e91cec8b5ba042d"
+    },
+    {
+      "action_family": "replay_hold",
+      "case_id": "official_1799_start23",
+      "episode_id": "1799",
+      "evaluation_scope": "post_selection_fixed_mask_diagnostic",
+      "factual_reference_validated": true,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mask_coverage": 0.013248697916666666,
+      "mask_sha256": "e6b82af58a38d3e5d8eb032fcdaf2adf8ac554f4d6db68c5c9dfaf4bb7610ced",
+      "masked_pixel_count": 814,
+      "maximum_slot_source_l1_rgb01": 0.0027364262658380305,
+      "mean_source_l1_rgb01": 0.0018957460133930723,
+      "origins": [
+        {
+          "campaign": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d",
+          "cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+          "input_archive_sha256": "96151e35969ef763be5c0124f5a8c4298e0baed71aaeb5489e2acb4ef4f94888",
+          "methods_sharing_input": [
+            "M0",
+            "B_anchor",
+            "M2"
+          ],
+          "run_id": "pilot_a7a01624017344a5e44d",
+          "seed": 0,
+          "source_snapshot_sha256": "e5ff9509c72e026190de5a6a628a23838f86db3561c839330fb4a71a6c4d1111"
+        },
+        {
+          "campaign": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d",
+          "cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+          "input_archive_sha256": "097620cf4cb084e3e252c3873a79e8a973463af99c575ba3a72a5826af3e67fa",
+          "methods_sharing_input": [
+            "M0",
+            "B_anchor",
+            "M2"
+          ],
+          "run_id": "pilot_a7a01624017344a5e44d",
+          "seed": 1,
+          "source_snapshot_sha256": "e5ff9509c72e026190de5a6a628a23838f86db3561c839330fb4a71a6c4d1111"
+        }
+      ],
+      "per_slot_source_l1_rgb01": [
+        0.000510671098906393,
+        0.0018066194536782772,
+        0.0027364262658380305,
+        0.002529267235149588
+      ],
+      "physical_site_independence_verified": false,
+      "scene_id": "scene_1799",
+      "selected_view": 0,
+      "source_frame_indices": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "source_rgb_sha256": "f97a4d8d925f55ddd833093a4e82cfb483f419c1fa598716532a4f56c5e8e1bf",
+      "source_role": "legacy_recorded_validation",
+      "start_idx": 23,
+      "status": "scored",
+      "unavailable_reason": null,
+      "unit_id": "ac6237b396ae760528f5714ad41a09b10c651cade4e04789092d3203d5cdd876"
+    },
+    {
+      "action_family": "replay_hold",
+      "case_id": "official_18599_start14",
+      "episode_id": "18599",
+      "evaluation_scope": "post_selection_fixed_mask_diagnostic",
+      "factual_reference_validated": true,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mask_coverage": 0.022200520833333334,
+      "mask_sha256": "b10bb1fae4583bbac333125ca9917665d3d5bb02300d8f194b8b2446f5055a1b",
+      "masked_pixel_count": 1364,
+      "maximum_slot_source_l1_rgb01": 0.007687884537979414,
+      "mean_source_l1_rgb01": 0.007294002645046289,
+      "origins": [
+        {
+          "campaign": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d",
+          "cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+          "input_archive_sha256": "14230178a834bfbd940b92fb8d3c280c634248e4f42a40f359e32854893e8839",
+          "methods_sharing_input": [
+            "M0",
+            "B_anchor",
+            "M2"
+          ],
+          "run_id": "pilot_a7a01624017344a5e44d",
+          "seed": 0,
+          "source_snapshot_sha256": "e5ff9509c72e026190de5a6a628a23838f86db3561c839330fb4a71a6c4d1111"
+        },
+        {
+          "campaign": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d",
+          "cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+          "input_archive_sha256": "e6a6ba25f72eab7f697d071c36ccefb7737d47ed2652ffc9028f496e8a34a081",
+          "methods_sharing_input": [
+            "M0",
+            "B_anchor",
+            "M2"
+          ],
+          "run_id": "pilot_a7a01624017344a5e44d",
+          "seed": 1,
+          "source_snapshot_sha256": "e5ff9509c72e026190de5a6a628a23838f86db3561c839330fb4a71a6c4d1111"
+        }
+      ],
+      "per_slot_source_l1_rgb01": [
+        0.007156958580108485,
+        0.006938454756291569,
+        0.007392712705805686,
+        0.007687884537979414
+      ],
+      "physical_site_independence_verified": false,
+      "scene_id": "scene_18599",
+      "selected_view": 0,
+      "source_frame_indices": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "source_rgb_sha256": "9fa149732694a810dffec0873b04fbef9a9c4c8a414757f4b58c15d34246b28d",
+      "source_role": "legacy_recorded_validation",
+      "start_idx": 14,
+      "status": "scored",
+      "unavailable_reason": null,
+      "unit_id": "c38b04f40c73a6b48c5ced9892955d90ea64b0ab074ea375e7c33ab6a2cb24aa"
+    },
+    {
+      "action_family": "replay_hold",
+      "case_id": "official_899_start8",
+      "episode_id": "899",
+      "evaluation_scope": "post_selection_fixed_mask_diagnostic",
+      "factual_reference_validated": true,
+      "future_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mask_coverage": 0.020475260416666665,
+      "mask_sha256": "edcc84be3a7db260a528ce90ec45ba9b69759f0529662c0f745397601fbb4c0c",
+      "masked_pixel_count": 1258,
+      "maximum_slot_source_l1_rgb01": 0.004683229942745513,
+      "mean_source_l1_rgb01": 0.0035586624686970705,
+      "origins": [
+        {
+          "campaign": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d",
+          "cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+          "input_archive_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+          "methods_sharing_input": [
+            "M0",
+            "B_anchor",
+            "M2"
+          ],
+          "run_id": "pilot_a7a01624017344a5e44d",
+          "seed": 0,
+          "source_snapshot_sha256": "e5ff9509c72e026190de5a6a628a23838f86db3561c839330fb4a71a6c4d1111"
+        },
+        {
+          "campaign": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_a7a01624017344a5e44d",
+          "cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+          "input_archive_sha256": "aefcf43d584d6fe418718b0c00540171280507e32c7d4cfcbc3bae550efeb5d4",
+          "methods_sharing_input": [
+            "M0",
+            "B_anchor",
+            "M2"
+          ],
+          "run_id": "pilot_a7a01624017344a5e44d",
+          "seed": 1,
+          "source_snapshot_sha256": "e5ff9509c72e026190de5a6a628a23838f86db3561c839330fb4a71a6c4d1111"
+        }
+      ],
+      "per_slot_source_l1_rgb01": [
+        0.0019555888067998794,
+        0.0036680278894811766,
+        0.003927803235761713,
+        0.004683229942745513
+      ],
+      "physical_site_independence_verified": false,
+      "scene_id": "scene_899",
+      "selected_view": 1,
+      "source_frame_indices": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "source_rgb_sha256": "41cefa86236521fe7d4555966f7126de38847c9aa6bdbe62b1594fd5be8633c3",
+      "source_role": "legacy_recorded_validation",
+      "start_idx": 8,
+      "status": "scored",
+      "unavailable_reason": null,
+      "unit_id": "eab116abbc812580af3f5a9ca54f284e4bcda32c65edf9052433bfcf69bebc9a"
+    }
+  ],
+  "scored_units": 3,
+  "selection_policy": "Masks and cases were frozen before this diagnostic. No masks are altered, cases removed, or generated metrics rewritten.",
+  "status": "completed",
+  "unavailable_cohorts": [
+    {
+      "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+      "path": "/home/shig/CS689Zhengzhong/annotations/exploratory_initials/cohort.json"
+    }
+  ],
+  "unavailable_units": 5,
+  "unique_case_source_mask_units": 8
+}

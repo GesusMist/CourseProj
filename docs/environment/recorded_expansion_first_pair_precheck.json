@@ -1,0 +1,11 @@
+{
+  "display_videos_redecoded": 6,
+  "factual_reference_validated": true,
+  "pair_metadata_path": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_d113f4377475af3cc0c2/official_199_start6_seed0_B_anchor/pair.json",
+  "pair_metadata_sha256": "4d9d45168a41260fc35dcce8dee77f3ee906788d6dccbab943b01789160e734d",
+  "scope": "First completed pair only; campaign still active, full matrix validation pending",
+  "source_digest": "0c266f06f83c882f5bc58b9087140208be8df205793b279e6ea1ce743186a0f6",
+  "source_role": "recorded_droid_trajectory",
+  "source_snapshot_sha256": "6938e4fcc5091b6ac94dff61798a2a89296ba905691d496ffc17533c34b436a8",
+  "status": "passed"
+}

@@ -1,0 +1,33 @@
+{
+  "command": "PYTHONPATH=src /scratch/user/shig/cs689_causal_guidance/env/bin/python -m unittest tests.integration.test_expansion_runner -v",
+  "coverage": [
+    "Explicit dataset_root dispatches to prepare_extended_inputs with root, seed and cache path.",
+    "Recorded references are preserved in saved arrays and never passed as guidance targets.",
+    "Snapshot source/action/branch metadata persist while factual arrays remain absent.",
+    "False factual eligibility with either factual_reference or reference_original_uint8 fails before sampler or CUDA calls.",
+    "A validated source without its factual array fails before sampling.",
+    "Full main CPU fixture verifies candidate, annotation, shared mask and initial-image archive deduplication and input-provenance metadata."
+  ],
+  "duration_seconds": 4.048,
+  "evidence_type": "synthetic_cpu_wrapper_contract_tests_not_model_results",
+  "mocked": [
+    "GPU availability/device/memory/synchronization",
+    "model load and frozen digest",
+    "guidance sampler",
+    "VAE decode",
+    "video encoding/decoding"
+  ],
+  "review_findings": [],
+  "reviewed_at": "2026-11-02T02:12:23.022907+00:00",
+  "reviewer_type": "assistant_independent_code_audit",
+  "runner_core_cohort_edits_by_reviewer": false,
+  "source_hashes": {
+    "scripts/run_pilot.py": "b907574484be16ac906d8f444d6b5e70301dfb13d418cd027e6a8ddc76a1f934",
+    "src/causal_guidance/data/pilot_inputs.py": "05b6ea69d6ef4d4f4f16069f04ebd8649ae0c1ee8d5ad9716b0bb9a4a0e354a9",
+    "src/causal_guidance/sampling/guided.py": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+    "tests/integration/test_expansion_runner.py": "b092aced3886c4550ac27a95065f0eeb1563021268039bd85191e9add77b495e"
+  },
+  "status": "passed",
+  "tests_passed": 6,
+  "tests_skipped": 0
+}

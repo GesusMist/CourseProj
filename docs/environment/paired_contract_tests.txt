@@ -1,0 +1,6 @@
+Executed 2026-10-31; CPU-only fixtures, not model experiments.
+Command: PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src /scratch/user/shig/cs689_causal_guidance/env/bin/python -m unittest discover -s tests/integration -p test_paired_contract.py -v
+Ran 7 tests in 3.621s. OK.
+Coverage: absolute hold/history preservation, camera/time unpacking, finite tolerance comparisons, declared swap/noise controls, allocation guard, incomplete metadata rejection, complete NumPy RNG-state hash.
+Evidence-tools regression: 4 tests in 0.316s. OK.
+Paired executor, figure generator and collector syntax checks passed.

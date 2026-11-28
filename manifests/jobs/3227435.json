@@ -1,0 +1,27 @@
+{
+  "accounting": {
+    "accounting_final": true,
+    "allocated_cpus": 4,
+    "allocated_gpu_hours": 0.0,
+    "allocated_gpus": 0,
+    "allocated_tres": "billing=4,cpu=4,mem=24G,node=1",
+    "application_success": null,
+    "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+    "elapsed_seconds": 331,
+    "ended": "2026-11-01T01:06:06",
+    "exit_code": "1:0",
+    "gpu_hours_interpretation": "final_allocated_elapsed",
+    "job_id": "3227435",
+    "job_name": "cs689-setup",
+    "sacct_display_timezone": "UTC",
+    "scheduler_state": "FAILED",
+    "scheduler_state_raw": "FAILED",
+    "started": "2026-11-01T01:00:35"
+  },
+  "accounting_observed_utc": "2026-11-02T04:04:25.131495+00:00",
+  "job_id": "3227435",
+  "name": "cs689-setup",
+  "reserved_gpu_hours": 0,
+  "status": "failed",
+  "submission_status": "submitted_not_completed"
+}

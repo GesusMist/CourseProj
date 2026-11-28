@@ -1,0 +1,226 @@
+{
+  "artifact_created_by_this_task": "docs/environment/expanded_report_scientific_audit.json",
+  "audit_items_resolved_and_rechecked": [
+    {
+      "item": "Potential implication that factual metrics were statistically independent of the optimization loss",
+      "resolution": "main.tex and measurement-01 now state factual PSNR/SSIM are not used by guidance."
+    },
+    {
+      "item": "Stale current Figure2/Table1 locations in historical visual/timing claim entries",
+      "resolution": "visual-02 and cost-02 now explicitly identify historical supplementary evidence."
+    }
+  ],
+  "audit_version": "expanded_report_scientific_audit_v1",
+  "confirmed_counts": {
+    "allocated_gpu_hours": 2.558333333333333,
+    "allocated_gpu_seconds": 9210,
+    "attempted_model_runs": 11,
+    "blinded_pair_sheets_by_cohort": {
+      "initial_snapshot_analysis": 15,
+      "pilot_analysis": 9,
+      "recorded_expansion_analysis": 21
+    },
+    "blinded_seed0_pair_sheets": 45,
+    "blinded_selected_view_branches": 90,
+    "blinded_slots_per_branch": 5,
+    "blinded_views_per_pair": 1,
+    "campaign_case_seed_comparison_units": 49,
+    "campaigns": 7,
+    "cpu_test_errors": 0,
+    "cpu_test_failures": 0,
+    "cpu_test_skips": 0,
+    "cpu_tests": 192,
+    "declared_setup_labels": 5,
+    "distinct_case_seed_identities": 25,
+    "distinct_development_inputs": 15,
+    "factual_score_eligible_pairs": 120,
+    "factual_score_unavailable_pairs": 15,
+    "initial_only_snapshots": 5,
+    "integration_tests": 142,
+    "multi_view_branches": 270,
+    "recorded_source_episodes": 4,
+    "recorded_windows": 10,
+    "saved_camera_videos": 810,
+    "terminal_project_jobs": 16,
+    "unit_tests": 50,
+    "valid_method_pairs": 135,
+    "verified_completed_model_runs": 10,
+    "verified_independent_physical_sites": null
+  },
+  "confirmed_findings": [
+    "All seven campaigns retain separate identities; sensitivity settings, technical repeats, and schedule variants add no independent input cases.",
+    "Only recorded replay branches have factual future targets. Snapshot-only cases have no factual PSNR/SSIM, and hold/opposite-x branches have no recorded counterfactual target.",
+    "Scalar image metrics use the selected external view; the three-view video count does not enlarge metric or visual-review scope.",
+    "The original negative M2-versus-anchor comparison is retained. Anchor < M2 < M0 mean masked drift holds within all three input cohorts; this is an optimized-region observation, not a quality or action result.",
+    "The same-setting repeat matches all twelve M0 branch output arrays and latents; neither guided method matches any branch exactly. Whole-selected-view future RGB MAE is 0.0017420666361296618 for B_anchor and 0.001746027564836873 for M2.",
+    "All 84 saved first-step scalar comparisons match exactly. None of 48 retained first-gradient arrays match at rtol=1e-5 and atol=1e-10. Numerical-core source hashes match, while the full runner wrapper differs; unsaved intermediate tensors and an operator-level numerical cause are not established.",
+    "The schedule primary reference is the original campaign. The same schedule outputs are also compared with the technical repeat as reference sensitivity, not as a second schedule replication.",
+    "Omitting step45 raises each guided method's drift in all six case/seed units against either reference, while M2 pair gap falls in all six. Within the schedule campaign, M2-minus-anchor drift is +0.000036903516167526787 and gap is -0.000021865422762454257; the descriptive three-label gap interval [-0.000045994509699757167,+0.000009497690161752693] spans zero.",
+    "Locked assistant visual reviews cover 9 baseline, 21 recorded-expansion and 15 snapshot seed0 pair sheets only. Fine deformation and calibrated action correctness remain unscored; snapshot motion is unresolved.",
+    "The separate post-selection source-mask audit has ten scored recorded windows across four episodes and five unavailable initial-only units. Recorded window mean RGB01 changes span 0.0009386538241027406 to 0.007294002645046289. Masks and cohorts were not revised using this audit.",
+    "Outcome-aware presentation examples are disclosed; the two initial-layout choices retain their explicitly input-only preselection provenance."
+  ],
+  "core_evidence": [
+    {
+      "bytes": 77255,
+      "path": "docs/environment/campaign_comparison/campaign_comparison.json",
+      "sha256": "579a65655362d7c577dacdade272384efd6e31cde5aa1393e7b2f209a84006c1"
+    },
+    {
+      "bytes": 781403,
+      "path": "reports/milestone2/case_atlas/atlas_data.json",
+      "sha256": "568fcd28876c04e266e44f13e0a9daec5090a1f94b8f37f30bd1180846064140"
+    },
+    {
+      "bytes": 5206,
+      "path": "docs/environment/all_campaign_metric_crosschecks.json",
+      "sha256": "86b04d46179d51f70015965cea100112d70269c08a1724ded3880673e4dd26eb"
+    },
+    {
+      "bytes": 50093,
+      "path": "docs/environment/repeat_comparison/summary.json",
+      "sha256": "49bec493c4436d75d6f846efb46f19132bb116f63eded57b104141a208d8cc64"
+    },
+    {
+      "bytes": 4498,
+      "path": "docs/environment/repeat_comparison/repeat_reproducibility_details.json",
+      "sha256": "9b7c43a3b754e0dbd9c67e0b8dbe87aa9c41d0df6fe8652a13d851677f26b0de"
+    },
+    {
+      "bytes": 17461,
+      "path": "docs/environment/repeat_comparison/repeat_forward_array_hash_checks.json",
+      "sha256": "1698a553de2446cd498136763e3f997382104efb64aaec919fb0a0c7e216310c"
+    },
+    {
+      "bytes": 50194,
+      "path": "docs/environment/schedule_comparison/summary.json",
+      "sha256": "1a9dfec60043e32786c27f4fe2ba125f1511d783f055b0366a28a164d844c2b4"
+    },
+    {
+      "bytes": 13294,
+      "path": "docs/environment/schedule_reference_sensitivity.json",
+      "sha256": "a9cb2162344da97f254502a65c78015974c1c373d63d4f86ff50b799ee780694"
+    },
+    {
+      "bytes": 51616,
+      "path": "docs/environment/schedule_vs_repeat/summary.json",
+      "sha256": "caf381f8c8a9532ccc3e2709b694333f956d9b855c0c815dab07bd39bba1f692"
+    },
+    {
+      "bytes": 20286,
+      "path": "docs/environment/job_accounting.json",
+      "sha256": "fa6aecd5d638b4f071f5a6cf8871c26a9691adba4a719b545d6fa70367cbd1e3"
+    },
+    {
+      "bytes": 4311,
+      "path": "docs/environment/expanded_final_cpu_validation.json",
+      "sha256": "e8cbf8e8f78229dce1b759c98fdaf9695ced20d6b2ac044c80d9ae7964478c55"
+    },
+    {
+      "bytes": 38232,
+      "path": "docs/environment/factual_mask_audit/combined/summary.json",
+      "sha256": "d004daa66999ec36c531782aa54209efe06fbc162608cf812f6da5e2a9ececa2"
+    },
+    {
+      "bytes": 113983,
+      "path": "docs/environment/pilot_analysis/summary.json",
+      "sha256": "b2ec4ff3d0a8ccd65ee48e8ed9a18c82cbb97d23ed882fd960c33e69ca9164ca"
+    },
+    {
+      "bytes": 254505,
+      "path": "docs/environment/recorded_expansion_analysis/summary.json",
+      "sha256": "47a705ef6c60be80757743019e524c9d5698812270c84df46e97085e69a4c60a"
+    },
+    {
+      "bytes": 100857,
+      "path": "docs/environment/initial_snapshot_analysis/summary.json",
+      "sha256": "e83bf145a876eb16312902261036852f4e0593910d478cd68ff7c9f22cacdd78"
+    },
+    {
+      "bytes": 24468,
+      "path": "docs/environment/pilot_analysis/figures/blinded_review/assistant_visual_review.json",
+      "sha256": "0a84716f9bc5e3c4ff93d92a45ba6645a6fb3d398f7f0a5e20cbdd19c6f2fed0"
+    },
+    {
+      "bytes": 59397,
+      "path": "docs/environment/recorded_expansion_analysis/figures/blinded_review/assistant_visual_review.json",
+      "sha256": "b8481316d27a684e311f799ac2eb9787ecca72a5f3818eda5edc8c96f06385b2"
+    },
+    {
+      "bytes": 51702,
+      "path": "docs/environment/initial_snapshot_analysis/figures/blinded_review/assistant_visual_review.json",
+      "sha256": "50fbf037c5fb95a0e57b1d2cd4fb14cc4702c0ba1d322f4443959e048242033a"
+    },
+    {
+      "bytes": 31264,
+      "path": "docs/environment/pilot_analysis/assistant_visual_review_summary.json",
+      "sha256": "98b4fe2bab8ed1d3a091c2b2e4d568b178796afb93358ff75175aeb877dc85cc"
+    },
+    {
+      "bytes": 69806,
+      "path": "docs/environment/recorded_expansion_analysis/assistant_visual_review_summary.json",
+      "sha256": "33101b5297d1dce8220ec3b1ec3fc6b9b4b271e81529d6880bf7fbe0056ccc77"
+    },
+    {
+      "bytes": 60542,
+      "path": "docs/environment/initial_snapshot_analysis/assistant_visual_review_summary.json",
+      "sha256": "da829e046b6f12af8856a111fb0b5f999a88cf2e8c6a8b621986e927b5a96650"
+    },
+    {
+      "bytes": 2734,
+      "path": "reports/milestone2/case_atlas/presentation_selection_plan.json",
+      "sha256": "27a1cb96118747ea091d612327c00585c79876d8c3496ffbf04d7ac85ffb1bd8"
+    },
+    {
+      "bytes": 1951,
+      "path": "reports/milestone2/case_atlas/presentation_selection.json",
+      "sha256": "0abea9e99ff6e8ad4e760a7b420628d90a28041548ed778a7c4d8273a0391308"
+    },
+    {
+      "bytes": 2577,
+      "path": "reports/milestone2/figures/locality_diagnostic.json",
+      "sha256": "3f074dd127c7699930a957ee3c1c1e6c6f3406fb6ae69b61d831d5396032e5e5"
+    },
+    {
+      "bytes": 7031,
+      "path": "reports/milestone2/case_atlas/presentation_visual_review.json",
+      "sha256": "5952a0dcc9b581ccff25c811d3b3649a8b5e7f34f5a49acb3b53d89cd55db2cd"
+    }
+  ],
+  "limits": [
+    "Assistant audit, not a human scientific review or coursework approval.",
+    "This final audit cross-checked claims against stored validation and analysis evidence. It did not rerun GPU inference or independently recompute every saved pixel/gradient array during this audit; the separately hashed arithmetic and artifact validations supply those checks.",
+    "No claim of independent physical sites, calibrated action correctness, causal guidance benefit, operator-level explanation, or numerical variance distribution is supported.",
+    "Literature sources and external course rules were not independently re-researched in this audit.",
+    "Final rendered four-page PDF inspection is a separate pending root-agent check; this source audit does not certify final PDF layout."
+  ],
+  "material_issues_remaining": [],
+  "recorded_utc": "2026-11-02T04:27:09.901442+00:00",
+  "report_or_source_files_modified_by_this_audit": false,
+  "report_sources": [
+    {
+      "bytes": 18285,
+      "path": "reports/milestone2/main.tex",
+      "sha256": "d8c4a2b0fb0952b9c52770df84905ec3cece9bc4e72f1b3814f3e83e2a95abb7"
+    },
+    {
+      "bytes": 20659,
+      "path": "reports/milestone2/claims.csv",
+      "sha256": "dd361adf2ace117b0e8a17c70b41d2876b1999b3e491b80ed0765832e6ef1349"
+    },
+    {
+      "bytes": 111,
+      "path": "reports/milestone2/tables/expanded_status.tex",
+      "sha256": "d719ff27f092c696540a713ec4d332a10cb91889bd7cd2152e86c4abf7deef24"
+    },
+    {
+      "bytes": 922,
+      "path": "reports/milestone2/tables/expanded_comparison.tex",
+      "sha256": "ade111d8c94c0db1af4b6183ce6b3745e3faee057b9d6f5ab494d1eb37a89d51"
+    }
+  ],
+  "reviewer_name_or_id": "Codex /root/guidance_core",
+  "reviewer_type": "assistant_scientific_audit",
+  "scope": "Read-only scientific audit of final report source, result/status tables, claim-to-evidence map, source eligibility, denominators, numerical repeat and schedule comparisons, blinded-review scope, and source-mask diagnostic scope.",
+  "status": "passed"
+}

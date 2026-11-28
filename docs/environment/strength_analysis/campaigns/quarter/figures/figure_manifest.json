@@ -1,0 +1,54 @@
+{
+  "artifact_type": "development_locality_pilot_figures",
+  "blinded_review_identity_key": "/home/shig/CS689Zhengzhong/docs/environment/strength_analysis/campaigns/quarter/figures/blinded_review/identity_key.json",
+  "blinded_review_tasks": "/home/shig/CS689Zhengzhong/docs/environment/strength_analysis/campaigns/quarter/figures/blinded_review/review_tasks.json",
+  "blinding_seed": 689,
+  "compact_contact_sheet_selection": null,
+  "gallery_files": [
+    "official_1799_start23__seed0.png",
+    "official_18599_start14__seed0.png",
+    "official_899_start8__seed0.png"
+  ],
+  "gallery_selection": [
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "selected_view": 0,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "selected_view": 0,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "selected_view": 1,
+      "selection_rule": "Every case, lowest available seed; no outcome-based selection"
+    }
+  ],
+  "independent_human_output_review": "pending",
+  "interpretation": "Image-change diagnostics are not action adherence; declared scenes are not established independent physical setups",
+  "outputs": {
+    "blinded_review/identity_key.json": "50887ebd61f780df9af204c00b27e1be436803df9dd9e7c8f3429288771b8373",
+    "blinded_review/review_001.png": "a2781e9adb8e6a18a0444c20672e9d87c227ee9481903e79e2fbae63383444d1",
+    "blinded_review/review_002.png": "45e1c440fbbe998b8c0332964ba607ee76bf61201db171d74d1f3fb49664913b",
+    "blinded_review/review_003.png": "46698836269b1dd4814a2df5dc67f19ca3ca99d9eeff5d61f99a914700fc996c",
+    "blinded_review/review_004.png": "660b1423e4049688272d18a92f4c43307c041c223620151516f6a90ec1375b50",
+    "blinded_review/review_005.png": "e47e17816b8f25627de8caa2c74ca32724a2293382be54042fbb0adaf82d0384",
+    "blinded_review/review_006.png": "f498ffea090cfd381f6dea1b78f44059fcca4b690072c9a2e6163ae49a20857a",
+    "blinded_review/review_tasks.json": "87a675809d3df494a30dd726222db12459594a21ccd78f46308fc027b856f37b",
+    "official_1799_start23__seed0.png": "a4ada07d7b7bbe5d8316fc0654111b1773940840e31c54cf17708b53050ac6e9",
+    "official_18599_start14__seed0.png": "858a4dd72e005de42aeb87ec90200d0bfcfeb7f9581b1e3725c300e8342f4c32",
+    "official_899_start8__seed0.png": "0f9d359d6ee647bc595607698ecb65ba5b06222afebb6a1a4575317554c0c7e2",
+    "pilot_comparison.tex": "62639abd4a74accdc3c50efb2ded621b62df3b4ded29fbf31ab4e177178854b8",
+    "pilot_metrics.pdf": "ae1d69804ec9fe7ea80f7b7caecc28dbcb07cf33958e93c6749b44dd7fd40d3c",
+    "pilot_metrics.png": "c33b8fd7b873292a84bfe5fbce70b5e6a0f74bc4a9c242db7c0e95ec1fa91bc1",
+    "pilot_stability_change.pdf": "5c9443a6be6617d9454bf13a5cae67bcaf2b64cbd007266e8a70cc377a068e2e",
+    "pilot_stability_change.png": "ea664a4068e8ff88a5bd8a06c702533a2c8b4f1797aaa8c480fae0b794d3e618"
+  },
+  "source_summary": "/home/shig/CS689Zhengzhong/docs/environment/strength_analysis/campaigns/quarter/summary.json",
+  "source_summary_sha256": "5573c19ccefd7ad0301f306be5f4019739ca129c9df3eb140942fe8e9a9a632c"
+}

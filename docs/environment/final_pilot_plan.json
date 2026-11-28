@@ -1,0 +1,25 @@
+{
+  "action_guidance_enabled": false,
+  "blockers": [],
+  "cases": 3,
+  "experiment": "locality_pilot",
+  "human_assigned_scene_labels": 3,
+  "mask_coverage": [
+    0.020475260416666665,
+    0.013248697916666666,
+    0.022200520833333334
+  ],
+  "maximum_allocation_gpu_hours": 0.75,
+  "methods": [
+    "M0",
+    "B_anchor",
+    "M2"
+  ],
+  "paired_runs": 18,
+  "physical_site_independence_verified": false,
+  "seeds": [
+    0,
+    1
+  ],
+  "split": "dev"
+}

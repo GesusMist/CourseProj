@@ -1,0 +1,122 @@
+[
+  {
+    "case_id": "exploratory_0010_start0",
+    "metadata_sha256": "f0bd8e52fc6d739bd2128ecd724939fa2493d9b1ad9b39fa16f134cd265e932c",
+    "method": "M2",
+    "review_id": "review_001",
+    "run_id": "exploratory_0010_start0_seed0_M2",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0007_start0",
+    "metadata_sha256": "e25ce31a0b79095c0451665c4925855f780ade3eb39e6cbb9a5d9dd5c5092e32",
+    "method": "B_anchor",
+    "review_id": "review_002",
+    "run_id": "exploratory_0007_start0_seed0_B_anchor",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0008_start0",
+    "metadata_sha256": "eed80d6422896378fdc63b8f48f7c9e2c56f0baadac03da1173a9a8416c01505",
+    "method": "M2",
+    "review_id": "review_003",
+    "run_id": "exploratory_0008_start0_seed0_M2",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0010_start0",
+    "metadata_sha256": "cb3f78ceaa139f0f0d704c6fa6f88cb48529f1950707dd655fa7691cd1de064c",
+    "method": "M0",
+    "review_id": "review_004",
+    "run_id": "exploratory_0010_start0_seed0_M0",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0008_start0",
+    "metadata_sha256": "04811b8dd5fcbd28a4bec572fd1185b4b7608be351e05bf1446d76f6755f044d",
+    "method": "M0",
+    "review_id": "review_005",
+    "run_id": "exploratory_0008_start0_seed0_M0",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0007_start0",
+    "metadata_sha256": "36f9b301fab4c1bbf37eaab6443e929a7657e8aad7287877744e1b7e0d877e65",
+    "method": "M2",
+    "review_id": "review_006",
+    "run_id": "exploratory_0007_start0_seed0_M2",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0001_start0",
+    "metadata_sha256": "50d2e46a18b64ebe53260559b42ae68b5d5fba1de5024e581fd09f4d39126c0a",
+    "method": "B_anchor",
+    "review_id": "review_007",
+    "run_id": "exploratory_0001_start0_seed0_B_anchor",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0008_start0",
+    "metadata_sha256": "02e3801d3711a8e496e9777a86bee698d38180fca1a926067f66154507c5fb34",
+    "method": "B_anchor",
+    "review_id": "review_008",
+    "run_id": "exploratory_0008_start0_seed0_B_anchor",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0007_start0",
+    "metadata_sha256": "04551b9bce23da0b020888d52d84674055e304e628108b2710aea61558fa9697",
+    "method": "M0",
+    "review_id": "review_009",
+    "run_id": "exploratory_0007_start0_seed0_M0",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0010_start0",
+    "metadata_sha256": "6793a45f5121536bb9912114cb41f7f6484c9f53de082fed01bf51e76293bfd1",
+    "method": "B_anchor",
+    "review_id": "review_010",
+    "run_id": "exploratory_0010_start0_seed0_B_anchor",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0012_start0",
+    "metadata_sha256": "5e8d7119b7dc8b932d05ff1deaba80dadf7ceddcfca416378a8779379b735eae",
+    "method": "M0",
+    "review_id": "review_011",
+    "run_id": "exploratory_0012_start0_seed0_M0",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0012_start0",
+    "metadata_sha256": "35408100c51669f698e5b5710183892b9386034cf6811f2fcd56de6e738464d7",
+    "method": "M2",
+    "review_id": "review_012",
+    "run_id": "exploratory_0012_start0_seed0_M2",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0001_start0",
+    "metadata_sha256": "fd8bf9544e156737692cc5d3006d20e8b8b5f84ee4ec553febcff97e02ce3092",
+    "method": "M2",
+    "review_id": "review_013",
+    "run_id": "exploratory_0001_start0_seed0_M2",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0001_start0",
+    "metadata_sha256": "a2cb73f350701a6fa6ee1b672fa0a7a7960f48f67255a1bc3db2b448f6b93567",
+    "method": "M0",
+    "review_id": "review_014",
+    "run_id": "exploratory_0001_start0_seed0_M0",
+    "seed": 0
+  },
+  {
+    "case_id": "exploratory_0012_start0",
+    "metadata_sha256": "86c60377616344099fdf469f1bb2a5d3be7d46ce6cf880e0786f8265e4e7a851",
+    "method": "B_anchor",
+    "review_id": "review_015",
+    "run_id": "exploratory_0012_start0_seed0_B_anchor",
+    "seed": 0
+  }
+]

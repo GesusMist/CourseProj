@@ -1,0 +1,602 @@
+[
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0010_start0",
+    "factual_reference_validated": false,
+    "image": "review_001.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_001",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0007_start0",
+    "factual_reference_validated": false,
+    "image": "review_002.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_002",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0008_start0",
+    "factual_reference_validated": false,
+    "image": "review_003.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_003",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0010_start0",
+    "factual_reference_validated": false,
+    "image": "review_004.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_004",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0008_start0",
+    "factual_reference_validated": false,
+    "image": "review_005.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_005",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0007_start0",
+    "factual_reference_validated": false,
+    "image": "review_006.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_006",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0001_start0",
+    "factual_reference_validated": false,
+    "image": "review_007.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_007",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0008_start0",
+    "factual_reference_validated": false,
+    "image": "review_008.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_008",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0007_start0",
+    "factual_reference_validated": false,
+    "image": "review_009.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_009",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0010_start0",
+    "factual_reference_validated": false,
+    "image": "review_010.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_010",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0012_start0",
+    "factual_reference_validated": false,
+    "image": "review_011.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_011",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0012_start0",
+    "factual_reference_validated": false,
+    "image": "review_012.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_012",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0001_start0",
+    "factual_reference_validated": false,
+    "image": "review_013.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_013",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0001_start0",
+    "factual_reference_validated": false,
+    "image": "review_014.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_014",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  },
+  {
+    "action_family": "opposite_native_x",
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_labels": {
+      "a": "positive native x",
+      "b": "negative native x"
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "exploratory_0012_start0",
+    "factual_reference_validated": false,
+    "image": "review_015.png",
+    "input_reviewer_type": "assistant",
+    "nominal_source_fps": 4.0,
+    "physical_timing_verified": false,
+    "review_id": "review_015",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 0,
+    "source_role": "official_new_setup_initial_snapshot",
+    "translation_magnitude_m": 0.03
+  }
+]

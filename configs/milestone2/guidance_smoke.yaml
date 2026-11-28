@@ -1,0 +1,16 @@
+active_phase: 2
+split: dev
+stage: smoke
+cohort: annotations/validated_review/cohort.json
+case_ids: [official_899_start8]
+methods: [M0, B_anchor, M2]
+seeds: [0]
+guidance:
+  guidance_steps: [30, 40, 45]
+  step_size: 0.001
+  trust_ratio: 0.001
+  anchor_weight: 1.0
+  pair_weight: 1.0
+  gradient_mode: exact_current_step
+gpu_walltime_hours: 0.5
+phase2_gpu_hours_cap: 8.0

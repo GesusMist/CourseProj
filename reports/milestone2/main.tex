@@ -1,0 +1,306 @@
+% CVPR 2026 format, matching the supplied project proposal.
+% Official unmodified files and commit are recorded in cvpr_template_provenance.json.
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[pagenumbers]{cvpr}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\usepackage[breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
+\def\paperID{CSCE689}
+\def\confName{CVPR}
+\def\confYear{2026}
+\newcommand{\ExpandedReadiness}{Expanded locality-only development study; author review required}
+\newcommand{\ExpandedOutcome}{Table~\ref{tab:expanded} separates seven campaigns. Smaller strengths leave M2 drift worse in all six units, with mixed quarter-strength gap changes. Drift also worsens in all fourteen added-recorded units and five initial layouts, with mixed gap effects. Anchoring lowers cohort-mean drift versus M0 more than M2. Omitting step 45 slightly improves M2-minus-anchor gap, whose three-label interval spans zero, but leaves worse drift. Against original and repeat references, omission raises both methods' drift and lowers M2 gap in all six units. Guided variability prevents causal strength/schedule claims; selected-mask gains do not establish quality or action benefits.}
+\newcommand{\ExpandedAccounting}{All 192 tests (50 unit, 142 integration) passed. Sixteen project jobs used 2.5583 GPU-hours (9,210 seconds), including prior work; ten of eleven model attempts completed and validated.}
+\newcommand{\ExpandedRepeatability}{One 18-pair repeat exactly matches all twelve M0 branches' outputs and latents; no guided branch matches. Guided selected-view future RGB MAE is about 0.00174. Inputs, settings, and numerical core match; wrapper code differs. First-step scalars match, but retained gradients do not (relative/absolute tolerances $10^{-5}/10^{-10}$). Equal scalars do not establish equality of unsaved tensors. One repeat identifies neither a variance distribution nor an operator-level cause.}
+\newcommand{\ExpandedAtlas}{The atlas retains seven campaigns, 135 pairs, fifteen inputs, 49 comparison units, and 810 videos. The eight-page presentation discloses illustrative selection.}
+\newif\ifExpandedResultsAvailable
+\ExpandedResultsAvailablefalse
+\InputIfFileExists{tables/expanded_status.tex}{}{}
+\title{Training-Free Causal Guidance\\for Action-Conditioned Video Diffusion Models}
+\author{Shi Gu\\Texas A\&M University}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study whether a pretrained action-conditioned video diffusion model can
+be improved at inference time without additional training. Starting from
+the same initial scene, the frozen model generates paired futures under
+different actions. For Milestone 2, we implement the proposal's locality
+fallback and compare paired feedback with independent background anchoring
+on Ctrl-World. Across three initial cases and twelve additional development
+inputs, pairing gives mixed changes in branch agreement and consistently
+less background-drift reduction than anchoring in the main input cohorts.
+These preliminary results motivate closer examination of guidance
+repeatability and action measurements before the final evaluation.
+\end{abstract}
+
+\section{Introduction and Project Overview}
+Action-conditioned video generators can predict visual futures from robot
+controls and are increasingly used as learned simulators. IRASim and
+Ctrl-World demonstrate fine-grained robot video prediction from action
+trajectories, with Ctrl-World supporting multi-view interaction
+\cite{irasim2025,ctrlworld2026}. Yet plausible-looking prediction does not
+ensure that a generated future responds correctly to the action.
+
+This project asks: \emph{Can a frozen action-conditioned video diffusion
+model be corrected during sampling using feedback from paired futures
+generated under different actions?} For example, two generations can start
+from the same scene and the same diffusion noise but receive opposite
+gripper motions. The robot should respond differently, while static
+background regions should remain stable. Simply making the videos similar
+is not enough, because a nearly frozen video could score as consistent
+while ignoring both actions.
+
+We use the released Ctrl-World checkpoint and a small DROID subset
+\cite{droid2024}. The proposal reserves fifteen cases for final evaluation;
+none has been used here. Because reliable image-space action targets are
+not yet established, we follow its minimum viable version: locality
+feedback for guidance, with action adherence left explicitly unvalidated.
+The current study compares native sampling, independent anchoring, and
+paired locality. It tests the additional value of pairing without training
+a new generator, reward model, or tracker. ``Causal'' refers to
+intervention-inspired consistency within the model, under stated scene
+and mask assumptions; these experiments do not establish physical
+causality or improved robot control.
+
+\section{Literature Review}
+\textbf{Action-conditioned robot video generation.}
+IRASim conditions robot videos on fine-grained action trajectories, while
+Ctrl-World supports action-conditioned multi-view prediction
+\cite{irasim2025,ctrlworld2026}. These works establish the setting but rely
+on the learned model to internalize action-response behavior during
+training. CoCo identifies statistical shortcuts in action-controllable
+models and introduces consistency constraints during training
+\cite{coco2026}. This motivates checking action response rather than
+assuming that visual plausibility is sufficient.
+
+\textbf{Inference-time video guidance.}
+TITAN-Guide steers video diffusion with forward-gradient guidance,
+WorldForge refines camera control without retraining, and WMReward uses a
+pretrained latent world model for physics-based feedback without an
+additional reward-training stage
+\cite{titan2025,worldforge2026,wmreward2026}. Thus, inference-time
+intervention itself is not new. Twin Rollouts studies noise-coupled action
+branches, including a minimal deterministic illustration
+\cite{twin2026}. OneWorld learns shared mechanism evidence across actions
+and uses independent branch noise in its inference formulation
+\cite{oneworld2026}. Our narrower question is whether simple, explicit
+paired-action feedback improves on independent guidance. Shared noise
+and the absence of new training are controls, not sufficient novelty
+claims.
+
+\section{Proposed Method}
+\textbf{Backbone and paired sampling.}
+We use Ctrl-World with all learned parameters frozen. For each initial
+observation, two generation branches share the same observation history
+and the exact same sampled diffusion noise, but receive different short
+action trajectories. We cache the realized history encoding once and
+match it across branches and methods, together with the neutral instruction
+``Move the robot gripper.'' and all solver settings. Different case/seed
+units use different noise; the evolving branch latents may differ.
+
+Recorded examples compare replay with holding the current pose. Replay
+uses recorded measured absolute poses; hold repeats the current pose,
+including orientation and gripper state. The added initial-only layouts
+instead request opposite native-$x$ translations of 0.03\,m with fixed
+orientation and gripper state. These inputs are commands to the model,
+not calibrated image-motion targets.
+
+\textbf{Inference-time feedback.}
+At several selected denoising steps, we inspect the model's current
+predicted future. Regions confidently unrelated to the action should stay
+similar across branches and remain close to the initial scene. Let
+$V_a,V_b$ be the decoded predicted-clean videos, $I_0$ the initial image,
+and $B$ a fixed mask on one external camera. We define
+\begin{align}
+ d_B(X,Y)&=\frac{\sum_{t,c,u}B_u|X_{tcu}-Y_{tcu}|}{TC\sum_u B_u},\\
+ L_A&=\tfrac12\{d_B(V_a,I_0)+d_B(V_b,I_0)\},\\
+ L_P&=d_B(V_a,V_b),\qquad L=\lambda_A L_A+\lambda_P L_P.
+\end{align}
+Here, $t,c,u$ index the four future slots, color channels, and pixels;
+$I_0$ is repeated over time. Native M0 applies no correction. Independent
+anchoring $B_{\rm anchor}$ uses $(\lambda_A,\lambda_P)=(1,0)$, while paired
+locality M2 uses $(1,1)$. M2 denotes the method here, rather than the course
+milestone. The planned action-guided variants M1/M3 remain future work.
+The single-branch baseline tests whether any gain comes specifically from
+paired cross-action feedback rather than ordinary anchoring.
+
+\textbf{Latent updates.}
+For the loaded zero-churn Euler velocity-prediction scheduler, the clean
+latent estimate is
+\begin{equation}
+ \widehat z_0=\frac{z}{1+\sigma^2}
+       -\frac{\sigma}{\sqrt{1+\sigma^2}}v_\theta(z).
+\end{equation}
+We differentiate the feedback only with respect to the current diffusion
+latent; Ctrl-World parameters remain frozen. The exact current-step
+chain rule is evaluated through the decoder and then the denoiser in
+separate stages to limit memory use. Both branch derivatives use the same
+pre-update states, without backpropagating through earlier denoising steps.
+The corrected latent is then returned to the normal denoising process.
+
+The initial schedule applies one RMS-normalized correction at zero-based
+steps 30, 40, and 45 of 50. Its requested size and realized cap are
+$0.001\max(\mathrm{RMS}(z),0.1)$ per branch, with backoff for bfloat16
+quantization. We recompute the denoiser after correction and advance the
+solver once. The differentiable loss uses unclamped decoder RGB; final
+metrics use saved floating-point RGB clamped to $[0,1]$. Later strength
+trials request 0.0005 or 0.00025 with the same cap. A separate schedule
+trial omits step 45. These exploratory settings do not replace the
+original comparison.
+
+\textbf{Masks and evaluation.}
+Masks are chosen from the provided initial observation/history before
+generation and reused across methods and seeds. Guidance uses one
+external view; moving wrist cameras receive no fixed-background loss.
+Every method uses the same decoder, treating each camera as its own
+five-frame temporal sequence. 
+
+Recorded-action replay provides factual future video for PSNR and SSIM.
+For modified actions, the recorded future is not valid ground truth.
+We therefore report masked drift, branch disagreement, and visual
+observations while keeping action accuracy unscored. LPIPS
+\cite{lpips2018} is not available in this pilot. All scalar image metrics
+use the selected external view, and all three generated views are retained
+for inspection.
+
+\section{Preliminary Investigations}
+\ifExpandedResultsAvailable
+\begin{table*}[t]
+\centering\small
+\input{tables/expanded_comparison.tex}
+\caption{Separate development campaigns: M2 minus anchoring, scaled by $10^4$.
+Case/seed results are averaged within setup labels, then equally across labels.
+Negative drift/gap favors M2; outside-mask change is descriptive.
+Additional inputs/settings are exploratory, without verified scene independence
+or pooled inference. Snapshots lack factual scores.}
+\label{tab:expanded}
+\end{table*}
+\else
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrr}
+\toprule Campaign & Pairs & State\\\midrule
+Prespecified baseline & 18 & valid\\
+Half/quarter strength & 24 & valid\\
+Recorded extra windows & 42 & pending\\
+Initial snapshots & 15 & pending\\
+Technical repeat & 18 & pending\\
+Late-step schedule & 18 & pending\\\bottomrule
+\end{tabular}
+\caption{Draft planning ledger. Pending counts are intended designs,
+not completed evidence; no outcome is inferred from scheduling.}
+\end{table}
+\fi
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/output_comparison_compact.pdf}
+\caption{Between-execution future RGB difference over the whole selected view,
+averaged across branches. Points: six case/seed units per method; bars:
+equal-setup means. This is neither a masked score nor a between-method comparison.}
+\label{fig:repeat}
+\end{figure}
+
+
+\subsection{Reproduction and development inputs}
+We first reproduced the official examples using Ctrl-World revision
+\texttt{99fb206} and the released \texttt{checkpoint-10000.pt} on an A100.
+The model predicts three $320\!\times\!192$ views with five slots, six
+initial-history slots, and fifty denoising steps in bfloat16. Historical
+native and paired-control repeats matched their saved arrays exactly.
+Decoding identical latents with the legacy flattened decoder changed
+future RGB by 0.00636--0.00889 mean absolute difference across views.
+We keep this decoder effect separate from all guidance comparisons.
+
+The author completed twelve input-review tasks. Their raw annotations are
+preserved; disclosed schema repairs and one clarified polygon corner are
+recorded separately. The initial comparison uses 899/start8, 1799/start23,
+and 18599/start14, with two seeds per case. Assistant-restricted subsets
+of the proposed human masks cover 1.3--2.2\% of one external view. These
+small regions support a locality test but do not establish gripper
+tracking or camera calibration.
+
+We then added seven recorded windows and five provided initial layouts.
+Their input and mask reviews are assistant-derived. The recorded windows
+include a valid earlier window of episode 199; its start8 window remains
+excluded for a native Euler-angle wrap. Together with the initial three
+cases, these are ten recorded windows from four episodes. The five
+initial-only layouts share one apparent setup and have no validated factual
+future. Recorded masks cover 1.3--2.3\% and initial-layout masks 4.46\%.
+The processed replay metadata supports nominal 0.2-second spacing, while
+the initial-only containers' 4 FPS does not establish action timing.
+Neither repeated windows nor the apparent setup labels establish
+independent physical scenes.
+
+\subsection{Prespecified comparison and exploratory results}
+The initial comparison contains three cases $\times$ two seeds $\times$
+three methods: eighteen paired runs. A separate real-model smoke test
+checked zero-strength equality, finite nonzero gradients, bounded updates,
+frozen weights, and the solver schedule. We retained the original
+settings after this test rather than tuning them to its outcome.
+
+The initial result is negative. Mean masked drift for M0, anchoring, and
+M2 is 0.008486, 0.007843, and 0.008213; mean pair disagreement is 0.001325,
+0.001380, and 0.002360. Adding pairing worsens both scores relative to
+anchoring in all six case/seed units, with mean differences of
+$+0.00037034$ and $+0.00098010$. All methods round to 24.44\,dB factual
+PSNR and 0.8494 SSIM. Outside-mask change remains near 0.03248. Thus, the
+masked improvement over native sampling does not show an additional
+benefit from pairing or a measurable image-quality gain.
+
+\ExpandedOutcome{}
+
+\subsection{Repeatability and measurement limits}
+All 72 initial branch corrections were nonzero and bounded, but same-step
+loss increased in 2/18 anchoring and 10/18 M2 correction steps. A bounded
+gradient update is therefore not a guarantee of descent in the executed
+precision. Correction bounds were checked from scalar traces; corrected
+per-step states were not saved. \ExpandedRepeatability{}
+Figure~\ref{fig:repeat} shows the resulting differences between executions.
+We cannot attribute small strength or schedule differences solely to the
+changed guidance setting.
+
+The background scores measure the region used by guidance. Moreover,
+$d_B(V_a,V_b)\leq d_B(V_a,I_0)+d_B(V_b,I_0)$: independent anchoring already
+limits branch disagreement, so pairing may be redundant. Factual
+PSNR/SSIM are not used by guidance, but apply only to recorded replay.
+The hold and opposite-$x$ branches have no recorded counterfactual future.
+A later audit of the unchanged masks found mean recorded RGB changes
+of 0.00094--0.00729 across the ten eligible windows. Initial anchoring is
+therefore an operational constraint, not evidence that those physical
+pixels are invariant. A repeated-initial-frame video can still have zero
+drift while ignoring actions.
+
+Blinded assistant inspection covers 45 seed-0 paired contact sheets
+(90 branches), using one external view and five stills per branch. Broad
+layout persists with softened detail, but visibility limits gripper
+judgments. Fine deformation and calibrated action correctness remain
+unscored; motion in the initial-only layouts is also unknown. These are
+assistant observations rather than human output-quality ratings or a
+review of every video. \ExpandedAtlas{}
+
+\subsection{Cost and next steps}
+\ExpandedAccounting{}
+The allocation total includes loading, exports, and failed attempts.
+Fixed method order and first-use overhead prevent a speedup claim.
+Independent arithmetic checks agree for all 135 paired runs; factual
+scores are checked only for the 120 eligible recorded pairs.
+
+Small masks, uncertain shadows and geometry, and weak replay/hold
+separation in episode 18599 limit interpretation. Our next steps are to
+establish numerical repeatability and validate image-space motion
+measurements before using action-response feedback. The held-out final
+cases remain unused, and the full action-guided study and human
+output-quality review remain future work.
+
+\paragraph{Individual work and assistance.}
+This is an individual project by Shi Gu. Codex assisted with
+implementation, analysis, and report preparation. The author must review
+the report and the course's assistance rules before submission.
+
+{\small
+\bibliographystyle{ieeenat_fullname}
+\bibliography{references}
+}
+\end{document}

@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "official_18599_start14",
+    "metadata_sha256": "ac48e3aa28309450a670428acf5e63b20a0259cad9ba25412dd25379d044c194",
+    "method": "M2",
+    "review_id": "review_001",
+    "run_id": "official_18599_start14_seed0_M2",
+    "seed": 0
+  },
+  {
+    "case_id": "official_1799_start23",
+    "metadata_sha256": "1af1df54e6d5b783f1f8af8ea369f9d8f7a31b6832e5596a11add9d7b9488243",
+    "method": "M2",
+    "review_id": "review_002",
+    "run_id": "official_1799_start23_seed0_M2",
+    "seed": 0
+  },
+  {
+    "case_id": "official_899_start8",
+    "metadata_sha256": "89b4c3030975b0d990282c09fbf483cc789fe93b1c52e5bd39ff316934a144d2",
+    "method": "B_anchor",
+    "review_id": "review_003",
+    "run_id": "official_899_start8_seed0_B_anchor",
+    "seed": 0
+  },
+  {
+    "case_id": "official_18599_start14",
+    "metadata_sha256": "ffec3c3fc9f8287a835c918da6634698796312549cb9658cdd54fca23c0ae802",
+    "method": "B_anchor",
+    "review_id": "review_004",
+    "run_id": "official_18599_start14_seed0_B_anchor",
+    "seed": 0
+  },
+  {
+    "case_id": "official_1799_start23",
+    "metadata_sha256": "795da6545a95e3c946535c73fc34957442604b0df1e49513b4c3a3b19c504b70",
+    "method": "B_anchor",
+    "review_id": "review_005",
+    "run_id": "official_1799_start23_seed0_B_anchor",
+    "seed": 0
+  },
+  {
+    "case_id": "official_899_start8",
+    "metadata_sha256": "d1ddd8ed20ec826902b2614850efeafdfd854871e33d54c549656af4158fc600",
+    "method": "M2",
+    "review_id": "review_006",
+    "run_id": "official_899_start8_seed0_M2",
+    "seed": 0
+  }
+]

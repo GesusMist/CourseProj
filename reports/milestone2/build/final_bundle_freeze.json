@@ -1,0 +1,75 @@
+{
+  "kind": "completed_cvpr_report_revision_freeze",
+  "observed_utc": "2026-11-02T05:50:18.055698+00:00",
+  "status": "complete_author_review_required",
+  "report_pages": 4,
+  "references": 10,
+  "experimental_results_unchanged": true,
+  "previous_freeze": "pre_cvpr_checkpoint/build/final_bundle_freeze.json",
+  "files": [
+    {
+      "path": "main.tex",
+      "sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1"
+    },
+    {
+      "path": "main.pdf",
+      "sha256": "7974a902a1acab840fbb2cde04826907c562f9a31b580ea8cde09c039bdf13b8"
+    },
+    {
+      "path": "references.bib",
+      "sha256": "f2c24b8ec3c19f5f3f47543029cbdbab0319c770887b562663777d7fc3cec658"
+    },
+    {
+      "path": "cvpr.sty",
+      "sha256": "2602473285d1a7df2a445ac89b76e1afa0acab78e056f0369d19770245190153"
+    },
+    {
+      "path": "ieeenat_fullname.bst",
+      "sha256": "e38e6166bd7b1e6d23a1b79dcdb55c656e4fcdbe91bdf6b50d827e6b5d1aacfc"
+    },
+    {
+      "path": "cvpr_template_provenance.json",
+      "sha256": "1696be7852c909ed173ea3fe452bb3866ca2bc7a781d0e780454bd1fe0b120be"
+    },
+    {
+      "path": "claims.csv",
+      "sha256": "a7f3a7b606b66cdd92176e294812ce00e82d41a0798ca7121f217c967213b3f3"
+    },
+    {
+      "path": "README.md",
+      "sha256": "46a394fe47eb11ee9dd14bbcafa5983afd829230be8de59c8fd2e5c2ce4208e2"
+    },
+    {
+      "path": "submission_notes.md",
+      "sha256": "e7e39ccf8ed276a7ee4ed6416bfff5ceb630e4835fd236c9f3ca5db5666f456f"
+    },
+    {
+      "path": "checklist.md",
+      "sha256": "1ec2fbdee5d02f4f9c36bc32ac01eac6062a018e73881cb110d1f820129998cd"
+    },
+    {
+      "path": "findings.md",
+      "sha256": "0a8b8352004b07bef75fbddde2be690318dc4f03504b362602b6d642dc6f4b71"
+    },
+    {
+      "path": "reproduce_report.sh",
+      "sha256": "2d4635e59d948aa4e81a43e35e8d62d46c5fafc0b73a66adf7c031cd7019cbca"
+    },
+    {
+      "path": "build/source_checks.json",
+      "sha256": "f906a75868ae5b6ad50890794c5bc91b49fd299fb96e2d73d9e218350f63ca82"
+    },
+    {
+      "path": "build/report_manifest.json",
+      "sha256": "a527376a45e40c94319ece4e406a382a5d530acb3e1f4569906ac27a1c221aba"
+    },
+    {
+      "path": "build/visual_review.json",
+      "sha256": "27fa7d80da6dedb7268f13a6633e9feefe6b13801e6bb79a5039ed7b63ab27e1"
+    },
+    {
+      "path": "build/cvpr_revision_verification.json",
+      "sha256": "9e763c7bad5f625e06e2798e2448fd027ffd4a7fe1da7e6976ffe32a0c12a64a"
+    }
+  ]
+}

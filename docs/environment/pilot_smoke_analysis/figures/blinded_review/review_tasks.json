@@ -1,0 +1,89 @@
+[
+  {
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_899_start8",
+    "image": "review_001.png",
+    "review_id": "review_001",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 1
+  },
+  {
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_899_start8",
+    "image": "review_002.png",
+    "review_id": "review_002",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 1
+  },
+  {
+    "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+    "branch_a": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "branch_b": {
+      "apparent_flicker": null,
+      "apparent_motion": null,
+      "deformed_arm_or_gripper": null,
+      "duplicated_gripper": null,
+      "missing_gripper": null,
+      "notes": null
+    },
+    "calibrated_action_correctness": null,
+    "case_id": "official_899_start8",
+    "image": "review_003.png",
+    "review_id": "review_003",
+    "review_notes": null,
+    "review_status": "unreviewed",
+    "reviewed_at": null,
+    "reviewer_name_or_id": null,
+    "reviewer_type": null,
+    "selected_view": 1
+  }
+]

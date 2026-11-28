@@ -1,0 +1,9 @@
+{
+  "run_id": "pilot_9d82e52831bacca0332e",
+  "job_id": "3229378",
+  "status": "failed_before_any_scientific_pairs",
+  "cause": "Expanded adapter compared seven-coordinate native bounds shaped(1,7) using row slicing against six-coordinate poses.",
+  "repair_scope": "Validate and normalize native bound shape before existing xyz/orientation clipping guard. No algorithm or intervention changes.",
+  "retry_config": "configs/milestone2/recorded_expansion_retry.yaml",
+  "failed_artifacts_preserved": true
+}

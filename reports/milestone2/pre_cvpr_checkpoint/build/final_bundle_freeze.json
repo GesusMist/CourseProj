@@ -1,0 +1,113 @@
+{
+  "allocated_gpu_hours": 2.5583333333333336,
+  "allocated_gpu_seconds": 9210,
+  "author_review_required": true,
+  "baseline_checkpoint_unchanged": true,
+  "camera_videos": 810,
+  "campaigns": 7,
+  "cpu_tests": 192,
+  "declared_setup_labels": 5,
+  "development_inputs": 15,
+  "expanded_evidence_files_verified": 99,
+  "files": [
+    {
+      "path": "main.tex",
+      "sha256": "d8c4a2b0fb0952b9c52770df84905ec3cece9bc4e72f1b3814f3e83e2a95abb7"
+    },
+    {
+      "path": "main.pdf",
+      "sha256": "d43c990c8104f59288975fe92bc28bb0708056372eabdb29402596a07d3c2c13"
+    },
+    {
+      "path": "references.bib",
+      "sha256": "6e3fc09e96039bc1cbbbb1eebaa4a1254cccf63b97c33e300ada8bc85c45ca5d"
+    },
+    {
+      "path": "control.bib",
+      "sha256": "e136078658856d232571e7dfb110e1b5522ffa931ceff03dd2d04c2c5b6d2efe"
+    },
+    {
+      "path": "README.md",
+      "sha256": "f1139bd1e572e07dc22e1f09109a90b7624a1aef159885fd416ce7dff3a39345"
+    },
+    {
+      "path": "findings.md",
+      "sha256": "0a8b8352004b07bef75fbddde2be690318dc4f03504b362602b6d642dc6f4b71"
+    },
+    {
+      "path": "submission_notes.md",
+      "sha256": "eb2bba613ce7d89e38dd8d762ed6007966c4f241c4c82ec0c94ccdbbb552010a"
+    },
+    {
+      "path": "checklist.md",
+      "sha256": "520610cf8c2c57d0cb7b558e42f1986d3c2a5b84b030adc0c5680e2a0a27f241"
+    },
+    {
+      "path": "claims.csv",
+      "sha256": "dd361adf2ace117b0e8a17c70b41d2876b1999b3e491b80ed0765832e6ef1349"
+    },
+    {
+      "path": "reproduce_report.sh",
+      "sha256": "1562c3b0d34b3ba9e643e3199824f4942474bf64e9a890cbabe917983d5ecba4"
+    },
+    {
+      "path": "refresh_expanded_evidence.py",
+      "sha256": "8ba0d5ff8de135e2dea2d9a430af6ffd72050adc7675ff698434ab814e24ee26"
+    },
+    {
+      "path": "build/source_checks.json",
+      "sha256": "c1e9a8e82d6847ac142e827a12264e2e0bfd3af90b5664884c6b3d5e8fed8046"
+    },
+    {
+      "path": "build/report_manifest.json",
+      "sha256": "f07ebf67bbfcf799f056c8cfeb5fc88679fa694f317c421cc28c228fdb41bf24"
+    },
+    {
+      "path": "build/visual_review.json",
+      "sha256": "e41fa4578aa084e9d305e46ef8ef5cb324a28fb06f3df7db3ffb8d19d04e2fe7"
+    },
+    {
+      "path": "evidence/expanded_bundle_manifest.json",
+      "sha256": "9f9df356d200d7a2cbe104ab1645c3446dec5558ff15106c71b8a004d143cdde"
+    },
+    {
+      "path": "evidence/historical_baseline_visual_review.json",
+      "sha256": "5a66ab70915d305bd1f865fd169a4bff98abc60f028a63e52356119f0ed2dc15"
+    },
+    {
+      "path": "case_atlas/campaigns.json",
+      "sha256": "6cad7c0d4025b2548d1a1bdecb3eeea3775c52af69f4a091e6ca05fb5b8b5ece"
+    },
+    {
+      "path": "case_atlas/atlas_manifest.json",
+      "sha256": "a866ade92fcfe557aa4fb4d9c1d9318e34eca488541d23fbc0e0aa57e95e410a"
+    },
+    {
+      "path": "case_atlas/presentation_visual_review.json",
+      "sha256": "5952a0dcc9b581ccff25c811d3b3649a8b5e7f34f5a49acb3b53d89cd55db2cd"
+    },
+    {
+      "path": "case_atlas/presentation_cases.pdf",
+      "sha256": "088628a1026455e94676c723342d560fc6cec28885382b94e74ce01fdfe0fdae"
+    },
+    {
+      "path": "case_atlas/casebook.pdf",
+      "sha256": "fff684a21dc67235206f259d4fb54e1f6c6e7d4f1662489a577dc8e8789db770"
+    },
+    {
+      "path": "case_atlas/walkthrough.md",
+      "sha256": "077e77771769d384b3996c319f6a6b047c248f61a8266d96d71d9d6cfbe8a061"
+    }
+  ],
+  "frozen_baseline_cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+  "full_casebook_pages": 49,
+  "kind": "completed_expanded_milestone2_report_and_atlas_freeze",
+  "no_submission_commit_push_or_upload": true,
+  "observed_utc": "2026-11-02T04:35:37.143359+00:00",
+  "paired_runs": 135,
+  "physical_scene_independence_verified": false,
+  "presentation_pages": 8,
+  "raw_review_sha256": "a14b11cb8e3986351c3cc2877fb69bc1442f20f0cfc740027fefa3105d1d8429",
+  "report_pages": 4,
+  "status": "complete_author_review_required"
+}

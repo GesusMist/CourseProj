@@ -1,0 +1,26 @@
+{
+  "kind": "ambiguous_submission_reconciled_without_resubmission",
+  "observed_utc": "2026-11-02T03:51:01.171652+00:00",
+  "original_record_path": "manifests/jobs/.json",
+  "original_record": {
+    "config": "configs/milestone2/late_step_ablation.yaml",
+    "job_id": "",
+    "name": "cs689-guidance",
+    "reserved_gpu_hours": 0.5,
+    "status": "submitted_not_completed",
+    "submission_key": "cc28e68214e6156b65c0e65ce6ce5873daf2eacf850b01e41e278a6dd80c2f3c"
+  },
+  "original_record_sha256": "04a0922fa50425d6076e7b5ffbbaf3e83056937f3b071fbad3b1fbc411a40197",
+  "scheduler_message": "Socket timed out on send/recv operation; process nevertheless returned success with empty stdout",
+  "verified_job_id": "3229519",
+  "verified_run_id": "pilot_0663059a0dd859e13d45",
+  "evidence": [
+    "squeue: exactly one active project job3229519",
+    "sacct: job3229519 submitted2026-11-01T21:49:16 America/Chicago",
+    "results/milestone2/pilot_0663059a0dd859e13d45/run.json"
+  ],
+  "run_config_verified": true,
+  "source_archive_digest_verified": "bc61e04a182fc9fc2d2e9feeb163a0d01a9836c2f2f9e531da9ee8decb3875b9",
+  "resubmitted": false,
+  "reservation_counted_once": true
+}

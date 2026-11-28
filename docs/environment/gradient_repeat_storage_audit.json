@@ -1,0 +1,816 @@
+{
+  "additional_execution_path": "Upstream enables U-Net gradient checkpointing. Installed Diffusers unet_3d_blocks.py uses torch.is_grad_enabled() and self.gradient_checkpointing, so this recomputation path remains active in eval mode for the VJP. Its presence does not identify the discrepancy cause.",
+  "comparisons": {
+    "half": {
+      "aggregate": {
+        "clean_gradient": {
+          "cosine_similarity": {
+            "max": 0.9999999994280862,
+            "median": 0.9999999693121986,
+            "min": 0.9999997913700955
+          },
+          "relative_rms_delta": {
+            "max": 0.0006481776696879122,
+            "median": 0.00024783103303633946,
+            "min": 3.382058371349322e-05
+          },
+          "rms_ratio": {
+            "max": 1.0000324876803894,
+            "median": 0.9999977206397448,
+            "min": 0.999946176763141
+          }
+        },
+        "latent_gradient": {
+          "cosine_similarity": {
+            "max": 0.9994532242125851,
+            "median": 0.9970767085584427,
+            "min": 0.9893261061137715
+          },
+          "relative_rms_delta": {
+            "max": 0.14575183466118435,
+            "median": 0.07871608723472526,
+            "min": 0.034659576713370555
+          },
+          "rms_ratio": {
+            "max": 1.070416220631043,
+            "median": 0.995338522525099,
+            "min": 0.9503064699212397
+          }
+        }
+      },
+      "exact_step30_latent_rms_scalars": 24,
+      "exact_step30_loss_dicts": 12,
+      "rows": [
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.999999968954442,
+            "relative_rms_delta": 0.00024926311665122855,
+            "rms_ratio": 1.0000063710058593
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9972372309589204,
+            "relative_rms_delta": 0.07828996737487931,
+            "rms_ratio": 1.0219640140528603
+          },
+          "pair_id": "official_1799_start23_seed0_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999450465415,
+            "relative_rms_delta": 0.0003315469081153605,
+            "rms_ratio": 0.9999958906159631
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9984508094666601,
+            "relative_rms_delta": 0.055695348448090626,
+            "rms_ratio": 0.9960032058665889
+          },
+          "pair_id": "official_1799_start23_seed0_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.999999920143103,
+            "relative_rms_delta": 0.0004009668716479137,
+            "rms_ratio": 1.0000324876803894
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9899246976279981,
+            "relative_rms_delta": 0.14225551241716272,
+            "rms_ratio": 0.9762302539754613
+          },
+          "pair_id": "official_1799_start23_seed0_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999998784864793,
+            "relative_rms_delta": 0.0004938014166917434,
+            "rms_ratio": 0.999971368623362
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.994903086232138,
+            "relative_rms_delta": 0.10085905886196286,
+            "rms_ratio": 0.9970712072513815
+          },
+          "pair_id": "official_1799_start23_seed0_M2"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999997913700955,
+            "relative_rms_delta": 0.0006481776696879122,
+            "rms_ratio": 0.999946176763141
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9986632229566286,
+            "relative_rms_delta": 0.052650422757576545,
+            "rms_ratio": 0.9886482390488754
+          },
+          "pair_id": "official_1799_start23_seed1_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999998780596591,
+            "relative_rms_delta": 0.0004939053039347669,
+            "rms_ratio": 0.9999920178909499
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9992898377520221,
+            "relative_rms_delta": 0.03780481389862547,
+            "rms_ratio": 0.9962265407745338
+          },
+          "pair_id": "official_1799_start23_seed1_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999774902558,
+            "relative_rms_delta": 0.00021221385753980338,
+            "rms_ratio": 0.9999960745193516
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9994165783551211,
+            "relative_rms_delta": 0.034659576713370555,
+            "rms_ratio": 1.0053143193639844
+          },
+          "pair_id": "official_1799_start23_seed1_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999998630755565,
+            "relative_rms_delta": 0.0005234265588890258,
+            "rms_ratio": 0.999988616111055
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9954296574458206,
+            "relative_rms_delta": 0.10450477581466298,
+            "rms_ratio": 0.9529861527510329
+          },
+          "pair_id": "official_1799_start23_seed1_M2"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999458050307,
+            "relative_rms_delta": 0.0003292269699887619,
+            "rms_ratio": 1.0000006256063472
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9893261061137715,
+            "relative_rms_delta": 0.14575183466118435,
+            "rms_ratio": 0.992447250990039
+          },
+          "pair_id": "official_18599_start14_seed0_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999785127491,
+            "relative_rms_delta": 0.0002073602940700173,
+            "rms_ratio": 0.9999951009624735
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9927815313328133,
+            "relative_rms_delta": 0.12723585141928717,
+            "rms_ratio": 0.9503064699212397
+          },
+          "pair_id": "official_18599_start14_seed0_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999833683302,
+            "relative_rms_delta": 0.00018240516848231242,
+            "rms_ratio": 1.0000028653220037
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9962131065252214,
+            "relative_rms_delta": 0.08965074835922615,
+            "rms_ratio": 1.0180719787285395
+          },
+          "pair_id": "official_18599_start14_seed0_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999798400276,
+            "relative_rms_delta": 0.0002008390840813151,
+            "rms_ratio": 0.999995930989436
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.99597849624259,
+            "relative_rms_delta": 0.08969135857074466,
+            "rms_ratio": 0.9917707914148489
+          },
+          "pair_id": "official_18599_start14_seed0_M2"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999361311126,
+            "relative_rms_delta": 0.000357603233888013,
+            "rms_ratio": 1.0000118651997534
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9979101053006396,
+            "relative_rms_delta": 0.06469849424249768,
+            "rms_ratio": 0.9946738391836093
+          },
+          "pair_id": "official_18599_start14_seed1_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999072424054,
+            "relative_rms_delta": 0.0004307349516383657,
+            "rms_ratio": 0.9999957337147924
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9994532242125851,
+            "relative_rms_delta": 0.03499857142003594,
+            "rms_ratio": 1.010926993879743
+          },
+          "pair_id": "official_18599_start14_seed1_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999802260411,
+            "relative_rms_delta": 0.00019891463499681442,
+            "rms_ratio": 1.0000043522960103
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.999012594820535,
+            "relative_rms_delta": 0.0465438745317867,
+            "rms_ratio": 1.012886918821686
+          },
+          "pair_id": "official_18599_start14_seed1_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999368364411,
+            "relative_rms_delta": 0.00035575331543643895,
+            "rms_ratio": 1.0000152112374585
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9969161861579651,
+            "relative_rms_delta": 0.07847563403708671,
+            "rms_ratio": 0.9974705878763018
+          },
+          "pair_id": "official_18599_start14_seed1_M2"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999787022679,
+            "relative_rms_delta": 0.00020645657399267554,
+            "rms_ratio": 0.9999946071800199
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9988695237636623,
+            "relative_rms_delta": 0.05041097942006586,
+            "rms_ratio": 0.9820888101335561
+          },
+          "pair_id": "official_899_start8_seed0_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999946676805,
+            "relative_rms_delta": 0.00010326984837895173,
+            "rms_ratio": 0.9999998442340319
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9957939286685565,
+            "relative_rms_delta": 0.11816487669597986,
+            "rms_ratio": 1.070416220631043
+          },
+          "pair_id": "official_899_start8_seed0_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999412772108,
+            "relative_rms_delta": 0.0003430724467537986,
+            "rms_ratio": 0.999984031240043
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9980977546641333,
+            "relative_rms_delta": 0.09066719156121843,
+            "rms_ratio": 1.0645783344689355
+          },
+          "pair_id": "official_899_start8_seed0_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999726477978,
+            "relative_rms_delta": 0.00023394515023352427,
+            "rms_ratio": 1.0000050647544947
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9979525004656212,
+            "relative_rms_delta": 0.06443366342876738,
+            "rms_ratio": 0.9901492852028208
+          },
+          "pair_id": "official_899_start8_seed0_M2"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999823491827,
+            "relative_rms_delta": 0.00018790571705106366,
+            "rms_ratio": 1.000002613835212
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9968897359943764,
+            "relative_rms_delta": 0.07895654043236382,
+            "rms_ratio": 1.001714775681806
+          },
+          "pair_id": "official_899_start8_seed1_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.999999997505481,
+            "relative_rms_delta": 7.063594108942295e-05,
+            "rms_ratio": 0.999999366760138
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9987245400815461,
+            "relative_rms_delta": 0.06231365866986902,
+            "rms_ratio": 0.962204695915385
+          },
+          "pair_id": "official_899_start8_seed1_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999994280862,
+            "relative_rms_delta": 3.382058371349322e-05,
+            "rms_ratio": 0.9999999366754254
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9950543724890947,
+            "relative_rms_delta": 0.09963837403793466,
+            "rms_ratio": 0.9872434960601139
+          },
+          "pair_id": "official_899_start8_seed1_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999696699552,
+            "relative_rms_delta": 0.00024639894942145036,
+            "rms_ratio": 0.9999927340827344
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9960458474335179,
+            "relative_rms_delta": 0.08894558324351917,
+            "rms_ratio": 0.9917276339042297
+          },
+          "pair_id": "official_899_start8_seed1_M2"
+        }
+      ]
+    },
+    "quarter": {
+      "aggregate": {
+        "clean_gradient": {
+          "cosine_similarity": {
+            "max": 0.9999999995134427,
+            "median": 0.9999999597593023,
+            "min": 0.999999791095627
+          },
+          "relative_rms_delta": {
+            "max": 0.0006485813674691987,
+            "median": 0.00028340240017834986,
+            "min": 3.119480174303167e-05
+          },
+          "rms_ratio": {
+            "max": 1.0000223874543193,
+            "median": 0.999998554493404,
+            "min": 0.99994641425142
+          }
+        },
+        "latent_gradient": {
+          "cosine_similarity": {
+            "max": 0.9994251170959985,
+            "median": 0.9971329419061399,
+            "min": 0.9742775956721317
+          },
+          "relative_rms_delta": {
+            "max": 0.38531716257786247,
+            "median": 0.08029038804431919,
+            "min": 0.03490360404739586
+          },
+          "rms_ratio": {
+            "max": 1.2868254307401807,
+            "median": 1.0021490486787386,
+            "min": 0.9418618638533601
+          }
+        }
+      },
+      "exact_step30_latent_rms_scalars": 24,
+      "exact_step30_loss_dicts": 12,
+      "rows": [
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999262813459,
+            "relative_rms_delta": 0.00038399091589935426,
+            "rms_ratio": 0.9999965026730021
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.998661564398363,
+            "relative_rms_delta": 0.051837299161182925,
+            "rms_ratio": 1.0021293866129535
+          },
+          "pair_id": "official_1799_start23_seed0_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999419245618,
+            "relative_rms_delta": 0.00034084983569951334,
+            "rms_ratio": 0.9999946752930257
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.996076802063931,
+            "relative_rms_delta": 0.10463717972812898,
+            "rms_ratio": 1.0519152743869142
+          },
+          "pair_id": "official_1799_start23_seed0_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.999999871646418,
+            "relative_rms_delta": 0.0005080739437924737,
+            "rms_ratio": 0.9999620300779871
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9942324209324398,
+            "relative_rms_delta": 0.11722090361087015,
+            "rms_ratio": 0.946915964212508
+          },
+          "pair_id": "official_1799_start23_seed0_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999843014371,
+            "relative_rms_delta": 0.00017719235979264021,
+            "rms_ratio": 0.999999902264538
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9981165642004907,
+            "relative_rms_delta": 0.06147962394339827,
+            "rms_ratio": 1.0021687107445238
+          },
+          "pair_id": "official_1799_start23_seed0_M2"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.999999791095627,
+            "relative_rms_delta": 0.0006485813674691987,
+            "rms_ratio": 0.99994641425142
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9974186389300537,
+            "relative_rms_delta": 0.08029235722495869,
+            "rms_ratio": 1.0333463985849733
+          },
+          "pair_id": "official_1799_start23_seed1_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999998867694158,
+            "relative_rms_delta": 0.0004760013954126164,
+            "rms_ratio": 0.9999891084185972
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9981307208899353,
+            "relative_rms_delta": 0.06350533893354326,
+            "rms_ratio": 1.0153894594685786
+          },
+          "pair_id": "official_1799_start23_seed1_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999822603713,
+            "relative_rms_delta": 0.00018840192380442213,
+            "rms_ratio": 0.9999959787713345
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9993921731201945,
+            "relative_rms_delta": 0.03490360404739586,
+            "rms_ratio": 0.9976666965477001
+          },
+          "pair_id": "official_1799_start23_seed1_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999324970363,
+            "relative_rms_delta": 0.0003674391165672448,
+            "rms_ratio": 0.9999975700753065
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9955512229124717,
+            "relative_rms_delta": 0.09734971942612745,
+            "rms_ratio": 0.9710725523018462
+          },
+          "pair_id": "official_1799_start23_seed1_M2"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999998710038632,
+            "relative_rms_delta": 0.0005084282124477855,
+            "rms_ratio": 1.0000223874543193
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9886380913450128,
+            "relative_rms_delta": 0.15309002536361743,
+            "rms_ratio": 1.017652424426143
+          },
+          "pair_id": "official_18599_start14_seed0_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999801747289,
+            "relative_rms_delta": 0.00019917263153260286,
+            "rms_ratio": 0.99999559893835
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9975957982342295,
+            "relative_rms_delta": 0.07630003231100439,
+            "rms_ratio": 0.9656728975945694
+          },
+          "pair_id": "official_18599_start14_seed0_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999763014795,
+            "relative_rms_delta": 0.00021772223199765918,
+            "rms_ratio": 1.0000024115154746
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9920298784240369,
+            "relative_rms_delta": 0.13732711949849002,
+            "rms_ratio": 1.0466377298353655
+          },
+          "pair_id": "official_18599_start14_seed0_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.999999982719977,
+            "relative_rms_delta": 0.0001859367389849584,
+            "rms_ratio": 0.9999964577702363
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9972550039757712,
+            "relative_rms_delta": 0.07588024886796069,
+            "rms_ratio": 0.9806611761178334
+          },
+          "pair_id": "official_18599_start14_seed0_M2"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999998893102973,
+            "relative_rms_delta": 0.000470762087845616,
+            "rms_ratio": 1.0000153019927256
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9963977080158358,
+            "relative_rms_delta": 0.08584263558795364,
+            "rms_ratio": 1.009715013445131
+          },
+          "pair_id": "official_18599_start14_seed1_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.999999923052944,
+            "relative_rms_delta": 0.0003922977551332604,
+            "rms_ratio": 0.9999980729513143
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9991677158599374,
+            "relative_rms_delta": 0.04256857473959935,
+            "rms_ratio": 1.0113417855215487
+          },
+          "pair_id": "official_18599_start14_seed1_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999517077178,
+            "relative_rms_delta": 0.00031084813508989317,
+            "rms_ratio": 1.0000064325254874
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9993767871822109,
+            "relative_rms_delta": 0.03585496295815968,
+            "rms_ratio": 1.0056649607937609
+          },
+          "pair_id": "official_18599_start14_seed1_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999961390867,
+            "relative_rms_delta": 8.787516415232801e-05,
+            "rms_ratio": 1.0000004629620163
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9967926531151559,
+            "relative_rms_delta": 0.0802884188636797,
+            "rms_ratio": 1.0032597628235982
+          },
+          "pair_id": "official_18599_start14_seed1_M2"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999393575816,
+            "relative_rms_delta": 0.0003486360299900171,
+            "rms_ratio": 0.9999837452803316
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9970108798365085,
+            "relative_rms_delta": 0.09492480946275873,
+            "rms_ratio": 0.9418618638533601
+          },
+          "pair_id": "official_899_start8_seed0_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999995134427,
+            "relative_rms_delta": 3.119480174303167e-05,
+            "rms_ratio": 0.9999999781554681
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9742775956721317,
+            "relative_rms_delta": 0.38531716257786247,
+            "rms_ratio": 1.2868254307401807
+          },
+          "pair_id": "official_899_start8_seed0_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999878526897,
+            "relative_rms_delta": 0.0001558697804374727,
+            "rms_ratio": 0.9999991110509159
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9993509551808085,
+            "relative_rms_delta": 0.03613486295420707,
+            "rms_ratio": 0.9965119515680163
+          },
+          "pair_id": "official_899_start8_seed0_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999551947866,
+            "relative_rms_delta": 0.00029952325425273285,
+            "rms_ratio": 1.0000101412219418
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.990376357775256,
+            "relative_rms_delta": 0.1419787290515852,
+            "rms_ratio": 1.0220511039192277
+          },
+          "pair_id": "official_899_start8_seed0_M2"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999919595958,
+            "relative_rms_delta": 0.00012681053773781398,
+            "rms_ratio": 0.9999996694587661
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9956422167208427,
+            "relative_rms_delta": 0.09371363563243633,
+            "rms_ratio": 0.986386449856721
+          },
+          "pair_id": "official_899_start8_seed1_B_anchor"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999817128072,
+            "relative_rms_delta": 0.00019124655649431241,
+            "rms_ratio": 0.9999990544405795
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9994251170959985,
+            "relative_rms_delta": 0.038593972052671816,
+            "rms_ratio": 0.9809844185964044
+          },
+          "pair_id": "official_899_start8_seed1_B_anchor"
+        },
+        {
+          "branch": 0,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999951748403,
+            "relative_rms_delta": 9.824072215570308e-05,
+            "rms_ratio": 0.9999990360354939
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9965356667019046,
+            "relative_rms_delta": 0.08409949065189111,
+            "rms_ratio": 0.9840432955532081
+          },
+          "pair_id": "official_899_start8_seed1_M2"
+        },
+        {
+          "branch": 1,
+          "clean_gradient": {
+            "cosine_similarity": 0.9999999643238182,
+            "relative_rms_delta": 0.0002672815461039668,
+            "rms_ratio": 0.999990633581244
+          },
+          "latent_gradient": {
+            "cosine_similarity": 0.9988344723424019,
+            "relative_rms_delta": 0.04834678063496082,
+            "rms_ratio": 1.0016119419262546
+          },
+          "pair_id": "official_899_start8_seed1_M2"
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Equal loss and latent-RMS scalars do not prove identical full step30 states; those intermediate arrays were not retained.",
+    "No specific CUDA, attention, convolution, checkpointing, or reduction kernel is identified as the cause.",
+    "Only saved model-gradient evidence and source code were inspected; no GPU action or numerical source edits were performed.",
+    "Guidance repeatability is not established by initial-noise hashes or zero-strength equivalence alone."
+  ],
+  "numerical_source_hashes": {
+    "baseline": {
+      "src/causal_guidance/backbone/ctrl_world_adapter.py": "b522c46224cc7b61027bd0c65bf76435bdb0b514dff6df3efe29b712403d349a",
+      "src/causal_guidance/measurements/losses.py": "c69a03719b1022ee3fb3ffe9fa3b59b3834262580eb9e0ac3268b2752e3cb5bf",
+      "src/causal_guidance/sampling/guided.py": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+      "src/causal_guidance/sampling/scheduler_adapter.py": "cfac5a2fe573362d4b342acc20c56bf181d398dfd5655278f7a43aaead31c91b"
+    },
+    "half": {
+      "src/causal_guidance/backbone/ctrl_world_adapter.py": "b522c46224cc7b61027bd0c65bf76435bdb0b514dff6df3efe29b712403d349a",
+      "src/causal_guidance/measurements/losses.py": "c69a03719b1022ee3fb3ffe9fa3b59b3834262580eb9e0ac3268b2752e3cb5bf",
+      "src/causal_guidance/sampling/guided.py": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+      "src/causal_guidance/sampling/scheduler_adapter.py": "cfac5a2fe573362d4b342acc20c56bf181d398dfd5655278f7a43aaead31c91b"
+    },
+    "quarter": {
+      "src/causal_guidance/backbone/ctrl_world_adapter.py": "b522c46224cc7b61027bd0c65bf76435bdb0b514dff6df3efe29b712403d349a",
+      "src/causal_guidance/measurements/losses.py": "c69a03719b1022ee3fb3ffe9fa3b59b3834262580eb9e0ac3268b2752e3cb5bf",
+      "src/causal_guidance/sampling/guided.py": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+      "src/causal_guidance/sampling/scheduler_adapter.py": "cfac5a2fe573362d4b342acc20c56bf181d398dfd5655278f7a43aaead31c91b"
+    }
+  },
+  "numerical_sources_identical": true,
+  "repeat_recommendation": {
+    "compare": [
+      "Final background drift and pair difference",
+      "Factual replay quality and outside-mask motion proxies",
+      "First-step gradient cosine, relative RMS and norm ratios",
+      "Repeat change in the paired method contrast M2 minus Anchor, alongside strength-induced shifts"
+    ],
+    "design": "Same original three cases and two seeds; Anchor/M2 at step_size=trust_ratio=.001 and steps[30,40,45]; identical frozen inputs and numerical core.",
+    "optional_followup": "Repeated VJPs at an explicitly saved identical pre-step state could localize forward-state versus backward variation, without changing the scientific algorithm; not required to continue current added-case runs.",
+    "order_caveat": "Baseline included M0 before each Anchor/M2 unit; half/quarter omitted it. Including M0 reproduces original process order more closely; otherwise retain order as a disclosed nuisance.",
+    "replicate_unit": "Technical repeated runs do not increase independent case/scene count."
+  },
+  "reviewed_at": "2026-11-02T02:26:44.535989+00:00",
+  "reviewer_type": "assistant_independent_code_and_saved_array_audit",
+  "runs": {
+    "baseline": "pilot_a7a01624017344a5e44d",
+    "half": "pilot_d423ed55c70ad62139ce",
+    "quarter": "pilot_a2d00e0b7627c30764be"
+  },
+  "status": "audited_no_concrete_storage_or_state_blocker_found",
+  "storage_findings": [
+    "GPU gradient evidence is copied to CPU before bounded_correction.",
+    "Correction constructs a separate delta; its in-place halving affects only that delta, not the saved gradient.",
+    "Both branch gradients use old states; both corrections are applied only after both gradients finish.",
+    "Euler scaling returns a new tensor; cloned branch schedulers advance only in the solver call.",
+    "Step size and trust ratio do not enter gradient computation before the first correction.",
+    "Autograd gradients target local input leaves; no parameter-gradient accumulation or cross-step retained graph is requested."
+  ]
+}

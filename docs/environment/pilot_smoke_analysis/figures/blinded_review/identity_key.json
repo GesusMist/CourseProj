@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "official_899_start8",
+    "metadata_sha256": "cb7ac359ee7fa4fd0e60486032044fda8985c61f75099d552565f3ebc3a38bdc",
+    "method": "M2",
+    "review_id": "review_001",
+    "run_id": "official_899_start8_seed0_M2",
+    "seed": 0
+  },
+  {
+    "case_id": "official_899_start8",
+    "metadata_sha256": "22fa9d8f6f8ec20e413b51ee06b45bd5cc1469ae8fbe99afe4c8fd5acc94986b",
+    "method": "M0",
+    "review_id": "review_002",
+    "run_id": "official_899_start8_seed0_M0",
+    "seed": 0
+  },
+  {
+    "case_id": "official_899_start8",
+    "metadata_sha256": "f290429d97f427e3ec2ff2e6c0ff2672144a89c7b2c9c2e9a42ae94bab420b36",
+    "method": "B_anchor",
+    "review_id": "review_003",
+    "run_id": "official_899_start8_seed0_B_anchor",
+    "seed": 0
+  }
+]

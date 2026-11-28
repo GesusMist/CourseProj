@@ -1,0 +1,115 @@
+                                  Training-Free Causal Guidance
+                          for Action-Conditioned Video Diffusion Models
+
+                                                        Shi Gu
+                                                 Texas A&M University
+
+
+                         Abstract                                    tency across actions using a learned mechanism model [7, 8].
+                                                                     Our narrower research gap is therefore whether simple, ex-
+We study whether a pretrained action-conditioned video dif-          plicit paired-action feedback can improve a frozen robot
+fusion model can be improved at inference time without               video diffusion model without training a new generator, re-
+additional training. Starting from the same initial scene, the       ward model, or physical-mechanism interpreter.
+frozen model generates paired futures under different ac-
+tions. This project measures whether action-relevant regions         2. Related Work
+respond to the commanded motion while unrelated scene
+content remains stable, and uses these consistency signals           Action-conditioned robot video generation. IRASim con-
+to update the current diffusion latent at a small number of          ditions generated robot videos on fine-grained action trajec-
+denoising steps. We will evaluate the method on Ctrl-World           tories, while Ctrl-World supports action-conditioned multi-
+with a selected DROID subset, focusing on action adherence,          view prediction and interaction with robot policies [1? ].
+background stability, video quality, and inference cost.             These works establish the setting but rely on the learned
+                                                                     model to internalize action-response behavior during train-
+                                                                     ing. CoCo specifically identifies statistical shortcuts in
+1. Introduction                                                      action-controllable models and introduces counterfactual
+                                                                     consistency constraints during training [3].
+Action-conditioned video generators can predict visual fu-               Inference-time video guidance. TITAN-Guide opti-
+tures from robot controls and are increasingly used as               mizes video-diffusion latents efficiently at inference time,
+learned simulators. IRASim and Ctrl-World demonstrate                WorldForge performs training-free intra-step refinement for
+fine-grained robot video prediction from action trajectories,        camera control, and WMReward steers candidate denois-
+with Ctrl-World further supporting multi-view and long-              ing trajectories using a learned physics reward [4–6]. Thus,
+horizon interaction [1, 2]. Yet plausible-looking prediction         inference-time intervention itself is not new. Closest to our
+does not ensure that a generated future responds correctly           motivation, Twin Rollouts uses matched future noise to iso-
+to the action. Recent work shows that action-conditioned             late action interventions, while OneWorld encourages dif-
+models can exploit visual inertia and produce similar futures        ferent action-conditioned futures to share a consistent latent
+even when actions change [3].                                        physical mechanism [7, 8]. Ours instead explores whether
+    This project asks: Can a frozen action-conditioned video         directly measurable action response and unaffected-region
+diffusion model be corrected during sampling using feedback          stability can provide a lightweight sampling-time signal with-
+from paired futures generated under different actions? For           out an additional learned compatibility model.
+example, two generations can start from the same scene
+and the same diffusion noise but receive opposite gripper            3. Proposed Method and Experimental Plan
+motions. The robot should respond differently, while static
+background regions should remain stable. Simply making               Backbone and data. We will use the released Ctrl-World
+the videos similar is not enough, because a nearly frozen            checkpoint as a frozen backbone and the public DROID
+video could score as consistent while ignoring both actions.         robot-manipulation dataset [9]. We will first reproduce the
+    Recent inference-time methods already show that pre-             official examples, then select episodes with a visible grip-
+trained video diffusion models can be steered without retrain-       per, a static external camera, synchronized state/video, and
+ing, including memory-efficient latent optimization, camera-         enough free space for short motions. Approximately five
+trajectory guidance, and physics-reward alignment [4–6].             scenes will be used for development and 15 evaluation cases
+Meanwhile, Twin Rollouts formalizes same-noise action                will be held out from our development and tuning. The
+branching, and OneWorld studies shared physical consis-              project will use only a small subset rather than training on
+
+
+                                                                 1
+the full dataset.                                                        [3] Y. Shi, Z. Chu, J. Wei, J. Hao, J. Liu, and J. Fu, “Overcoming
+    Paired sampling. For each initial observation, two gen-                  statistical bias in action-controllable world models,” arXiv
+eration branches will share the same observation history and                 preprint arXiv:2608.04653, 2026.
+the exact same sampled diffusion noise, but receive differ-              [4] C. Simon, M. Ishii, A. Hayakawa, Z. Zhong, S. Taka-
+ent short action trajectories, such as opposite end-effector                 hashi, T. Shibuya, and Y. Mitsufuji, “TITAN-Guide: Taming
+translations. This controls the stochastic variation so that the             inference-time alignment for guided text-to-video diffusion
+                                                                             models,” in Proceedings of the IEEE/CVF International Con-
+intended intervention is the action itself.
+                                                                             ference on Computer Vision (ICCV), 2025, pp. 16 662–16 671.
+    Inference-time feedback. At several selected denoising
+                                                                         [5] C. Song, Y. Yang, T. Zhao, R. Li, and C. Zhang, “Taming
+steps, we will inspect the model’s current predicted future.                 video models for 3D and 4D generation via zero-shot camera
+First, regions confidently unrelated to the action, such as                  control,” in Proceedings of the IEEE/CVF Conference on
+static background away from the robot motion path, should                    Computer Vision and Pattern Recognition (CVPR), 2026, pp.
+stay similar across branches and remain close to the initial                 40 352–40 363.
+scene. Second, the robot should move in a way consistent                 [6] J. Yuan, X. Zhang, F. Friedrich, N. Beltran-Velez, M. Hall,
+with the commanded action. We will validate a lightweight                    R. Askari-Hemmat, X. Han, N. Ballas, M. Drozdzal, and
+gripper tracker and either camera calibration or a local map-                A. Romero-Soriano, “Inference-time physics alignment of
+ping between robot motion and image motion before using                      video generative models with latent world models,” in Pro-
+action-response feedback. These measurements will be dif-                    ceedings of the IEEE/CVF Conference on Computer Vision
+ferentiated only with respect to the current diffusion latent;               and Pattern Recognition (CVPR), 2026, pp. 16 118–16 129.
+Ctrl-World parameters remain frozen. The corrected latent                [7] Y. Ma, H. Shi, and X. Xu, “Twin rollouts: Noise-coupled
+is then returned to the normal denoising process. If reliable                counterfactual branching in interactive video world models,”
+                                                                             arXiv preprint arXiv:2608.08982, 2026.
+image-space action targets cannot be established, the mini-
+                                                                         [8] K. He, Y. Ding, and B. Yang, “OneWorld: Learning consis-
+mum viable version will use locality feedback for guidance
+                                                                             tent physics across actions in world models,” arXiv preprint
+and reserve action adherence for evaluation.                                 arXiv:2609.30946, 2026.
+    Comparisons. The planned study includes native Ctrl-                 [9] A. Khazatsky, K. Pertsch, S. Nair, A. Balakrishna, S. Dasari,
+World with shared noise, independent single-branch guid-                     S. Singh et al., “DROID: A large-scale in-the-wild robot
+ance, paired locality guidance, and our complete variant.                    manipulation dataset,” in Proceedings of Robotics: Science
+The single-branch baseline is important because it tests                     and Systems (RSS), 2024.
+whether any gain comes specifically from paired cross-action            [10] R. Zhang, P. Isola, A. A. Efros, E. Shechtman, and O. Wang,
+feedback rather than ordinary anchoring. A repeated-initial-                 “The unreasonable effectiveness of deep features as a per-
+frame diagnostic will check whether the metrics accidentally                 ceptual metric,” in Proceedings of the IEEE Conference on
+reward motion suppression.                                                   Computer Vision and Pattern Recognition (CVPR), 2018, pp.
+    Evaluation. Recorded-action replay provides factual fu-                  586–595.
+ture video, where we will report PSNR, SSIM, and LPIPS
+[10]. For modified actions, the recorded future is not valid
+ground truth, so evaluation will focus on gripper direc-
+tion/endpoint error, unaffected-region drift, visible artifacts,
+and tracking failures. Results will be aggregated by initial
+scene, with wall-clock time and peak GPU memory reported
+to quantify the cost of inference-time guidance.
+
+4. Individual Work Plan
+My team consists of only me, so this work will be done
+alone.
+
+References
+ [1] F. Zhu, H. Wu, S. Guo, Y. Liu, C. Cheang, and T. Kong,
+     “IRASim: A fine-grained world model for robot manipulation,”
+     in Proceedings of the IEEE/CVF International Conference on
+     Computer Vision (ICCV), 2025, pp. 9834–9844.
+ [2] Y. Guo, L. X. Shi, J. Chen, and C. Finn, “Ctrl-World: A
+     controllable generative world model for robot manipulation,”
+     in International Conference on Learning Representations
+     (ICLR), 2026.
+
+
+                                                                    2
+

@@ -1,0 +1,16 @@
+diffusers==0.34.0
+transformers==4.48.1
+accelerate==1.6.0
+huggingface-hub==0.30.2
+numpy==1.26.4
+PyYAML==6.0.2
+mediapy==1.2.4
+wandb==0.19.9
+swanlab==0.6.0
+tqdm==4.67.1
+decord==0.6.0
+einops==0.8.1
+scipy==1.15.2
+pandas==2.2.3
+pytest==8.3.5
+imageio-ffmpeg==0.6.0

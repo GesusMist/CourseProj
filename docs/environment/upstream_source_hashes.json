@@ -1,0 +1,18 @@
+{
+  "commit": "99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d",
+  "files": {
+    "config.py": "f051477791dd9d3dad954b88e4a1d9f228d8378677d6d9d4de5d7579cef65e64",
+    "requirements.txt": "1b0b03c8afd54c8133a00fb35476d5a2899ff1231ed2a1599d327190bf1e1e0a",
+    "readme.md": "8240c328dfa3dbf8f24b641eb933f628f0366eaca7bd3248852189f771693278",
+    "LICENSE.txt": "6f4b58b0ca0f41d51df6c24b03cb2844edc32a23b88d8afb8d0a25f629525f3e",
+    "scripts/rollout_replay_traj.py": "885540b0d7c03be82667c9eb73d7a34429155688dd48bfc06c61ece0ecdb9612",
+    "scripts/rollout_key_board.py": "a902251142fd3839a75a3fab89f4bf511611f01899ba92282d9dae061cb09526",
+    "models/utils.py": "bd9af90afdf379b95c2dfc7c3a5f8f6b8c6f1edc92ef8b8b7b59d08868ecfae3",
+    "models/ctrl_world.py": "b737c3b9097cb12ae39ac8524d4b50ca13320afac7f4c0ef0676176b8d83fb98",
+    "models/pipeline_ctrl_world.py": "e88b7b76ce150c74b50ef6fae80f5e8a09d68b015ee339dcbd4a1ab150aaaf47",
+    "models/pipeline_stable_video_diffusion.py": "73aea1aa5d16c6b734cb8a93b96bc98b44287dde9052ec9c0e6d2a0ffcd8c7a1",
+    "dataset_example/extract_latent.py": "7a83b841fe3de6f7103b9f9ac73fee96b2249ce7c5e8feb0b976b2eca45f21d1",
+    "dataset/dataset_droid_exp33.py": "b413825ff40cbf76aa70faac4210019cf57e55d1c28281d3226197836a80731f",
+    "dataset_meta_info/droid/stat.json": "1e6fa202c87d6295f8b988dfd2764dec88796c910846cecdf684670fb818f208"
+  }
+}

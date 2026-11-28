@@ -1,0 +1,11 @@
+% Filled only from verified completed-model artifacts; author review remains required.
+\PilotResultsAvailabletrue
+\renewcommand{\PilotReadiness}{Completed locality-only pilot; author review required}
+\renewcommand{\PilotAttempted}{18}
+\renewcommand{\PilotCompleted}{18}
+\renewcommand{\PilotValid}{18}
+\renewcommand{\PilotGPUHours}{0.2828}
+\renewcommand{\PilotCPUTests}{124 (50 unit, 74 integration)}
+\renewcommand{\PilotRunIDs}{\texttt{pilot\_a7a01624017344a5e44d} (Slurm 3229204)}
+\renewcommand{\PilotGradientEvidence}{Smoke run \texttt{pilot\_51a013d45ce306eb7205} passed zero-strength array equality, nonzero stored input gradients, and fifty solver advances. Native equality and frozen-state equality are runtime checks; update caps were checked from scalar traces, since corrected per-step states were not retained.}
+\renewcommand{\PilotResults}{The central comparison is negative (Table~\ref{tab:pilot}). Relative to independent anchoring, M2 increases mean background drift by 0.00037034 and pair gap by 0.00098010; both worsen in all six matched case/seed units. All methods round to 24.44\,dB factual PSNR and 0.8494 SSIM, while outside-mask initial-image change stays near 0.03248. These results do not establish a paired-guidance or image-quality benefit. Across the matrix, all 72 branch corrections were nonzero and within their bounds, but same-step total loss rose in 2/18 anchor and 10/18 M2 correction steps. Step size, mixed precision, and subsequent denoising are possible explanations to test, not established causes.}

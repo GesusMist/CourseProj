@@ -1,0 +1,166 @@
+{
+  "arrays_compared": 48,
+  "atol": 1e-10,
+  "comparison_csv_sha256": "9402b168dd84548634a78ac98bb3691af5b965b88ce1e0cebfc6d5cadea7ce44",
+  "exactly_equal": 0,
+  "interpretation": "First-step gradients compare matched execution before any correction; later realized BF16 updates need not scale exactly with requested step size",
+  "maximum_absolute_difference": 3.719329833984375e-05,
+  "realized_steps": {
+    "pilot_a7a01624017344a5e44d": {
+      "B_anchor": {
+        "backoff_counts": {
+          "0": 15,
+          "1": 21
+        },
+        "branch_corrections": 36,
+        "fraction_latents_changed": {
+          "maximum": 0.08711805939674377,
+          "mean": 0.03850549873378542,
+          "median": 0.03235243074595928,
+          "minimum": 0.015468750149011612,
+          "n": 36
+        },
+        "realized_delta_rms": {
+          "maximum": 0.004616350866854191,
+          "mean": 0.0015960826357412669,
+          "median": 0.0008893145131878555,
+          "minimum": 0.00043919376912526786,
+          "n": 36
+        },
+        "realized_step_fraction": {
+          "maximum": 0.00099956298624279,
+          "mean": 0.0007027612159176798,
+          "median": 0.0005077623556088137,
+          "minimum": 0.0004763746036045749,
+          "n": 36
+        },
+        "requested_delta_rms": {
+          "maximum": 0.004625948905944824,
+          "mean": 0.0021384584340784283,
+          "median": 0.0009163601398468019,
+          "minimum": 0.0008863727450370789,
+          "n": 36
+        },
+        "status_counts": {
+          "applied": 36
+        }
+      },
+      "M2": {
+        "backoff_counts": {
+          "0": 18,
+          "1": 18
+        },
+        "branch_corrections": 36,
+        "fraction_latents_changed": {
+          "maximum": 0.08397569507360458,
+          "mean": 0.043809318319997854,
+          "median": 0.038116320967674255,
+          "minimum": 0.014965278096497059,
+          "n": 36
+        },
+        "realized_delta_rms": {
+          "maximum": 0.0045982347801327705,
+          "mean": 0.0017440132707836004,
+          "median": 0.0009040370641741902,
+          "minimum": 0.00043886699131689966,
+          "n": 36
+        },
+        "realized_step_fraction": {
+          "maximum": 0.000998995896620941,
+          "mean": 0.0007450919442346881,
+          "median": 0.0007555684899319035,
+          "minimum": 0.0004770324512216214,
+          "n": 36
+        },
+        "requested_delta_rms": {
+          "maximum": 0.004625948905944824,
+          "mean": 0.00213844272825453,
+          "median": 0.000916384756565094,
+          "minimum": 0.0008863688111305237,
+          "n": 36
+        },
+        "status_counts": {
+          "applied": 36
+        }
+      }
+    },
+    "pilot_d423ed55c70ad62139ce": {
+      "B_anchor": {
+        "backoff_counts": {
+          "0": 36
+        },
+        "branch_corrections": 36,
+        "fraction_latents_changed": {
+          "maximum": 0.047274306416511536,
+          "mean": 0.028295718340410128,
+          "median": 0.027673612348735332,
+          "minimum": 0.016475694254040718,
+          "n": 36
+        },
+        "realized_delta_rms": {
+          "maximum": 0.002317329403012991,
+          "mean": 0.0010418545158851582,
+          "median": 0.000457938076579012,
+          "minimum": 0.00043664893019013107,
+          "n": 36
+        },
+        "realized_step_fraction": {
+          "maximum": 0.0005141780951910315,
+          "mean": 0.0004946811732628502,
+          "median": 0.0004993165464531647,
+          "minimum": 0.0004538109905630963,
+          "n": 36
+        },
+        "requested_delta_rms": {
+          "maximum": 0.002312974452972412,
+          "mean": 0.0010692294389009476,
+          "median": 0.0004581931382417679,
+          "minimum": 0.0004431658685207367,
+          "n": 36
+        },
+        "status_counts": {
+          "applied": 36
+        }
+      },
+      "M2": {
+        "backoff_counts": {
+          "0": 36
+        },
+        "branch_corrections": 36,
+        "fraction_latents_changed": {
+          "maximum": 0.0450868085026741,
+          "mean": 0.029158951197233465,
+          "median": 0.029097222723066807,
+          "minimum": 0.016371527686715126,
+          "n": 36
+        },
+        "realized_delta_rms": {
+          "maximum": 0.0022902253549546003,
+          "mean": 0.0010523711009429665,
+          "median": 0.0004569903394440189,
+          "minimum": 0.00044162748963572085,
+          "n": 36
+        },
+        "realized_step_fraction": {
+          "maximum": 0.0005245704594283833,
+          "mean": 0.0004968534691422254,
+          "median": 0.000495778528638927,
+          "minimum": 0.00047415617040440314,
+          "n": 36
+        },
+        "requested_delta_rms": {
+          "maximum": 0.002312974452972412,
+          "mean": 0.0010692262127995492,
+          "median": 0.00045819377899169924,
+          "minimum": 0.0004432112574577332,
+          "n": 36
+        },
+        "status_counts": {
+          "applied": 36
+        }
+      }
+    }
+  },
+  "rtol": 1e-05,
+  "within_tolerance": 0
+}

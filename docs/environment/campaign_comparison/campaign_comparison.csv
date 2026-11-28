@@ -1,0 +1,8 @@
+campaign_id,kind,run_id,valid_pairs,case_windows,case_seed_units,declared_scene_labels,requested_step_size,factual_reference_pairs,applied_branch_corrections,skipped_branch_corrections,background_drift_mean,pair_background_difference,outside_mask_change_mean
+baseline_18,prespecified_baseline,pilot_a7a01624017344a5e44d,18,3,6,3,0.001,18,72,0,0.0003703408644172349,0.0009800958461970044,-4.387661182446549e-06
+strength_half,strength_sensitivity,pilot_d423ed55c70ad62139ce,12,3,6,3,0.0005,12,72,0,0.00032083903160738035,0.0007491583698923803,1.0165763645351295e-05
+strength_quarter,strength_sensitivity,pilot_a2d00e0b7627c30764be,12,3,6,3,0.00025,12,72,0,0.00013898881119364277,1.1397208432938221e-05,4.125429565564331e-06
+recorded_expansion,exploratory_recorded_windows,pilot_d113f4377475af3cc0c2,42,7,14,4,0.001,42,168,0,0.0003120541666958796,0.00024944821526597154,-1.6464483587282953e-06
+initial_layouts,exploratory_initial_snapshots,pilot_df65187a49d6b9719443,15,5,5,1,0.001,0,60,0,0.00029882892422432436,2.929037794869604e-05,-9.670349261323153e-06
+baseline_repeat,same_setting_technical_repeat,pilot_0bf51c4b98cda6481e88,18,3,6,3,0.001,18,72,0,0.0003888148305636569,0.0006340820524126269,-3.20351635742927e-07
+late_step_ablation,exploratory_guidance_schedule,pilot_0663059a0dd859e13d45,18,3,6,3,0.001,18,48,0,3.6903516167526787e-05,-2.1865422762454257e-05,4.870128232620115e-06

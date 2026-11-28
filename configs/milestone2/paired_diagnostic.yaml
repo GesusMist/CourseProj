@@ -1,0 +1,27 @@
+active_phase: 2
+experiment: paired_diagnostic
+split: dev
+method: M0
+upstream_commit: 99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d
+upstream_root: third_party/Ctrl-World
+parent_native_run: results/milestone2/2bd76594ca8e5b086ea8
+case_id: official_899_start8
+episode_id: '899'
+start_idx: 8
+seeds: [20261031]
+independent_noise_seed: 20261032
+instruction: 'Move the robot gripper.'
+num_frames: 5
+num_inference_steps: 50
+num_denoising_calls: 6
+decode_policy: sequence_safe
+gradient_mode: none
+precision: bfloat16
+future_slots: [1, 2, 3, 4]
+latent_atol: 0.00001
+latent_rtol: 0.00001
+phase2_gpu_hours_cap: 8.0
+gpu_walltime_hours: 0.25
+host_memory: 32G
+required_assets: manifests/assets.jsonl
+results_root: ${PROJECT_STORAGE}/results/milestone2

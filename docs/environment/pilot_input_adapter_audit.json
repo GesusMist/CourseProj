@@ -1,0 +1,558 @@
+{
+  "ablation_proposal": {
+    "backtracking_option": "A subsequent method could jointly test both corrected branches at common alpha in[1,.5,.25,.125] before either scheduler advances, using the same fixed-mask weighted local objective and no factual future targets. Reuse accepted U-Net outputs, roll back both branches when all candidates fail, and retain exactly50 scheduler advances. Log all tested losses, applied alpha, realized BF16 deltas and additional model calls. Requires new correctness/equivalence checks and a real gradient gate.",
+    "interpretation": "Post-hoc development sensitivity, not confirmatory generalization. Compare final future-only decoded metrics, source fidelity, motion proxy, and runtime; local clean-estimate objective changes do not establish final improvement.",
+    "mechanism_hypothesis": "Nonsmooth L1 coupling, simultaneous branch updates, and BF16 quantization may cause finite-step overshoot; the traces do not identify a unique cause.",
+    "priority": "After current strength and twelve-case expansion runs",
+    "reason": "Late M2 pair consistency worsened in every baseline unit while its anchor term improved; B_anchor late anchoring improved in every unit.",
+    "recommended_first": "Config-only M2 guidance_steps=[30,40] versus archived[30,40,45] on the original three cases and two seeds at fixed strength. Optionally add B_anchor[30,40] as a schedule control.",
+    "status": "proposed_not_executed"
+  },
+  "baseline_local_loss_aggregates": [
+    {
+      "components": {
+        "anchor": {
+          "increase_count": 1,
+          "mean_delta": -1.828760529557864e-05
+        },
+        "pair": {
+          "increase_count": 1,
+          "mean_delta": -6.315511806557576e-05
+        },
+        "total": {
+          "increase_count": 1,
+          "mean_delta": -1.828760529557864e-05
+        }
+      },
+      "method": "B_anchor",
+      "n": 6,
+      "step": 30
+    },
+    {
+      "components": {
+        "anchor": {
+          "increase_count": 1,
+          "mean_delta": -4.83513188858827e-05
+        },
+        "pair": {
+          "increase_count": 3,
+          "mean_delta": 1.062291751926144e-05
+        },
+        "total": {
+          "increase_count": 1,
+          "mean_delta": -4.83513188858827e-05
+        }
+      },
+      "method": "B_anchor",
+      "n": 6,
+      "step": 40
+    },
+    {
+      "components": {
+        "anchor": {
+          "increase_count": 0,
+          "mean_delta": -0.00046472554095089436
+        },
+        "pair": {
+          "increase_count": 2,
+          "mean_delta": 5.622653407044709e-05
+        },
+        "total": {
+          "increase_count": 0,
+          "mean_delta": -0.00046472554095089436
+        }
+      },
+      "method": "B_anchor",
+      "n": 6,
+      "step": 45
+    },
+    {
+      "components": {
+        "anchor": {
+          "increase_count": 5,
+          "mean_delta": 4.165844681362311e-05
+        },
+        "pair": {
+          "increase_count": 3,
+          "mean_delta": 4.9668383629371725e-05
+        },
+        "total": {
+          "increase_count": 4,
+          "mean_delta": 9.13269662608703e-05
+        }
+      },
+      "method": "M2",
+      "n": 6,
+      "step": 30
+    },
+    {
+      "components": {
+        "anchor": {
+          "increase_count": 0,
+          "mean_delta": -8.631408369789521e-05
+        },
+        "pair": {
+          "increase_count": 2,
+          "mean_delta": -0.00018737820209935308
+        },
+        "total": {
+          "increase_count": 0,
+          "mean_delta": -0.0002736924992253383
+        }
+      },
+      "method": "M2",
+      "n": 6,
+      "step": 40
+    },
+    {
+      "components": {
+        "anchor": {
+          "increase_count": 0,
+          "mean_delta": -0.00018002973714222512
+        },
+        "pair": {
+          "increase_count": 6,
+          "mean_delta": 0.0007924103604940077
+        },
+        "total": {
+          "increase_count": 6,
+          "mean_delta": 0.0006123806815594435
+        }
+      },
+      "method": "M2",
+      "n": 6,
+      "step": 45
+    }
+  ],
+  "baseline_local_loss_rows": [
+    {
+      "loss_delta": {
+        "anchor": -6.603635847568512e-05,
+        "pair": -0.00018575484864413738,
+        "total": -6.603635847568512e-05
+      },
+      "method": "B_anchor",
+      "pair_id": "official_1799_start23_seed0_B_anchor",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": -9.815278463065624e-05,
+        "pair": 0.00012796884402632713,
+        "total": -9.815278463065624e-05
+      },
+      "method": "B_anchor",
+      "pair_id": "official_1799_start23_seed0_B_anchor",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.0002076905220746994,
+        "pair": -9.997573215514421e-06,
+        "total": -0.0002076905220746994
+      },
+      "method": "B_anchor",
+      "pair_id": "official_1799_start23_seed0_B_anchor",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    },
+    {
+      "loss_delta": {
+        "anchor": 4.3084146454930305e-05,
+        "pair": 0.00016955879982560873,
+        "total": 0.00021264329552650452
+      },
+      "method": "M2",
+      "pair_id": "official_1799_start23_seed0_M2",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.0002127927727997303,
+        "pair": 3.199221100658178e-05,
+        "total": -0.0001808004453778267
+      },
+      "method": "M2",
+      "pair_id": "official_1799_start23_seed0_M2",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.00020075705833733082,
+        "pair": 0.00027513306122273207,
+        "total": 7.437588647007942e-05
+      },
+      "method": "M2",
+      "pair_id": "official_1799_start23_seed0_M2",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.00010747462511062622,
+        "pair": 1.8995371647179127e-05,
+        "total": -0.00010747462511062622
+      },
+      "method": "B_anchor",
+      "pair_id": "official_1799_start23_seed1_B_anchor",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": -2.08273995667696e-05,
+        "pair": -4.658871330320835e-05,
+        "total": -2.08273995667696e-05
+      },
+      "method": "B_anchor",
+      "pair_id": "official_1799_start23_seed1_B_anchor",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.00024531176313757896,
+        "pair": -4.8588262870907784e-05,
+        "total": -0.00024531176313757896
+      },
+      "method": "B_anchor",
+      "pair_id": "official_1799_start23_seed1_B_anchor",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    },
+    {
+      "loss_delta": {
+        "anchor": 2.4870270863175392e-05,
+        "pair": -2.5793793611228466e-05,
+        "total": -9.23406332731247e-07
+      },
+      "method": "M2",
+      "pair_id": "official_1799_start23_seed1_M2",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.00011293753050267696,
+        "pair": -0.00025293848011642694,
+        "total": -0.00036587612703442574
+      },
+      "method": "M2",
+      "pair_id": "official_1799_start23_seed1_M2",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -6.702868267893791e-05,
+        "pair": 0.0014078575186431408,
+        "total": 0.0013408288359642029
+      },
+      "method": "M2",
+      "pair_id": "official_1799_start23_seed1_M2",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    },
+    {
+      "loss_delta": {
+        "anchor": -6.645359098911285e-05,
+        "pair": -4.282873123884201e-05,
+        "total": -6.645359098911285e-05
+      },
+      "method": "B_anchor",
+      "pair_id": "official_18599_start14_seed0_B_anchor",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": -8.896365761756897e-05,
+        "pair": 3.1634350307285786e-05,
+        "total": -8.896365761756897e-05
+      },
+      "method": "B_anchor",
+      "pair_id": "official_18599_start14_seed0_B_anchor",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.000615997239947319,
+        "pair": 0.00020818808116018772,
+        "total": -0.000615997239947319
+      },
+      "method": "B_anchor",
+      "pair_id": "official_18599_start14_seed0_B_anchor",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    },
+    {
+      "loss_delta": {
+        "anchor": 3.200024366378784e-05,
+        "pair": 1.3187294825911522e-05,
+        "total": 4.51868399977684e-05
+      },
+      "method": "M2",
+      "pair_id": "official_18599_start14_seed0_M2",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": -5.1427632570266724e-05,
+        "pair": 1.841713674366474e-05,
+        "total": -3.3010728657245636e-05
+      },
+      "method": "M2",
+      "pair_id": "official_18599_start14_seed0_M2",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.0001917574554681778,
+        "pair": 0.0008472225163131952,
+        "total": 0.0006554657593369484
+      },
+      "method": "M2",
+      "pair_id": "official_18599_start14_seed0_M2",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    },
+    {
+      "loss_delta": {
+        "anchor": -1.9073486328125e-06,
+        "pair": -4.815356805920601e-05,
+        "total": -1.9073486328125e-06
+      },
+      "method": "B_anchor",
+      "pair_id": "official_18599_start14_seed1_B_anchor",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": 5.444977432489395e-05,
+        "pair": 4.0369341149926186e-05,
+        "total": 5.444977432489395e-05
+      },
+      "method": "B_anchor",
+      "pair_id": "official_18599_start14_seed1_B_anchor",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.0007991902530193329,
+        "pair": 0.0005736943567171693,
+        "total": -0.0007991902530193329
+      },
+      "method": "B_anchor",
+      "pair_id": "official_18599_start14_seed1_B_anchor",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    },
+    {
+      "loss_delta": {
+        "anchor": -4.9347057938575745e-05,
+        "pair": 0.00037961092311888933,
+        "total": 0.00033026374876499176
+      },
+      "method": "M2",
+      "pair_id": "official_18599_start14_seed1_M2",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": -1.6857869923114777e-05,
+        "pair": -0.00018086808267980814,
+        "total": -0.0001977263018488884
+      },
+      "method": "M2",
+      "pair_id": "official_18599_start14_seed1_M2",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.000363396480679512,
+        "pair": 0.0014508621534332633,
+        "total": 0.0010874653235077858
+      },
+      "method": "M2",
+      "pair_id": "official_18599_start14_seed1_M2",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    },
+    {
+      "loss_delta": {
+        "anchor": 0.00017152167856693268,
+        "pair": -3.869272768497467e-05,
+        "total": 0.00017152167856693268
+      },
+      "method": "B_anchor",
+      "pair_id": "official_899_start8_seed0_B_anchor",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": -3.322400152683258e-05,
+        "pair": -8.278107270598412e-05,
+        "total": -3.322400152683258e-05
+      },
+      "method": "B_anchor",
+      "pair_id": "official_899_start8_seed0_B_anchor",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.000601600855588913,
+        "pair": -0.0003123362548649311,
+        "total": -0.000601600855588913
+      },
+      "method": "B_anchor",
+      "pair_id": "official_899_start8_seed0_B_anchor",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    },
+    {
+      "loss_delta": {
+        "anchor": 3.42121347784996e-05,
+        "pair": -0.00022080761846154928,
+        "total": -0.0001865951344370842
+      },
+      "method": "M2",
+      "pair_id": "official_899_start8_seed0_M2",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": -5.410611629486084e-05,
+        "pair": -0.0007167769363150001,
+        "total": -0.00077088363468647
+      },
+      "method": "M2",
+      "pair_id": "official_899_start8_seed0_M2",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.00014217104762792587,
+        "pair": 0.0004086921690031886,
+        "total": 0.00026652123779058456
+      },
+      "method": "M2",
+      "pair_id": "official_899_start8_seed0_M2",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    },
+    {
+      "loss_delta": {
+        "anchor": -3.9375387132167816e-05,
+        "pair": -8.24962044134736e-05,
+        "total": -3.9375387132167816e-05
+      },
+      "method": "B_anchor",
+      "pair_id": "official_899_start8_seed1_B_anchor",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.00010338984429836273,
+        "pair": -6.865244358778e-06,
+        "total": -0.00010338984429836273
+      },
+      "method": "B_anchor",
+      "pair_id": "official_899_start8_seed1_B_anchor",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.0003185626119375229,
+        "pair": -7.360114250332117e-05,
+        "total": -0.0003185626119375229
+      },
+      "method": "B_anchor",
+      "pair_id": "official_899_start8_seed1_B_anchor",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    },
+    {
+      "loss_delta": {
+        "anchor": 0.00016513094305992126,
+        "pair": -1.77453039214015e-05,
+        "total": 0.00014738645404577255
+      },
+      "method": "M2",
+      "pair_id": "official_899_start8_seed1_M2",
+      "sigma": 4.521136283874512,
+      "step": 30
+    },
+    {
+      "loss_delta": {
+        "anchor": -6.976258009672165e-05,
+        "pair": -2.4095061235129833e-05,
+        "total": -9.385775774717331e-05
+      },
+      "method": "M2",
+      "pair_id": "official_899_start8_seed1_M2",
+      "sigma": 0.2176000028848648,
+      "step": 40
+    },
+    {
+      "loss_delta": {
+        "anchor": -0.00011506769806146622,
+        "pair": 0.000364694744348526,
+        "total": 0.0002496270462870598
+      },
+      "method": "M2",
+      "pair_id": "official_899_start8_seed1_M2",
+      "sigma": 0.023751752451062202,
+      "step": 45
+    }
+  ],
+  "mutated_adapter_or_guidance": false,
+  "mutated_cohorts": false,
+  "nonblocking_hardening": [
+    {
+      "impact": "Frozen prepared cases are correct and pinned. A future manually relabeled cohort could change all eligibility fields together and bypass the intended initial-only semantic boundary.",
+      "issue": "Candidate provenance fields are not cross-checked against matching cohort source-role/action-family/factual flags; candidate annotation hash is optional.",
+      "suggestion": "Before arbitrary future cohort ingestion, require annotation_sha256 and exact candidate/cohort source eligibility consistency."
+    }
+  ],
+  "real_input_evidence": "docs/environment/expanded_input_validation.json",
+  "reviewed_at": "2026-11-02T01:55:03.652297+00:00",
+  "reviewer_type": "assistant_code_audit",
+  "source_hashes": {
+    "src/causal_guidance/data/pilot_inputs.py": "05b6ea69d6ef4d4f4f16069f04ebd8649ae0c1ee8d5ad9716b0bb9a4a0e354a9",
+    "src/causal_guidance/sampling/guided.py": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+    "tests/integration/test_expansion_inputs.py": "ff0f45c0e2f4fe1dfa9a16a51ac2932eb42be0b8f02ab5740c68514e2cc4a5b6"
+  },
+  "source_uncertainty": "Official new-setup published initial snapshots have same-index loader provenance, but their independent physical acquisition origin, later frames/states, and physical timing remain unvalidated. They share one apparent setup.",
+  "status": "reviewed_no_blocker_for_frozen_cohorts",
+  "tests": {
+    "command": "PYTHONPATH=src /scratch/user/shig/cs689_causal_guidance/env/bin/python -m unittest tests.integration.test_expansion_inputs -v",
+    "duration_seconds": 5.889,
+    "passed": 7,
+    "skipped": 0
+  },
+  "verified_contracts": [
+    "Opposite native-x controls have six unchanged history poses, unchanged current slot, four evenly spaced offsets to plus/minus0.03; other coordinates remain fixed.",
+    "Snapshot construction accesses state0 only and video frame0 only; no factual-reference arrays are produced.",
+    "Original recorded windows preserve five aligned source frames and requested replay/hold poses.",
+    "Exact Boolean factual eligibility and compatible source-role/action-family enums are required.",
+    "Native percentile clipping of xyz/orientation is rejected before VAE encoding; normalized interventions must remain distinct.",
+    "Annotation/video hashes, candidate identity, decoded initial pixels, and fixed-mask hash are checked."
+  ]
+}

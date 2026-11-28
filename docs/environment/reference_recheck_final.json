@@ -1,0 +1,327 @@
+{
+  "kind": "combined_final_bibliography_verification",
+  "reviewer": "Codex assistant /root/verify_references_a",
+  "observed_utc": "2026-11-02T05:20:07.387619+00:00",
+  "review_date_local": "2026-11-01",
+  "timezone": "America/Chicago",
+  "status": "passed",
+  "references_bib": "reports/milestone2/references.bib",
+  "references_bib_sha256": "f2c24b8ec3c19f5f3f47543029cbdbab0319c770887b562663777d7fc3cec658",
+  "references_checked": 10,
+  "all_ten_references_cited": true,
+  "undefined_citation_keys": [],
+  "unreferenced_bibliography_keys": [],
+  "missing_works": [],
+  "author_misspellings": [],
+  "remaining_metadata_errors": [],
+  "source_audit_sha256": {
+    "docs/environment/reference_recheck_a.json": "66bd4402b08581cee73763df3cb077cf3d76cb2d984e2a8e527ebf6444a81fd4",
+    "docs/environment/reference_recheck_b.json": "3eb116c46b7108a32b5cea427cefcad00f078063a4ffd4f8cf768a3b7bd03a6c"
+  },
+  "template": {
+    "style": "ieeenat_fullname",
+    "selected_in_report": true,
+    "cvpr_mode": "pagenumbers",
+    "upstream_repository": "https://github.com/cvpr-org/author-kit",
+    "upstream_commit": "12909ae437f6dbc7435069cfdb4ca44c18e6a02f",
+    "ieeenat_fullname_sha256": "e38e6166bd7b1e6d23a1b79dcdb55c656e4fcdbe91bdf6b50d827e6b5d1aacfc",
+    "cvpr_sty_sha256": "2602473285d1a7df2a445ac89b76e1afa0acab78e056f0369d19770245190153",
+    "files_match_official_provenance": true,
+    "IEEEtran_control_removed": true
+  },
+  "droid_full_author_list": {
+    "preserved": true,
+    "author_count": 98,
+    "official_record": "https://www.roboticsproceedings.org/rss20/p120.html",
+    "sixth_author": "Siddharth Karamcheti",
+    "TeX_accent_normalization_only": true
+  },
+  "records": [
+    {
+      "key": "irasim2025",
+      "status": "passed",
+      "title": "IRASim: A Fine-Grained World Model for Robot Manipulation",
+      "author_count": 6,
+      "year": 2025,
+      "entry_type": "inproceedings",
+      "pages": "9834--9844",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_IRASim_A_Fine-Grained_World_Model_for_Robot_Manipulation_ICCV_2025_paper.html",
+      "doi": null,
+      "checks": {
+        "title_exact_ignoring_TeX_protection": true,
+        "all_author_names_and_order_match": true,
+        "year_matches": true,
+        "entry_type_matches": true,
+        "venue_matches": true,
+        "page_range_matches": true,
+        "month_matches": true,
+        "source_URL_or_DOI_verified": true
+      },
+      "primary_sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_IRASim_A_Fine-Grained_World_Model_for_Robot_Manipulation_ICCV_2025_paper.html",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhu_IRASim_A_Fine-Grained_World_Model_for_Robot_Manipulation_ICCV_2025_paper.pdf"
+      ]
+    },
+    {
+      "key": "ctrlworld2026",
+      "status": "passed",
+      "title": "Ctrl-World: A Controllable Generative World Model for Robot Manipulation",
+      "author_count": 4,
+      "year": 2026,
+      "entry_type": "inproceedings",
+      "pages": null,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0ae94013da7cd459402fd77874e09ee3-Abstract-Conference.html",
+      "doi": null,
+      "checks": {
+        "title_exact_ignoring_TeX_protection": true,
+        "all_author_names_and_order_match": true,
+        "year_matches": true,
+        "entry_type_matches": true,
+        "venue_matches": true,
+        "page_range_matches": "not_applicable_no_publisher_page_range",
+        "month_matches": "not_required",
+        "source_URL_or_DOI_verified": true
+      },
+      "primary_sources": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0ae94013da7cd459402fd77874e09ee3-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/0ae94013da7cd459402fd77874e09ee3-Paper-Conference.pdf",
+        "https://arxiv.org/abs/2510.10125v3"
+      ]
+    },
+    {
+      "key": "coco2026",
+      "status": "passed",
+      "title": "Overcoming Statistical Bias in Action-Controllable World Models",
+      "author_count": 6,
+      "year": 2026,
+      "entry_type": "misc",
+      "pages": null,
+      "url": "https://arxiv.org/abs/2608.04653v1",
+      "doi": null,
+      "checks": {
+        "title_exact_ignoring_TeX_protection": true,
+        "all_author_names_and_order_match": true,
+        "year_matches": true,
+        "entry_type_matches": true,
+        "venue_matches": "not_applicable_preprint",
+        "page_range_matches": "not_applicable_no_publisher_page_range",
+        "month_matches": "not_required",
+        "source_URL_or_DOI_verified": true,
+        "arxiv_identifier_and_version_matches": true
+      },
+      "primary_sources": [
+        "https://arxiv.org/abs/2608.04653v1",
+        "https://arxiv.org/html/2608.04653v1"
+      ]
+    },
+    {
+      "key": "titan2025",
+      "status": "passed",
+      "title": "TITAN-Guide: Taming Inference-Time Alignment for Guided Text-to-Video Diffusion Models",
+      "author_count": 7,
+      "year": 2025,
+      "entry_type": "inproceedings",
+      "pages": "16662--16671",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Simon_TITAN-Guide_Taming_Inference-Time_Alignment_for_Guided_Text-to-Video_Diffusion_Models_ICCV_2025_paper.html",
+      "doi": null,
+      "checks": {
+        "title_exact_ignoring_TeX_protection": true,
+        "all_author_names_and_order_match": true,
+        "year_matches": true,
+        "entry_type_matches": true,
+        "venue_matches": true,
+        "page_range_matches": true,
+        "month_matches": true,
+        "source_URL_or_DOI_verified": true
+      },
+      "primary_sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Simon_TITAN-Guide_Taming_Inference-Time_Alignment_for_Guided_Text-to-Video_Diffusion_Models_ICCV_2025_paper.html",
+        "https://arxiv.org/abs/2508.00289v1"
+      ]
+    },
+    {
+      "key": "worldforge2026",
+      "status": "passed",
+      "title": "Taming Video Models for 3D and 4D Generation via Zero-Shot Camera Control",
+      "author_count": 5,
+      "year": 2026,
+      "entry_type": "inproceedings",
+      "pages": "40352--40363",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Song_Taming_Video_Models_for_3D_and_4D_Generation_via_Zero-Shot_CVPR_2026_paper.html",
+      "doi": null,
+      "checks": {
+        "title_exact_ignoring_TeX_protection": true,
+        "all_author_names_and_order_match": true,
+        "year_matches": true,
+        "entry_type_matches": true,
+        "venue_matches": true,
+        "page_range_matches": true,
+        "month_matches": true,
+        "source_URL_or_DOI_verified": true
+      },
+      "primary_sources": [
+        "https://arxiv.org/abs/2509.15130v3",
+        "https://worldforge-agi.github.io/",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Song_Taming_Video_Models_for_3D_and_4D_Generation_via_Zero-Shot_CVPR_2026_paper.html"
+      ]
+    },
+    {
+      "key": "wmreward2026",
+      "status": "passed",
+      "title": "Inference-time Physics Alignment of Video Generative Models with Latent World Models",
+      "author_count": 10,
+      "year": 2026,
+      "entry_type": "inproceedings",
+      "pages": "16118--16129",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Inference-time_Physics_Alignment_of_Video_Generative_Models_with_Latent_World_CVPR_2026_paper.html",
+      "doi": null,
+      "checks": {
+        "title_exact_ignoring_TeX_protection": true,
+        "all_author_names_and_order_match": true,
+        "year_matches": true,
+        "entry_type_matches": true,
+        "venue_matches": true,
+        "page_range_matches": true,
+        "month_matches": true,
+        "source_URL_or_DOI_verified": true
+      },
+      "primary_sources": [
+        "https://arxiv.org/abs/2601.10553v2",
+        "https://arxiv.org/html/2601.10553v2",
+        "https://github.com/facebookresearch/WMReward",
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Inference-time_Physics_Alignment_of_Video_Generative_Models_with_Latent_World_CVPR_2026_paper.html"
+      ]
+    },
+    {
+      "key": "twin2026",
+      "status": "passed",
+      "title": "Twin Rollouts: Noise-Coupled Counterfactual Branching in Interactive Video World Models",
+      "author_count": 3,
+      "year": 2026,
+      "entry_type": "misc",
+      "pages": null,
+      "url": "https://arxiv.org/abs/2608.08982v1",
+      "doi": null,
+      "checks": {
+        "title_exact_ignoring_TeX_protection": true,
+        "all_author_names_and_order_match": true,
+        "year_matches": true,
+        "entry_type_matches": true,
+        "venue_matches": "not_applicable_preprint",
+        "page_range_matches": "not_applicable_no_publisher_page_range",
+        "month_matches": "not_required",
+        "source_URL_or_DOI_verified": true,
+        "arxiv_identifier_and_version_matches": true
+      },
+      "primary_sources": [
+        "https://arxiv.org/abs/2608.08982v1",
+        "https://arxiv.org/html/2608.08982v1"
+      ]
+    },
+    {
+      "key": "oneworld2026",
+      "status": "passed",
+      "title": "OneWorld: Learning Consistent Physics Across Actions in World Models",
+      "author_count": 3,
+      "year": 2026,
+      "entry_type": "misc",
+      "pages": null,
+      "url": "https://arxiv.org/abs/2609.30946v1",
+      "doi": null,
+      "checks": {
+        "title_exact_ignoring_TeX_protection": true,
+        "all_author_names_and_order_match": true,
+        "year_matches": true,
+        "entry_type_matches": true,
+        "venue_matches": "not_applicable_preprint",
+        "page_range_matches": "not_applicable_no_publisher_page_range",
+        "month_matches": "not_required",
+        "source_URL_or_DOI_verified": true,
+        "arxiv_identifier_and_version_matches": true
+      },
+      "primary_sources": [
+        "https://arxiv.org/abs/2609.30946v1",
+        "https://arxiv.org/html/2609.30946v1"
+      ]
+    },
+    {
+      "key": "lpips2018",
+      "status": "passed",
+      "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
+      "author_count": 5,
+      "year": 2018,
+      "entry_type": "inproceedings",
+      "pages": "586--595",
+      "url": "https://openaccess.thecvf.com/content_cvpr_2018/html/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.html",
+      "doi": null,
+      "checks": {
+        "title_exact_ignoring_TeX_protection": true,
+        "all_author_names_and_order_match": true,
+        "year_matches": true,
+        "entry_type_matches": true,
+        "venue_matches": true,
+        "page_range_matches": true,
+        "month_matches": true,
+        "source_URL_or_DOI_verified": true
+      },
+      "primary_sources": [
+        "https://openaccess.thecvf.com/content_cvpr_2018/html/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.html",
+        "https://arxiv.org/abs/1801.03924v2"
+      ]
+    },
+    {
+      "key": "droid2024",
+      "status": "passed",
+      "title": "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset",
+      "author_count": 98,
+      "year": 2024,
+      "entry_type": "inproceedings",
+      "pages": null,
+      "url": null,
+      "doi": "10.15607/RSS.2024.XX.120",
+      "checks": {
+        "title_exact_ignoring_TeX_protection": true,
+        "all_author_names_and_order_match": true,
+        "year_matches": true,
+        "entry_type_matches": true,
+        "venue_matches": true,
+        "page_range_matches": "not_applicable_no_publisher_page_range",
+        "month_matches": true,
+        "official_identifier_matches": true,
+        "source_URL_or_DOI_verified": true
+      },
+      "primary_sources": [
+        "https://www.roboticsproceedings.org/rss20/p120.html"
+      ]
+    }
+  ],
+  "limits": [
+    "Bibliographic identity and spelling check, not paper-quality or empirical-validity review.",
+    "Primary web checks were completed in source audits; this final check compares revised BibTeX to those records without repeating network requests.",
+    "CVF direct-page HTTP403 and use of indexed primary publisher metadata are disclosed in the source audits.",
+    "Rendered bibliography layout and page count require the final PDF build inspection."
+  ],
+  "final_citation_style_recheck": {
+    "observed_utc": "2026-11-02T05:38:09.969570+00:00",
+    "reviewer": "Codex primary assistant /root",
+    "report_source": "reports/milestone2/main.tex",
+    "report_source_sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1",
+    "citation_set_unchanged": true,
+    "all_ten_cited": true,
+    "official_CVPR_style_unchanged": true,
+    "references_bib_unchanged": true,
+    "reason": "Condensed repetitive results/captions and clarified branch count; exact citation set, bibliography and official style rechecked."
+  },
+  "citation_recheck_history": [
+    {
+      "observed_utc": "2026-11-02T05:26:44.550799+00:00",
+      "report_source": "reports/milestone2/main.tex",
+      "report_source_sha256": "6e34e92485d11bbde46396b911ddaeb9e85f660d7ea1d021eabbc9b0fc315283",
+      "citation_set_unchanged": true,
+      "all_ten_cited": true,
+      "official_CVPR_style_unchanged": true,
+      "references_bib_unchanged": true,
+      "reason": "Non-reference scalar-trace correction-bound caveat added; no bibliography changes."
+    }
+  ]
+}

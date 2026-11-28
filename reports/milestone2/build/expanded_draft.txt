@@ -1,0 +1,253 @@
+                    Training-Free Causal Guidance for
+                     Action-Conditioned Video Diffusion Models
+                                                    Shi Gu
+                                             Texas A&M University
+                                              CSCE 689, Fall 2026
+                                       Milestone 2 — November 1, 2026
+
+
+Expanded development study in progress; author                     Training-free control is established prior work:
+review required.                                                TITAN-Guide uses forward-gradient guidance; World-
+                                                                Forge refines camera control; and WMReward uses a
+                                                                pretrained latent world model without reward training
+1    Introduction               and         Project             [5, 6, 7]. Twin Rollouts studies noise-coupled branches
+                                                                and a minimal deterministic illustration [8]. OneWorld
+     Overview                                                   learns mechanism evidence and uses independent branch
+                                                                noise in its inference formulation [9]. These distinctions
+This individual project tests whether inference-time            motivate measuring pairing’s incremental value rather
+feedback improves predictions from a frozen action-             than claiming novelty from shared noise or absence of
+conditioned robot video model. Starting from the same           training. The current contribution is a reproducible re-
+recorded observation and matched random inputs, two             stricted comparison with explicit measurement and nu-
+branches predict short futures under different actions.         merical limits.
+The goal is to preserve content that should remain unaf-
+fected while retaining an appropriate response to the ac-
+tion. No generator, reward model, or tracker is trained.        3    Proposed Method
+   The proposal uses Ctrl-World and DROID, with ap-
+proximately five development scenes and fifteen reserved        Matched branches and variants. Both branches
+evaluation cases. Milestone 2 follows its locality-only         reuse one realized observation/history encoding, initial
+fallback: native unguided denoising, independent back-          Gaussian noise, neutral instruction (“Move the robot
+ground anchoring, and paired locality. Calibrated ac-           gripper.”), conditioning order, and solver settings. Their
+tion feedback remains disabled. The prespecified three-         evolving latents are allowed to differ. Deterministic
+case comparison remains separate from later exploratory         streams derived from each case/seed give different units
+cases, strength/schedule changes, and technical repeats.        distinct noise, matched across methods within a unit.
+New windows and repeated seeds are not new indepen-             The smoke’s diagnostic stream is separate from the ma-
+dent scenes.                                                    trix. Replay uses recorded measured absolute poses;
+   “Causal” in the title means intervention-inspired,           hold repeats the current pose, including orientation and
+model-internal consistency under explicit observation           gripper state. Recorded replay is not relabeled as a fixed-
+and mask assumptions. This study does not demon-                orientation translation. Snapshot-only exploration in-
+strate physical causality, new learned physics, or im-          stead requests opposite native-x translations of 0.03 m
+proved robot control. A negative comparison is infor-           with fixed orientation and gripper. These commanded
+mative: pairing may be redundant or may trade motion            input differences are not calibrated image-motion labels.
+for stability.                                                     For decoded predicted-clean videos Va , Vb , recorded
+                                                                initial image I0 , and fixed external-camera mask B, de-
+                                                                fine
+                                                                                P
+2    Literature Review                                                              t,c,u Bu |Xtcu − Ytcu |
+                                                                   dB (X, Y ) =              P              ,           (1)
+                                                                                         T C u Bu
+IRASim and Ctrl-World generate action-conditioned                        LA = 21 {dB (Va , I0 ) + dB (Vb , I0 )},       (2)
+robot video; Ctrl-World supplies the released multi-view
+                                                                         LP = dB (Va , Vb ),      L = λA LA + λP LP .   (3)
+backbone used here [1, 2]. DROID supplies real robot
+observations and states [3]. CoCo motivates examining           Only the four future slots enter the loss; I0 is broadcast
+action-conditioning shortcuts, without assuming they            over time. M0 uses no correction. Independent anchor-
+occur in these particular inputs [4].                           ing Banchor uses (λA , λP ) = (1, 0), and paired locality
+
+
+                                                            1
+M2 uses (1, 1). The planned calibrated action term and            3.11.7 environment (torch 2.7.1, Diffusers 0.34.0, Trans-
+corresponding M1/M3 methods are outside this pilot.               formers 4.48.1). Native settings retain three 320 × 192
+M2 here names a method, not the course milestone.                 views, five slots, six repeated initial-history slots, fifty
+  Current-step gradients. For the loaded zero-churn               denoising steps, and bfloat16. A historical A100 native
+Euler velocity-prediction scheduler,                              repeat matched final latent/uint8 arrays exactly with
+                        z        σ                                frozen state unchanged. A paired diagnostic matched na-
+             zb0 =          −√        vθ (z).          (4)        tive/adapter and branch-swap arrays under common de-
+                     1 + σ2    1 + σ2                             coding. Legacy seven-frame flattened decoding changed
+The implementation computes the exact current-step                the same latent’s future pixels by 0.00636–0.00889 mean
+chain rule in stages: first a decoder vector–Jacobian             absolute RGB; this is decoder sensitivity, not a quality
+product to the clean latent, then a denoiser product to           gain. Exact run IDs and trace hashes remain in the evi-
+the current latent, including the direct clean-latent term.       dence bundle.
+Decoder and denoiser graphs need not coexist. This                   The author supplied twelve input-review records.
+is not a stop-gradient-denoiser approximation. Both               Their raw bytes are preserved; 25 disclosed normal-
+branch partial derivatives use the same old states; correc-       izations fix schema/provenance references and one ex-
+tions are applied only after both are computed. Earlier           plicitly clarified polygon corner.      The baseline se-
+steps, observations, and all learned parameters remain            lects 899/start8, 1799/start23, and 18599/start14. Its
+detached or frozen as appropriate.                                assistant-restricted, two-pixel-eroded masks cover 1.3–
+   At zero-based steps 30, 40, and 45 of 50, a per-               2.2% of one external view. These are subsets of human
+branch RMS-normalized negative-gradient update re-                proposals, not new human annotations. Initial land-
+quests 0.001 max(RMS(z), 0.1). The realized model-                marks do not establish a tracker or tool-to-image cali-
+dtype update is capped at that same bound, with backoff           bration. The small replay/hold gap in 18599 limits its
+for bfloat16 quantization; invalid or vanishing gradients         action separation.
+do not force a correction. Each corrected state receives a           Added original-data windows receive assistant input-
+fresh denoiser evaluation at the same timestep, followed          only review. They include an earlier valid window of
+by exactly one Euler advance. The differentiable objec-           episode 199; the baseline excluded its start8 window for
+tive uses unclamped VAE outputs mapped by x/2 + 0.5;              an Euler-angle wrap during descent. Five separate new-
+final measurements use saved float RGB clamped to                 setup inputs are initial snapshots whose future/action
+[0, 1]. Per-step gradient norms, update sizes, losses, and        alignment is unverified. They share one apparent setup
+solver traces are saved; first-guided-step gradient arrays        label, not five independent scenes. Their masks and
+support independent inspection. Post-baseline strength            input judgments are assistant-derived, not human re-
+trials request 0.0005 and 0.00025 times the latent RMS            views. The extra-window and snapshot campaigns re-
+scale, retnts use saved float RGB clamped to [0, 1]. Per-         main pending in this draft; their cohort definitions alone
+step gradient norms, update sizes, losses, and solver             do not establish completed evidence.
+traces are saved; first-guided-step gradient arrays sup-             Original-trajectory slots align with processed replay
+port independent inspection. Post-baseline strength tri-          states; source containers are 5 FPS, and metadata sup-
+als request 0.0005 and 0.00025 times the latent RMS               ports nominal 0.2-second spacing. New-setup contain-
+scale, retaining the 0.001 cap. Schedule changes and              ers are 4 FPS, which alone does not establish physical
+technical repeats are separately identified; none retroac-        action timing. Their generated slots have no validated
+tively replaces the baseline.                                     recorded factual future. Saved playback FPS is reported
+   Common decoding and fixed masks. Ctrl-World                    separately. Physical-site and statistical independence re-
+packs three camera views spatially. Each view is de-              main unverified across all setup labels.
+coded as its own five-frame temporal sequence for every
+compared method. The original seven-frame flattened
+                                                                  4.2    Prespecified comparison and ex-
+decoder is retained only for a separate historical repro-
+duction diagnostic. Guidance decodes the selected ex-                    ploratory results
+ternal view; final outputs retain all three views. Wrist          The baseline is three cases × two seeds × three meth-
+cameras receive no fixed-image background constraint.             ods: 18 valid paired runs, 36 multi-view branches, and
+A mask is selected from provided inputs, fixed before             108 camera videos. A separate real-model smoke gate
+new generation, and reused across methods and seeds.              checked zero-strength equality, finite nonzero input gra-
+                                                                  dients, update caps, frozen states, and fifty solver ad-
+                                                                  vances. Frozen-state/native equality are runtime checks;
+4     Preliminary Investigations                                  cap verification uses scalar traces because corrected per-
+                                                                  step states were not saved. Settings were retained after
+4.1    Reproduction and evidence strata
+                                                                  the smoke, without tuning to its outcome.
+The implementation pins Ctrl-World revision 99fb206,                 The     baseline     central    contrast    is   nega-
+released checkpoint-10000.pt, and a hashed Python                 tive.       M0/anchor/M2 mean small-mask drift
+
+                                                              2
+         Campaign                     Pairs       State                                                              Stability and image-change diagnostic
+                                                                                                                   Unguided
+         Prespecified baseline           18       valid                                             0.04           Independent anchor
+         Half/quarter strength           24       valid                                                            Paired locality
+
+
+
+
+                                                                        Image change outside mask
+         Recorded extra windows          42    pending                                                             Repeated initial frame control
+
+
+
+
+                                                                           (not action accuracy)
+         Initial snapshots               15    pending                                              0.03
+         Technical repeat                18    pending
+         Late-step schedule              12    pending
+                                                                                                    0.02
+Table 1: Draft planning ledger. Pending counts are in-
+tended designs, not completed evidence; no outcome is                                               0.01
+inferred from scheduling.
+                                                                                                    0.00
+is 0.008486/0.007843/0.008213, and pair gap is                                                             0.000     0.002 0.004 0.006 0.008 0.010 0.012
+                                                                                                                   Background drift (mean absolute RGB difference)
+0.001325/0.001380/0.002360. M2 worsens both scores
+relative to anchoring in all six case/seed units: mean
+differences +0.00037034 and +0.00098010. All methods                      Figure 1: Preserved baseline: fixed-mask drift versus
+round to 24.44 dB factual PSNR and 0.8494 SSIM.                           outside-mask change from the initial image. Image
+Outside-mask change from the initial image stays near                     change is not correct action response; small-patch sta-
+0.03248. These scores do not establish a paired-guidance                  bility cannot establish whole-scene fidelity. Expanded
+or image-quality benefit.                                                 campaigns remain separate in the local atlas and result
+                                                                          ledger.
+   At requested strengths 0.0005 and 0.00025, the ob-
+served M2-minus-anchor drift penalties are 0.00032084
+and 0.00013899, with pair-gap penalties 0.00074916 and                    LPIPS is unavailable. Outside-mask change from I0 is
+0.00001140. Drift is worse for M2 in all six matched                      a descriptive motion-suppression warning, not calibrated
+units at each strength. These descriptive reductions do                   action adherence; a repeated-image control has zero drift
+not establish a causal strength ranking, because first-                   while ignoring actions.
+gradient variability is documented. Additional-case and                      The baseline’s locked blinded assistant review covers
+technical-repeat outcomes remain pending.                                 nine seed-0 pair sheets, eighteen branches, and only se-
+                                                                          lected external stills. Broad layout persists with soft-
+4.3     Numerics and measurements beyond                                  ened detail. Grippers are insufficiently visible in 899;
+                                                                          fine deformation, continuous motion, and action correct-
+        the objective
+                                                                          ness remain unscored. This is not human output review
+All 72 baseline branch corrections were nonzero and                       or inspection of all 108 videos. The local atlas currently
+bounded, but same-step total loss rose in 2/18 anchor                     contains the baseline and two strength campaigns: 42
+and 10/18 M2 correction steps. A valid gradient plus                      valid pairs, 18 printable units, and 252 camera videos.
+a norm cap therefore does not certify local descent in                    Additional validated campaigns will retain distinct iden-
+the executed dtype. First-gradient variability motivated                  tities.
+a dedicated technical repeat. Its quantitative compar-
+ison is pending; precision and reduction order remain                     4.4                         Limits, cost, and next decisions
+hypotheses rather than established causes. Small sensi-
+tivity differences cannot by themselves identify an op-                   Final expanded allocation accounting and CPU-suite
+timal strength or isolate a numerical mechanism. The                      count are pending. The frozen baseline records 0.7644
+strength plot’s outside-mask panel uses a narrow vertical                 GPU-hours and 124 passing software tests. Pair tim-
+range: differences are around 10−5 , not a large behav-                   ings cover preparation, sampling, decoding, and CPU
+ioral change. Its M0 reference is the preserved baseline,                 copies, but exclude model loading and artifact export.
+not a new unguided run at each strength.                                  Allocation accounting includes those costs and retained
+   Final small-mask drift and pair gap reuse the opti-                    failed/cancelled attempts. Fixed method order and first-
+mized region and are not independent quality metrics.                     use overhead prevent speedup claims from timing aver-
+Also, dB (Va , Vb ) ≤ dB (Va , I0 ) + dB (Vb , I0 ) by the trian-         ages. Software tests validate contracts, not model effi-
+gle inequality: anchoring already restricts pair disagree-                cacy.
+ment, making pairing potentially redundant. Factual re-                      Masks cover small patches; exposure, shadows, un-
+play PSNR/SSIM compare saved floating RGB to orig-                        certain geometry, and weak action separation in 18599
+inal recorded futures, independent of the loss but not                    limit interpretation. Apparent additional setups do not
+of dataset assumptions. Hold and synthetic opposite-                      establish site independence. No held-out final case is
+x branches have no recorded counterfactual reference.                     used. The negative original result remains intact as ex-
+Snapshot-only rows suppress factual metrics entirely.                     ploration adds cases. A locality-only study still lacks cal-
+
+
+                                                                    3
+ibrated action feedback, M1/M3, human output-quality             [9] K. He, Y. Ding, and B. Yang, “OneWorld: Learning
+judgments, and a frozen final evaluation protocol. Fur-              consistent physics across actions in world models,”
+ther work should establish numerical repeatability and               arXiv:2609.30946v1, 2026.
+reliable motion measurements before interpreting small
+score changes as causal benefits.
+
+Assistance and author review. Codex assisted with
+implementation, analysis, and this report. Shi Gu must
+check the actual Fall 2026 course assistance and for-
+matting rules and review all claims before submission.
+The supplied proposal and completed baseline report are
+archived unchanged. No coursework submission is per-
+formed by this workflow.
+
+
+References
+[1] F. Zhu, H. Wu, S. Guo, Y. Liu, C. Cheang,
+    and T. Kong, “IRASim: A fine-grained world
+    model for robot manipulation,” in Proceedings of the
+    IEEE/CVF International Conference on Computer
+    Vision, 2025.
+
+[2] Y. Guo, L. X. Shi, J. Chen, and C. Finn, “Ctrl-
+    World: A controllable generative world model
+    for robot manipulation,” in International Confer-
+    ence on Learning Representations, 2026, preprint
+    arXiv:2510.10125, first posted 2025.
+
+[3] A. Khazatsky, K. Pertsch, S. Nair et al., “DROID:
+    A Large-Scale In-The-Wild Robot Manipulation
+    Dataset,” in Proceedings of Robotics: Science and
+    Systems, Delft, Netherlands, July 2024.
+
+[4] Y. Shi, Z. Chu, J. Wei, J. Hao, J. Liu, and J. Fu,
+    “Overcoming statistical bias in action-controllable
+    world models,” arXiv:2608.04653v1, 2026.
+
+[5] C. Simon, M. Ishii, A. Hayakawa et al., “TITAN-
+    Guide: Taming inference-time AligNment for guided
+    text-to-video diffusion models,” in Proceedings of the
+    IEEE/CVF International Conference on Computer
+    Vision, 2025.
+
+[6] C. Song, Y. Yang, T. Zhao, R. Li, and C. Zhang,
+    “Taming video models for 3D and 4D genera-
+    tion via zero-shot camera control,” in Proceed-
+    ings of the IEEE/CVF Conference on Computer
+    Vision and Pattern Recognition, 2026, preprint
+    arXiv:2509.15130, first posted 2025.
+
+[7] J. Yuan, X. Zhang, F. Friedrich et al., “Inference-
+    time physics alignment of video generative mod-
+    els with latent world models,” arXiv:2601.10553v2,
+    2026.
+
+[8] Y. Ma, H. Shi, and X. Xu, “Twin rollouts: Noise-
+    coupled counterfactual branching in interactive video
+    world models,” arXiv:2608.08982v1, 2026.
+
+
+                                                             4
+

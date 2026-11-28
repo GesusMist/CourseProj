@@ -1,0 +1,88 @@
+{
+  "created_utc": "2026-11-02T01:45:42.528460+00:00",
+  "user_time_window_hours": 4,
+  "work_deadline_utc": "2026-11-02T05:37:15Z",
+  "baseline": "pilot_a7a01624017344a5e44d",
+  "sensitivity": {
+    "strengths": [
+      0.0005,
+      0.00025
+    ],
+    "trust_ratio": 0.001,
+    "methods": [
+      "B_anchor",
+      "M2"
+    ],
+    "cases": 3,
+    "seeds": [
+      0,
+      1
+    ],
+    "new_pairs": 24,
+    "scope": "Exploratory matched followup; original .001 result preserved"
+  },
+  "expansion": {
+    "recorded_windows": 7,
+    "recorded_pairs": 42,
+    "initial_snapshot_cases": 5,
+    "initial_snapshot_pairs": 15,
+    "initial_snapshot_action_family": "opposite_native_x",
+    "new_case_reviews": "assistant-derived",
+    "factual_reference_for_new_setup": false
+  },
+  "constraints": [
+    "phase2 only",
+    "final holdout unused",
+    "one GPU at a time",
+    "8 allocated GPU-hour project cap; conservative reservation checked",
+    "no pooling repeated strengths as independent units"
+  ],
+  "technical_repeat": {
+    "config": "configs/milestone2/baseline_repeat.yaml",
+    "pairs": 18,
+    "methods": [
+      "M0",
+      "B_anchor",
+      "M2"
+    ],
+    "reason": "Observed first-step gradient differences despite identical saved inputs and forward scalar losses; preserve baseline method order",
+    "interpretation": "One technical repeat per unit, not additional independent cases or a full variance estimate"
+  },
+  "late_step_followup": {
+    "config": "configs/milestone2/late_step_ablation.yaml",
+    "pairs": 18,
+    "methods": [
+      "M0",
+      "B_anchor",
+      "M2"
+    ],
+    "guidance_steps": [
+      30,
+      40
+    ],
+    "planned_before_outcomes": true,
+    "reason": "Include M0 to preserve baseline method order and avoid a needless warmup/order difference; no additional GPU reservation."
+  },
+  "planned_completed_scientific_pairs_if_all_succeed": 135,
+  "planned_camera_video_files_if_all_succeed": 810,
+  "experiment_status": "completed_and_validated",
+  "completed_inventory": {
+    "comparison_campaigns": 7,
+    "paired_runs": 135,
+    "branches": 270,
+    "camera_video_files": 810,
+    "distinct_development_inputs": 15,
+    "unique_case_seed_units": 25,
+    "campaign_case_seed_units": 49
+  },
+  "completed_registry": "docs/environment/campaign_comparison/campaign_comparison.json",
+  "completed_registry_sha256": "579a65655362d7c577dacdade272384efd6e31cde5aa1393e7b2f209a84006c1",
+  "final_cpu_validation": "docs/environment/expanded_final_cpu_validation.json",
+  "final_accounting": "docs/environment/job_accounting.json",
+  "report_archive_status": "report_verified_archive_result_in_sidecar",
+  "final_report_visual_review": "reports/milestone2/build/visual_review.json",
+  "final_report_scientific_audit": "docs/environment/cvpr_report_scientific_audit.json",
+  "archive_verification_sidecar": "artifacts/milestone2_expanded_20261101.json",
+  "final_reference_check": "docs/environment/reference_recheck_final.json",
+  "cvpr_report_revision_sidecar": "artifacts/milestone2_cvpr_report_20261101.json"
+}

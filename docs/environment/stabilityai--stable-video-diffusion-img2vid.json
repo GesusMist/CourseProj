@@ -1,0 +1,148 @@
+{
+  "id": "stabilityai/stable-video-diffusion-img2vid",
+  "sha": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+  "gated": false,
+  "private": false,
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "78ff5b07c33f29189b6901023fc9f4d5724f31f7",
+      "size": 1571
+    },
+    {
+      "rfilename": "LICENSE.md",
+      "blobId": "1d9ce2ee1067327543544de197291726e4fc57a4",
+      "size": 11852
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "649c833d063095962389b9949b5946b2e150f4df",
+      "size": 7704
+    },
+    {
+      "rfilename": "comparison.png",
+      "blobId": "6a355280c143517c8472151ef8715061c6f436b8",
+      "size": 146654
+    },
+    {
+      "rfilename": "feature_extractor/preprocessor_config.json",
+      "blobId": "0d9d33b883843d1b370da781f3943051067e1b2c",
+      "size": 518
+    },
+    {
+      "rfilename": "image_encoder/config.json",
+      "blobId": "07d19bca6ac0fcdd0e7718893422dca78d8afb97",
+      "size": 687
+    },
+    {
+      "rfilename": "image_encoder/model.fp16.safetensors",
+      "blobId": "29848b356a3062d1da3b773a82d62de5e49a8f89",
+      "size": 1264217240,
+      "lfs": {
+        "sha256": "ae616c24393dd1854372b0639e5541666f7521cbe219669255e865cb7f89466a",
+        "size": 1264217240,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "image_encoder/model.safetensors",
+      "blobId": "ce6103b0c71f00f25075c03e9d5108f15f957310",
+      "size": 2528371296,
+      "lfs": {
+        "sha256": "ed1e5af7b4042ca30ec29999a4a5cfcac90b7fb610fd05ace834f2dcbb763eab",
+        "size": 2528371296,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model_index.json",
+      "blobId": "fa759849962ccb2e3212e1345ac9b277c4cf293a",
+      "size": 498
+    },
+    {
+      "rfilename": "output_tile.gif",
+      "blobId": "5adcd559625989ca53a08d1b0d317f0071a2f8b0",
+      "size": 18630497,
+      "lfs": {
+        "sha256": "2340a9809e36fa9634633c7cc5fd256737c620ba47151726c85173512dc5c8ff",
+        "size": 18630497,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "scheduler/scheduler_config.json",
+      "blobId": "05ea60ddb0d95607f9306e020e4ea355664d0275",
+      "size": 533
+    },
+    {
+      "rfilename": "svd.safetensors",
+      "blobId": "5504897a79e8ac456da7c833fc2fb1db7c1644ba",
+      "size": 9559625980,
+      "lfs": {
+        "sha256": "3e0994626df395a3831de024f11b2d9d241143bb6f16e2efbacced248aa18ce0",
+        "size": 9559625980,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "svd_image_decoder.safetensors",
+      "blobId": "2e8d877b3c1d0579d00b1ee71ca570be9c9d1f8f",
+      "size": 9503252964,
+      "lfs": {
+        "sha256": "f454a3bdb92e0bc2aae634146208605f209c5a3d37f5bb87fbec8e5cca44dc18",
+        "size": 9503252964,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "unet/config.json",
+      "blobId": "0cba67bfd87937e6176567552f21a04ebc02a0e8",
+      "size": 986
+    },
+    {
+      "rfilename": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "blobId": "9b3fdced05b40397d63c407126d1a928230ee61e",
+      "size": 3049435868,
+      "lfs": {
+        "sha256": "cb552818963e736506c6693ffc279d59df423d63aced38902ea4373ab1fd2932",
+        "size": 3049435868,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors",
+      "blobId": "206aae1cd00a91e0e192d914fc90750d7777ff00",
+      "size": 6098682464,
+      "lfs": {
+        "sha256": "98c5e6b99df6bef015b2681c0f8ab9d4c807b733be46c067d6c9966101698f58",
+        "size": 6098682464,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "vae/config.json",
+      "blobId": "c5e0302836e1f0e3cb95beea3e3d8330d16c49b9",
+      "size": 609
+    },
+    {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.safetensors",
+      "blobId": "76c1b086f4ca2c1060a3ba7c8dea11d522a67584",
+      "size": 195531910,
+      "lfs": {
+        "sha256": "af602cd0eb4ad6086ec94fbf1438dfb1be5ec9ac03fd0215640854e90d6463a3",
+        "size": 195531910,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors",
+      "blobId": "a622a5f9b0887afc612f8da17eed7f807f6aecb3",
+      "size": 391017740,
+      "lfs": {
+        "sha256": "9975042d7bee021bd53a72b1af14c8627d624f6547ec9abe661b68b962b88c49",
+        "size": 391017740,
+        "pointerSize": 134
+      }
+    }
+  ]
+}

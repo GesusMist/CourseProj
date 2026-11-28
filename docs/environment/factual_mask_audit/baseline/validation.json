@@ -1,0 +1,14 @@
+{
+  "analysis_command": "/scratch/user/shig/cs689_causal_guidance/env/bin/python scripts/audit_factual_masks.py --run results/milestone2/pilot_a7a01624017344a5e44d --unavailable-cohort annotations/exploratory_initials/cohort.json --output docs/environment/factual_mask_audit/baseline",
+  "baseline_original_metrics_modified": false,
+  "checked_utc": "2026-11-02T02:07:24.410293+00:00",
+  "script_sha256": "e574a468c9a66ea2b2b6cdb59ed7a1c7ec04cff8dadabb7d0b6dfc20714cddf0",
+  "status": "passed",
+  "summary_sha256": "c28ab7b1db06bb604db9533e539201afc06507986de01706e01e182e10768c08",
+  "tests": {
+    "command": "PYTHONPATH=src /scratch/user/shig/cs689_causal_guidance/env/bin/python -m unittest tests.integration.test_factual_masks -v",
+    "duration_seconds": 0.256,
+    "passed": 4,
+    "skipped": 0
+  }
+}

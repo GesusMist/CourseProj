@@ -1,0 +1,22 @@
+active_phase: 2
+experiment: native_smoke
+split: dev
+method: legacy_upstream
+upstream_commit: 99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d
+upstream_root: third_party/Ctrl-World
+case_id: official_899_start8
+episode_id: '899'
+start_idx: 8
+seeds: [20261031]
+repetitions: 2
+num_frames: 5
+num_inference_steps: 50
+decode_policy: legacy_upstream
+decoder_diagnostic: sequence_safe
+gradient_mode: none
+precision: bfloat16
+future_slots: [1, 2, 3, 4]
+phase2_gpu_hours_cap: 8.0
+gpu_walltime_hours: 1.0
+required_assets: manifests/assets.jsonl
+results_root: ${PROJECT_STORAGE}/results/milestone2

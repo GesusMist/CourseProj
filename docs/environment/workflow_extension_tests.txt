@@ -1,0 +1,19 @@
+test_complete_partial_validates_without_network (test_workflow.TestAssetPartialRecovery.test_complete_partial_validates_without_network) ... ok
+test_resume_valid_content_range_and_server_restart (test_workflow.TestAssetPartialRecovery.test_resume_valid_content_range_and_server_restart) ... ok
+test_same_size_non_lfs_stale_file_is_not_verified (test_workflow.TestAssetPartialRecovery.test_same_size_non_lfs_stale_file_is_not_verified) ... ok
+test_wrong_range_does_not_append_and_oversize_is_preserved (test_workflow.TestAssetPartialRecovery.test_wrong_range_does_not_append_and_oversize_is_preserved) ... ok
+test_holdout_phase_and_weight_updates_are_blocked (test_workflow.TestConfigBoundaries.test_holdout_phase_and_weight_updates_are_blocked) ... ok
+test_native_accepts_one_seed_and_rejects_unexecuted_extra_seeds (test_workflow.TestConfigBoundaries.test_native_accepts_one_seed_and_rejects_unexecuted_extra_seeds) ... ok
+test_native_reproduction_and_allocation_cap_guards (test_workflow.TestConfigBoundaries.test_native_reproduction_and_allocation_cap_guards) ... ok
+test_package_root_is_project_root (test_workflow.TestConfigBoundaries.test_package_root_is_project_root) ... ok
+test_stale_completion_is_not_validated_and_test_split_is_excluded (test_workflow.TestEvaluationIntegrity.test_stale_completion_is_not_validated_and_test_split_is_excluded) ... ok
+test_duplicate_case_seed_and_method_cannot_inflate_plan (test_workflow.TestPilotPlanning.test_duplicate_case_seed_and_method_cannot_inflate_plan) ... ok
+test_exact_case_pair_seed_method_counts (test_workflow.TestPilotPlanning.test_exact_case_pair_seed_method_counts) ... ok
+test_test_record_and_scene_overlap_are_rejected (test_workflow.TestPilotPlanning.test_test_record_and_scene_overlap_are_rejected) ... ok
+test_exact_identity_rejects_stale_revision_and_storage (test_workflow.TestPinnedAssetIdentity.test_exact_identity_rejects_stale_revision_and_storage) ... ok
+test_same_size_stale_metadata_is_rejected (test_workflow.TestPinnedAssetIdentity.test_same_size_stale_metadata_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.068s
+
+OK

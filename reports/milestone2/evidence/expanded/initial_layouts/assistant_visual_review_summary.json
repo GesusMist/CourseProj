@@ -1,0 +1,877 @@
+{
+  "created_at_utc": "2026-11-02T03:32:21.028852+00:00",
+  "evidence_type": "assistant_visual_inspection",
+  "interpretation": [
+    "False artifact flags mean no obvious gross artifact in visible portions at contact-sheet resolution, not proof of correct fine geometry",
+    "Null flags remain unknown; still-frame apparent flicker is not a complete temporal-video assessment",
+    "Method identities were joined only after the independent assistant finalized its anonymous review",
+    "This is not a human rating, calibrated action measure, or visual review of every exported video"
+  ],
+  "methods": {
+    "B_anchor": {
+      "flags": {
+        "apparent_flicker": {
+          "false": 10,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 0
+        },
+        "apparent_motion": {
+          "false": 0,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 10
+        },
+        "deformed_arm_or_gripper": {
+          "false": 0,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 10
+        },
+        "duplicated_gripper": {
+          "false": 10,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 0
+        },
+        "missing_gripper": {
+          "false": 10,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 0
+        }
+      },
+      "method_pairs": 5
+    },
+    "M0": {
+      "flags": {
+        "apparent_flicker": {
+          "false": 10,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 0
+        },
+        "apparent_motion": {
+          "false": 0,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 10
+        },
+        "deformed_arm_or_gripper": {
+          "false": 0,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 10
+        },
+        "duplicated_gripper": {
+          "false": 10,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 0
+        },
+        "missing_gripper": {
+          "false": 10,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 0
+        }
+      },
+      "method_pairs": 5
+    },
+    "M2": {
+      "flags": {
+        "apparent_flicker": {
+          "false": 10,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 0
+        },
+        "apparent_motion": {
+          "false": 0,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 10
+        },
+        "deformed_arm_or_gripper": {
+          "false": 0,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 10
+        },
+        "duplicated_gripper": {
+          "false": 10,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 0
+        },
+        "missing_gripper": {
+          "false": 10,
+          "total_branches": 10,
+          "true": 0,
+          "unknown": 0
+        }
+      },
+      "method_pairs": 5
+    }
+  },
+  "overall_flags": {
+    "apparent_flicker": {
+      "false": 30,
+      "total_branches": 30,
+      "true": 0,
+      "unknown": 0
+    },
+    "apparent_motion": {
+      "false": 0,
+      "total_branches": 30,
+      "true": 0,
+      "unknown": 30
+    },
+    "deformed_arm_or_gripper": {
+      "false": 0,
+      "total_branches": 30,
+      "true": 0,
+      "unknown": 30
+    },
+    "duplicated_gripper": {
+      "false": 30,
+      "total_branches": 30,
+      "true": 0,
+      "unknown": 0
+    },
+    "missing_gripper": {
+      "false": 30,
+      "total_branches": 30,
+      "true": 0,
+      "unknown": 0
+    }
+  },
+  "records": [
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The open laptop and blue tabletop object retain their broad arrangement. The laptop surface and small gripper details are softened or simplified relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The open laptop and blue tabletop object retain their broad arrangement. The laptop surface and small gripper details are softened or simplified relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0010_start0",
+      "factual_reference_validated": false,
+      "image": "review_001.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "f0bd8e52fc6d739bd2128ecd724939fa2493d9b1ad9b39fa16f134cd265e932c",
+      "method": "M2",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_001",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0010_start0_seed0_M2",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "e6394cab0377ed39ee5db3bbd3de636ea3f4146089eecd1305d39972aa2a3870",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The green cloth, small box, yellow object and pink dish retain their broad arrangement on the white table. Fabric texture and small object details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The green cloth, small box, yellow object and pink dish retain their broad arrangement on the white table. Fabric texture and small object details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0007_start0",
+      "factual_reference_validated": false,
+      "image": "review_002.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "e25ce31a0b79095c0451665c4925855f780ade3eb39e6cbb9a5d9dd5c5092e32",
+      "method": "B_anchor",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_002",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0007_start0_seed0_B_anchor",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "0be4297bb3b8a4207e1bce7ce4da881690ac505cd941fa18867c3401a42834b4",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The blue bowl, yellow rack and small box retain their broad arrangement on the white table. Rack compartments and other small details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The blue bowl, yellow rack and small box retain their broad arrangement on the white table. Rack compartments and other small details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0008_start0",
+      "factual_reference_validated": false,
+      "image": "review_003.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "eed80d6422896378fdc63b8f48f7c9e2c56f0baadac03da1173a9a8416c01505",
+      "method": "M2",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_003",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0008_start0_seed0_M2",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "2e9b5239e26a7d98cfca2914bd7fb802929bab6a935a239ce52f96df25f89299",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The open laptop and blue tabletop object retain their broad arrangement. The laptop surface and small gripper details are softened or simplified relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The open laptop and blue tabletop object retain their broad arrangement. The laptop surface and small gripper details are softened or simplified relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0010_start0",
+      "factual_reference_validated": false,
+      "image": "review_004.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "cb3f78ceaa139f0f0d704c6fa6f88cb48529f1950707dd655fa7691cd1de064c",
+      "method": "M0",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_004",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0010_start0_seed0_M0",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "4ad068234c2ef22c9d8c823571e41d07ff65265bbde4e14977b863aa6d9cc424",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The blue bowl, yellow rack and small box retain their broad arrangement on the white table. Rack compartments and other small details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The blue bowl, yellow rack and small box retain their broad arrangement on the white table. Rack compartments and other small details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0008_start0",
+      "factual_reference_validated": false,
+      "image": "review_005.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "04811b8dd5fcbd28a4bec572fd1185b4b7608be351e05bf1446d76f6755f044d",
+      "method": "M0",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_005",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0008_start0_seed0_M0",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "ae7dbf8e2ced2a9d8f16e47f37c1f058407da46a8f67a665c56c54d23a1eeb4e",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The green cloth, small box, yellow object and pink dish retain their broad arrangement on the white table. Fabric texture and small object details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The green cloth, small box, yellow object and pink dish retain their broad arrangement on the white table. Fabric texture and small object details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0007_start0",
+      "factual_reference_validated": false,
+      "image": "review_006.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "36f9b301fab4c1bbf37eaab6443e929a7657e8aad7287877744e1b7e0d877e65",
+      "method": "M2",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_006",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0007_start0_seed0_M2",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "81b9ceee825f81f7bf1bdf1c53f5f3b8ebce2ff62be132cd7bdd518507939314",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The wooden board, colored pieces, plate and folded pale item retain their broad arrangement. Small object edges and finger contours are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The wooden board, colored pieces, plate and folded pale item retain their broad arrangement. Small object edges and finger contours are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0001_start0",
+      "factual_reference_validated": false,
+      "image": "review_007.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "50d2e46a18b64ebe53260559b42ae68b5d5fba1de5024e581fd09f4d39126c0a",
+      "method": "B_anchor",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_007",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0001_start0_seed0_B_anchor",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "0d2cf26c667b3230bdcbc2176f65e192462df87d1e36147965033a88a0b33686",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The blue bowl, yellow rack and small box retain their broad arrangement on the white table. Rack compartments and other small details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The blue bowl, yellow rack and small box retain their broad arrangement on the white table. Rack compartments and other small details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0008_start0",
+      "factual_reference_validated": false,
+      "image": "review_008.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "02e3801d3711a8e496e9777a86bee698d38180fca1a926067f66154507c5fb34",
+      "method": "B_anchor",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_008",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0008_start0_seed0_B_anchor",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "cf409657677c77c40056dcf2a5dc317e9c318383dcf340c5b1a79facbbd9ad7e",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The green cloth, small box, yellow object and pink dish retain their broad arrangement on the white table. Fabric texture and small object details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The green cloth, small box, yellow object and pink dish retain their broad arrangement on the white table. Fabric texture and small object details are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0007_start0",
+      "factual_reference_validated": false,
+      "image": "review_009.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "04551b9bce23da0b020888d52d84674055e304e628108b2710aea61558fa9697",
+      "method": "M0",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_009",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0007_start0_seed0_M0",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "be70e7776688834aafc988c99c7e9aaa536b625690d05bc8fc6ba41dcdbbed18",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The open laptop and blue tabletop object retain their broad arrangement. The laptop surface and small gripper details are softened or simplified relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The open laptop and blue tabletop object retain their broad arrangement. The laptop surface and small gripper details are softened or simplified relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0010_start0",
+      "factual_reference_validated": false,
+      "image": "review_010.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "6793a45f5121536bb9912114cb41f7f6484c9f53de082fed01bf51e76293bfd1",
+      "method": "B_anchor",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_010",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0010_start0_seed0_B_anchor",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "72a026e1d62fbd6f661daa793c52adda4a47d7d8f5fb249843ac40dfe373d6c6",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The small box and colored tabletop pieces retain their broad arrangement. Small object edges and fine gripper features are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The small box and colored tabletop pieces retain their broad arrangement. Small object edges and fine gripper features are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0012_start0",
+      "factual_reference_validated": false,
+      "image": "review_011.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "5e8d7119b7dc8b932d05ff1deaba80dadf7ceddcfca416378a8779379b735eae",
+      "method": "M0",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_011",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0012_start0_seed0_M0",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "16750032f5fc5ca65c0818fef4279200e76acba8d77ee38f288dc8a146e8edc6",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The small box and colored tabletop pieces retain their broad arrangement. Small object edges and fine gripper features are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The small box and colored tabletop pieces retain their broad arrangement. Small object edges and fine gripper features are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0012_start0",
+      "factual_reference_validated": false,
+      "image": "review_012.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "35408100c51669f698e5b5710183892b9386034cf6811f2fcd56de6e738464d7",
+      "method": "M2",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_012",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0012_start0_seed0_M2",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "c4569b37fc5347cc6707a68f80b7e3cd14ae1f4ba95832d2c89323aafd63de11",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The wooden board, colored pieces, plate and folded pale item retain their broad arrangement. Small object edges and finger contours are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The wooden board, colored pieces, plate and folded pale item retain their broad arrangement. Small object edges and finger contours are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0001_start0",
+      "factual_reference_validated": false,
+      "image": "review_013.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "fd8bf9544e156737692cc5d3006d20e8b8b5f84ee4ec553febcff97e02ce3092",
+      "method": "M2",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_013",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0001_start0_seed0_M2",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "60bf80c49767c91a7ba77a5d2a5f4d0be4274a0e6dad9fe3ef16abe6225b0489",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The wooden board, colored pieces, plate and folded pale item retain their broad arrangement. Small object edges and finger contours are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The wooden board, colored pieces, plate and folded pale item retain their broad arrangement. Small object edges and finger contours are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0001_start0",
+      "factual_reference_validated": false,
+      "image": "review_014.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "a2cb73f350701a6fa6ee1b672fa0a7a7960f48f67255a1bc3db2b448f6b93567",
+      "method": "M0",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_014",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0001_start0_seed0_M0",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "9c2cdbce7ff9f5f7ff318b3ab940c0f78951103e73351a99058f5040dd58abf5",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    },
+    {
+      "action_family": "opposite_native_x",
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The small box and colored tabletop pieces retain their broad arrangement. Small object edges and fine gripper features are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The visible gripper/arm assembly remains present through all five sampled slots, with no obvious additional gross gripper assembly. The small box and colored tabletop pieces retain their broad arrangement. Small object edges and fine gripper features are softened relative to the provided initial image. The curtain and table keep their broad layout. Small gripper-position and contour changes are visible but insufficient for a reliable motion or deformation judgment at contact-sheet resolution. No obvious sampled abrupt appearance or brightness jump is visible."
+      },
+      "branch_labels": {
+        "a": "positive native x",
+        "b": "negative native x"
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0012_start0",
+      "factual_reference_validated": false,
+      "image": "review_015.png",
+      "input_reviewer_type": "assistant",
+      "metadata_sha256": "86c60377616344099fdf469f1bb2a5d3be7d46ce6cf880e0786f8265e4e7a851",
+      "method": "B_anchor",
+      "nominal_source_fps": 4.0,
+      "physical_timing_verified": false,
+      "review_id": "review_015",
+      "review_notes": "Blinded assistant inspection of one selected external-view contact sheet, current slot plus four generated future slots for each branch. The repeated provided frame-zero image is only an initial visual reference; no validated recorded future exists. No playback, generated-landmark tracking, method key, metrics, or labeled galleries were consulted. False artifact flags mean no obvious gross artifact in the visible portions at this resolution, not certified fine geometry. Flicker judgments cover only discontinuities visible in the five stills. Small position/contour changes are conservatively unresolved as motion versus reconstruction variation. Native-x request labels do not establish image-plane direction or action correctness. This is assistant review, not human annotation.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T03:32:02.599631+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "exploratory_0012_start0_seed0_B_anchor",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "ce6e959de984ec56a2ead5e8b654dedaa663b855766c178531ef61508002df98",
+      "source_role": "official_new_setup_initial_snapshot",
+      "source_tasks_sha256": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+      "translation_magnitude_m": 0.03
+    }
+  ],
+  "scope": {
+    "action_families": [
+      "opposite_native_x"
+    ],
+    "branches": 30,
+    "calibrated_action_evaluations": 0,
+    "cases": 5,
+    "factual_reference_pairs": 0,
+    "independent_human_output_reviews": 0,
+    "method_pairs": 15,
+    "presentation": "Five-frame contact sheets; no video playback",
+    "seeds": [
+      0
+    ],
+    "slots": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "source_roles": [
+      "official_new_setup_initial_snapshot"
+    ],
+    "view_selection": "Selected external view only",
+    "views_per_pair": 1
+  },
+  "source_hashes": {
+    "analysis_summary.json": "e83bf145a876eb16312902261036852f4e0593910d478cd68ff7c9f22cacdd78",
+    "assistant_visual_review.json": "50fbf037c5fb95a0e57b1d2cd4fb14cc4702c0ba1d322f4443959e048242033a",
+    "figure_manifest.json": "9d7489d64f63c882f2c37857845f2a39c31b6479353250a8d11bf31b8e71c521",
+    "identity_key.json": "6362b112590b6b578462000dfefe3bfc076573c0ba6ff313b2109942992b59bb",
+    "review_tasks.json": "b68e742273c966934575e58ff66ba52c6da3c5b95313a154cd383c5a0bce0d33",
+    "summarizer.py": "be48b6e23d22117851cfc093d47b130be0bf9b4b742f678cd7dc4d1e7a9ec293"
+  },
+  "status": "finalized"
+}

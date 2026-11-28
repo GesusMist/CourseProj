@@ -1,0 +1,41 @@
+{
+  "evidence_type": "assistant_source_audit_not_human_review",
+  "reviewed_utc": "2026-11-02T01:13:21.856168+00:00",
+  "files": {
+    "src/causal_guidance/sampling/guided.py": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+    "scripts/run_pilot.py": "c6f86dd96b507c50be9b5efac7bb16dc0797f6ebe121af87f42705727ed25e55",
+    "scripts/submit_pilot.py": "0c3a54bd33ae9786ab82bad7c6f79524e16981257f23a1cb1da6436343addc0a"
+  },
+  "guidance_snapshot_checks": {
+    "pilot_51a013d45ce306eb7205": {
+      "guidance_sha256": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+      "matches_current_guidance": true
+    },
+    "pilot_a7a01624017344a5e44d": {
+      "guidance_sha256": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+      "matches_current_guidance": true
+    }
+  },
+  "current_campaign": "pilot_a7a01624017344a5e44d",
+  "slurm_job_id": "3229204",
+  "material_blockers_found": [],
+  "confirmed": [
+    "Native guidance implementation unchanged from passed real-model smoke.",
+    "Per-case/per-seed input noise derivation; cached initial observation encoding and noise shared across all methods/branches.",
+    "Future recorded RGB retained only for factual replay evaluation; no future images enter guidance or masks.",
+    "Fixed external-view masks checked against cohort hashes and archived with campaign.",
+    "Original frozen-state digest compared with native reproduction; after-digest recorded.",
+    "Both branches, all native 50 steps, common sequence-safe final decoding.",
+    "One project allocation at a time and conservative cumulative reservation cap checked by submission script.",
+    "Attempted pairs registered before execution; terminal numerical/OOM failures retained."
+  ],
+  "scope_notes": [
+    "pair_seconds includes input preparation within sampler, denoising, final VAE decoding and GPU-to-CPU copies, but excludes output compression, MP4 export and validation. It is not full end-to-end job latency.",
+    "Current pilot encodes only initial observations with a dedicated RNG; full original native reference-encoding draw order is not preserved. Native equivalence applies to matched denoising inputs.",
+    "Loss components and total input-gradient RMS are logged; separate anchor/pair gradient norm decomposition is not logged.",
+    "The submission script checks that the guidance gate passed but does not automatically bind the gate to a guidance-file digest. Manual snapshot comparison establishes the binding for this campaign."
+  ],
+  "future_hardening": [
+    "Bind non-smoke submissions to the tested guidance implementation hash and scheduler/update semantics."
+  ]
+}

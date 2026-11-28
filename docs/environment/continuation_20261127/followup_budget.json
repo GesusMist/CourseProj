@@ -1,0 +1,10 @@
+{
+  "account_posting_note": "myproject still reports the old balance; subtract the completed first-job charge conservatively before the follow-up.",
+  "first_job_elapsed_seconds": 544,
+  "first_job_estimated_charge_su": 20.4,
+  "followup_maximum_charge_su": 22.5,
+  "followup_maximum_seconds": 600,
+  "initial_observed_account_balance_su": 49.63,
+  "remaining_su_after_unposted_charge": 29.230000000000004,
+  "verified_rate_su_per_hour": 135.0
+}

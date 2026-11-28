@@ -1,0 +1,72 @@
+{
+  "run_id": "guidance_diagnostic_strict_20261127_0ef3464485cbfdd23c1c",
+  "audit_status": "passed",
+  "application_status": "failed",
+  "checks": 59,
+  "problems": [],
+  "evidence_files": [
+    {
+      "path": "input_manifest.json",
+      "sha256": "ff5a3e12813455ac7919cee8b65827ff5f6ea081f75a8dc8dab67c74beaabe3e",
+      "bytes": 3792
+    },
+    {
+      "path": "observed_inputs.npz",
+      "sha256": "0fe1abc93b16b7eced4befb85fdbacfd755a2267d351de46fbaea7dd8fc18a27",
+      "bytes": 824581
+    },
+    {
+      "path": "run.json",
+      "sha256": "4ad3354e8d3760b2335b4a4c3f7c091c2776643adbd25240d5a52cd12b9a340f",
+      "bytes": 10671
+    },
+    {
+      "path": "source_manifest.json",
+      "sha256": "39c53a6d3497a766beda9aa65deb345f247d60de052ba590e4df00f4fc071480",
+      "bytes": 2456
+    },
+    {
+      "path": "source_snapshot.tar.gz",
+      "sha256": "88393972e46e355665000238a7e8dc6e5b1fe2f69151ad2676db5c6b5a75bf18",
+      "bytes": 46531
+    },
+    {
+      "path": "summary.json",
+      "sha256": "ec493638e65d8ab3d5320772273db01e818e6abc40936527755fde86fa6a51c4",
+      "bytes": 4301
+    }
+  ],
+  "source_files_verified": 22,
+  "diagnostic_evidence_counts": {
+    "completed_stages": 0,
+    "branches": 0,
+    "strict_tensor_files": 0,
+    "decoder_repeats": 0,
+    "denoiser_repeats": 0,
+    "original_versus_strict_forward_comparisons": 0
+  },
+  "elapsed_seconds": 497.046281094983,
+  "reason": "RuntimeError('Error(s) in loading state_dict for UNetSpatioTemporalConditionModel:\\n\\tWhile copying the parameter named \"up_blocks.1.resnets.2.temporal_res_block.conv2.weight\", whose dimensions in the model are torch.Size([1280, 1280, 3, 1, 1]) and whose dimensions in the checkpoint are torch.Size([1280, 1280, 3, 1, 1]), an exception occurred : (\\'Signal 15\\',).')",
+  "strict_backend_record": {
+    "cublas_workspace_config": ":4096:8",
+    "cuda": "12.6",
+    "cudnn": 90501,
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": true,
+    "float32_matmul_precision": "highest",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "matmul_allow_tf32": false,
+    "torch": "2.7.1+cu126"
+  },
+  "interpretation": "SIGTERM was wrapped by PyTorch as a state-dictionary-loading RuntimeError before model construction returned. The archived script requests TERM90seconds before allocation end; the runtime signal is consistent with that request. The strict numerical mode was configured, but no strict gradients, forward comparisons or repeatability tests executed. No unsupported strict operator was tested, and no successful deterministic behavior is established.",
+  "not_established": [
+    "Cause of slow model loading",
+    "Strict-mode repeatability or numerical stability",
+    "Equality or inequality of original-versus-strict forward predictions",
+    "Frozen-model hash verification for the interrupted loading attempt",
+    "Any final-video efficacy or action adherence change"
+  ],
+  "unchanged_historical_evidence": "The original completed diagnostic and its pinned fixed-state tensor hashes remain intact. This failed attempt does not overturn its measured gradient variability."
+}

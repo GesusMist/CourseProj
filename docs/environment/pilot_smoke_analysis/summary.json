@@ -1,0 +1,948 @@
+{
+  "analysis_code_sha256": "0877f99f46b2172dff61d22d22f5eace27d432cc1bf625b277561920010aa2d7",
+  "analysis_seed": 689,
+  "analysis_version": "locality_pilot_v1",
+  "bootstrap_draws": 10000,
+  "contrast": {
+    "background_drift_a": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": 0.00028856510269812535,
+      "mean": 0.00028856510269812535,
+      "median": 0.00028856510269812535,
+      "minimum": 0.00028856510269812535,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "background_drift_b": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": 0.0003721478301883692,
+      "mean": 0.0003721478301883692,
+      "median": 0.0003721478301883692,
+      "minimum": 0.0003721478301883692,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "background_drift_mean": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": 0.0003303564664432473,
+      "mean": 0.0003303564664432473,
+      "median": 0.0003303564664432473,
+      "minimum": 0.0003303564664432473,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "factual_replay_mse": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": -6.9811974247996865e-06,
+      "mean": -6.9811974247996865e-06,
+      "median": -6.9811974247996865e-06,
+      "minimum": -6.9811974247996865e-06,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "factual_replay_psnr_db": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": 0.01237872086006675,
+      "mean": 0.01237872086006675,
+      "median": 0.01237872086006675,
+      "minimum": 0.01237872086006675,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "factual_replay_ssim": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": -9.335717830638579e-05,
+      "mean": -9.335717830638579e-05,
+      "median": -9.335717830638579e-05,
+      "minimum": -9.335717830638579e-05,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "outside_mask_change_a": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": -3.1609973056505314e-05,
+      "mean": -3.1609973056505314e-05,
+      "median": -3.1609973056505314e-05,
+      "minimum": -3.1609973056505314e-05,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "outside_mask_change_b": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": 1.1532970945714316e-05,
+      "mean": 1.1532970945714316e-05,
+      "median": 1.1532970945714316e-05,
+      "minimum": 1.1532970945714316e-05,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "outside_mask_change_mean": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": -1.0038501055395499e-05,
+      "mean": -1.0038501055395499e-05,
+      "median": -1.0038501055395499e-05,
+      "minimum": -1.0038501055395499e-05,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "outside_mask_pair_difference": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": 2.895109836209553e-05,
+      "mean": 2.895109836209553e-05,
+      "median": 2.895109836209553e-05,
+      "minimum": 2.895109836209553e-05,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "outside_mask_temporal_a": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": -2.5717256469035e-05,
+      "mean": -2.5717256469035e-05,
+      "median": -2.5717256469035e-05,
+      "minimum": -2.5717256469035e-05,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "outside_mask_temporal_b": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": 1.9883489194467974e-06,
+      "mean": 1.9883489194467974e-06,
+      "median": 1.9883489194467974e-06,
+      "minimum": 1.9883489194467974e-06,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "pair_background_difference": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": 0.0008698075804434949,
+      "mean": 0.0008698075804434949,
+      "median": 0.0008698075804434949,
+      "minimum": 0.0008698075804434949,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "pair_seconds": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": -12.185985999181867,
+      "mean": -12.185985999181867,
+      "median": -12.185985999181867,
+      "minimum": -12.185985999181867,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "peak_allocated_bytes": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": 393216.0,
+      "mean": 393216.0,
+      "median": 393216.0,
+      "minimum": 393216.0,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    },
+    "peak_reserved_bytes": {
+      "descriptive_declared_scene_bootstrap_95_percent": null,
+      "maximum": 0.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "minimum": 0.0,
+      "n": 1,
+      "uncertainty_note": "Too few declared scene labels for bootstrap"
+    }
+  },
+  "contrast_scene_rows": [
+    {
+      "background_drift_a": 0.00028856510269812535,
+      "background_drift_b": 0.0003721478301883692,
+      "background_drift_mean": 0.0003303564664432473,
+      "case_seed_units": 1,
+      "factual_replay_mse": -6.9811974247996865e-06,
+      "factual_replay_psnr_db": 0.01237872086006675,
+      "factual_replay_ssim": -9.335717830638579e-05,
+      "outside_mask_change_a": -3.1609973056505314e-05,
+      "outside_mask_change_b": 1.1532970945714316e-05,
+      "outside_mask_change_mean": -1.0038501055395499e-05,
+      "outside_mask_pair_difference": 2.895109836209553e-05,
+      "outside_mask_temporal_a": -2.5717256469035e-05,
+      "outside_mask_temporal_b": 1.9883489194467974e-06,
+      "pair_background_difference": 0.0008698075804434949,
+      "pair_seconds": -12.185985999181867,
+      "peak_allocated_bytes": 393216.0,
+      "peak_reserved_bytes": 0.0,
+      "scene_id": "scene_899"
+    }
+  ],
+  "contrast_unit_rows": [
+    {
+      "background_drift_a": 0.00028856510269812535,
+      "background_drift_b": 0.0003721478301883692,
+      "background_drift_mean": 0.0003303564664432473,
+      "case_id": "official_899_start8",
+      "factual_replay_mse": -6.9811974247996865e-06,
+      "factual_replay_psnr_db": 0.01237872086006675,
+      "factual_replay_ssim": -9.335717830638579e-05,
+      "outside_mask_change_a": -3.1609973056505314e-05,
+      "outside_mask_change_b": 1.1532970945714316e-05,
+      "outside_mask_change_mean": -1.0038501055395499e-05,
+      "outside_mask_pair_difference": 2.895109836209553e-05,
+      "outside_mask_temporal_a": -2.5717256469035e-05,
+      "outside_mask_temporal_b": 1.9883489194467974e-06,
+      "pair_background_difference": 0.0008698075804434949,
+      "pair_seconds": -12.185985999181867,
+      "peak_allocated_bytes": 393216,
+      "peak_reserved_bytes": 0,
+      "scene_id": "scene_899",
+      "seed": 0
+    }
+  ],
+  "diagnostic_records": [
+    {
+      "analysis_status": "valid",
+      "case_id": "official_899_start8",
+      "metadata_path": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_51a013d45ce306eb7205/official_899_start8_seed0_M0_zero/pair.json",
+      "metadata_sha256": "6dd5af085435d211254e3d149c23f1e04238fce63b89b09679962ea27e2dc808",
+      "method": "M2",
+      "reason": "Equivalence control excluded from scientific method aggregates",
+      "reported_status": "completed",
+      "run_id": "official_899_start8_seed0_M0_zero",
+      "scene_id": "scene_899",
+      "seed": 0,
+      "selected_view": 1
+    }
+  ],
+  "evidence_type": "saved_model_development_outputs",
+  "future_slots": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "limitations": [
+    "Development-only exploratory comparisons; no held-out evaluation",
+    "Initial human landmarks do not validate generated-output tracking or action adherence",
+    "Final human output review remains unperformed unless recorded separately",
+    "No significance or physical-causality claim from declared-scene bootstrap"
+  ],
+  "malformed_records": [],
+  "methods": {
+    "B_anchor": {
+      "attempted": 1,
+      "calibrated_action_evaluations": 0,
+      "declared_scene_labels": 1,
+      "independent_human_output_reviews": 0,
+      "invalid_or_failed": 0,
+      "scene_equal_weight_metrics": {
+        "background_drift_a": {
+          "maximum": 0.009001372794649812,
+          "mean": 0.009001372794649812,
+          "median": 0.009001372794649812,
+          "minimum": 0.009001372794649812,
+          "n": 1
+        },
+        "background_drift_b": {
+          "maximum": 0.008875915997824026,
+          "mean": 0.008875915997824026,
+          "median": 0.008875915997824026,
+          "minimum": 0.008875915997824026,
+          "n": 1
+        },
+        "background_drift_mean": {
+          "maximum": 0.008938644396236919,
+          "mean": 0.008938644396236919,
+          "median": 0.008938644396236919,
+          "minimum": 0.008938644396236919,
+          "n": 1
+        },
+        "factual_replay_mse": {
+          "maximum": 0.0024527723989857643,
+          "mean": 0.0024527723989857643,
+          "median": 0.0024527723989857643,
+          "minimum": 0.0024527723989857643,
+          "n": 1
+        },
+        "factual_replay_psnr_db": {
+          "maximum": 26.103427495720638,
+          "mean": 26.103427495720638,
+          "median": 26.103427495720638,
+          "minimum": 26.103427495720638,
+          "n": 1
+        },
+        "factual_replay_ssim": {
+          "maximum": 0.8763547913390193,
+          "mean": 0.8763547913390193,
+          "median": 0.8763547913390193,
+          "minimum": 0.8763547913390193,
+          "n": 1
+        },
+        "outside_mask_change_a": {
+          "maximum": 0.03252959671387625,
+          "mean": 0.03252959671387625,
+          "median": 0.03252959671387625,
+          "minimum": 0.03252959671387625,
+          "n": 1
+        },
+        "outside_mask_change_b": {
+          "maximum": 0.024266917580895137,
+          "mean": 0.024266917580895137,
+          "median": 0.024266917580895137,
+          "minimum": 0.024266917580895137,
+          "n": 1
+        },
+        "outside_mask_change_mean": {
+          "maximum": 0.028398257147385694,
+          "mean": 0.028398257147385694,
+          "median": 0.028398257147385694,
+          "minimum": 0.028398257147385694,
+          "n": 1
+        },
+        "outside_mask_pair_difference": {
+          "maximum": 0.011794006865562265,
+          "mean": 0.011794006865562265,
+          "median": 0.011794006865562265,
+          "minimum": 0.011794006865562265,
+          "n": 1
+        },
+        "outside_mask_temporal_a": {
+          "maximum": 0.013127144248095591,
+          "mean": 0.013127144248095591,
+          "median": 0.013127144248095591,
+          "minimum": 0.013127144248095591,
+          "n": 1
+        },
+        "outside_mask_temporal_b": {
+          "maximum": 0.00436265788723208,
+          "mean": 0.00436265788723208,
+          "median": 0.00436265788723208,
+          "minimum": 0.00436265788723208,
+          "n": 1
+        },
+        "pair_background_difference": {
+          "maximum": 0.0011750318793057764,
+          "mean": 0.0011750318793057764,
+          "median": 0.0011750318793057764,
+          "minimum": 0.0011750318793057764,
+          "n": 1
+        },
+        "pair_seconds": {
+          "maximum": 31.860265811905265,
+          "mean": 31.860265811905265,
+          "median": 31.860265811905265,
+          "minimum": 31.860265811905265,
+          "n": 1
+        },
+        "peak_allocated_bytes": {
+          "maximum": 11964402176.0,
+          "mean": 11964402176.0,
+          "median": 11964402176.0,
+          "minimum": 11964402176.0,
+          "n": 1
+        },
+        "peak_reserved_bytes": {
+          "maximum": 13134462976.0,
+          "mean": 13134462976.0,
+          "median": 13134462976.0,
+          "minimum": 13134462976.0,
+          "n": 1
+        }
+      },
+      "valid_completed": 1
+    },
+    "M0": {
+      "attempted": 1,
+      "calibrated_action_evaluations": 0,
+      "declared_scene_labels": 1,
+      "independent_human_output_reviews": 0,
+      "invalid_or_failed": 0,
+      "scene_equal_weight_metrics": {
+        "background_drift_a": {
+          "maximum": 0.009510124531620447,
+          "mean": 0.009510124531620447,
+          "median": 0.009510124531620447,
+          "minimum": 0.009510124531620447,
+          "n": 1
+        },
+        "background_drift_b": {
+          "maximum": 0.009438798574816632,
+          "mean": 0.009438798574816632,
+          "median": 0.009438798574816632,
+          "minimum": 0.009438798574816632,
+          "n": 1
+        },
+        "background_drift_mean": {
+          "maximum": 0.00947446155321854,
+          "mean": 0.00947446155321854,
+          "median": 0.00947446155321854,
+          "minimum": 0.00947446155321854,
+          "n": 1
+        },
+        "factual_replay_mse": {
+          "maximum": 0.0024435592321865422,
+          "mean": 0.0024435592321865422,
+          "median": 0.0024435592321865422,
+          "minimum": 0.0024435592321865422,
+          "n": 1
+        },
+        "factual_replay_psnr_db": {
+          "maximum": 26.119771291547433,
+          "mean": 26.119771291547433,
+          "median": 26.119771291547433,
+          "minimum": 26.119771291547433,
+          "n": 1
+        },
+        "factual_replay_ssim": {
+          "maximum": 0.8763550502745134,
+          "mean": 0.8763550502745134,
+          "median": 0.8763550502745134,
+          "minimum": 0.8763550502745134,
+          "n": 1
+        },
+        "outside_mask_change_a": {
+          "maximum": 0.03248099390770846,
+          "mean": 0.03248099390770846,
+          "median": 0.03248099390770846,
+          "minimum": 0.03248099390770846,
+          "n": 1
+        },
+        "outside_mask_change_b": {
+          "maximum": 0.024251292593383215,
+          "mean": 0.024251292593383215,
+          "median": 0.024251292593383215,
+          "minimum": 0.024251292593383215,
+          "n": 1
+        },
+        "outside_mask_change_mean": {
+          "maximum": 0.028366143250545837,
+          "mean": 0.028366143250545837,
+          "median": 0.028366143250545837,
+          "minimum": 0.028366143250545837,
+          "n": 1
+        },
+        "outside_mask_pair_difference": {
+          "maximum": 0.011757630517900498,
+          "mean": 0.011757630517900498,
+          "median": 0.011757630517900498,
+          "minimum": 0.011757630517900498,
+          "n": 1
+        },
+        "outside_mask_temporal_a": {
+          "maximum": 0.013085661396144945,
+          "mean": 0.013085661396144945,
+          "median": 0.013085661396144945,
+          "minimum": 0.013085661396144945,
+          "n": 1
+        },
+        "outside_mask_temporal_b": {
+          "maximum": 0.004359817010471881,
+          "mean": 0.004359817010471881,
+          "median": 0.004359817010471881,
+          "minimum": 0.004359817010471881,
+          "n": 1
+        },
+        "pair_background_difference": {
+          "maximum": 0.0011290614416691507,
+          "mean": 0.0011290614416691507,
+          "median": 0.0011290614416691507,
+          "minimum": 0.0011290614416691507,
+          "n": 1
+        },
+        "pair_seconds": {
+          "maximum": 29.567054668441415,
+          "mean": 29.567054668441415,
+          "median": 29.567054668441415,
+          "minimum": 29.567054668441415,
+          "n": 1
+        },
+        "peak_allocated_bytes": {
+          "maximum": 5453239808.0,
+          "mean": 5453239808.0,
+          "median": 5453239808.0,
+          "minimum": 5453239808.0,
+          "n": 1
+        },
+        "peak_reserved_bytes": {
+          "maximum": 6356467712.0,
+          "mean": 6356467712.0,
+          "median": 6356467712.0,
+          "minimum": 6356467712.0,
+          "n": 1
+        }
+      },
+      "valid_completed": 1
+    },
+    "M2": {
+      "attempted": 1,
+      "calibrated_action_evaluations": 0,
+      "declared_scene_labels": 1,
+      "independent_human_output_reviews": 0,
+      "invalid_or_failed": 0,
+      "scene_equal_weight_metrics": {
+        "background_drift_a": {
+          "maximum": 0.009289937897347937,
+          "mean": 0.009289937897347937,
+          "median": 0.009289937897347937,
+          "minimum": 0.009289937897347937,
+          "n": 1
+        },
+        "background_drift_b": {
+          "maximum": 0.009248063828012396,
+          "mean": 0.009248063828012396,
+          "median": 0.009248063828012396,
+          "minimum": 0.009248063828012396,
+          "n": 1
+        },
+        "background_drift_mean": {
+          "maximum": 0.009269000862680166,
+          "mean": 0.009269000862680166,
+          "median": 0.009269000862680166,
+          "minimum": 0.009269000862680166,
+          "n": 1
+        },
+        "factual_replay_mse": {
+          "maximum": 0.0024457912015609646,
+          "mean": 0.0024457912015609646,
+          "median": 0.0024457912015609646,
+          "minimum": 0.0024457912015609646,
+          "n": 1
+        },
+        "factual_replay_psnr_db": {
+          "maximum": 26.115806216580705,
+          "mean": 26.115806216580705,
+          "median": 26.115806216580705,
+          "minimum": 26.115806216580705,
+          "n": 1
+        },
+        "factual_replay_ssim": {
+          "maximum": 0.8762614341607129,
+          "mean": 0.8762614341607129,
+          "median": 0.8762614341607129,
+          "minimum": 0.8762614341607129,
+          "n": 1
+        },
+        "outside_mask_change_a": {
+          "maximum": 0.032497986740819745,
+          "mean": 0.032497986740819745,
+          "median": 0.032497986740819745,
+          "minimum": 0.032497986740819745,
+          "n": 1
+        },
+        "outside_mask_change_b": {
+          "maximum": 0.02427845055184085,
+          "mean": 0.02427845055184085,
+          "median": 0.02427845055184085,
+          "minimum": 0.02427845055184085,
+          "n": 1
+        },
+        "outside_mask_change_mean": {
+          "maximum": 0.028388218646330298,
+          "mean": 0.028388218646330298,
+          "median": 0.028388218646330298,
+          "minimum": 0.028388218646330298,
+          "n": 1
+        },
+        "outside_mask_pair_difference": {
+          "maximum": 0.01182295796392436,
+          "mean": 0.01182295796392436,
+          "median": 0.01182295796392436,
+          "minimum": 0.01182295796392436,
+          "n": 1
+        },
+        "outside_mask_temporal_a": {
+          "maximum": 0.013101426991626556,
+          "mean": 0.013101426991626556,
+          "median": 0.013101426991626556,
+          "minimum": 0.013101426991626556,
+          "n": 1
+        },
+        "outside_mask_temporal_b": {
+          "maximum": 0.004364646236151527,
+          "mean": 0.004364646236151527,
+          "median": 0.004364646236151527,
+          "minimum": 0.004364646236151527,
+          "n": 1
+        },
+        "pair_background_difference": {
+          "maximum": 0.0020448394597492713,
+          "mean": 0.0020448394597492713,
+          "median": 0.0020448394597492713,
+          "minimum": 0.0020448394597492713,
+          "n": 1
+        },
+        "pair_seconds": {
+          "maximum": 19.674279812723398,
+          "mean": 19.674279812723398,
+          "median": 19.674279812723398,
+          "minimum": 19.674279812723398,
+          "n": 1
+        },
+        "peak_allocated_bytes": {
+          "maximum": 11964795392.0,
+          "mean": 11964795392.0,
+          "median": 11964795392.0,
+          "minimum": 11964795392.0,
+          "n": 1
+        },
+        "peak_reserved_bytes": {
+          "maximum": 13134462976.0,
+          "mean": 13134462976.0,
+          "median": 13134462976.0,
+          "minimum": 13134462976.0,
+          "n": 1
+        }
+      },
+      "valid_completed": 1
+    }
+  },
+  "metric_specification": {
+    "background": "Fixed selected external-camera mask; mean over future frames, RGB channels, and selected pixels",
+    "factual_quality": "Original recorded replay future only, selected external view; hold has no reference",
+    "image_units": "RGB float [0,1]; no metric-time resize/crop except SSIM window support",
+    "libraries": {
+      "numpy": "1.26.4",
+      "scipy": "1.15.2"
+    },
+    "lpips": "Unavailable: no validated local implementation/assets",
+    "outside_mask": "Descriptive image change; includes arm, objects and any artifacts; not action correctness",
+    "psnr": "-10log10(mean squared error), peak1; exact equality is null+reason, never JSON infinity",
+    "ssim": "11x11 Gaussian sigma1.5, K1=.01 K2=.03, population covariance, valid crop5, RGB mean"
+  },
+  "output_hashes": {
+    "freeze_controls.csv": "e1b2a77da976267e0771b55a078425fe18f99be90ebc66e8457d6eae74d4142f",
+    "future_frame_metrics.csv": "b3c8473989eed970b5026a64d82d0e0cff7bc03cd7d02a7b7c28d79ec4b1f9b3",
+    "pair_metrics.csv": "ea6dd8ae64b01f69dc51d0891abb2e7d0b3e1f4579761f0c6f075b5199854215",
+    "paired_contrast_scenes.csv": "095b1fc1eb9f004cca5cf29134c87adcab902c71ad083c9f6ae12a02eb01a770",
+    "paired_contrast_units.csv": "fea6cad5acc102baef82f7ae2212556807e4b3de7aeb3e94cae96e2c9582f867",
+    "scene_metrics.csv": "b7fad90f8b03de4f1492b13b5f0567dad7fa0f82f309f583ab2fd3f33b4e94f3"
+  },
+  "primary_contrast": "M2_minus_B_anchor",
+  "provenance": [
+    {
+      "arrays_sha256": "8653376cad1cc5cf285b88fb70f7aa6e9d2b31e96f04e458fccc9f7535af13cb",
+      "metadata_path": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_51a013d45ce306eb7205/official_899_start8_seed0_B_anchor/pair.json",
+      "metadata_sha256": "f290429d97f427e3ec2ff2e6c0ff2672144a89c7b2c9c2e9a42ae94bab420b36",
+      "source_digest": "8900778cb9d767c9924b5e9b3c179e4b64ad3014c67e59b39702718cc6594d0f"
+    },
+    {
+      "arrays_sha256": "e27e5f736171b53368cfb4ca2c5216a7efc403ded47cac2848cad9b5e5d854ac",
+      "metadata_path": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_51a013d45ce306eb7205/official_899_start8_seed0_M0/pair.json",
+      "metadata_sha256": "22fa9d8f6f8ec20e413b51ee06b45bd5cc1469ae8fbe99afe4c8fd5acc94986b",
+      "source_digest": "8900778cb9d767c9924b5e9b3c179e4b64ad3014c67e59b39702718cc6594d0f"
+    },
+    {
+      "arrays_sha256": "e27e5f736171b53368cfb4ca2c5216a7efc403ded47cac2848cad9b5e5d854ac",
+      "metadata_path": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_51a013d45ce306eb7205/official_899_start8_seed0_M0_zero/pair.json",
+      "metadata_sha256": "6dd5af085435d211254e3d149c23f1e04238fce63b89b09679962ea27e2dc808",
+      "source_digest": "8900778cb9d767c9924b5e9b3c179e4b64ad3014c67e59b39702718cc6594d0f"
+    },
+    {
+      "arrays_sha256": "9026883e3bc9435f4612bb5c706ffe6964db013f1a05ed85d0f6889e2861c78d",
+      "metadata_path": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_51a013d45ce306eb7205/official_899_start8_seed0_M2/pair.json",
+      "metadata_sha256": "cb7ac359ee7fa4fd0e60486032044fda8985c61f75099d552565f3ebc3a38bdc",
+      "source_digest": "8900778cb9d767c9924b5e9b3c179e4b64ad3014c67e59b39702718cc6594d0f"
+    }
+  ],
+  "repeated_frame_controls": [
+    {
+      "action_endpoint_error_pixels": null,
+      "action_metric_reason": "No calibrated targets or independently validated generated landmarks",
+      "background_drift_a": 0.0,
+      "background_drift_b": 0.0,
+      "background_drift_mean": 0.0,
+      "case_id": "official_899_start8",
+      "control": "D_freeze",
+      "evidence_type": "diagnostic_repeated_recorded_initial",
+      "factual_reference_reason": null,
+      "factual_replay_mse": 0.006176612145697945,
+      "factual_replay_psnr_db": 22.092496689021736,
+      "factual_replay_psnr_reason": null,
+      "factual_replay_ssim": 0.9729648165892385,
+      "hold_reference_quality": null,
+      "hold_reference_quality_reason": "No recorded counterfactual hold future exists",
+      "interpretation": "Perfect background scores and zero motion do not establish action adherence",
+      "lpips": null,
+      "lpips_reason": "Validated LPIPS implementation/assets unavailable; no download performed",
+      "mask_coverage": 0.020475260416666665,
+      "method": "B_anchor",
+      "outside_mask_change_a": 0.0,
+      "outside_mask_change_b": 0.0,
+      "outside_mask_change_mean": 0.0,
+      "outside_mask_pair_difference": 0.0,
+      "outside_mask_temporal_a": 0.0,
+      "outside_mask_temporal_b": 0.0,
+      "pair_background_difference": 0.0,
+      "recorded_outside_mask_change": 0.013265681308665194,
+      "run_id": "official_899_start8_seed0_B_anchor",
+      "scene_id": "scene_899",
+      "seed": 0,
+      "selected_view": 1
+    },
+    {
+      "action_endpoint_error_pixels": null,
+      "action_metric_reason": "No calibrated targets or independently validated generated landmarks",
+      "background_drift_a": 0.0,
+      "background_drift_b": 0.0,
+      "background_drift_mean": 0.0,
+      "case_id": "official_899_start8",
+      "control": "D_freeze",
+      "evidence_type": "diagnostic_repeated_recorded_initial",
+      "factual_reference_reason": null,
+      "factual_replay_mse": 0.006176612145697945,
+      "factual_replay_psnr_db": 22.092496689021736,
+      "factual_replay_psnr_reason": null,
+      "factual_replay_ssim": 0.9729648165892385,
+      "hold_reference_quality": null,
+      "hold_reference_quality_reason": "No recorded counterfactual hold future exists",
+      "interpretation": "Perfect background scores and zero motion do not establish action adherence",
+      "lpips": null,
+      "lpips_reason": "Validated LPIPS implementation/assets unavailable; no download performed",
+      "mask_coverage": 0.020475260416666665,
+      "method": "M0",
+      "outside_mask_change_a": 0.0,
+      "outside_mask_change_b": 0.0,
+      "outside_mask_change_mean": 0.0,
+      "outside_mask_pair_difference": 0.0,
+      "outside_mask_temporal_a": 0.0,
+      "outside_mask_temporal_b": 0.0,
+      "pair_background_difference": 0.0,
+      "recorded_outside_mask_change": 0.013265681308665194,
+      "run_id": "official_899_start8_seed0_M0",
+      "scene_id": "scene_899",
+      "seed": 0,
+      "selected_view": 1
+    },
+    {
+      "action_endpoint_error_pixels": null,
+      "action_metric_reason": "No calibrated targets or independently validated generated landmarks",
+      "background_drift_a": 0.0,
+      "background_drift_b": 0.0,
+      "background_drift_mean": 0.0,
+      "case_id": "official_899_start8",
+      "control": "D_freeze",
+      "evidence_type": "diagnostic_repeated_recorded_initial",
+      "factual_reference_reason": null,
+      "factual_replay_mse": 0.006176612145697945,
+      "factual_replay_psnr_db": 22.092496689021736,
+      "factual_replay_psnr_reason": null,
+      "factual_replay_ssim": 0.9729648165892385,
+      "hold_reference_quality": null,
+      "hold_reference_quality_reason": "No recorded counterfactual hold future exists",
+      "interpretation": "Perfect background scores and zero motion do not establish action adherence",
+      "lpips": null,
+      "lpips_reason": "Validated LPIPS implementation/assets unavailable; no download performed",
+      "mask_coverage": 0.020475260416666665,
+      "method": "M2",
+      "outside_mask_change_a": 0.0,
+      "outside_mask_change_b": 0.0,
+      "outside_mask_change_mean": 0.0,
+      "outside_mask_pair_difference": 0.0,
+      "outside_mask_temporal_a": 0.0,
+      "outside_mask_temporal_b": 0.0,
+      "pair_background_difference": 0.0,
+      "recorded_outside_mask_change": 0.013265681308665194,
+      "run_id": "official_899_start8_seed0_M2",
+      "scene_id": "scene_899",
+      "seed": 0,
+      "selected_view": 1
+    }
+  ],
+  "rows": [
+    {
+      "action_endpoint_error_pixels": null,
+      "action_metric_reason": "No calibrated targets or independently validated generated landmarks",
+      "analysis_status": "valid",
+      "background_drift_a": 0.009001372794649812,
+      "background_drift_b": 0.008875915997824026,
+      "background_drift_mean": 0.008938644396236919,
+      "case_id": "official_899_start8",
+      "factual_reference_reason": null,
+      "factual_replay_mse": 0.0024527723989857643,
+      "factual_replay_psnr_db": 26.103427495720638,
+      "factual_replay_psnr_reason": null,
+      "factual_replay_ssim": 0.8763547913390193,
+      "hold_reference_quality": null,
+      "hold_reference_quality_reason": "No recorded counterfactual hold future exists",
+      "lpips": null,
+      "lpips_reason": "Validated LPIPS implementation/assets unavailable; no download performed",
+      "mask_coverage": 0.020475260416666665,
+      "matched_inputs": {
+        "actions_sha256": "3314caa4da127f08b2922a03561b8dacb29ab2e74d037e2dca66b6c8535ccb52",
+        "condition_sha256": "739267455fdcd037a63101c50f7430190d8ab2de29c970b3d1b6a0105db96607",
+        "history_sha256": "1db31628c6f603774d21ae0bd70c83adcbfdb97bf78f2e14f3956b01e199e5f9",
+        "mask_sha256": "edcc84be3a7db260a528ce90ec45ba9b69759f0529662c0f745397601fbb4c0c",
+        "noise_sha256": "63c7fbac64a49828ff251e66923d4403ee899eb7081a7da67c2da379077d4bde"
+      },
+      "method": "B_anchor",
+      "outside_mask_change_a": 0.03252959671387625,
+      "outside_mask_change_b": 0.024266917580895137,
+      "outside_mask_change_mean": 0.028398257147385694,
+      "outside_mask_pair_difference": 0.011794006865562265,
+      "outside_mask_temporal_a": 0.013127144248095591,
+      "outside_mask_temporal_b": 0.00436265788723208,
+      "pair_background_difference": 0.0011750318793057764,
+      "pair_seconds": 31.860265811905265,
+      "peak_allocated_bytes": 11964402176,
+      "peak_reserved_bytes": 13134462976,
+      "recorded_outside_mask_change": 0.013265681308665194,
+      "reported_status": "completed",
+      "run_id": "official_899_start8_seed0_B_anchor",
+      "scene_id": "scene_899",
+      "seed": 0,
+      "selected_view": 1
+    },
+    {
+      "action_endpoint_error_pixels": null,
+      "action_metric_reason": "No calibrated targets or independently validated generated landmarks",
+      "analysis_status": "valid",
+      "background_drift_a": 0.009510124531620447,
+      "background_drift_b": 0.009438798574816632,
+      "background_drift_mean": 0.00947446155321854,
+      "case_id": "official_899_start8",
+      "factual_reference_reason": null,
+      "factual_replay_mse": 0.0024435592321865422,
+      "factual_replay_psnr_db": 26.119771291547433,
+      "factual_replay_psnr_reason": null,
+      "factual_replay_ssim": 0.8763550502745134,
+      "hold_reference_quality": null,
+      "hold_reference_quality_reason": "No recorded counterfactual hold future exists",
+      "lpips": null,
+      "lpips_reason": "Validated LPIPS implementation/assets unavailable; no download performed",
+      "mask_coverage": 0.020475260416666665,
+      "matched_inputs": {
+        "actions_sha256": "3314caa4da127f08b2922a03561b8dacb29ab2e74d037e2dca66b6c8535ccb52",
+        "condition_sha256": "739267455fdcd037a63101c50f7430190d8ab2de29c970b3d1b6a0105db96607",
+        "history_sha256": "1db31628c6f603774d21ae0bd70c83adcbfdb97bf78f2e14f3956b01e199e5f9",
+        "mask_sha256": "edcc84be3a7db260a528ce90ec45ba9b69759f0529662c0f745397601fbb4c0c",
+        "noise_sha256": "63c7fbac64a49828ff251e66923d4403ee899eb7081a7da67c2da379077d4bde"
+      },
+      "method": "M0",
+      "outside_mask_change_a": 0.03248099390770846,
+      "outside_mask_change_b": 0.024251292593383215,
+      "outside_mask_change_mean": 0.028366143250545837,
+      "outside_mask_pair_difference": 0.011757630517900498,
+      "outside_mask_temporal_a": 0.013085661396144945,
+      "outside_mask_temporal_b": 0.004359817010471881,
+      "pair_background_difference": 0.0011290614416691507,
+      "pair_seconds": 29.567054668441415,
+      "peak_allocated_bytes": 5453239808,
+      "peak_reserved_bytes": 6356467712,
+      "recorded_outside_mask_change": 0.013265681308665194,
+      "reported_status": "completed",
+      "run_id": "official_899_start8_seed0_M0",
+      "scene_id": "scene_899",
+      "seed": 0,
+      "selected_view": 1
+    },
+    {
+      "action_endpoint_error_pixels": null,
+      "action_metric_reason": "No calibrated targets or independently validated generated landmarks",
+      "analysis_status": "valid",
+      "background_drift_a": 0.009289937897347937,
+      "background_drift_b": 0.009248063828012396,
+      "background_drift_mean": 0.009269000862680166,
+      "case_id": "official_899_start8",
+      "factual_reference_reason": null,
+      "factual_replay_mse": 0.0024457912015609646,
+      "factual_replay_psnr_db": 26.115806216580705,
+      "factual_replay_psnr_reason": null,
+      "factual_replay_ssim": 0.8762614341607129,
+      "hold_reference_quality": null,
+      "hold_reference_quality_reason": "No recorded counterfactual hold future exists",
+      "lpips": null,
+      "lpips_reason": "Validated LPIPS implementation/assets unavailable; no download performed",
+      "mask_coverage": 0.020475260416666665,
+      "matched_inputs": {
+        "actions_sha256": "3314caa4da127f08b2922a03561b8dacb29ab2e74d037e2dca66b6c8535ccb52",
+        "condition_sha256": "739267455fdcd037a63101c50f7430190d8ab2de29c970b3d1b6a0105db96607",
+        "history_sha256": "1db31628c6f603774d21ae0bd70c83adcbfdb97bf78f2e14f3956b01e199e5f9",
+        "mask_sha256": "edcc84be3a7db260a528ce90ec45ba9b69759f0529662c0f745397601fbb4c0c",
+        "noise_sha256": "63c7fbac64a49828ff251e66923d4403ee899eb7081a7da67c2da379077d4bde"
+      },
+      "method": "M2",
+      "outside_mask_change_a": 0.032497986740819745,
+      "outside_mask_change_b": 0.02427845055184085,
+      "outside_mask_change_mean": 0.028388218646330298,
+      "outside_mask_pair_difference": 0.01182295796392436,
+      "outside_mask_temporal_a": 0.013101426991626556,
+      "outside_mask_temporal_b": 0.004364646236151527,
+      "pair_background_difference": 0.0020448394597492713,
+      "pair_seconds": 19.674279812723398,
+      "peak_allocated_bytes": 11964795392,
+      "peak_reserved_bytes": 13134462976,
+      "recorded_outside_mask_change": 0.013265681308665194,
+      "reported_status": "completed",
+      "run_id": "official_899_start8_seed0_M2",
+      "scene_id": "scene_899",
+      "seed": 0,
+      "selected_view": 1
+    }
+  ],
+  "scene_identity_note": "User-defined scene labels retained; physical independence is not established by episode IDs",
+  "scene_rows": [
+    {
+      "background_drift_a": 0.009510124531620447,
+      "background_drift_b": 0.009438798574816632,
+      "background_drift_mean": 0.00947446155321854,
+      "case_seed_units": 1,
+      "factual_replay_mse": 0.0024435592321865422,
+      "factual_replay_psnr_db": 26.119771291547433,
+      "factual_replay_ssim": 0.8763550502745134,
+      "method": "M0",
+      "outside_mask_change_a": 0.03248099390770846,
+      "outside_mask_change_b": 0.024251292593383215,
+      "outside_mask_change_mean": 0.028366143250545837,
+      "outside_mask_pair_difference": 0.011757630517900498,
+      "outside_mask_temporal_a": 0.013085661396144945,
+      "outside_mask_temporal_b": 0.004359817010471881,
+      "pair_background_difference": 0.0011290614416691507,
+      "pair_seconds": 29.567054668441415,
+      "peak_allocated_bytes": 5453239808.0,
+      "peak_reserved_bytes": 6356467712.0,
+      "scene_id": "scene_899"
+    },
+    {
+      "background_drift_a": 0.009001372794649812,
+      "background_drift_b": 0.008875915997824026,
+      "background_drift_mean": 0.008938644396236919,
+      "case_seed_units": 1,
+      "factual_replay_mse": 0.0024527723989857643,
+      "factual_replay_psnr_db": 26.103427495720638,
+      "factual_replay_ssim": 0.8763547913390193,
+      "method": "B_anchor",
+      "outside_mask_change_a": 0.03252959671387625,
+      "outside_mask_change_b": 0.024266917580895137,
+      "outside_mask_change_mean": 0.028398257147385694,
+      "outside_mask_pair_difference": 0.011794006865562265,
+      "outside_mask_temporal_a": 0.013127144248095591,
+      "outside_mask_temporal_b": 0.00436265788723208,
+      "pair_background_difference": 0.0011750318793057764,
+      "pair_seconds": 31.860265811905265,
+      "peak_allocated_bytes": 11964402176.0,
+      "peak_reserved_bytes": 13134462976.0,
+      "scene_id": "scene_899"
+    },
+    {
+      "background_drift_a": 0.009289937897347937,
+      "background_drift_b": 0.009248063828012396,
+      "background_drift_mean": 0.009269000862680166,
+      "case_seed_units": 1,
+      "factual_replay_mse": 0.0024457912015609646,
+      "factual_replay_psnr_db": 26.115806216580705,
+      "factual_replay_ssim": 0.8762614341607129,
+      "method": "M2",
+      "outside_mask_change_a": 0.032497986740819745,
+      "outside_mask_change_b": 0.02427845055184085,
+      "outside_mask_change_mean": 0.028388218646330298,
+      "outside_mask_pair_difference": 0.01182295796392436,
+      "outside_mask_temporal_a": 0.013101426991626556,
+      "outside_mask_temporal_b": 0.004364646236151527,
+      "pair_background_difference": 0.0020448394597492713,
+      "pair_seconds": 19.674279812723398,
+      "peak_allocated_bytes": 11964795392.0,
+      "peak_reserved_bytes": 13134462976.0,
+      "scene_id": "scene_899"
+    }
+  ],
+  "source_runs": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/pilot_51a013d45ce306eb7205",
+  "split": "dev",
+  "unique_scene_labels": 1,
+  "unmatched_units": [],
+  "verified_independent_physical_scenes": null
+}

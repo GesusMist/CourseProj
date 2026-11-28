@@ -1,0 +1,103 @@
+{
+  "campaign_count": 7,
+  "campaigns": [
+    {
+      "campaign_id": "baseline_18",
+      "crosscheck_code_sha256": "578cf8c49e169f68057ecf1aeabeaf5bc395e12f780fa35b6e9090ef1c40584a",
+      "crosscheck_path": "/home/shig/CS689Zhengzhong/docs/environment/baseline_full_metric_crosscheck.json",
+      "crosscheck_sha256": "7c74f2ea137aecb7ca16143ffd0ccc963b48e0285040ad1131f94c28edace253",
+      "factual_reference_pairs": 18,
+      "pairs": 18,
+      "run_id": "pilot_a7a01624017344a5e44d",
+      "summary_sha256": "b2ec4ff3d0a8ccd65ee48e8ed9a18c82cbb97d23ed882fd960c33e69ca9164ca"
+    },
+    {
+      "campaign_id": "strength_half",
+      "crosscheck_code_sha256": "578cf8c49e169f68057ecf1aeabeaf5bc395e12f780fa35b6e9090ef1c40584a",
+      "crosscheck_path": "/home/shig/CS689Zhengzhong/docs/environment/strength_half_metric_crosscheck.json",
+      "crosscheck_sha256": "0279dfcc61327d1639268c0e9866bb478da89150713c78824d926671c0045660",
+      "factual_reference_pairs": 12,
+      "pairs": 12,
+      "run_id": "pilot_d423ed55c70ad62139ce",
+      "summary_sha256": "740cb8e78406b03a8eeada6806c2de1741a957862059f47570972b5190bf30f9"
+    },
+    {
+      "campaign_id": "strength_quarter",
+      "crosscheck_code_sha256": "578cf8c49e169f68057ecf1aeabeaf5bc395e12f780fa35b6e9090ef1c40584a",
+      "crosscheck_path": "/home/shig/CS689Zhengzhong/docs/environment/strength_quarter_metric_crosscheck.json",
+      "crosscheck_sha256": "270edd73d9b50851433fa759e8fb16b4a8bba20ab284998bcf9f75519e3d37fd",
+      "factual_reference_pairs": 12,
+      "pairs": 12,
+      "run_id": "pilot_a2d00e0b7627c30764be",
+      "summary_sha256": "5573c19ccefd7ad0301f306be5f4019739ca129c9df3eb140942fe8e9a9a632c"
+    },
+    {
+      "campaign_id": "recorded_expansion",
+      "crosscheck_code_sha256": "578cf8c49e169f68057ecf1aeabeaf5bc395e12f780fa35b6e9090ef1c40584a",
+      "crosscheck_path": "/home/shig/CS689Zhengzhong/docs/environment/recorded_expansion_metric_crosscheck.json",
+      "crosscheck_sha256": "0e0e8b937e0e3a5c76568b100f5e4381ccbb9dc3699e2f563a9d608026e9fc99",
+      "factual_reference_pairs": 42,
+      "pairs": 42,
+      "run_id": "pilot_d113f4377475af3cc0c2",
+      "summary_sha256": "47a705ef6c60be80757743019e524c9d5698812270c84df46e97085e69a4c60a"
+    },
+    {
+      "campaign_id": "initial_layouts",
+      "crosscheck_code_sha256": "578cf8c49e169f68057ecf1aeabeaf5bc395e12f780fa35b6e9090ef1c40584a",
+      "crosscheck_path": "/home/shig/CS689Zhengzhong/docs/environment/initial_snapshot_metric_crosscheck.json",
+      "crosscheck_sha256": "2e42f58671c68db1bcd42cdea59eb4a74c2379130e9169b3dc7f28115cbc0242",
+      "factual_reference_pairs": 0,
+      "pairs": 15,
+      "run_id": "pilot_df65187a49d6b9719443",
+      "summary_sha256": "e83bf145a876eb16312902261036852f4e0593910d478cd68ff7c9f22cacdd78"
+    },
+    {
+      "campaign_id": "baseline_repeat",
+      "crosscheck_code_sha256": "578cf8c49e169f68057ecf1aeabeaf5bc395e12f780fa35b6e9090ef1c40584a",
+      "crosscheck_path": "/home/shig/CS689Zhengzhong/docs/environment/repeat_metric_crosscheck.json",
+      "crosscheck_sha256": "5a4b57c417ba262df39ee5962774462c3363f31d482c3e878139303f79a9b265",
+      "factual_reference_pairs": 18,
+      "pairs": 18,
+      "run_id": "pilot_0bf51c4b98cda6481e88",
+      "summary_sha256": "42e6858d7d0d8f92549f959a42968fad1be76a3ada1196f8d6cd7629d84f01a2"
+    },
+    {
+      "campaign_id": "late_step_ablation",
+      "crosscheck_code_sha256": "578cf8c49e169f68057ecf1aeabeaf5bc395e12f780fa35b6e9090ef1c40584a",
+      "crosscheck_path": "/home/shig/CS689Zhengzhong/docs/environment/schedule_metric_crosscheck.json",
+      "crosscheck_sha256": "da08fcb56fbd715bb96a76e0afa991eec6040592ac4d7b877fd6b2d819fba57f",
+      "factual_reference_pairs": 18,
+      "pairs": 18,
+      "run_id": "pilot_0663059a0dd859e13d45",
+      "summary_sha256": "6df1b4868030d9dcdc2356e2fd4954c0da569c6b254dad9eee1e533690aeedf6"
+    }
+  ],
+  "factual_reference_pairs": 120,
+  "initial_only_pairs": 15,
+  "limitations": [
+    "Not an independent recalculation of timing, VRAM or bootstrap uncertainty",
+    "No calibrated action correctness or physical-scene independence is established",
+    "Original baseline L1-only crosscheck remains preserved separately"
+  ],
+  "maximum_absolute_errors": {
+    "background_drift_a": 0,
+    "background_drift_b": 0,
+    "background_drift_mean": 0,
+    "factual_replay_mse": 2.6020852139652106e-18,
+    "factual_replay_psnr_db": 7.105427357601002e-15,
+    "factual_replay_ssim": 3.774758283725532e-15,
+    "outside_mask_change_a": 0,
+    "outside_mask_change_b": 0,
+    "outside_mask_change_mean": 0,
+    "outside_mask_pair_difference": 0,
+    "outside_mask_temporal_a": 0,
+    "outside_mask_temporal_b": 0,
+    "pair_background_difference": 0,
+    "recorded_outside_mask_change": 0
+  },
+  "registry_sha256": "6cad7c0d4025b2548d1a1bdecb3eeea3775c52af69f4a091e6ca05fb5b8b5ece",
+  "scientific_method_pairs": 135,
+  "scope": "Every registered scientific pair: independent selected-view future-slot RGB L1 arithmetic and eligible factual MSE/PSNR/Gaussian RGB SSIM, with hash-pinned source arrays; method scene-weighted aggregates also checked",
+  "status": "passed",
+  "unique_campaign_case_seed_method_units": 135
+}

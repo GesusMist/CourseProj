@@ -1,0 +1,7 @@
+active_phase: 3
+status: not_frozen_do_not_run
+resource_budget: null
+manifest_hash: null
+human_review: unreviewed
+methods: [M0, M1, M2, M3]
+primary_contrast: M3_minus_M1

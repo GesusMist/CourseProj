@@ -1,0 +1,30 @@
+{
+  "action_guidance_validated": false,
+  "commands": [
+    "python -m unittest discover -s tests/integration -p test_review.py -v",
+    "python scripts/prepare_review.py",
+    "python scripts/prepare_review.py --validate annotations/review_tasks.jsonl"
+  ],
+  "created_utc": "2026-11-01T01:30:30.232217+00:00",
+  "eligible_cases_created": 0,
+  "evidence_type": "manual_review_package_preparation_no_completed_human_review",
+  "human_reviewed_tasks": 0,
+  "image_count": 12,
+  "images_are": "recorded_observed_initial_frames_only",
+  "limitations": [
+    "No human annotation has been supplied",
+    "Single observed initial frames cannot independently establish a static camera",
+    "Background polygons remain proposals pending action-pair swept-region review",
+    "No calibration or tracker is validated"
+  ],
+  "review_tasks": 12,
+  "review_tasks_sha256": "c23dee6b5a8656b4b06039163e87d500cf825bebcadd8cb84b8ee7cb7dfc26b2",
+  "synthetic_tests": {
+    "errors": 0,
+    "failures": 0,
+    "passed": 8,
+    "skipped": 0,
+    "tests_run": 8
+  },
+  "unreviewed_tasks": 12
+}

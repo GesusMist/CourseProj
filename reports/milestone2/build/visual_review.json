@@ -1,0 +1,47 @@
+{
+  "kind": "assistant_cvpr_document_layout_review_not_author_approval",
+  "reviewer": "Codex primary assistant /root",
+  "reviewed_utc": "2026-11-02T05:47:49.729640+00:00",
+  "review_date_local": "2026-11-01",
+  "timezone": "America/Chicago",
+  "status": "passed",
+  "pdf_sha256": "7974a902a1acab840fbb2cde04826907c562f9a31b580ea8cde09c039bdf13b8",
+  "source_sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1",
+  "pages": 4,
+  "all_pages_inspected": true,
+  "checks": {
+    "official_cvpr_2026_template": true,
+    "proposal_title_and_author_block_preserved": true,
+    "four_required_sections": true,
+    "abstract_and_proposal_wording_style": true,
+    "references_resolved": true,
+    "all_ten_references_present": true,
+    "full_author_lists_retained": true,
+    "no_overflow_or_clipping_observed": true,
+    "table_and_equations_readable": true,
+    "figure_and_caption_readable": true,
+    "negative_findings_and_limits_retained": true
+  },
+  "rendered_pages": [
+    {
+      "path": "build/rendered/page-1.png",
+      "sha256": "f835196223d9bea3cb1e0334507ab756afbecf7499e8f7e330923073058bca64"
+    },
+    {
+      "path": "build/rendered/page-2.png",
+      "sha256": "34912c2180a88bc60869fec83746fc1f88569471ed6a9632f9ddb62ae6f61646"
+    },
+    {
+      "path": "build/rendered/page-3.png",
+      "sha256": "271e02e42618566fd6784b8c032496e67a461c052ee336f1476b8453833c410d"
+    },
+    {
+      "path": "build/rendered/page-4.png",
+      "sha256": "65ebc666bbdeeddfb60826f9374f2e078d47c76d1762762e2f1d8019342ae978"
+    }
+  ],
+  "scientific_audit": "docs/environment/cvpr_report_scientific_audit.json",
+  "reference_audit": "docs/environment/reference_recheck_final.json",
+  "human_review": "unreviewed",
+  "previous_review_preserved": "pre_cvpr_checkpoint/build/visual_review.json"
+}

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "evidence_type": "CPU regression tests, synthetic VAE; no model inference",
+  "command": "PYTHONPATH=src /scratch/user/shig/cs689_causal_guidance/env/bin/python -m unittest discover -s tests/integration -p test_expansion_inputs.py -v",
+  "tests_run": 10,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "duration_seconds": 119.826,
+  "duration_note": "Includes slow shared-storage PyTorch import.",
+  "fix": "Flatten the native (1,7) or fixture (7,) percentile bounds only for clipping validation. Preserve exact native normalize_bound arguments and arithmetic. Reject malformed, nonfinite or unordered bounds before encoding.",
+  "adapter_sha256": "9fb2c35593abbd0935aff15da62e7576a08694a53a07e455f7ae90705e17b043",
+  "test_sha256": "138329e67b096a9596021a3e26e74f255c98d241e3809a8e38336d0a373c726b",
+  "regression_checks": [
+    "Native (1,7) and flat (7,) bounds yield identical normalized controls and full cached arrays.",
+    "Actual-shaped bounds reject clipping before VAE encoding.",
+    "Malformed, nonfinite and unordered bounds fail before VAE encoding.",
+    "Existing source-contract, initial-only and factual-eligibility tests pass."
+  ],
+  "actual_cohort_preflight": "docs/environment/expansion_bounds_preflight.json",
+  "failed_run_preserved": true,
+  "sampling_core_changed": false
+}

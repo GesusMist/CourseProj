@@ -1,0 +1,64 @@
+{
+  "cohorts": [
+    {
+      "case_count": 7,
+      "cohort": "annotations/expanded_review/cohort.json",
+      "cohort_sha256": "4738d3b4f632f4fb5e150f7824515864a4e29a4e77a00f691bdef7a68805a085"
+    },
+    {
+      "case_count": 5,
+      "cohort": "annotations/exploratory_initials/cohort.json",
+      "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54"
+    }
+  ],
+  "holdout_consumed": false,
+  "initial_snapshot_loader_evidence": {
+    "configuration_caveat": "Frame zero is our explicit exploratory choice. The stack demonstration configuration mentions start five; this is not a reproduction of that per-task configuration.",
+    "later_video_and_state_provenance_validated": false,
+    "loader_lines": [
+      94,
+      104,
+      111,
+      112,
+      128,
+      330,
+      336,
+      340,
+      342
+    ],
+    "loader_path": "third_party/Ctrl-World/scripts/rollout_interact_pi.py",
+    "loader_sha256": "cb270ebefdbe102ee78d3f6b1b0947345388d9d64a2403205515ffba66b38663",
+    "physical_recording_origin_independently_verified": false,
+    "readme_path": "third_party/Ctrl-World/readme.md",
+    "readme_sha256": "8240c328dfa3dbf8f24b641eb933f628f0366eaca7bd3248852189f771693278",
+    "verified_scope": "Official published initial-condition snapshot; same-index pose and image selection; loader permits start zero."
+  },
+  "no_future_images_used_for_masks": true,
+  "protected_original_artifacts_unchanged": true,
+  "protected_original_hashes": {
+    "annotations/initial_views/official_1799_start23__view0.png": "8b6d8b8219bff389d6d12585be1328b4e5d2bd466128a5602367ba2b8b8f120b",
+    "annotations/initial_views/official_1799_start23__view1.png": "939d7537a7e306bf136514e17b4d4aaa1e89014d7deb6b8ed4d437e81a5dcbb2",
+    "annotations/initial_views/official_1799_start23__view2.png": "c78adddabd4e3d179276c8d6cf758144817be503ca0e3c229909dbccfec20024",
+    "annotations/initial_views/official_18599_start14__view0.png": "3a0cf01e38fa2201bbd1e7a0adfe566273437ec437fa938670568e3d9346ba74",
+    "annotations/initial_views/official_18599_start14__view1.png": "3e07b9abc62bef1282b68edf8f67484e3da0d622aeb10eeff619625a5269cc77",
+    "annotations/initial_views/official_18599_start14__view2.png": "0e4a2b1e1e18138b78e21959e3724f5265af0aa613149b1b7fd8c7d1e7ae652e",
+    "annotations/initial_views/official_199_start8__view0.png": "ee5e697a5a4b762dc5aa4a97f3698a234ce4a2ae293f2ffea8f0c45d98d5b409",
+    "annotations/initial_views/official_199_start8__view1.png": "dcc9cd8ab3197a617ab1a54cda54e530fb31f96526563fe787eaffea2b0a02fe",
+    "annotations/initial_views/official_199_start8__view2.png": "563c0c499f00582093cfc2532badb0fc95f228bf693cbfaf70dda65dfcb25640",
+    "annotations/initial_views/official_899_start8__view0.png": "1ba22f59068f06c19ba2b0b6b358da757fc12f713a73f449d19109f34f6ee6a7",
+    "annotations/initial_views/official_899_start8__view1.png": "6ac482abea9328cb61ba037723ec76ceb07ab5d076216e5f48ed5508fee6f6ab",
+    "annotations/initial_views/official_899_start8__view2.png": "be525be0285c3729857247ec84a5d86a8220e41e47a9b602c513b959a826b39d",
+    "annotations/reviewed_tasks.json": "a14b11cb8e3986351c3cc2877fb69bc1442f20f0cfc740027fefa3105d1d8429",
+    "annotations/validated_review/cohort.json": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+    "annotations/validated_review/official_1799_start23__view0__mask.npy": "e6b82af58a38d3e5d8eb032fcdaf2adf8ac554f4d6db68c5c9dfaf4bb7610ced",
+    "annotations/validated_review/official_1799_start23__view0__mask.png": "843ca8cdd343d8e2ff6122722b88e79a990a48e5956bd1b9a5272ad0edde583d",
+    "annotations/validated_review/official_18599_start14__view0__mask.npy": "b10bb1fae4583bbac333125ca9917665d3d5bb02300d8f194b8b2446f5055a1b",
+    "annotations/validated_review/official_18599_start14__view0__mask.png": "00523f02c81de13fcf347571a7ecccdf4eb4ade349c334f07372a06cd5f33c1c",
+    "annotations/validated_review/official_899_start8__view1__mask.npy": "edcc84be3a7db260a528ce90ec45ba9b69759f0529662c0f745397601fbb4c0c",
+    "annotations/validated_review/official_899_start8__view1__mask.png": "fd6c5e2602b18135bd8a0755ad02d2ccef157a02c92c38631cc481e14c708cc3",
+    "manifests/candidates.jsonl": "b09f5dc8b8aff97230ed53f342db9c52936085d29b2717c033fae0adf82c4771",
+    "manifests/dev_cases.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "manifests/test_cases.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "prepared"
+}

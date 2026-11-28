@@ -1,0 +1,196 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-02-20>
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/base/size10.clo))
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/geometry/geometry.s
+ty
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/graphics/keyval.sty
+)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/iftex/iftex.sty))
+) (/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/base/fontenc.sty)
+ (/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/lm/lmodern.sty)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/amsmath/amstext.sty
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/amsmath/amsgen.sty)
+)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+ (/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/amsmath/amsopn.sty
+))
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/amsfonts/amssymb.st
+y
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/amsfonts/amsfonts.s
+ty))
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/booktabs/booktabs.s
+ty)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/graphics/graphicx.s
+ty
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/graphics/graphics.s
+ty
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/graphics/trig.sty)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/graphics-cfg/graphi
+cs.cfg)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/graphics-def/pdftex
+.def)))
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/hyperref/hyperref.s
+ty
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/kvsetkeys/kvsetkeys
+.sty)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/kvdefinekeys/kvde
+finekeys.sty)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/pdfescape/pdfesca
+pe.sty
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/ltxcmds/ltxcmds.s
+ty)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/pdftexcmds/pdftex
+cmds.sty
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/infwarerr/infware
+rr.sty)))
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/hycolor/hycolor.sty
+)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/auxhook/auxhook.sty
+)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/hyperref/nameref.st
+y
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/refcount/refcount.s
+ty)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/gettitlestring/ge
+ttitlestring.sty
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/kvoptions/kvoptions
+.sty)))
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/etoolbox/etoolbox.s
+ty)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/hyperref/pd1enc.def
+)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/intcalc/intcalc.s
+ty)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/hyperref/puenc.def)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/url/url.sty)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/bitset/bitset.sty
+
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/bigintcalc/bigint
+calc.sty))
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/base/atbegshi-ltx.s
+ty))
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/hyperref/hpdftex.de
+f
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/base/atveryend-ltx.
+sty)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/rerunfilecheck/reru
+nfilecheck.sty
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/generic/uniquecounter/uni
+quecounter.sty)))
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/lm/t1lmr.fd)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/l3backend/l3backend
+-pdftex.def) (build/main.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/context/base/mkii/supp-pd
+f.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/epstopdf-pkg/epstop
+df-base.sty
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/latexconfig/epstopd
+f-sys.cfg)) (build/main.out) (build/main.out) (./tables/evidence_counts.tex)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/lm/ot1lmr.fd)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/lm/omllmm.fd)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/lm/omslmsy.fd)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/lm/omxlmex.fd)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/amsfonts/umsb.fd)
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+[]\T1/lmr/bx/n/14.4 Introduction and Project
+
+Underfull \hbox (badness 3635) in paragraph at lines 59--65
+[]\T1/lmr/m/n/10 Twin Roll-outs for-mal-izes noise-coupled branches
+
+Underfull \vbox (badness 10000) has occurred while \output is active [1{/sw/eb/
+sw/texlive/20230313-GCC-12.2.0/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/s
+w/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{/s
+w/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc
+}{/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc
+}] (/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/lm/t1lmtt.fd)
+Underfull \hbox (badness 10000) in paragraph at lines 182--193
+\T1/lmr/m/n/10 NVIDIA A100-PCIE-40GB in bfloat16 (Slurm
+
+Underfull \hbox (badness 1931) in paragraph at lines 182--193
+\T1/lmr/m/n/10 3227445; run \T1/lmtt/m/n/10 2bd76594ca8e5b086ea8\T1/lmr/m/n/10 
+). It loaded
+
+Underfull \hbox (badness 2884) in paragraph at lines 182--193
+\T1/lmtt/m/n/10 checkpoint-10000.pt \T1/lmr/m/n/10 from the of-fi-cial Ctrl-Wor
+ld
+
+Underfull \hbox (badness 1755) in paragraph at lines 182--193
+\T1/lmr/m/n/10 stack; the model state hash re-mained un-changed.
+(./tables/native_cost.tex)
+Underfull \hbox (badness 1005) in paragraph at lines 214--224
+\T1/lmr/m/n/10 not model ex-per-i-ments; syn-thetic fix-tures are kept
+
+Underfull \vbox (badness 10000) has occurred while \output is active [2{/sw/eb/
+sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/enc/dvips/lm/lm-mathex.enc}{/sw
+/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}
+]
+Underfull \hbox (badness 1742) in paragraph at lines 257--265
+\T1/lmr/m/n/10 Run \T1/lmtt/m/n/10 ea79c011d7c106f54e63 \T1/lmr/m/n/10 (Slurm 3
+227455) com-
+
+Underfull \hbox (badness 3209) in paragraph at lines 257--265
+\T1/lmr/m/n/10 reusing cached ob-ser-va-tions/history. Re-play and
+[3 <./figures/native_decoder_compact.png (PNG copy)>]
+Underfull \hbox (badness 5741) in paragraph at lines 266--272
+[]\T1/lmr/m/n/10 Within that neutral-instruction set-ting, native-
+
+Underfull \vbox (badness 10000) has occurred while \output is active
+(build/main.bbl
+Underfull \hbox (badness 1237) in paragraph at lines 25--28
+[]\T1/lmr/m/n/10 F. Zhu, H. Wu, S. Guo, Y. Liu, C. Cheang,
+
+Underfull \hbox (badness 1502) in paragraph at lines 25--28
+\T1/lmr/m/n/10 and T. Kong, ``IRASim: A fine-grained world
+
+Underfull \hbox (badness 2119) in paragraph at lines 30--34
+\T1/lmr/m/n/10 World: A con-trol-lable gen-er-a-tive world model
+
+Underfull \hbox (badness 1721) in paragraph at lines 36--39
+\T1/lmr/m/n/10 A Large-Scale In-The-Wild Robot Ma-nip-u-la-tion
+
+Underfull \hbox (badness 1502) in paragraph at lines 51--55
+\T1/lmr/m/n/10 ``Tam-ing video mod-els for 3D and 4D gen-er-a-
+
+Underfull \hbox (badness 1418) in paragraph at lines 51--55
+\T1/lmr/m/n/10 tion via zero-shot cam-era con-trol,'' in \T1/lmr/m/it/10 Pro-ce
+ed-
+
+Underfull \hbox (badness 1867) in paragraph at lines 51--55
+\T1/lmr/m/it/10 Vi-sion and Pat-tern Recog-ni-tion\T1/lmr/m/n/10 , 2026, prepri
+nt
+[4 <./figures/paired_noise_difference.pdf>]) [5] (build/main.aux) )
+(see the transcript file for additional information)</sw/eb/sw/texlive/20230313
+-GCC-12.2.0/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></sw/eb/sw/texlive/2023
+0313-GCC-12.2.0/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></sw/eb/sw/texlive/
+20230313-GCC-12.2.0/texmf-dist/fonts/type1/public/lm/lmex10.pfb></sw/eb/sw/texl
+ive/20230313-GCC-12.2.0/texmf-dist/fonts/type1/public/lm/lmmi10.pfb></sw/eb/sw/
+texlive/20230313-GCC-12.2.0/texmf-dist/fonts/type1/public/lm/lmmi7.pfb></sw/eb/
+sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/type1/public/lm/lmmi9.pfb></sw/
+eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/type1/public/lm/lmr10.pfb></
+sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/type1/public/lm/lmr12.pfb
+></sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/type1/public/lm/lmr17.
+pfb></sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/type1/public/lm/lmr
+6.pfb></sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/type1/public/lm/l
+mr7.pfb></sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/type1/public/lm
+/lmr9.pfb></sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/type1/public/
+lm/lmri10.pfb></sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/type1/pub
+lic/lm/lmsy10.pfb></sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/fonts/type1
+/public/lm/lmtt10.pfb>
+Output written on build/main.pdf (5 pages, 995834 bytes).
+Transcript written on build/main.log.

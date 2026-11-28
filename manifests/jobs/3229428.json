@@ -1,0 +1,48 @@
+{
+  "accounting": {
+    "accounting_final": true,
+    "allocated_cpus": 4,
+    "allocated_gpu_hours": 0.2602777777777778,
+    "allocated_gpus": 1,
+    "allocated_tres": "billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1",
+    "application_success": null,
+    "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+    "elapsed_seconds": 937,
+    "ended": "2026-11-02T03:47:47",
+    "exit_code": "0:0",
+    "gpu_hours_interpretation": "final_allocated_elapsed",
+    "job_id": "3229428",
+    "job_name": "cs689-guidance",
+    "sacct_display_timezone": "UTC",
+    "scheduler_state": "COMPLETED",
+    "scheduler_state_raw": "COMPLETED",
+    "started": "2026-11-02T03:32:10"
+  },
+  "accounting_observed_utc": "2026-11-02T04:04:25.131495+00:00",
+  "config": "configs/milestone2/baseline_repeat.yaml",
+  "job_id": "3229428",
+  "name": "cs689-guidance",
+  "reserved_gpu_hours": 0.5,
+  "resource_adjustments": [
+    {
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=3229428",
+        "MinMemoryNode=24576"
+      ],
+      "effective_host_memory": "24G",
+      "evidence_jobs": [
+        "3229408",
+        "3229424"
+      ],
+      "observed_utc": "2026-11-02T03:32:10.371549+00:00",
+      "original_host_memory": "48G",
+      "reason": "Completed 42-pair and 15-pair runs peaked at 12543632 KiB and 12394740 KiB RSS; 24 GiB retains approximately 2x measured headroom and fits the 26 GiB unallocated memory beside available A100 GPUs. GPU, CPU count, walltime and numerical config unchanged.",
+      "scientific_config_changed": false
+    }
+  ],
+  "status": "completed_scheduler_only",
+  "submission_key": "c543acee8dd025ea3d14e604d06081a18565c45105811b0452431ce37844eb11",
+  "submission_status": "submitted_not_completed"
+}

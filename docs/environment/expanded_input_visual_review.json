@@ -1,0 +1,511 @@
+{
+  "future_images_used_for_masks": false,
+  "generated_outputs_used": false,
+  "new_snapshot_frame_zero_reinspection_complete": true,
+  "notes": "Published official new-setup snapshot origin is supported by upstream documentation and frame/pose loader alignment; independent physical acquisition provenance is not asserted. Locality eligibility is exploratory and rests on conservative visible-mask assumptions.",
+  "review_count": 12,
+  "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+  "reviewer_type": "assistant_visual_inspection",
+  "reviews": [
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "official_199_start6",
+      "cohort_sha256": "4738d3b4f632f4fb5e150f7824515864a4e29a4e77a00f691bdef7a68805a085",
+      "factual_reference_validated": true,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/expanded_review/inputs/official_199_start6__input_sheet.png",
+      "input_sheet_sha256": "09894ecf21aa5b1b9129620f1c0c69f57a69964b80e37ec5889df5d127328e6f",
+      "mask_polygon": [
+        [
+          250,
+          157
+        ],
+        [
+          310,
+          157
+        ],
+        [
+          310,
+          185
+        ],
+        [
+          250,
+          185
+        ]
+      ],
+      "mask_rationale": "Bare floor patch away from drain, floor tape, cable, chair, table, and visible robot.",
+      "mask_sha256": "e5556bb0602d2adf4a1a45d2b652df5d21e3c0f95e806739bd6904fa3a2c4911",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New current/prefix observations inspected separately. The original human review remains restricted to its original task images. Additional windows from one episode are dependent observations, not new independent scenes.",
+      "observed_frame_indices": [
+        0,
+        6
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "c214a6b639f21948eb9009a0492dcabd1a02e8ebc61744da5f49c9897a10d8ce",
+      "selected_view": 0
+    },
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "official_899_start18",
+      "cohort_sha256": "4738d3b4f632f4fb5e150f7824515864a4e29a4e77a00f691bdef7a68805a085",
+      "factual_reference_validated": true,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/expanded_review/inputs/official_899_start18__input_sheet.png",
+      "input_sheet_sha256": "1429edeebeee350967cb8680de37cb86e88ab66fd257dc4598a0c55e667b9c5e",
+      "mask_polygon": [
+        [
+          30,
+          5
+        ],
+        [
+          70,
+          5
+        ],
+        [
+          70,
+          42
+        ],
+        [
+          30,
+          42
+        ]
+      ],
+      "mask_rationale": "Fixed wall patch above the side desk, away from the visible arm and manipulation table.",
+      "mask_sha256": "edcc84be3a7db260a528ce90ec45ba9b69759f0529662c0f745397601fbb4c0c",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New current/prefix observations inspected separately. The original human review remains restricted to its original task images. Additional windows from one episode are dependent observations, not new independent scenes.",
+      "observed_frame_indices": [
+        0,
+        18
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "a075cccf662582ec51b4d5c067d66ff4ae69e7f07a4559683526fbe2a3c27109",
+      "selected_view": 1
+    },
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "official_899_start113",
+      "cohort_sha256": "4738d3b4f632f4fb5e150f7824515864a4e29a4e77a00f691bdef7a68805a085",
+      "factual_reference_validated": true,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/expanded_review/inputs/official_899_start113__input_sheet.png",
+      "input_sheet_sha256": "1ca6e20b4c68ea690f2b296856cf0ed9491d6c3e6fe18fbf87c1440a84e74ca8",
+      "mask_polygon": [
+        [
+          30,
+          5
+        ],
+        [
+          70,
+          5
+        ],
+        [
+          70,
+          42
+        ],
+        [
+          30,
+          42
+        ]
+      ],
+      "mask_rationale": "Fixed wall patch above the side desk, away from the visible arm and manipulation table.",
+      "mask_sha256": "edcc84be3a7db260a528ce90ec45ba9b69759f0529662c0f745397601fbb4c0c",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New current/prefix observations inspected separately. The original human review remains restricted to its original task images. Additional windows from one episode are dependent observations, not new independent scenes.",
+      "observed_frame_indices": [
+        0,
+        113
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "f1c122b92f7a1e9fd42d22c56b9e889db5a9bab3012f5bc7fdc107a551163f62",
+      "selected_view": 1
+    },
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "official_1799_start6",
+      "cohort_sha256": "4738d3b4f632f4fb5e150f7824515864a4e29a4e77a00f691bdef7a68805a085",
+      "factual_reference_validated": true,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/expanded_review/inputs/official_1799_start6__input_sheet.png",
+      "input_sheet_sha256": "c3879c17e1054194cd802801d96ff66d84f3a9aa1cdb24f3b7832a97ac3e677f",
+      "mask_polygon": [
+        [
+          82,
+          3
+        ],
+        [
+          122,
+          3
+        ],
+        [
+          122,
+          28
+        ],
+        [
+          82,
+          28
+        ]
+      ],
+      "mask_rationale": "White-wall patch above the green cloth and left of the visible robot.",
+      "mask_sha256": "e6b82af58a38d3e5d8eb032fcdaf2adf8ac554f4d6db68c5c9dfaf4bb7610ced",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New current/prefix observations inspected separately. The original human review remains restricted to its original task images. Additional windows from one episode are dependent observations, not new independent scenes.",
+      "observed_frame_indices": [
+        0,
+        6
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "eb6eb1e6a7c692f376e1c7f4618805737cb7083368e6248f44c1a16ef71f971f",
+      "selected_view": 0
+    },
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "official_1799_start14",
+      "cohort_sha256": "4738d3b4f632f4fb5e150f7824515864a4e29a4e77a00f691bdef7a68805a085",
+      "factual_reference_validated": true,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/expanded_review/inputs/official_1799_start14__input_sheet.png",
+      "input_sheet_sha256": "953a4d6f85c39951f87d2c74b66122524f5a7c44304e250dffe9920ae8e98555",
+      "mask_polygon": [
+        [
+          82,
+          3
+        ],
+        [
+          122,
+          3
+        ],
+        [
+          122,
+          28
+        ],
+        [
+          82,
+          28
+        ]
+      ],
+      "mask_rationale": "White-wall patch above the green cloth and left of the visible robot.",
+      "mask_sha256": "e6b82af58a38d3e5d8eb032fcdaf2adf8ac554f4d6db68c5c9dfaf4bb7610ced",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New current/prefix observations inspected separately. The original human review remains restricted to its original task images. Additional windows from one episode are dependent observations, not new independent scenes.",
+      "observed_frame_indices": [
+        0,
+        14
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "1871a44bbefb503ce9a35d8503ace7f14fa823d9828258d6bb5f6bb115fdb66c",
+      "selected_view": 0
+    },
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "official_18599_start1",
+      "cohort_sha256": "4738d3b4f632f4fb5e150f7824515864a4e29a4e77a00f691bdef7a68805a085",
+      "factual_reference_validated": true,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/expanded_review/inputs/official_18599_start1__input_sheet.png",
+      "input_sheet_sha256": "69b97f2881c0cda82d2e852479d3b0d96c68d36a7719b4afec41d455c917cd03",
+      "mask_polygon": [
+        [
+          105,
+          100
+        ],
+        [
+          130,
+          100
+        ],
+        [
+          130,
+          165
+        ],
+        [
+          105,
+          165
+        ]
+      ],
+      "mask_rationale": "Bare wooden table patch between the robot base and dish rack, excluding arm, cable, and dishes.",
+      "mask_sha256": "b10bb1fae4583bbac333125ca9917665d3d5bb02300d8f194b8b2446f5055a1b",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New current/prefix observations inspected separately. The original human review remains restricted to its original task images. Additional windows from one episode are dependent observations, not new independent scenes.",
+      "observed_frame_indices": [
+        0,
+        1
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "9aac86169a09c7bd54db2b2c4aa220cbfac0f71594b558e4850d3f3d59a179b7",
+      "selected_view": 0
+    },
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "official_18599_start10",
+      "cohort_sha256": "4738d3b4f632f4fb5e150f7824515864a4e29a4e77a00f691bdef7a68805a085",
+      "factual_reference_validated": true,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/expanded_review/inputs/official_18599_start10__input_sheet.png",
+      "input_sheet_sha256": "d29a2a5ce90779643640fd1b85714c76a9758d8a586fb0e740b38cee2af4c3e0",
+      "mask_polygon": [
+        [
+          105,
+          100
+        ],
+        [
+          130,
+          100
+        ],
+        [
+          130,
+          165
+        ],
+        [
+          105,
+          165
+        ]
+      ],
+      "mask_rationale": "Bare wooden table patch between the robot base and dish rack, excluding arm, cable, and dishes.",
+      "mask_sha256": "b10bb1fae4583bbac333125ca9917665d3d5bb02300d8f194b8b2446f5055a1b",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New current/prefix observations inspected separately. The original human review remains restricted to its original task images. Additional windows from one episode are dependent observations, not new independent scenes.",
+      "observed_frame_indices": [
+        0,
+        10
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "052a835ad5783cdce612d1343e769594609c61aebe640f981448d11bc12b0821",
+      "selected_view": 0
+    },
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0001_start0",
+      "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+      "factual_reference_validated": false,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/exploratory_initials/inputs/exploratory_0001_start0__input_sheet.png",
+      "input_sheet_sha256": "5d74bd4fe2f2a471e8b81e23d077d264cc982e4f16bf2054b09620360c85f9c0",
+      "mask_polygon": [
+        [
+          5,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          160
+        ],
+        [
+          5,
+          160
+        ]
+      ],
+      "mask_rationale": "Left fixed-wall patch, separated from the table, curtain seam, visible robot, and task objects.",
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New frame-zero snapshot reinspected explicitly; one shared apparent gray-curtain/white-table setup with different task objects. Static camera is an input-only assumption; no future frames or states used for targets.",
+      "observed_frame_indices": [
+        0
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "41854a24564240213616fd8c0a0f5eb3f29be018e78a2fe7f9aa8f244bd5b827",
+      "selected_view": 0
+    },
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0007_start0",
+      "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+      "factual_reference_validated": false,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/exploratory_initials/inputs/exploratory_0007_start0__input_sheet.png",
+      "input_sheet_sha256": "f38e80b5ef1a9b8b6f5b27edf8097aa0140d158286f7f82fcdf8a13afd865fb8",
+      "mask_polygon": [
+        [
+          5,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          160
+        ],
+        [
+          5,
+          160
+        ]
+      ],
+      "mask_rationale": "Left fixed-wall patch, separated from the table, curtain seam, visible robot, and task objects.",
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New frame-zero snapshot reinspected explicitly; one shared apparent gray-curtain/white-table setup with different task objects. Static camera is an input-only assumption; no future frames or states used for targets.",
+      "observed_frame_indices": [
+        0
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "c38d8df6a710bab04fffe985300c56c37caa9e35f26294174e7e9ec9ed7d41f3",
+      "selected_view": 0
+    },
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0008_start0",
+      "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+      "factual_reference_validated": false,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/exploratory_initials/inputs/exploratory_0008_start0__input_sheet.png",
+      "input_sheet_sha256": "229667ec5f99cedc95dadaf348c6d48c956dc25ee364fbc9a8764f5d83ea16dc",
+      "mask_polygon": [
+        [
+          5,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          160
+        ],
+        [
+          5,
+          160
+        ]
+      ],
+      "mask_rationale": "Left fixed-wall patch, separated from the table, curtain seam, visible robot, and task objects.",
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New frame-zero snapshot reinspected explicitly; one shared apparent gray-curtain/white-table setup with different task objects. Static camera is an input-only assumption; no future frames or states used for targets.",
+      "observed_frame_indices": [
+        0
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "f75a5d719cca4cd8b3528ce14ca2f0321666400122ecff22e297f7952b6a1f3d",
+      "selected_view": 0
+    },
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0010_start0",
+      "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+      "factual_reference_validated": false,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/exploratory_initials/inputs/exploratory_0010_start0__input_sheet.png",
+      "input_sheet_sha256": "b7647c33ea68ce0752ecf893cc604421cbb97b7632b17c91123c3a9b88beef3a",
+      "mask_polygon": [
+        [
+          5,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          160
+        ],
+        [
+          5,
+          160
+        ]
+      ],
+      "mask_rationale": "Left fixed-wall patch, separated from the table, curtain seam, visible robot, and task objects.",
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New frame-zero snapshot reinspected explicitly; one shared apparent gray-curtain/white-table setup with different task objects. Static camera is an input-only assumption; no future frames or states used for targets.",
+      "observed_frame_indices": [
+        0
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "1c2d3876a18c0edc486868007422488371bce9514c9c397004c7180db53d1c12",
+      "selected_view": 0
+    },
+    {
+      "calibrated_action_correctness": null,
+      "case_id": "exploratory_0012_start0",
+      "cohort_sha256": "d8476f9f830254f3106db0b3237a13206ed0d7db45c44aa14af4071c0b6e8f54",
+      "factual_reference_validated": false,
+      "future_shadow_or_occlusion_exclusion_geometrically_verified": false,
+      "input_sheet": "annotations/exploratory_initials/inputs/exploratory_0012_start0__input_sheet.png",
+      "input_sheet_sha256": "d5937c185e47199f1179ab484d98f954a48a9b10031fc874947e2fd2583e1cfd",
+      "mask_polygon": [
+        [
+          5,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          160
+        ],
+        [
+          5,
+          160
+        ]
+      ],
+      "mask_rationale": "Left fixed-wall patch, separated from the table, curtain seam, visible robot, and task objects.",
+      "mask_sha256": "f2ce3e66b34c402df85b704984ac74f005f0439cef014ec849bfd6b983e59efd",
+      "mask_visually_clear_of_visible_robot_and_task_objects": true,
+      "notes": "New frame-zero snapshot reinspected explicitly; one shared apparent gray-curtain/white-table setup with different task objects. Static camera is an input-only assumption; no future frames or states used for targets.",
+      "observed_frame_indices": [
+        0
+      ],
+      "physical_static_camera_verified": false,
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:50:20.750058+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "selected_initial_image_sha256": "d98f76a9618b409c86daa768513bb28d5a3c0998516db880ec68ba39847e159a",
+      "selected_view": 0
+    }
+  ],
+  "status": "completed"
+}

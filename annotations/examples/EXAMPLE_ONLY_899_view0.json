@@ -1,0 +1,127 @@
+[
+  {
+    "task_id": "official_899_start8__view0",
+    "case_id": "official_899_start8",
+    "episode_id": "899",
+    "review_status": "in_progress",
+    "scene_id": "EXAMPLE_scene_001",
+    "scene_identity_basis": "ILLUSTRATION ONLY: suppose a human compared the permitted observations and identified the same robot mounting, workbench geometry, and fixed background fixtures. Replace this sentence with the actual evidence for your scene grouping.",
+    "camera_id": "EXAMPLE_local_899_exterior1",
+    "static_camera_confirmed": true,
+    "static_camera_evidence": {
+      "kind": "observed_history",
+      "frame_indices": [
+        0,
+        8
+      ],
+      "reference": "annotations/observed_prefix_sheets/official_899_start8__view0.png"
+    },
+    "background": {
+      "decision": "proposed",
+      "polygons_xy": [
+        [
+          [
+            15,
+            15
+          ],
+          [
+            70,
+            15
+          ],
+          [
+            70,
+            45
+          ],
+          [
+            15,
+            45
+          ]
+        ]
+      ],
+      "excludes_arm_objects_reflections_shadows": true,
+      "reason": "ILLUSTRATION ONLY: suppose this rectangle was checked and found to exclude the arm, both action sweeps, movable objects, reflections, shadows, and disocclusions. These coordinates are not a real mask proposal.",
+      "source_frame_index": 8,
+      "source_kind": "observed_initial",
+      "source_rgb_sha256": "780bf1a81cade7eef104e734d848e5b0644033c189c454f73981694492beefbf",
+      "usage_status": "proposal_only_requires_action_pair_swept_region_review"
+    },
+    "initial_gripper_landmark": {
+      "definition": "Midpoint between the two visible gripper fingertips.",
+      "visibility": "visible",
+      "xy": [
+        160,
+        100
+      ],
+      "notes": "ILLUSTRATIVE coordinates only; measure the defined point on the original 320 x 192 initial image."
+    },
+    "reviewer": {
+      "type": "human",
+      "name_or_id": "YOUR_NAME"
+    },
+    "reviewed_at": null,
+    "review_notes": "INSTRUCTIONAL EXAMPLE ONLY. Scene identity, camera-stability decision, background polygon, and gripper coordinates are hypothetical and have NOT been verified on these images. No human review has been completed. Do not use these values as experiment annotations.",
+    "action_guidance_validated": false,
+    "allowed_observed_history": [
+      {
+        "decoded_rgb_sha256": "8889dfd47e960f5c8f370e042571b1ad416cb55ae9199bf7737213e967b28a3d",
+        "image_path": "annotations/observed_prefix/official_899_start8__view0__frame0.png",
+        "image_sha256": "dc0092a4cf14147f64f79b074fcd57a0a34c9f960827f31f499e57e9a4704f5d",
+        "image_size_hw": [
+          192,
+          320
+        ],
+        "kind": "observed_prefix",
+        "processed_frame_index": 0,
+        "semantic_camera_name": "exterior_1_left",
+        "source_video_path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/899/0.mp4",
+        "source_video_sha256": "bac822bf28f6dd909dc2cc4db907ac6cdbe9077e9d032f56eedd4b57ab908fda",
+        "view_index": 0
+      },
+      {
+        "decoded_rgb_sha256": "780bf1a81cade7eef104e734d848e5b0644033c189c454f73981694492beefbf",
+        "image_path": "annotations/initial_views/official_899_start8__view0.png",
+        "image_sha256": "1ba22f59068f06c19ba2b0b6b358da757fc12f713a73f449d19109f34f6ee6a7",
+        "image_size_hw": [
+          192,
+          320
+        ],
+        "kind": "observed_initial",
+        "processed_frame_index": 8,
+        "semantic_camera_name": "exterior_1_left",
+        "source_video_path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/899/0.mp4",
+        "source_video_sha256": "bac822bf28f6dd909dc2cc4db907ac6cdbe9077e9d032f56eedd4b57ab908fda",
+        "view_index": 0
+      }
+    ],
+    "allowed_observed_history_sha256": "258e02c12b2c03df8de5e842e86568cc9fa2d31916a4315d42a8d333ada045de",
+    "calibration_id": null,
+    "candidate_sha256": "3096fe085b87998f8daf37efb3b82b2757c7a0141143c33643962ae46a45dc6f",
+    "eligibility": "pending",
+    "history_usage": "annotation_evidence_only_not_added_to_model_conditioning",
+    "native_history_conditioning_indices": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "record_type": "human_review_task_not_eligible_case",
+    "schema_version": 2,
+    "source_frame": {
+      "decoded_rgb_sha256": "780bf1a81cade7eef104e734d848e5b0644033c189c454f73981694492beefbf",
+      "image_path": "annotations/initial_views/official_899_start8__view0.png",
+      "image_sha256": "1ba22f59068f06c19ba2b0b6b358da757fc12f713a73f449d19109f34f6ee6a7",
+      "image_size_hw": [
+        192,
+        320
+      ],
+      "kind": "observed_initial",
+      "processed_frame_index": 8,
+      "semantic_camera_name": "exterior_1_left",
+      "source_video_path": "third_party/Ctrl-World/dataset_example/droid_subset/videos/val/899/0.mp4",
+      "source_video_sha256": "bac822bf28f6dd909dc2cc4db907ac6cdbe9077e9d032f56eedd4b57ab908fda",
+      "view_index": 0
+    }
+  }
+]

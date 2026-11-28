@@ -1,0 +1,763 @@
+{
+  "run_id": "guidance_diagnostic_strict_retry_20261128_1db5cd58472334106183",
+  "artifact_files": 27,
+  "tensor_count": 82,
+  "losses_independent_float64": {
+    "anchor": 0.009193440087368613,
+    "pair": 0.0015730299391188063
+  },
+  "branches": {
+    "0": {
+      "decoder": [
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        }
+      ],
+      "denoiser": [
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        }
+      ],
+      "anchor_pair_geometry": {
+        "anchor_l2": 0.00021533352014384147,
+        "pair_l2": 0.0006336838710103309,
+        "cosine": 0.7662573210462609,
+        "opposite_sign_fraction_all": 0.21779513888888888,
+        "opposite_sign_fraction_joint_nonzero": 0.21811322066903122,
+        "joint_nonzero_fraction": 0.9985416666666667
+      },
+      "zero_pair_vs_anchor": {
+        "clean": {
+          "exact_equal": true,
+          "fraction_different": 0.0,
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "rms_difference": 0.0
+        },
+        "latent": {
+          "exact_equal": true,
+          "fraction_different": 0.0,
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "rms_difference": 0.0
+        }
+      },
+      "linearity_residual": {
+        "clean": {
+          "exact_equal": false,
+          "fraction_different": 0.32046875,
+          "max_abs": 3.814697265625e-05,
+          "relative_l2": 0.007759626082336938,
+          "rms_difference": 1.0242845706508133e-06
+        },
+        "latent": {
+          "exact_equal": false,
+          "fraction_different": 0.9953645833333333,
+          "max_abs": 1.0967254638671875e-05,
+          "relative_l2": 0.07853664192672852,
+          "rms_difference": 2.652510920783731e-07
+        },
+        "note": "Separate BF16/backward calls may differ; residual is measured, not assumed zero"
+      },
+      "projected_update_diagnostics": {
+        "anchor": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.9406910023678932,
+          "first_order_anchor_loss_change": -0.00022291250334793844,
+          "first_order_pair_loss_change": -0.000494773636426471,
+          "fraction_latents_changed": 0.054635416716337204,
+          "gradient_nonzero": true,
+          "gradient_rms": 8.972230034487438e-07,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.00458526611328125,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        },
+        "combined": {
+          "applied_to_sampler": false,
+          "backoffs": 1,
+          "cosine_update_with_negative_anchor": 0.7613565361327492,
+          "first_order_anchor_loss_change": -8.802038433497472e-05,
+          "first_order_pair_loss_change": -0.0002924197089890779,
+          "fraction_latents_changed": 0.0321180559694767,
+          "gradient_nonzero": true,
+          "gradient_rms": 3.1894333005766384e-06,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.0022370326332747936,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        },
+        "pair": {
+          "applied_to_sampler": false,
+          "backoffs": 1,
+          "cosine_update_with_negative_anchor": 0.6831146433756412,
+          "first_order_anchor_loss_change": -7.870499204698511e-05,
+          "first_order_pair_loss_change": -0.00029583294393464854,
+          "fraction_latents_changed": 0.032690972089767456,
+          "gradient_nonzero": true,
+          "gradient_rms": 2.640349521243479e-06,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.002229388803243637,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        },
+        "zero_pair": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.9406910023678932,
+          "first_order_anchor_loss_change": -0.00022291250334793844,
+          "first_order_pair_loss_change": -0.000494773636426471,
+          "fraction_latents_changed": 0.054635416716337204,
+          "gradient_nonzero": true,
+          "gradient_rms": 8.972230034487438e-07,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.00458526611328125,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        }
+      },
+      "projection_reconstruction": {
+        "combined": {
+          "candidate_rms_float64": [
+            0.004688993196865824,
+            0.002237032524221085
+          ],
+          "recorded_gpu_backoffs": 1,
+          "accepted_rms_float64": 0.002237032524221085,
+          "reduction_relative_tolerance": 2e-06,
+          "uses_independently_validated_gpu_reduction_scalars": true
+        },
+        "anchor": {
+          "candidate_rms_float64": [
+            0.004585266235527559
+          ],
+          "recorded_gpu_backoffs": 0,
+          "accepted_rms_float64": 0.004585266235527559,
+          "reduction_relative_tolerance": 2e-06,
+          "uses_independently_validated_gpu_reduction_scalars": true
+        },
+        "pair": {
+          "candidate_rms_float64": [
+            0.004647093135303937,
+            0.0022293887361945486
+          ],
+          "recorded_gpu_backoffs": 1,
+          "accepted_rms_float64": 0.0022293887361945486,
+          "reduction_relative_tolerance": 2e-06,
+          "uses_independently_validated_gpu_reduction_scalars": true
+        },
+        "zero_pair": {
+          "candidate_rms_float64": [
+            0.004585266235527559
+          ],
+          "recorded_gpu_backoffs": 0,
+          "accepted_rms_float64": 0.004585266235527559,
+          "reduction_relative_tolerance": 2e-06,
+          "uses_independently_validated_gpu_reduction_scalars": true
+        }
+      }
+    },
+    "1": {
+      "decoder": [
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        }
+      ],
+      "denoiser": [
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        }
+      ],
+      "anchor_pair_geometry": {
+        "anchor_l2": 0.00032418747176742843,
+        "pair_l2": 0.0003447955799504729,
+        "cosine": -0.5795314954139013,
+        "opposite_sign_fraction_all": 0.67,
+        "opposite_sign_fraction_joint_nonzero": 0.6709785103275611,
+        "joint_nonzero_fraction": 0.9985416666666667
+      },
+      "zero_pair_vs_anchor": {
+        "clean": {
+          "exact_equal": true,
+          "fraction_different": 0.0,
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "rms_difference": 0.0
+        },
+        "latent": {
+          "exact_equal": true,
+          "fraction_different": 0.0,
+          "max_abs": 0.0,
+          "relative_l2": 0.0,
+          "rms_difference": 0.0
+        }
+      },
+      "linearity_residual": {
+        "clean": {
+          "exact_equal": false,
+          "fraction_different": 0.31885416666666666,
+          "max_abs": 4.780292510986328e-05,
+          "relative_l2": 0.010301259989005994,
+          "rms_difference": 9.173816776957666e-07
+        },
+        "latent": {
+          "exact_equal": false,
+          "fraction_different": 0.9947916666666666,
+          "max_abs": 2.3663043975830078e-05,
+          "relative_l2": 0.21832866485814562,
+          "rms_difference": 2.795368648118527e-07
+        },
+        "note": "Separate BF16/backward calls may differ; residual is measured, not assumed zero"
+      },
+      "projected_update_diagnostics": {
+        "anchor": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.958823766715606,
+          "first_order_anchor_loss_change": -0.0003426273934836743,
+          "first_order_pair_loss_change": 0.00021694766181989955,
+          "fraction_latents_changed": 0.04802083596587181,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.3507811900126399e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.004592781886458397,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        },
+        "combined": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.2484985820075172,
+          "first_order_anchor_loss_change": -8.900162305591763e-05,
+          "first_order_pair_loss_change": -0.00021824494627886715,
+          "fraction_latents_changed": 0.06440972536802292,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.2722748579108156e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.004603270906955004,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        },
+        "pair": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": -0.5741256249824908,
+          "first_order_anchor_loss_change": 0.0002062236743846091,
+          "first_order_pair_loss_change": -0.00035731965221263984,
+          "fraction_latents_changed": 0.0647222250699997,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.4366482901095878e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.004616620019078255,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        },
+        "zero_pair": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.958823766715606,
+          "first_order_anchor_loss_change": -0.0003426273934836743,
+          "first_order_pair_loss_change": 0.00021694766181989955,
+          "fraction_latents_changed": 0.04802083596587181,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.3507811900126399e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.004592781886458397,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        }
+      },
+      "projection_reconstruction": {
+        "combined": {
+          "candidate_rms_float64": [
+            0.004603270993945675
+          ],
+          "recorded_gpu_backoffs": 0,
+          "accepted_rms_float64": 0.004603270993945675,
+          "reduction_relative_tolerance": 2e-06,
+          "uses_independently_validated_gpu_reduction_scalars": true
+        },
+        "anchor": {
+          "candidate_rms_float64": [
+            0.004592781903556983
+          ],
+          "recorded_gpu_backoffs": 0,
+          "accepted_rms_float64": 0.004592781903556983,
+          "reduction_relative_tolerance": 2e-06,
+          "uses_independently_validated_gpu_reduction_scalars": true
+        },
+        "pair": {
+          "candidate_rms_float64": [
+            0.004616619909882692
+          ],
+          "recorded_gpu_backoffs": 0,
+          "accepted_rms_float64": 0.004616619909882692,
+          "reduction_relative_tolerance": 2e-06,
+          "uses_independently_validated_gpu_reduction_scalars": true
+        },
+        "zero_pair": {
+          "candidate_rms_float64": [
+            0.004592781903556983
+          ],
+          "recorded_gpu_backoffs": 0,
+          "accepted_rms_float64": 0.004592781903556983,
+          "reduction_relative_tolerance": 2e-06,
+          "uses_independently_validated_gpu_reduction_scalars": true
+        }
+      }
+    }
+  },
+  "strict_forward_vs_original_independent": {
+    "branch0_current_latent": {
+      "exact_equal": true,
+      "max_abs": 0.0,
+      "rms_difference": 0.0,
+      "relative_l2": 0.0,
+      "fraction_different": 0.0
+    },
+    "branch0_model_output": {
+      "exact_equal": true,
+      "max_abs": 0.0,
+      "rms_difference": 0.0,
+      "relative_l2": 0.0,
+      "fraction_different": 0.0
+    },
+    "branch0_clean": {
+      "exact_equal": true,
+      "max_abs": 0.0,
+      "rms_difference": 0.0,
+      "relative_l2": 0.0,
+      "fraction_different": 0.0
+    },
+    "branch0_decoded_view1": {
+      "exact_equal": true,
+      "max_abs": 0.0,
+      "rms_difference": 0.0,
+      "relative_l2": 0.0,
+      "fraction_different": 0.0
+    },
+    "branch1_current_latent": {
+      "exact_equal": true,
+      "max_abs": 0.0,
+      "rms_difference": 0.0,
+      "relative_l2": 0.0,
+      "fraction_different": 0.0
+    },
+    "branch1_model_output": {
+      "exact_equal": true,
+      "max_abs": 0.0,
+      "rms_difference": 0.0,
+      "relative_l2": 0.0,
+      "fraction_different": 0.0
+    },
+    "branch1_clean": {
+      "exact_equal": true,
+      "max_abs": 0.0,
+      "rms_difference": 0.0,
+      "relative_l2": 0.0,
+      "fraction_different": 0.0
+    },
+    "branch1_decoded_view1": {
+      "exact_equal": true,
+      "max_abs": 0.0,
+      "rms_difference": 0.0,
+      "relative_l2": 0.0,
+      "fraction_different": 0.0
+    }
+  },
+  "strict_backend": {
+    "cublas_workspace_config": ":4096:8",
+    "cuda": "12.6",
+    "cudnn": 90501,
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": true,
+    "float32_matmul_precision": "highest",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "matmul_allow_tf32": false,
+    "torch": "2.7.1+cu126"
+  },
+  "deterministic_probe": {
+    "status": "skipped",
+    "errors": [],
+    "decoder": [],
+    "denoiser": []
+  },
+  "retry_source": {
+    "run": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/guidance_diagnostic_strict_20261127_0ef3464485cbfdd23c1c",
+    "sha256": "4ad3354e8d3760b2335b4a4c3f7c091c2776643adbd25240d5a52cd12b9a340f",
+    "scientific_settings_equal": true,
+    "failed_original_tensor_files": 0
+  },
+  "startup_timing": {
+    "events": {
+      "import_ready": {
+        "elapsed_seconds": 10.651871085981838,
+        "utc": "2026-11-28T09:39:40.590924+00:00"
+      },
+      "model_constructed": {
+        "elapsed_seconds": 363.9950200280291,
+        "utc": "2026-11-28T09:45:33.935918+00:00"
+      },
+      "model_load_started": {
+        "elapsed_seconds": 11.483036500983872,
+        "utc": "2026-11-28T09:39:41.422087+00:00"
+      },
+      "prehash_finished": {
+        "elapsed_seconds": 370.11778618599055,
+        "utc": "2026-11-28T09:45:40.056840+00:00"
+      },
+      "prehash_started": {
+        "elapsed_seconds": 364.03346559702186,
+        "utc": "2026-11-28T09:45:33.972515+00:00"
+      },
+      "runtime_import_started": {
+        "elapsed_seconds": 2.8879105109954253,
+        "utc": "2026-11-28T09:39:32.826962+00:00"
+      }
+    },
+    "model_loading_seconds": 352.51198352704523,
+    "initial_frozen_hash_seconds": 6.084320588968694,
+    "total_elapsed_seconds": 428.5357639809954
+  },
+  "scientific_observations": {
+    "original_latents_restored_exactly": true,
+    "strict_forward_equals_default": {
+      "branch0_model_output": true,
+      "branch0_clean": true,
+      "branch0_decoded_view1": true,
+      "branch1_model_output": true,
+      "branch1_clean": true,
+      "branch1_decoded_view1": true
+    },
+    "within_process": {
+      "0": {
+        "decoder_native_hashes_identical": true,
+        "decoder_max_relative_l2": 0.0,
+        "denoiser_native_hashes_identical": true,
+        "denoiser_max_relative_l2": 0.0,
+        "zero_pair_equals_anchor": {
+          "clean": true,
+          "latent": true
+        },
+        "linearity_residual_relative_l2": {
+          "clean": 0.007759626082336938,
+          "latent": 0.07853664192672852
+        }
+      },
+      "1": {
+        "decoder_native_hashes_identical": true,
+        "decoder_max_relative_l2": 0.0,
+        "denoiser_native_hashes_identical": true,
+        "denoiser_max_relative_l2": 0.0,
+        "zero_pair_equals_anchor": {
+          "clean": true,
+          "latent": true
+        },
+        "linearity_residual_relative_l2": {
+          "clean": 0.010301259989005994,
+          "latent": 0.21832866485814562
+        }
+      }
+    }
+  },
+  "measurement_counts": {
+    "decoder_vjp_repeats": 6,
+    "denoiser_vjp_repeats": 6,
+    "objective_gradient_decompositions": 6
+  },
+  "cross_mode_execution_context": {
+    "strict_run_host": "fc024",
+    "strict_slurm_job_id": "3285902",
+    "default_run_host": "fc026",
+    "default_slurm_job_id": "3285107",
+    "same_host": false,
+    "default_backend": {
+      "cublas_workspace_config": null,
+      "cuda": "12.6",
+      "cudnn": 90501,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false,
+      "deterministic_algorithms": false,
+      "float32_matmul_precision": "highest",
+      "gpu": "NVIDIA A100-PCIE-40GB",
+      "matmul_allow_tf32": false,
+      "torch": "2.7.1+cu126"
+    },
+    "strict_backend": {
+      "cublas_workspace_config": ":4096:8",
+      "cuda": "12.6",
+      "cudnn": 90501,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "deterministic_algorithms": true,
+      "float32_matmul_precision": "highest",
+      "gpu": "NVIDIA A100-PCIE-40GB",
+      "matmul_allow_tf32": false,
+      "torch": "2.7.1+cu126"
+    },
+    "interpretation": "Cross-mode comparison changes numerical settings and may change physical GPU/node. It measures the saved outputs; it does not isolate a strict-mode causal effect or establish final-video efficacy."
+  },
+  "independent_launch_source_check": {
+    "path": "/tmp/cs689_retry_20261128_independent_launch_source_check.json",
+    "sha256": "64cd7919d04aa59448d0d07a6f46c8ff32af9c54534ee21234c5c0cbc1d2c89f",
+    "source_digest": "3ef508f5975fb0ae648ace079c23d8ca73b95656158c7c0277006dd634413519",
+    "config_sha256": "5f05d38ece0595a6b72921152803b1d73d76ef1c90a31545d3c806865a87b9f9"
+  },
+  "evidence_files": [
+    {
+      "path": "b0_anchor_cotangent.pt",
+      "sha256": "985a5020e5b6e4023ed89541a8b234501734302d8b29b93a818273171d55f3ce",
+      "bytes": 3688125
+    },
+    {
+      "path": "b0_anchor_gradient.pt",
+      "sha256": "5e8f10d3163eb9340a2088fb5468e5a216f508a5c8893dc7c04a95c1688ea2fe",
+      "bytes": 809298
+    },
+    {
+      "path": "b0_combined_cotangent.pt",
+      "sha256": "69cc8627b2514462f52eb432446956a507a896eef25a4e062f640f21e10a37cc",
+      "bytes": 3688139
+    },
+    {
+      "path": "b0_decoder_repeat0.pt",
+      "sha256": "7aab27076b19183423102cb93dcd469867d061f6b0cb6d4a93ac5a08da5727ee",
+      "bytes": 3918781
+    },
+    {
+      "path": "b0_decoder_repeat1.pt",
+      "sha256": "7e7456afedafb45acdb8219a813b62cfdbbe2237587073f284748063a0c8b156",
+      "bytes": 3918781
+    },
+    {
+      "path": "b0_decoder_repeat2.pt",
+      "sha256": "0ada07bc882b46b7f0294a90b16b10beb84d392a213da305addc1555af36b2bd",
+      "bytes": 3918781
+    },
+    {
+      "path": "b0_denoiser_repeat0.pt",
+      "sha256": "dbb011ffc64a516f1067cee54f7fa7982e84cc5fca5e688303a89b09d3a58440",
+      "bytes": 578645
+    },
+    {
+      "path": "b0_denoiser_repeat1.pt",
+      "sha256": "b273ddf78597b35b4b2146185f1e176c78e1e1773da92ff0aeb8c7c93d9a5943",
+      "bytes": 578645
+    },
+    {
+      "path": "b0_denoiser_repeat2.pt",
+      "sha256": "a4b86fcec24cace37663e30281de51bd8f1b4be7c984fc0d396ee61834cdc66b",
+      "bytes": 578645
+    },
+    {
+      "path": "b0_pair_cotangent.pt",
+      "sha256": "0ff0b98c6f9dc4d2c45fedc18244626a7eaf00ff4ee905b9f9458267830b5303",
+      "bytes": 3688111
+    },
+    {
+      "path": "b0_pair_gradient.pt",
+      "sha256": "28ef6da1b637ff12c008ea1a5e96e5aa9f7381d1ad304ce0a3feeafe547e7128",
+      "bytes": 809276
+    },
+    {
+      "path": "b0_zero_pair_cotangent.pt",
+      "sha256": "9cf95b8be772231e8ae8eb603fb78df6c38e552fef53f1feaa4e2cd0b835c97b",
+      "bytes": 3688210
+    },
+    {
+      "path": "b0_zero_pair_gradient.pt",
+      "sha256": "e519d2aa335a67d5a0aa1c8c50a465bf0d4b04eb712073ca17dca3f3d9d83653",
+      "bytes": 809331
+    },
+    {
+      "path": "b1_anchor_cotangent.pt",
+      "sha256": "3e51dae29d299cc3ce9ace1edacb2c8fbb3a799f7df151ecfca79d65e379d780",
+      "bytes": 3688125
+    },
+    {
+      "path": "b1_anchor_gradient.pt",
+      "sha256": "f7ba34c9c14297eb51739266fb0f7df6d2e0ad5f2affb32424d43d5c04400ece",
+      "bytes": 809298
+    },
+    {
+      "path": "b1_combined_cotangent.pt",
+      "sha256": "6a9ba35f3d7f07a7b769f74d6f73ce0dd699e6328d98bd0fa1adab5dcf3e70b7",
+      "bytes": 3688139
+    },
+    {
+      "path": "b1_decoder_repeat0.pt",
+      "sha256": "6d8fcffd3eaa1ece21016c6a0bf004b9ef64168cb4e291b62836a773bf9f7949",
+      "bytes": 3918781
+    },
+    {
+      "path": "b1_decoder_repeat1.pt",
+      "sha256": "bdb65f3031b859b8137d5557eccacfe86464c2fc33505174e576d69bc63d3707",
+      "bytes": 3918781
+    },
+    {
+      "path": "b1_decoder_repeat2.pt",
+      "sha256": "ae96998cad19efb8ce2cfb79e4b332b2b8736be1ee817d284cc0f26f0bf7c38c",
+      "bytes": 3918781
+    },
+    {
+      "path": "b1_denoiser_repeat0.pt",
+      "sha256": "b5e08166515010baf7045e832a7a6e2c342afd47e8b57536256c41d76d56c9fc",
+      "bytes": 578645
+    },
+    {
+      "path": "b1_denoiser_repeat1.pt",
+      "sha256": "8d48774a520fa551a89ac0f2073c995ab6bc3e7edde7e011fc2a1eb470d3e82b",
+      "bytes": 578645
+    },
+    {
+      "path": "b1_denoiser_repeat2.pt",
+      "sha256": "6ae308e0a590592b2a190192c0366442e66205fff15a4794312081d0ebb50dad",
+      "bytes": 578645
+    },
+    {
+      "path": "b1_pair_cotangent.pt",
+      "sha256": "92ca67ffe6721fb230e326d7343f29f7c88377b1960b8c6f1e9f5f18b8dbe56f",
+      "bytes": 3688111
+    },
+    {
+      "path": "b1_pair_gradient.pt",
+      "sha256": "2e2cc64eede37fbf4f5efdf4765a2181ea0e161eedb542b5d56b0561d270fc11",
+      "bytes": 809276
+    },
+    {
+      "path": "b1_zero_pair_cotangent.pt",
+      "sha256": "6e1b6f5dc8463ce41112df90e31efbd83f511c23238fd896e6b9c59a3477d444",
+      "bytes": 3688210
+    },
+    {
+      "path": "b1_zero_pair_gradient.pt",
+      "sha256": "e8e9595e0f3d7301854da9fcb2b40f95fcecf493e79a9caaa9b76eb8dee65db9",
+      "bytes": 809331
+    },
+    {
+      "path": "fixed_state.pt",
+      "sha256": "3828f3d2e751e4a954d520b0332feaa85bb6c244b39f5b3500b95073da00c54a",
+      "bytes": 8298117
+    },
+    {
+      "path": "input_manifest.json",
+      "sha256": "33b7df8c16628dd33a7dd4892449f30aadea5086071fc3997eb7b29cb40741f2",
+      "bytes": 4535
+    },
+    {
+      "path": "observed_inputs.npz",
+      "sha256": "0fe1abc93b16b7eced4befb85fdbacfd755a2267d351de46fbaea7dd8fc18a27",
+      "bytes": 824581
+    },
+    {
+      "path": "run.json",
+      "sha256": "abd152b4ffa33873a931f08d14ad303f5a064536cfd1d3154ad1abad5e9b42be",
+      "bytes": 73650
+    },
+    {
+      "path": "source_manifest.json",
+      "sha256": "24aed0a09212707ad4d195a2e67e21ad5129198339ddc3453410700f61199de7",
+      "bytes": 2471
+    },
+    {
+      "path": "source_snapshot.tar.gz",
+      "sha256": "23782cf5216ebb3cb1a2bfd4c1b55b1037f16ff6d647543a733033e183e1b8cf",
+      "bytes": 48056
+    },
+    {
+      "path": "summary.json",
+      "sha256": "bbc090fa9e953c65d9312b6a3edb6a14b7aedc9f75e3473290133f251dcf6c8d",
+      "bytes": 63789
+    }
+  ],
+  "audit_script_sha256": "8be6155349b750cb84efecf804024c3ff6fb164baf0f528907e1fe64b78d9142",
+  "status": "passed",
+  "checks": 988,
+  "problems": [],
+  "note": "Independent saved-artifact arithmetic/integrity audit. No model rerun, kernel-level causal attribution, final video efficacy or action validation."
+}

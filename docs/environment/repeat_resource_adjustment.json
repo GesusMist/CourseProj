@@ -1,0 +1,37 @@
+{
+  "kind": "pending_resource_reservation_adjustment",
+  "observed_utc": "2026-11-02T03:34:25.297114+00:00",
+  "job_id": "3229428",
+  "adjustments": [
+    {
+      "observed_utc": "2026-11-02T03:32:10.371549+00:00",
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=3229428",
+        "MinMemoryNode=24576"
+      ],
+      "original_host_memory": "48G",
+      "effective_host_memory": "24G",
+      "reason": "Completed 42-pair and 15-pair runs peaked at 12543632 KiB and 12394740 KiB RSS; 24 GiB retains approximately 2x measured headroom and fits the 26 GiB unallocated memory beside available A100 GPUs. GPU, CPU count, walltime and numerical config unchanged.",
+      "evidence_jobs": [
+        "3229408",
+        "3229424"
+      ],
+      "scientific_config_changed": false
+    }
+  ],
+  "measurement_command": [
+    "sacct",
+    "-n",
+    "-P",
+    "-j",
+    "3229408,3229424",
+    "--format=JobIDRaw,State,ElapsedRaw,MaxRSS,MaxVMSize,AllocCPUS"
+  ],
+  "measurement_stdout": "3229408|COMPLETED|1643|||4\n3229408.batch|COMPLETED|1643|14344K|2540572K|4\n3229408.extern|COMPLETED|1643|||4\n3229408.0|COMPLETED|1640|12543632K|34821196K|4\n3229424|COMPLETED|777|||4\n3229424.batch|COMPLETED|777|12292K|2540572K|4\n3229424.extern|COMPLETED|777|||4\n3229424.0|COMPLETED|775|12394740K|35805852K|4\n",
+  "max_rss_note": "Resident memory sampled by Slurm; virtual address size is not resident memory. The 24 GiB request retains roughly twice the observed RSS.",
+  "numerical_source_changed": false,
+  "cpu_count_changed": false,
+  "gpu_request_changed": false
+}

@@ -1,0 +1,163 @@
+{
+  "campaigns": [
+    {
+      "analysis_summary": "docs/environment/pilot_analysis/summary.json",
+      "campaign_id": "baseline_18",
+      "cohort_path": "annotations/validated_review/cohort.json",
+      "defaults": {
+        "action_family": "recorded_absolute_pose_replay_vs_initial_pose_hold",
+        "branch_labels": {
+          "a": "Replay recorded poses",
+          "b": "Hold initial pose"
+        },
+        "factual_reference_validated": true,
+        "input_review_type": "human_input_review_with_disclosed_schema_normalization",
+        "nominal_source_fps": 5.0,
+        "physical_scene_independence_verified": false,
+        "physical_timing_verified": false,
+        "source_role": "recorded_droid_replay_sequence"
+      },
+      "kind": "prespecified_baseline",
+      "label": "Prespecified baseline: 18 paired runs",
+      "notes": [
+        "The original 18-pair comparison is negative for paired locality versus independent anchoring. It remains separate from later exploratory and sensitivity campaigns.",
+        "Three human-assigned setup labels do not establish three independent physical sites. Repeated seeds are not new cases."
+      ],
+      "run_path": "results/milestone2/pilot_a7a01624017344a5e44d"
+    },
+    {
+      "analysis_summary": "docs/environment/strength_half_analysis/summary.json",
+      "campaign_id": "strength_half",
+      "cohort_path": "annotations/validated_review/cohort.json",
+      "defaults": {
+        "action_family": "recorded_absolute_pose_replay_vs_initial_pose_hold",
+        "branch_labels": {
+          "a": "Replay recorded poses",
+          "b": "Hold initial pose"
+        },
+        "factual_reference_validated": true,
+        "input_review_type": "human_input_review_with_disclosed_schema_normalization",
+        "nominal_source_fps": 5.0,
+        "physical_scene_independence_verified": false,
+        "physical_timing_verified": false,
+        "source_role": "recorded_droid_replay_sequence"
+      },
+      "kind": "strength_sensitivity",
+      "label": "Post-baseline sensitivity: half-strength guidance",
+      "notes": [
+        "Exploratory strength sensitivity on the same three baseline cases and two seeds; these are not additional case windows or independent scenes.",
+        "The requested step size is halved to 0.0005; the trust-ratio cap remains 0.001. Only anchoring and paired locality were rerun; no new unguided sample is invented.",
+        "First-gradient variability has been documented. Small strength rankings are descriptive observations, not established causal effects."
+      ],
+      "run_path": "results/milestone2/pilot_d423ed55c70ad62139ce"
+    },
+    {
+      "analysis_summary": "docs/environment/strength_quarter_analysis/summary.json",
+      "campaign_id": "strength_quarter",
+      "cohort_path": "annotations/validated_review/cohort.json",
+      "defaults": {
+        "action_family": "recorded_absolute_pose_replay_vs_initial_pose_hold",
+        "branch_labels": {
+          "a": "Replay recorded poses",
+          "b": "Hold initial pose"
+        },
+        "factual_reference_validated": true,
+        "input_review_type": "human_input_review_with_disclosed_schema_normalization",
+        "nominal_source_fps": 5.0,
+        "physical_scene_independence_verified": false,
+        "physical_timing_verified": false,
+        "source_role": "recorded_droid_replay_sequence"
+      },
+      "kind": "strength_sensitivity",
+      "label": "Post-baseline sensitivity: step 0.00025",
+      "notes": [
+        "Exploratory strength sensitivity on the same three baseline cases and two seeds; these are not additional case windows or independent scenes.",
+        "Requested step_size is 0.00025; trust_ratio remains 0.001. Only anchoring and paired locality were rerun.",
+        "First-gradient variability has been documented. Small strength rankings are descriptive observations, not established causal effects."
+      ],
+      "run_path": "results/milestone2/pilot_a2d00e0b7627c30764be"
+    },
+    {
+      "analysis_summary": "docs/environment/recorded_expansion_analysis/summary.json",
+      "campaign_id": "recorded_expansion",
+      "cohort_path": "annotations/expanded_review/cohort.json",
+      "kind": "exploratory_recorded_windows",
+      "label": "Added recorded windows: 42 paired runs",
+      "notes": [
+        "Seven additional development windows in four declared setup labels; repeated episodes and windows do not establish independent physical scenes.",
+        "Input and mask review for these exact windows is assistant-derived. Parent human reviews provide context only and are not relabeled as current-window human review.",
+        "Replay uses validated original recorded future frames; hold has no recorded counterfactual reference. No reserved final evaluation case is used."
+      ],
+      "run_path": "results/milestone2/pilot_d113f4377475af3cc0c2"
+    },
+    {
+      "analysis_summary": "docs/environment/initial_snapshot_analysis/summary.json",
+      "campaign_id": "initial_layouts",
+      "cohort_path": "annotations/exploratory_initials/cohort.json",
+      "kind": "exploratory_initial_snapshots",
+      "label": "Provided initial layouts: 15 exploratory paired runs",
+      "notes": [
+        "Five provided initial layouts share one provisional setup label. These are additional development cases, not five independent physical scenes.",
+        "Both branches are requested native-x translations, +0.03 m and -0.03 m. They are not recorded replay/hold pairs, and no calibrated image-motion correctness is claimed.",
+        "Future/action alignment is unverified for these initial snapshots: no factual future row or PSNR/SSIM is displayed. The 4 FPS source container does not establish physical action timing.",
+        "Input and mask judgments are assistant-derived; they are not new human reviews."
+      ],
+      "run_path": "results/milestone2/pilot_df65187a49d6b9719443"
+    },
+    {
+      "analysis_summary": "docs/environment/repeat_comparison/candidate/summary.json",
+      "campaign_id": "baseline_repeat",
+      "cohort_path": "annotations/validated_review/cohort.json",
+      "defaults": {
+        "action_family": "recorded_absolute_pose_replay_vs_initial_pose_hold",
+        "branch_labels": {
+          "a": "Replay recorded poses",
+          "b": "Hold initial pose"
+        },
+        "factual_reference_validated": true,
+        "input_review_type": "human_input_review_with_disclosed_schema_normalization",
+        "nominal_source_fps": 5.0,
+        "physical_scene_independence_verified": false,
+        "physical_timing_verified": false,
+        "source_role": "recorded_droid_replay_sequence"
+      },
+      "kind": "same_setting_technical_repeat",
+      "label": "Technical repeat: original settings and method order",
+      "notes": [
+        "One same-setting technical repeat on the same three cases and two seeds. It adds no independent development cases or scenes.",
+        "Scientific settings, method order and checked numerical-core files match the original comparison; the broader runner wrapper differs. The complete pipeline is not claimed byte-identical.",
+        "Unguided saved outputs exactly reproduce the baseline; guided outputs and retained first-step gradients differ. One repeat does not estimate a variability distribution or identify a specific numerical cause."
+      ],
+      "run_path": "results/milestone2/pilot_0bf51c4b98cda6481e88"
+    },
+    {
+      "analysis_summary": "docs/environment/schedule_comparison/candidate/summary.json",
+      "campaign_id": "late_step_ablation",
+      "cohort_path": "annotations/validated_review/cohort.json",
+      "defaults": {
+        "action_family": "recorded_absolute_pose_replay_vs_initial_pose_hold",
+        "branch_labels": {
+          "a": "Replay recorded poses",
+          "b": "Hold initial pose"
+        },
+        "factual_reference_validated": true,
+        "input_review_type": "human_input_review_with_disclosed_schema_normalization",
+        "nominal_source_fps": 5.0,
+        "physical_scene_independence_verified": false,
+        "physical_timing_verified": false,
+        "source_role": "recorded_droid_replay_sequence"
+      },
+      "kind": "exploratory_guidance_schedule",
+      "label": "Schedule diagnostic: steps 30 and 40, omit 45",
+      "notes": [
+        "Exploratory schedule diagnostic on the same three baseline cases and two seeds; it adds no new cases or independent scenes.",
+        "Guidance uses zero-based steps 30 and 40, omitting 45, with requested step 0.001 and cap 0.001. M0/anchor/M2 retain the original method order.",
+        "The recorded primary reference is the original baseline; a separate comparison to the technical repeat is exploratory. Guided execution variability prevents isolated causal attribution to the schedule."
+      ],
+      "run_path": "results/milestone2/pilot_0663059a0dd859e13d45"
+    }
+  ],
+  "presentation_selection": "reports/milestone2/case_atlas/presentation_selection.json",
+  "schema_version": 1,
+  "title": "Milestone 2 development case atlas"
+}

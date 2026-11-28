@@ -1,0 +1,43 @@
+{
+  "id": "yjguo/Ctrl-World",
+  "sha": "8cf814693f411962dc866a2ddb5b785afd17a93a",
+  "gated": false,
+  "private": false,
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "63d935fbb9c584d68c69dbdb213fd91ba7aa1a85",
+      "size": 1570
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "147930631d124e2a8880649272479c0d746c8ad1",
+      "size": 2317
+    },
+    {
+      "rfilename": "checkpoint-10000.pt",
+      "blobId": "1f46e9d5473e4201f204bab16340d85e7fdd2fef",
+      "size": 9281040326,
+      "lfs": {
+        "sha256": "ed17de48180d4e6f89fd33c53e9fb7a0196189c1a67d44c2c486a279a80ea8a8",
+        "size": 9281040326,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "rfilename": "ctrl_world.jpg",
+      "blobId": "db2ea1610ebfa5007af747e62a1d68022a9cfb33",
+      "size": 181845,
+      "lfs": {
+        "sha256": "b92c394bab9689334554f0790ed201705145250ba7e47edecc2f01311822ab47",
+        "size": 181845,
+        "pointerSize": 131
+      }
+    }
+  ]
+}

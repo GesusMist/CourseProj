@@ -1,0 +1,36 @@
+{
+  "schema_version": "motion_alternate_initial_review_v1",
+  "date_local": "2026-11-27",
+  "timezone": "America/Chicago",
+  "reviewer_type": "assistant",
+  "scope": "observed_initial_frames_only",
+  "alternate_future_images_viewed_or_measured_for_camera_choice": false,
+  "prior_initial_human_landmarks_seen": true,
+  "existing_30_tasks_replaced": false,
+  "existing_guidance_masks_changed": false,
+  "physical_projection_or_action_accuracy_validated": false,
+  "choices": [
+    {
+      "case_id": "official_899_start8",
+      "historical_background_view": 1,
+      "candidate_action_evaluation_view": 0,
+      "path": "annotations/initial_views/official_899_start8__view0.png",
+      "initial_only_assessment": "The gripper assembly and two narrow distal prongs are more separable than in the original edge-on view1. Native resolution still limits exact pinch localization.",
+      "decision": "propose_separately_versioned_view0_measurement_pilot",
+      "human_validation": false,
+      "image_sha256": "1ba22f59068f06c19ba2b0b6b358da757fc12f713a73f449d19109f34f6ee6a7"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "historical_background_view": 0,
+      "candidate_action_evaluation_view": 1,
+      "path": "annotations/initial_views/official_18599_start14__view1.png",
+      "initial_only_assessment": "The gripper is larger and central rather than near the right boundary, but dark fingers overlap the dish-rack region and both distal tips are still not clearly separable.",
+      "decision": "candidate_only_landmark_clarity_unresolved_on_initial_image",
+      "human_validation": false,
+      "image_sha256": "3e07b9abc62bef1282b68edf8f67484e3da0d622aeb10eeff619625a5269cc77"
+    }
+  ],
+  "next_step": "If pursuing alternate views, freeze a new explicit camera/slot selection before viewing alternate future or generated frames; keep this exploratory set separate from the original30. The action-evaluation camera can differ from the guidance/background camera, with that distinction disclosed. Do not switch views after seeing outcome rankings.18599 remains a weak-motion/detectability challenge even if visibility improves.",
+  "conclusion": "An initial-only view0 measurement pilot for899 is defensible.18599view1 improves framing but does not yet resolve the precise anatomical landmark. No action performance or method ranking follows."
+}

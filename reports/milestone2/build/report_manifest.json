@@ -1,0 +1,110 @@
+{
+  "kind": "compiled_report_artifact_hashes",
+  "files": [
+    {
+      "path": "main.tex",
+      "sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1"
+    },
+    {
+      "path": "references.bib",
+      "sha256": "f2c24b8ec3c19f5f3f47543029cbdbab0319c770887b562663777d7fc3cec658"
+    },
+    {
+      "path": "cvpr.sty",
+      "sha256": "2602473285d1a7df2a445ac89b76e1afa0acab78e056f0369d19770245190153"
+    },
+    {
+      "path": "ieeenat_fullname.bst",
+      "sha256": "e38e6166bd7b1e6d23a1b79dcdb55c656e4fcdbe91bdf6b50d827e6b5d1aacfc"
+    },
+    {
+      "path": "cvpr_template_provenance.json",
+      "sha256": "1696be7852c909ed173ea3fe452bb3866ca2bc7a781d0e780454bd1fe0b120be"
+    },
+    {
+      "path": "main.pdf",
+      "sha256": "7974a902a1acab840fbb2cde04826907c562f9a31b580ea8cde09c039bdf13b8"
+    },
+    {
+      "path": "tables/evidence_counts.tex",
+      "sha256": "acfad9996db7ce59bf1e3b17627c0c528c290ec2d31a072d24f71a49bc8ec269"
+    },
+    {
+      "path": "tables/expanded_comparison.tex",
+      "sha256": "ade111d8c94c0db1af4b6183ce6b3745e3faee057b9d6f5ab494d1eb37a89d51"
+    },
+    {
+      "path": "tables/expanded_comparison_source.tex",
+      "sha256": "05880b647cc093b20066eba439b9f9114e1fc7ed81d74086aa2fb8d7f0481e61"
+    },
+    {
+      "path": "tables/expanded_status.tex",
+      "sha256": "d719ff27f092c696540a713ec4d332a10cb91889bd7cd2152e86c4abf7deef24"
+    },
+    {
+      "path": "tables/native_cost.tex",
+      "sha256": "99d4cc42470c3876908044e0a28747ed9e6ae3d0149ea1a4fbfcbf448180b1f5"
+    },
+    {
+      "path": "tables/native_decoder_mae.tex",
+      "sha256": "57acbaf4527667d482971d802644d8b8a1279c8461adc0e5d745816b4e54f8a6"
+    },
+    {
+      "path": "tables/paired_difference.tex",
+      "sha256": "a699c51ee5bf7c84926b1a00ce975131d1949b3d2b3617c331d1314ca5fe8ac2"
+    },
+    {
+      "path": "tables/pilot_comparison.tex",
+      "sha256": "649859922dde22d14024a5363e432c78f571f79585499cab55f3ab436d5ab455"
+    },
+    {
+      "path": "tables/pilot_status.tex",
+      "sha256": "954e83ec0114a3c6e0d8d5fbd351815bc81fed4f7d67e502d7a88af84e774d7b"
+    },
+    {
+      "path": "tables/recorded_inputs.tex",
+      "sha256": "f95b478efccfc232137ff10e4d019cf56cf6cad5b3ec39327485d1fbe6bc02a3"
+    },
+    {
+      "path": "figures/locality_diagnostic.png",
+      "sha256": "945db7165dfc32fb215a4cc71e3d93bb04f61fb4d21acfe57e8d4580eeac9cd9"
+    },
+    {
+      "path": "figures/native_decoder_compact.png",
+      "sha256": "851a5819feb69e5458098e7ff995e0413283e6c49aae8048b9971094d2283859"
+    },
+    {
+      "path": "figures/paired_noise_difference.png",
+      "sha256": "e58c4906303e3579c2a8787ede8b2d00914532a27f1254ba7e8df58e3296d25f"
+    },
+    {
+      "path": "figures/pilot_contact_sheet.png",
+      "sha256": "c2dd9f7ac5054373f8fe604bf27bf806cec3fb3fe5954252ffc55f62bea7d970"
+    },
+    {
+      "path": "figures/recorded_candidate_inputs.png",
+      "sha256": "03449f4b1ac0466737543c300fae85ab4a55348072ca8788336e2df2c82cffd3"
+    },
+    {
+      "path": "figures/locality_diagnostic.pdf",
+      "sha256": "c9f8193c4dd56909283b37306c0ddede9aa55a35bda2f98126c678b3136c2d79"
+    },
+    {
+      "path": "figures/output_comparison_compact.pdf",
+      "sha256": "b66836a4c3b06e50bad09e2ef1219dff8722c5f1da8799484cfc8f4f2a334e68"
+    },
+    {
+      "path": "figures/paired_noise_difference.pdf",
+      "sha256": "bdbd23dbc9df90fa11bbd0d41b34d0c0b2ddae75f122265944b77a81fbd3c955"
+    },
+    {
+      "path": "figures/pilot_stability_change.pdf",
+      "sha256": "4fc283a539c34500020e76b3ed862cacb4605773e25807b1f109b4ef1a53fa62"
+    },
+    {
+      "path": "figures/strength_sensitivity.pdf",
+      "sha256": "580623e209e1112d0cf8c3e3521f6d15e66abd43d90f2ac7164cdf32e9a2bdda"
+    }
+  ],
+  "human_review": "unreviewed"
+}

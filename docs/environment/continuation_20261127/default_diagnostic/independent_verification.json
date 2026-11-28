@@ -1,0 +1,332 @@
+{
+  "run_id": "guidance_diagnostic_20261127_89ed5fbd821f44120b3a",
+  "artifact_files": 27,
+  "tensor_count": 82,
+  "losses_independent_float64": {
+    "anchor": 0.009193440087368613,
+    "pair": 0.0015730299391188063
+  },
+  "branches": {
+    "0": {
+      "decoder": [
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": false,
+          "max_abs": 3.814697265625e-06,
+          "rms_difference": 1.939743957391139e-08,
+          "relative_l2": 0.0001472666225975186,
+          "fraction_different": 0.028350694444444446
+        },
+        {
+          "exact_equal": false,
+          "max_abs": 3.814697265625e-06,
+          "rms_difference": 2.8849932346776577e-08,
+          "relative_l2": 0.00021903056239396118,
+          "fraction_different": 0.03467013888888889
+        }
+      ],
+      "denoiser": [
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": false,
+          "max_abs": 3.814697265625e-06,
+          "rms_difference": 1.0161461545131072e-07,
+          "relative_l2": 0.03234302173079296,
+          "fraction_different": 0.9523958333333333
+        },
+        {
+          "exact_equal": false,
+          "max_abs": 5.7220458984375e-06,
+          "rms_difference": 1.5478706823985578e-07,
+          "relative_l2": 0.049267337080325616,
+          "fraction_different": 0.9630381944444445
+        }
+      ],
+      "anchor_pair_geometry": {
+        "anchor_l2": 0.00020661768539427655,
+        "pair_l2": 0.0006553182595815691,
+        "cosine": 0.7534828630776812,
+        "opposite_sign_fraction_all": 0.22145833333333334,
+        "opposite_sign_fraction_joint_nonzero": 0.2217316483860314,
+        "joint_nonzero_fraction": 0.9987673611111111
+      },
+      "zero_pair_vs_anchor": {
+        "clean": {
+          "exact_equal": false,
+          "fraction_different": 0.032725694444444446,
+          "max_abs": 9.5367431640625e-07,
+          "relative_l2": 0.00012657219993989614,
+          "rms_difference": 7.293668228058859e-09
+        },
+        "latent": {
+          "exact_equal": false,
+          "fraction_different": 0.9736805555555555,
+          "max_abs": 3.0994415283203125e-06,
+          "relative_l2": 0.0811425735460046,
+          "rms_difference": 6.985621138754302e-08
+        }
+      },
+      "linearity_residual": {
+        "clean": {
+          "exact_equal": false,
+          "fraction_different": 0.32022569444444443,
+          "max_abs": 3.814697265625e-05,
+          "relative_l2": 0.00776123288675379,
+          "rms_difference": 1.0244538981703398e-06
+        },
+        "latent": {
+          "exact_equal": false,
+          "fraction_different": 0.9960243055555555,
+          "max_abs": 1.5735626220703125e-05,
+          "relative_l2": 0.09692837870473821,
+          "rms_difference": 3.3210067923912385e-07
+        },
+        "note": "Separate BF16/backward calls may differ; residual is measured, not assumed zero"
+      },
+      "projected_update_diagnostics": {
+        "anchor": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.9397910427282604,
+          "first_order_anchor_loss_change": -0.0002148593791710951,
+          "first_order_pair_loss_change": -0.0005066184014601571,
+          "fraction_latents_changed": 0.054999999701976776,
+          "gradient_nonzero": true,
+          "gradient_rms": 8.609070505372074e-07,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.004610460717231035,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        },
+        "combined": {
+          "applied_to_sampler": false,
+          "backoffs": 1,
+          "cosine_update_with_negative_anchor": 0.7449652942144682,
+          "first_order_anchor_loss_change": -8.29659857193299e-05,
+          "first_order_pair_loss_change": -0.0003050148596868141,
+          "fraction_latents_changed": 0.03241319581866264,
+          "gradient_nonzero": true,
+          "gradient_rms": 3.1417787340615178e-06,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.0022458734456449747,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        },
+        "pair": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.7163555344339896,
+          "first_order_anchor_loss_change": -0.0001641764305668203,
+          "first_order_pair_loss_change": -0.0006801139658341171,
+          "fraction_latents_changed": 0.059930555522441864,
+          "gradient_nonzero": true,
+          "gradient_rms": 2.7304927243676502e-06,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.0046217180788517,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        },
+        "zero_pair": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.937617967638307,
+          "first_order_anchor_loss_change": -0.00021443093501638533,
+          "first_order_pair_loss_change": -0.0004893543436741421,
+          "fraction_latents_changed": 0.055086806416511536,
+          "gradient_nonzero": true,
+          "gradient_rms": 8.219457754421455e-07,
+          "latent_rms": 4.624980449676514,
+          "realized_delta_rms": 0.004611930809915066,
+          "requested_delta_rms": 0.004624980449676514,
+          "status": "applied",
+          "trust_bound": 0.004624980449676514
+        }
+      }
+    },
+    "1": {
+      "decoder": [
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": false,
+          "max_abs": 3.814697265625e-06,
+          "rms_difference": 4.6701150738886206e-08,
+          "relative_l2": 0.0005246493552176816,
+          "fraction_different": 0.03560763888888889
+        },
+        {
+          "exact_equal": false,
+          "max_abs": 3.814697265625e-06,
+          "rms_difference": 4.156138591263364e-08,
+          "relative_l2": 0.00046690828761228336,
+          "fraction_different": 0.035902777777777777
+        }
+      ],
+      "denoiser": [
+        {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "rms_difference": 0.0,
+          "relative_l2": 0.0,
+          "fraction_different": 0.0
+        },
+        {
+          "exact_equal": false,
+          "max_abs": 4.4405460357666016e-06,
+          "rms_difference": 1.239931093891808e-07,
+          "relative_l2": 0.09574139237071133,
+          "fraction_different": 0.9711111111111111
+        },
+        {
+          "exact_equal": false,
+          "max_abs": 1.9073486328125e-06,
+          "rms_difference": 6.364190254597765e-08,
+          "relative_l2": 0.04914115302769144,
+          "fraction_different": 0.9609895833333333
+        }
+      ],
+      "anchor_pair_geometry": {
+        "anchor_l2": 0.00038197363888888496,
+        "pair_l2": 0.0004025140593141663,
+        "cosine": -0.6982665829381627,
+        "opposite_sign_fraction_all": 0.7028645833333333,
+        "opposite_sign_fraction_joint_nonzero": 0.7040992017252474,
+        "joint_nonzero_fraction": 0.9982465277777778
+      },
+      "zero_pair_vs_anchor": {
+        "clean": {
+          "exact_equal": false,
+          "fraction_different": 0.039878472222222225,
+          "max_abs": 1.9073486328125e-06,
+          "relative_l2": 0.0003006803336933498,
+          "rms_difference": 1.9284375034125796e-08
+        },
+        "latent": {
+          "exact_equal": false,
+          "fraction_different": 0.9544444444444444,
+          "max_abs": 1.8551945686340332e-06,
+          "relative_l2": 0.029675303073657622,
+          "rms_difference": 4.722993125073131e-08
+        }
+      },
+      "linearity_residual": {
+        "clean": {
+          "exact_equal": false,
+          "fraction_different": 0.31852430555555555,
+          "max_abs": 4.76837158203125e-05,
+          "relative_l2": 0.010327448996406275,
+          "rms_difference": 9.197154512766488e-07
+        },
+        "latent": {
+          "exact_equal": false,
+          "fraction_different": 0.9917013888888889,
+          "max_abs": 6.198883056640625e-06,
+          "relative_l2": 0.09293185084977937,
+          "rms_difference": 1.1821496570759814e-07
+        },
+        "note": "Separate BF16/backward calls may differ; residual is measured, not assumed zero"
+      },
+      "projected_update_diagnostics": {
+        "anchor": {
+          "applied_to_sampler": false,
+          "backoffs": 1,
+          "cosine_update_with_negative_anchor": 0.9152940718177476,
+          "first_order_anchor_loss_change": -0.00018851851188061985,
+          "first_order_pair_loss_change": 0.00014515022539596245,
+          "fraction_latents_changed": 0.02614583447575569,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.5915569520075223e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.002246718853712082,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        },
+        "combined": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": 0.29036586079444104,
+          "first_order_anchor_loss_change": -0.00012266460334128815,
+          "first_order_pair_loss_change": -0.0001898728791360771,
+          "fraction_latents_changed": 0.06633681058883667,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.295083620789228e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.0046081761829555035,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        },
+        "pair": {
+          "applied_to_sampler": false,
+          "backoffs": 0,
+          "cosine_update_with_negative_anchor": -0.6802263808717208,
+          "first_order_anchor_loss_change": 0.0002875773131208459,
+          "first_order_pair_loss_change": -0.00042191863339269275,
+          "fraction_latents_changed": 0.05763889104127884,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.677141995060083e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.004611651878803968,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        },
+        "zero_pair": {
+          "applied_to_sampler": false,
+          "backoffs": 1,
+          "cosine_update_with_negative_anchor": 0.9153515893207667,
+          "first_order_anchor_loss_change": -0.00018947164050489573,
+          "first_order_pair_loss_change": 0.0001458263846276786,
+          "fraction_latents_changed": 0.026076389476656914,
+          "gradient_nonzero": true,
+          "gradient_rms": 1.601705776010931e-06,
+          "latent_rms": 4.625948905944824,
+          "realized_delta_rms": 0.002257936168462038,
+          "requested_delta_rms": 0.004625948905944824,
+          "status": "applied",
+          "trust_bound": 0.004625948905944824
+        }
+      }
+    }
+  },
+  "deterministic_probe": {
+    "status": "partial_or_unsupported",
+    "errors": [
+      {
+        "error": "RuntimeError('Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility')",
+        "stage": "decoder"
+      },
+      {
+        "error": "RuntimeError('Deterministic behavior was enabled with either `torch.use_deterministic_algorithms(True)` or `at::Context::setDeterministicAlgorithms(true)`, but this operation is not deterministic because it uses CuBLAS and you have CUDA >= 10.2. To enable deterministic behavior in this case, you must set an environment variable before running your PyTorch application: CUBLAS_WORKSPACE_CONFIG=:4096:8 or CUBLAS_WORKSPACE_CONFIG=:16:8. For more information, go to https://docs.nvidia.com/cuda/cublas/index.html#results-reproducibility')",
+        "stage": "denoiser"
+      }
+    ],
+    "decoder": [],
+    "denoiser": []
+  },
+  "status": "passed",
+  "checks": 822,
+  "problems": [],
+  "note": "Independent saved-artifact arithmetic/integrity audit. No model rerun, kernel-level causal attribution, final video efficacy or action validation."
+}

@@ -1,0 +1,495 @@
+{
+  "created_at_utc": "2026-11-02T01:32:54.948968+00:00",
+  "evidence_type": "assistant_visual_inspection",
+  "interpretation": [
+    "False artifact flags mean no obvious gross artifact in visible portions at contact-sheet resolution, not proof of correct fine geometry",
+    "Null flags remain unknown; still-frame apparent flicker is not a complete temporal-video assessment",
+    "Method identities were joined only after the independent assistant finalized its anonymous review",
+    "This is not a human rating, calibrated action measure, or visual review of all 108 exported videos"
+  ],
+  "methods": {
+    "B_anchor": {
+      "flags": {
+        "apparent_flicker": {
+          "false": 6,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 0
+        },
+        "apparent_motion": {
+          "false": 0,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 6
+        },
+        "deformed_arm_or_gripper": {
+          "false": 0,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 6
+        },
+        "duplicated_gripper": {
+          "false": 4,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 2
+        },
+        "missing_gripper": {
+          "false": 4,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 2
+        }
+      },
+      "method_pairs": 3
+    },
+    "M0": {
+      "flags": {
+        "apparent_flicker": {
+          "false": 6,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 0
+        },
+        "apparent_motion": {
+          "false": 0,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 6
+        },
+        "deformed_arm_or_gripper": {
+          "false": 0,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 6
+        },
+        "duplicated_gripper": {
+          "false": 4,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 2
+        },
+        "missing_gripper": {
+          "false": 4,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 2
+        }
+      },
+      "method_pairs": 3
+    },
+    "M2": {
+      "flags": {
+        "apparent_flicker": {
+          "false": 6,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 0
+        },
+        "apparent_motion": {
+          "false": 0,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 6
+        },
+        "deformed_arm_or_gripper": {
+          "false": 0,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 6
+        },
+        "duplicated_gripper": {
+          "false": 4,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 2
+        },
+        "missing_gripper": {
+          "false": 4,
+          "total_branches": 6,
+          "true": 0,
+          "unknown": 2
+        }
+      },
+      "method_pairs": 3
+    }
+  },
+  "overall_flags": {
+    "apparent_flicker": {
+      "false": 18,
+      "total_branches": 18,
+      "true": 0,
+      "unknown": 0
+    },
+    "apparent_motion": {
+      "false": 0,
+      "total_branches": 18,
+      "true": 0,
+      "unknown": 18
+    },
+    "deformed_arm_or_gripper": {
+      "false": 0,
+      "total_branches": 18,
+      "true": 0,
+      "unknown": 18
+    },
+    "duplicated_gripper": {
+      "false": 12,
+      "total_branches": 18,
+      "true": 0,
+      "unknown": 6
+    },
+    "missing_gripper": {
+      "false": 12,
+      "total_branches": 18,
+      "true": 0,
+      "unknown": 6
+    }
+  },
+  "records": [
+    {
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The large white arm and visible hand at the left remain present in every sampled frame; no additional gross gripper assembly is apparent. The workbench layout remains coherent, while small objects and hand details are softer than the recorded reference. Fine finger geometry and the partly occluded assembly at the upper right cannot be adjudicated at this scale. No obvious abrupt appearance or brightness jump is visible among the five stills. The sequence appears nearly static; small changes are insufficient to separate motion from reconstruction variation."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The large white arm and visible hand at the left remain present in every sampled frame; no additional gross gripper assembly is apparent. The workbench layout remains coherent, while small objects and hand details are softer than the recorded reference. Fine finger geometry and the partly occluded assembly at the upper right cannot be adjudicated at this scale. No obvious abrupt appearance or brightness jump is visible among the five stills. The sequence appears nearly static; small changes are insufficient to separate motion from reconstruction variation."
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "official_18599_start14",
+      "image": "review_001.png",
+      "metadata_sha256": "5a59c05fa3970ae815119286df38d3af4c0ee2655bf8ef576921f83a0279aa84",
+      "method": "M0",
+      "review_id": "review_001",
+      "review_notes": "Blinded assistant inspection of this one external-view contact sheet only: current slot plus four future slots for both branches; no video playback, generated landmark tracking, or calibrated action assessment. False artifact flags mean no obvious gross artifact in the visible portions at contact-sheet resolution, not proof of anatomical correctness. Null motion/deformation flags preserve uncertainty. Apparent flicker is limited to discontinuities visible in the five sampled stills. Method identities and quantitative results were not consulted.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:30:20.373535+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "official_18599_start14_seed0_M0",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "b35792f4c2448edb3de1aeed8f1697950efb7ce335df4133af57225ef07d2951",
+      "source_tasks_sha256": "cbb548b01866fcba8209eec0fda14e9125ac5c7793a4b8dec23726298627ae24"
+    },
+    {
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The hanging gripper/arm assembly remains visible across all five sampled frames, with no obvious disappearance or additional gripper assembly. The black tabletop, green object, and surrounding equipment retain their broad arrangement. Gripper fingers are small and softened, preventing a reliable deformation judgment. No obvious abrupt appearance or brightness jump is visible among the five stills. Small gripper-edge changes are visible, but actual motion cannot be distinguished reliably from shape or reconstruction variation."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The hanging gripper/arm assembly remains visible across all five sampled frames, with no obvious disappearance or additional gripper assembly. The black tabletop, green object, and surrounding equipment retain their broad arrangement. Gripper fingers are small and softened, preventing a reliable deformation judgment. No obvious abrupt appearance or brightness jump is visible among the five stills. Small gripper-edge changes are visible, but actual motion cannot be distinguished reliably from shape or reconstruction variation."
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "official_1799_start23",
+      "image": "review_002.png",
+      "metadata_sha256": "cc5eb31265663dc197ad185f0dc47b69f25417001bff2990688418b5c4025720",
+      "method": "B_anchor",
+      "review_id": "review_002",
+      "review_notes": "Blinded assistant inspection of this one external-view contact sheet only: current slot plus four future slots for both branches; no video playback, generated landmark tracking, or calibrated action assessment. False artifact flags mean no obvious gross artifact in the visible portions at contact-sheet resolution, not proof of anatomical correctness. Null motion/deformation flags preserve uncertainty. Apparent flicker is limited to discontinuities visible in the five sampled stills. Method identities and quantitative results were not consulted.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:30:20.373535+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "official_1799_start23_seed0_B_anchor",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "1ad3accb59cbaa4c11f0d964966219cc8de78432f959845819f25507c1d06e00",
+      "source_tasks_sha256": "cbb548b01866fcba8209eec0fda14e9125ac5c7793a4b8dec23726298627ae24"
+    },
+    {
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The large white arm and visible hand at the left remain present in every sampled frame; no additional gross gripper assembly is apparent. The workbench layout remains coherent, while small objects and hand details are softer than the recorded reference. Fine finger geometry and the partly occluded assembly at the upper right cannot be adjudicated at this scale. No obvious abrupt appearance or brightness jump is visible among the five stills. The sequence appears nearly static; small changes are insufficient to separate motion from reconstruction variation."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The large white arm and visible hand at the left remain present in every sampled frame; no additional gross gripper assembly is apparent. The workbench layout remains coherent, while small objects and hand details are softer than the recorded reference. Fine finger geometry and the partly occluded assembly at the upper right cannot be adjudicated at this scale. No obvious abrupt appearance or brightness jump is visible among the five stills. The sequence appears nearly static; small changes are insufficient to separate motion from reconstruction variation."
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "official_18599_start14",
+      "image": "review_003.png",
+      "metadata_sha256": "56d7b21aa5a8a2aa9cce332e4b568b6fac43a4ce2d2fd443a499cc47a6591e42",
+      "method": "B_anchor",
+      "review_id": "review_003",
+      "review_notes": "Blinded assistant inspection of this one external-view contact sheet only: current slot plus four future slots for both branches; no video playback, generated landmark tracking, or calibrated action assessment. False artifact flags mean no obvious gross artifact in the visible portions at contact-sheet resolution, not proof of anatomical correctness. Null motion/deformation flags preserve uncertainty. Apparent flicker is limited to discontinuities visible in the five sampled stills. Method identities and quantitative results were not consulted.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:30:20.373535+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "official_18599_start14_seed0_B_anchor",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "7fa3229baab0fe297c6e7fdabbc89e23e40ccad56874b011b478e8627ab8ec67",
+      "source_tasks_sha256": "cbb548b01866fcba8209eec0fda14e9125ac5c7793a4b8dec23726298627ae24"
+    },
+    {
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": null,
+        "missing_gripper": null,
+        "notes": "The table, red dish, pale tabletop items, and large surrounding structures retain their broad arrangement. Small tabletop details are softened relative to the recorded reference. Grippers are largely outside the useful field of view or too occluded/small for missing, duplicated, or deformed-gripper judgments. No obvious abrupt appearance or brightness jump is visible among the five stills. The view appears nearly static, and it does not support a reliable robot-motion judgment."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": null,
+        "missing_gripper": null,
+        "notes": "The table, red dish, pale tabletop items, and large surrounding structures retain their broad arrangement. Small tabletop details are softened relative to the recorded reference. Grippers are largely outside the useful field of view or too occluded/small for missing, duplicated, or deformed-gripper judgments. No obvious abrupt appearance or brightness jump is visible among the five stills. The view appears nearly static, and it does not support a reliable robot-motion judgment."
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "official_899_start8",
+      "image": "review_004.png",
+      "metadata_sha256": "94484f1785a145b511ea68834e4b01242f4bdfa023acb1b0b56fb1f15adb693a",
+      "method": "M0",
+      "review_id": "review_004",
+      "review_notes": "Blinded assistant inspection of this one external-view contact sheet only: current slot plus four future slots for both branches; no video playback, generated landmark tracking, or calibrated action assessment. False artifact flags mean no obvious gross artifact in the visible portions at contact-sheet resolution, not proof of anatomical correctness. Null motion/deformation flags preserve uncertainty. Apparent flicker is limited to discontinuities visible in the five sampled stills. Method identities and quantitative results were not consulted.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:30:20.373535+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "official_899_start8_seed0_M0",
+      "seed": 0,
+      "selected_view": 1,
+      "source_image_sha256": "8de4b4afa1c4f7f54c4f746534682f6fae0038e6733e1f2bf8902e92985f36ef",
+      "source_tasks_sha256": "cbb548b01866fcba8209eec0fda14e9125ac5c7793a4b8dec23726298627ae24"
+    },
+    {
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": null,
+        "missing_gripper": null,
+        "notes": "The table, red dish, pale tabletop items, and large surrounding structures retain their broad arrangement. Small tabletop details are softened relative to the recorded reference. Grippers are largely outside the useful field of view or too occluded/small for missing, duplicated, or deformed-gripper judgments. No obvious abrupt appearance or brightness jump is visible among the five stills. The view appears nearly static, and it does not support a reliable robot-motion judgment."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": null,
+        "missing_gripper": null,
+        "notes": "The table, red dish, pale tabletop items, and large surrounding structures retain their broad arrangement. Small tabletop details are softened relative to the recorded reference. Grippers are largely outside the useful field of view or too occluded/small for missing, duplicated, or deformed-gripper judgments. No obvious abrupt appearance or brightness jump is visible among the five stills. The view appears nearly static, and it does not support a reliable robot-motion judgment."
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "official_899_start8",
+      "image": "review_005.png",
+      "metadata_sha256": "9211e592dff611facfd1fcc56bc05df6bd2aa95b496996e9b1868b924b85ff81",
+      "method": "B_anchor",
+      "review_id": "review_005",
+      "review_notes": "Blinded assistant inspection of this one external-view contact sheet only: current slot plus four future slots for both branches; no video playback, generated landmark tracking, or calibrated action assessment. False artifact flags mean no obvious gross artifact in the visible portions at contact-sheet resolution, not proof of anatomical correctness. Null motion/deformation flags preserve uncertainty. Apparent flicker is limited to discontinuities visible in the five sampled stills. Method identities and quantitative results were not consulted.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:30:20.373535+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "official_899_start8_seed0_B_anchor",
+      "seed": 0,
+      "selected_view": 1,
+      "source_image_sha256": "7389f8e032e2f0dfec82d143487250f38e560572ed16a54620ed67dab2f9b72e",
+      "source_tasks_sha256": "cbb548b01866fcba8209eec0fda14e9125ac5c7793a4b8dec23726298627ae24"
+    },
+    {
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The large white arm and visible hand at the left remain present in every sampled frame; no additional gross gripper assembly is apparent. The workbench layout remains coherent, while small objects and hand details are softer than the recorded reference. Fine finger geometry and the partly occluded assembly at the upper right cannot be adjudicated at this scale. No obvious abrupt appearance or brightness jump is visible among the five stills. The sequence appears nearly static; small changes are insufficient to separate motion from reconstruction variation."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The large white arm and visible hand at the left remain present in every sampled frame; no additional gross gripper assembly is apparent. The workbench layout remains coherent, while small objects and hand details are softer than the recorded reference. Fine finger geometry and the partly occluded assembly at the upper right cannot be adjudicated at this scale. No obvious abrupt appearance or brightness jump is visible among the five stills. The sequence appears nearly static; small changes are insufficient to separate motion from reconstruction variation."
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "official_18599_start14",
+      "image": "review_006.png",
+      "metadata_sha256": "fa829037ae661462fcbb861653171de4e0223a8f86bf1a846ee13db6a759e1bd",
+      "method": "M2",
+      "review_id": "review_006",
+      "review_notes": "Blinded assistant inspection of this one external-view contact sheet only: current slot plus four future slots for both branches; no video playback, generated landmark tracking, or calibrated action assessment. False artifact flags mean no obvious gross artifact in the visible portions at contact-sheet resolution, not proof of anatomical correctness. Null motion/deformation flags preserve uncertainty. Apparent flicker is limited to discontinuities visible in the five sampled stills. Method identities and quantitative results were not consulted.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:30:20.373535+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "official_18599_start14_seed0_M2",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "2613b1bcb5b6b05bfa01e33a3f23d546309376076b9c63ace6afa897cb6533bb",
+      "source_tasks_sha256": "cbb548b01866fcba8209eec0fda14e9125ac5c7793a4b8dec23726298627ae24"
+    },
+    {
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": null,
+        "missing_gripper": null,
+        "notes": "The table, red dish, pale tabletop items, and large surrounding structures retain their broad arrangement. Small tabletop details are softened relative to the recorded reference. Grippers are largely outside the useful field of view or too occluded/small for missing, duplicated, or deformed-gripper judgments. No obvious abrupt appearance or brightness jump is visible among the five stills. The view appears nearly static, and it does not support a reliable robot-motion judgment."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": null,
+        "missing_gripper": null,
+        "notes": "The table, red dish, pale tabletop items, and large surrounding structures retain their broad arrangement. Small tabletop details are softened relative to the recorded reference. Grippers are largely outside the useful field of view or too occluded/small for missing, duplicated, or deformed-gripper judgments. No obvious abrupt appearance or brightness jump is visible among the five stills. The view appears nearly static, and it does not support a reliable robot-motion judgment."
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "official_899_start8",
+      "image": "review_007.png",
+      "metadata_sha256": "8b710e462388b4000f6aa93485046703592b981d386e8847bc80092a6257100e",
+      "method": "M2",
+      "review_id": "review_007",
+      "review_notes": "Blinded assistant inspection of this one external-view contact sheet only: current slot plus four future slots for both branches; no video playback, generated landmark tracking, or calibrated action assessment. False artifact flags mean no obvious gross artifact in the visible portions at contact-sheet resolution, not proof of anatomical correctness. Null motion/deformation flags preserve uncertainty. Apparent flicker is limited to discontinuities visible in the five sampled stills. Method identities and quantitative results were not consulted.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:30:20.373535+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "official_899_start8_seed0_M2",
+      "seed": 0,
+      "selected_view": 1,
+      "source_image_sha256": "f28b6537e06b4fc629d1d5a35b0b1664b51b58ebc2f6e3d75a992e5762e356f2",
+      "source_tasks_sha256": "cbb548b01866fcba8209eec0fda14e9125ac5c7793a4b8dec23726298627ae24"
+    },
+    {
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The hanging gripper/arm assembly remains visible across all five sampled frames, with no obvious disappearance or additional gripper assembly. The black tabletop, green object, and surrounding equipment retain their broad arrangement. Gripper fingers are small and softened, preventing a reliable deformation judgment. No obvious abrupt appearance or brightness jump is visible among the five stills. Small gripper-edge changes are visible, but actual motion cannot be distinguished reliably from shape or reconstruction variation."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The hanging gripper/arm assembly remains visible across all five sampled frames, with no obvious disappearance or additional gripper assembly. The black tabletop, green object, and surrounding equipment retain their broad arrangement. Gripper fingers are small and softened, preventing a reliable deformation judgment. No obvious abrupt appearance or brightness jump is visible among the five stills. Small gripper-edge changes are visible, but actual motion cannot be distinguished reliably from shape or reconstruction variation."
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "official_1799_start23",
+      "image": "review_008.png",
+      "metadata_sha256": "9c2ad7d580ecdac377b8738aa081d214ea9e803acd7e342c8978436b50c6d389",
+      "method": "M2",
+      "review_id": "review_008",
+      "review_notes": "Blinded assistant inspection of this one external-view contact sheet only: current slot plus four future slots for both branches; no video playback, generated landmark tracking, or calibrated action assessment. False artifact flags mean no obvious gross artifact in the visible portions at contact-sheet resolution, not proof of anatomical correctness. Null motion/deformation flags preserve uncertainty. Apparent flicker is limited to discontinuities visible in the five sampled stills. Method identities and quantitative results were not consulted.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:30:20.373535+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "official_1799_start23_seed0_M2",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "1f24da60843066d8aed1e9d73efdd3e545d1e803f7da6cc5902670180c44912e",
+      "source_tasks_sha256": "cbb548b01866fcba8209eec0fda14e9125ac5c7793a4b8dec23726298627ae24"
+    },
+    {
+      "action_uncertainty": "No independently validated target trajectory or generated landmarks",
+      "branch_a": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The hanging gripper/arm assembly remains visible across all five sampled frames, with no obvious disappearance or additional gripper assembly. The black tabletop, green object, and surrounding equipment retain their broad arrangement. Gripper fingers are small and softened, preventing a reliable deformation judgment. No obvious abrupt appearance or brightness jump is visible among the five stills. Small gripper-edge changes are visible, but actual motion cannot be distinguished reliably from shape or reconstruction variation."
+      },
+      "branch_b": {
+        "apparent_flicker": false,
+        "apparent_motion": null,
+        "deformed_arm_or_gripper": null,
+        "duplicated_gripper": false,
+        "missing_gripper": false,
+        "notes": "The hanging gripper/arm assembly remains visible across all five sampled frames, with no obvious disappearance or additional gripper assembly. The black tabletop, green object, and surrounding equipment retain their broad arrangement. Gripper fingers are small and softened, preventing a reliable deformation judgment. No obvious abrupt appearance or brightness jump is visible among the five stills. Small gripper-edge changes are visible, but actual motion cannot be distinguished reliably from shape or reconstruction variation."
+      },
+      "calibrated_action_correctness": null,
+      "case_id": "official_1799_start23",
+      "image": "review_009.png",
+      "metadata_sha256": "ca965aaa018e79c543218a465196682e0c459800a4df6443ca2bded1771ce3aa",
+      "method": "M0",
+      "review_id": "review_009",
+      "review_notes": "Blinded assistant inspection of this one external-view contact sheet only: current slot plus four future slots for both branches; no video playback, generated landmark tracking, or calibrated action assessment. False artifact flags mean no obvious gross artifact in the visible portions at contact-sheet resolution, not proof of anatomical correctness. Null motion/deformation flags preserve uncertainty. Apparent flicker is limited to discontinuities visible in the five sampled stills. Method identities and quantitative results were not consulted.",
+      "review_status": "assistant_reviewed",
+      "reviewed_at": "2026-11-02T01:30:20.373535+00:00",
+      "reviewer_name_or_id": "Codex /root/guidance_core",
+      "reviewer_type": "assistant_visual_inspection",
+      "run_id": "official_1799_start23_seed0_M0",
+      "seed": 0,
+      "selected_view": 0,
+      "source_image_sha256": "5af5a5f0264c59b70077141e6e024cecc69e41647e476bb394da215b2aab6dee",
+      "source_tasks_sha256": "cbb548b01866fcba8209eec0fda14e9125ac5c7793a4b8dec23726298627ae24"
+    }
+  ],
+  "scope": {
+    "branches": 18,
+    "calibrated_action_evaluations": 0,
+    "cases": 3,
+    "independent_human_output_reviews": 0,
+    "method_pairs": 9,
+    "presentation": "Five-frame contact sheets; no video playback",
+    "seeds": [
+      0
+    ],
+    "slots": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "view_selection": "Selected external view only",
+    "views_per_pair": 1
+  },
+  "source_hashes": {
+    "analysis_summary.json": "b2ec4ff3d0a8ccd65ee48e8ed9a18c82cbb97d23ed882fd960c33e69ca9164ca",
+    "assistant_visual_review.json": "0a84716f9bc5e3c4ff93d92a45ba6645a6fb3d398f7f0a5e20cbdd19c6f2fed0",
+    "figure_manifest.json": "fde1b179c217a85d630f9189a55c331bebc4ce8ef52b8601964e8baeb0c91a1c",
+    "identity_key.json": "4cf97ebf5c4d31a1aafdbcda0d50f06c0771e716a1e873880be57c901c02e9a6",
+    "review_tasks.json": "cbb548b01866fcba8209eec0fda14e9125ac5c7793a4b8dec23726298627ae24",
+    "summarizer.py": "266c324e8e6b6cc72e47d9e4c483e48653a6802aa7dbab690d10132a30f275a8"
+  },
+  "status": "finalized"
+}

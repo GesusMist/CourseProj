@@ -1,0 +1,48 @@
+{
+  "affected_synthetic_tests": {
+    "errors": 0,
+    "failures": 0,
+    "passed": 11,
+    "skipped": 0,
+    "tests_run": 11
+  },
+  "allowed_frame_indices_by_case": {
+    "official_1799_start23": [
+      0,
+      23
+    ],
+    "official_18599_start14": [
+      0,
+      14
+    ],
+    "official_199_start8": [
+      0,
+      8
+    ],
+    "official_899_start8": [
+      0,
+      8
+    ]
+  },
+  "commands": [
+    "python -m unittest discover -s tests/integration -p test_review.py -v",
+    "python scripts/prepare_review.py",
+    "python scripts/prepare_review.py --validate annotations/review_tasks.jsonl"
+  ],
+  "created_utc": "2026-11-01T01:34:38.031639+00:00",
+  "eligible_cases_created": 0,
+  "evidence_type": "recorded_observed_prefix_annotation_preparation_no_human_review",
+  "future_frames_extracted": false,
+  "human_reviewed_tasks": 0,
+  "initial_images_reused": 12,
+  "native_model_conditioning_changed": false,
+  "observed_prefix_images": 12,
+  "prefix_metadata_sha256": "c6bc0825b59dc4d780d8bd18ae86a4de52bab4c3aebb316b33650381cd036aea",
+  "render_check": "Assistant inspected one observed-prefix sheet for readable layout; no human annotation or static-camera judgment was recorded",
+  "schema_version": 2,
+  "side_by_side_sheets": 12,
+  "tasks": 12,
+  "template_sha256": "b22f7fc2004802c9208931d7353b21ecea5f2f9a46a8c6e3624bc341557ac0a6",
+  "v1_archive_matches_original": true,
+  "v1_archive_sha256": "c23dee6b5a8656b4b06039163e87d500cf825bebcadd8cb84b8ee7cb7dfc26b2"
+}

@@ -1,0 +1,154 @@
+{
+  "change_csv_sha256": "ed6c9d6789241a7c433fa30b43e2189236c1131feabc836802c40ba08f5a53b1",
+  "first_gradient_groups": {
+    "clean_gradient": {
+      "arrays": 24,
+      "maximum_absolute_difference": 3.0517578125e-05,
+      "relative_rms_max": 0.0008308872499262848,
+      "relative_rms_median": 0.00048262856143420417,
+      "relative_rms_min": 0.00027515184900707066
+    },
+    "latent_gradient": {
+      "arrays": 24,
+      "maximum_absolute_difference": 3.910064697265625e-05,
+      "relative_rms_max": 0.13884298479525609,
+      "relative_rms_median": 0.0887508045045864,
+      "relative_rms_min": 0.029254121028646635
+    }
+  },
+  "gradient_csv_sha256": "4329882596365c70f11c24f21bb899869f8372049585fd40ae87b8dd42a1bba5",
+  "limitations": [
+    "One technical repeat does not estimate a full variability distribution",
+    "First-step scalar equality does not prove every hidden tensor matches",
+    "Numerical core matches while the full runner wrapper differs; no established operator-level cause"
+  ],
+  "repeat_M2_minus_Anchor": {
+    "background_drift_mean": 0.0003888148305636569,
+    "outside_mask_change_mean": -3.20351635742927e-07,
+    "pair_background_difference": 0.0006340820524126269
+  },
+  "repeat_contrast_directions": {
+    "background_drift_mean": {
+      "case_means": {
+        "n": 3,
+        "negative": 0,
+        "positive": 3,
+        "zero": 0
+      },
+      "case_seed_units": {
+        "n": 6,
+        "negative": 0,
+        "positive": 6,
+        "zero": 0
+      },
+      "declared_scene_means": {
+        "n": 3,
+        "negative": 0,
+        "positive": 3,
+        "zero": 0
+      }
+    },
+    "outside_mask_change_mean": {
+      "case_means": {
+        "n": 3,
+        "negative": 2,
+        "positive": 1,
+        "zero": 0
+      },
+      "case_seed_units": {
+        "n": 6,
+        "negative": 4,
+        "positive": 2,
+        "zero": 0
+      },
+      "declared_scene_means": {
+        "n": 3,
+        "negative": 2,
+        "positive": 1,
+        "zero": 0
+      }
+    },
+    "pair_background_difference": {
+      "case_means": {
+        "n": 3,
+        "negative": 0,
+        "positive": 3,
+        "zero": 0
+      },
+      "case_seed_units": {
+        "n": 6,
+        "negative": 0,
+        "positive": 6,
+        "zero": 0
+      },
+      "declared_scene_means": {
+        "n": 3,
+        "negative": 0,
+        "positive": 3,
+        "zero": 0
+      }
+    }
+  },
+  "same_method_repeat_minus_original": {
+    "B_anchor": {
+      "background_drift_mean": {
+        "repeat_minus_original_scene_equal_mean": 1.7289659486429347e-05,
+        "unit_maximum": 0.00018372122301001104,
+        "unit_minimum": -0.00014778312645262644,
+        "unit_negative": 3,
+        "unit_positive": 3,
+        "unit_zero": 0,
+        "units": 6
+      },
+      "outside_mask_change_mean": {
+        "repeat_minus_original_scene_equal_mean": -5.751983361880371e-06,
+        "unit_maximum": 1.674868159310186e-05,
+        "unit_minimum": -5.09487672638656e-05,
+        "unit_negative": 3,
+        "unit_positive": 3,
+        "unit_zero": 0,
+        "units": 6
+      },
+      "pair_background_difference": {
+        "repeat_minus_original_scene_equal_mean": 8.83030498208326e-05,
+        "unit_maximum": 0.0007573983374890285,
+        "unit_minimum": -0.0007020832856030059,
+        "unit_negative": 3,
+        "unit_positive": 3,
+        "unit_zero": 0,
+        "units": 6
+      }
+    },
+    "M2": {
+      "background_drift_mean": {
+        "repeat_minus_original_scene_equal_mean": 3.576362563285137e-05,
+        "unit_maximum": 0.00019522519001076433,
+        "unit_minimum": -0.00014948659039990507,
+        "unit_negative": 2,
+        "unit_positive": 4,
+        "unit_zero": 0,
+        "units": 6
+      },
+      "outside_mask_change_mean": {
+        "repeat_minus_original_scene_equal_mean": -1.6846738151767477e-06,
+        "unit_maximum": 3.934757396813898e-05,
+        "unit_minimum": -2.7239427785364506e-05,
+        "unit_negative": 4,
+        "unit_positive": 2,
+        "unit_zero": 0,
+        "units": 6
+      },
+      "pair_background_difference": {
+        "repeat_minus_original_scene_equal_mean": -0.000257710743963545,
+        "unit_maximum": 0.0003127202699597575,
+        "unit_minimum": -0.0009359723715192465,
+        "unit_negative": 4,
+        "unit_positive": 2,
+        "unit_zero": 0,
+        "units": 6
+      }
+    }
+  },
+  "source_summary_sha256": "49bec493c4436d75d6f846efb46f19132bb116f63eded57b104141a208d8cc64",
+  "status": "completed"
+}

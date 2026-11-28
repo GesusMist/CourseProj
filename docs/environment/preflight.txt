@@ -1,0 +1,75 @@
+2026-10-31T20:00:19-05:00
+login1
+shig
+/home/shig/CS689Zhengzhong
+SCRATCH=/scratch/user/shig
+SLURM_JOB_ID=UNSET
+Project is not yet a Git repository.
+Your current disk quotas are:
+Disk                             Disk Usage      Limit    File Usage      Limit
+/home/shig                             1.3G      10.0G          3293      10000
+/scratch/user/shig                   356.7G       1.0T        193332     250000
+PARTITION AVAIL TIMELIMIT NODES GRES
+cpu* up 7-00:00:00 162 (null)
+gpu up 7-00:00:00 1 gpu:a100:8(S:0)
+gpu up 7-00:00:00 6 gpu:t4:4(S:0)
+gpu up 7-00:00:00 1 gpu:a100:16(S:0)
+gpu up 7-00:00:00 1 gpu:a100:4(S:0)
+gpu up 7-00:00:00 2 gpu:a100:6(S:0)
+gpu up 7-00:00:00 2 gpu:a40:2(S:0)
+gpu up 7-00:00:00 1 gpu:a40:4(S:0)
+gpu up 7-00:00:00 1 gpu:a10:2(S:0)
+gpu up 7-00:00:00 1 gpu:a10:4(S:0)
+gpu up 7-00:00:00 2 gpu:a30:2(S:0)
+             JOBID    PARTITION                           NAME    STATE       TIME  NODES NODELIST(REASON)
+PartitionName=gpu
+   AllowGroups=ALL AllowAccounts=ALL AllowQos=ALL
+   AllocNodes=ALL Default=NO QoS=N/A
+   DefaultTime=00:30:00 DisableRootJobs=YES ExclusiveUser=NO ExclusiveTopo=NO GraceTime=0 Hidden=NO
+   MaxNodes=32 MaxTime=7-00:00:00 MinNodes=0 LLN=NO MaxCPUsPerNode=UNLIMITED MaxCPUsPerSocket=UNLIMITED
+   NodeSets=ns_gpustatic
+   Nodes=fc[003-004,023-024,026,031,040,096-099,101-104,122-124]
+   PriorityJobFactor=1 PriorityTier=1 RootOnly=NO ReqResv=NO OverSubscribe=NO
+   OverTimeLimit=NONE PreemptMode=OFF
+   State=UP TotalCPUs=1152 TotalNodes=18 SelectTypeParameters=NONE
+   JobDefaults=(null)
+   DefMemPerNode=UNLIMITED MaxMemPerNode=UNLIMITED
+   TRES=cpu=1152,mem=5382000M,node=18,billing=1152,gres/gpu=82,gres/gpu:a10=6,gres/gpu:a100=40,gres/gpu:a30=4,gres/gpu:a40=8,gres/gpu:t4=24
+
+================================================================================================
+                List of shig's Project Accounts
+------------------------------------------------------------------------------------------------
+|  Account   |  FY  | Default | Allocation |Used & Pending SUs|   Balance  |          PI        |
+------------------------------------------------------------------------------------------------
+|142684268708|  2027|        Y|    20000.00|         -18654.75|     1345.25|Khademi Kalantari, Nima Khademi|
+------------------------------------------------------------------------------------------------
+No modules loaded
+
+----------------------------------------------------------------------------
+  Anaconda3: Anaconda3/2024.02-1
+----------------------------------------------------------------------------
+    Description:
+      Built to complement the rich, open source Python community, the
+      Anaconda platform provides an enterprise-ready data analytics
+      platform that empowers companies to adopt a modern open data science
+      analytics architecture. 
+
+
+    This module can be loaded directly: module load Anaconda3/2024.02-1
+
+    Help:
+      Description
+      ===========
+      Built to complement the rich, open source Python community,
+      the Anaconda platform provides an enterprise-ready data analytics platform 
+      that empowers companies to adopt a modern open data science analytics architecture.
+      
+      
+      More information
+      ================
+       - Homepage: https://www.anaconda.com
+      
+
+
+ 
+

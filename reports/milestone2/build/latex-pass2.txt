@@ -1,0 +1,76 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-02-20>
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+(/tmp/cs689_cvpr_tex_cache/size10.clo)) (./cvpr.sty
+(/tmp/cs689_cvpr_tex_cache/times.sty) (/tmp/cs689_cvpr_tex_cache/xspace.sty)
+(/tmp/cs689_cvpr_tex_cache/xcolor.sty (/tmp/cs689_cvpr_tex_cache/color.cfg)
+(/tmp/cs689_cvpr_tex_cache/pdftex.def)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/latex/graphics/mathcolor.
+ltx)) (/tmp/cs689_cvpr_tex_cache/dvipsnam.def)
+(/tmp/cs689_cvpr_tex_cache/graphicx.sty (/tmp/cs689_cvpr_tex_cache/keyval.sty)
+(/tmp/cs689_cvpr_tex_cache/graphics.sty (/tmp/cs689_cvpr_tex_cache/trig.sty)
+(/tmp/cs689_cvpr_tex_cache/graphics.cfg)))
+(/tmp/cs689_cvpr_tex_cache/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/tmp/cs689_cvpr_tex_cache/amstext.sty (/tmp/cs689_cvpr_tex_cache/amsgen.sty))
+(/tmp/cs689_cvpr_tex_cache/amsbsy.sty) (/tmp/cs689_cvpr_tex_cache/amsopn.sty))
+(/tmp/cs689_cvpr_tex_cache/amssymb.sty (/tmp/cs689_cvpr_tex_cache/amsfonts.sty)
+) (/tmp/cs689_cvpr_tex_cache/booktabs.sty)
+(/tmp/cs689_cvpr_tex_cache/natbib.sty) (/tmp/cs689_cvpr_tex_cache/silence.sty)
+(/tmp/cs689_cvpr_tex_cache/etoolbox.sty) (/tmp/cs689_cvpr_tex_cache/caption.sty
+(/tmp/cs689_cvpr_tex_cache/caption3.sty))
+(/tmp/cs689_cvpr_tex_cache/subcaption.sty) (/tmp/cs689_cvpr_tex_cache/url.sty)
+CVPR 8.5 x 11-Inch Proceedings Style `cvpr.sty'.
+(/tmp/cs689_cvpr_tex_cache/enumitem.sty))
+(/tmp/cs689_cvpr_tex_cache/fontenc.sty (/tmp/cs689_cvpr_tex_cache/t1ptm.fd))
+(/tmp/cs689_cvpr_tex_cache/microtype.sty
+(/tmp/cs689_cvpr_tex_cache/microtype-pdftex.def)
+(/tmp/cs689_cvpr_tex_cache/microtype.cfg))
+(/tmp/cs689_cvpr_tex_cache/hyperref.sty (/tmp/cs689_cvpr_tex_cache/iftex.sty)
+(/tmp/cs689_cvpr_tex_cache/kvsetkeys.sty)
+(/tmp/cs689_cvpr_tex_cache/kvdefinekeys.sty)
+(/tmp/cs689_cvpr_tex_cache/pdfescape.sty (/tmp/cs689_cvpr_tex_cache/ltxcmds.sty
+) (/tmp/cs689_cvpr_tex_cache/pdftexcmds.sty
+(/tmp/cs689_cvpr_tex_cache/infwarerr.sty)))
+(/tmp/cs689_cvpr_tex_cache/hycolor.sty) (/tmp/cs689_cvpr_tex_cache/auxhook.sty)
+ (/tmp/cs689_cvpr_tex_cache/nameref.sty (/tmp/cs689_cvpr_tex_cache/refcount.sty
+) (/tmp/cs689_cvpr_tex_cache/gettitlestring.sty
+(/tmp/cs689_cvpr_tex_cache/kvoptions.sty)))
+(/tmp/cs689_cvpr_tex_cache/pd1enc.def) (/tmp/cs689_cvpr_tex_cache/intcalc.sty)
+(/tmp/cs689_cvpr_tex_cache/puenc.def) (/tmp/cs689_cvpr_tex_cache/bitset.sty
+(/tmp/cs689_cvpr_tex_cache/bigintcalc.sty))
+(/tmp/cs689_cvpr_tex_cache/atbegshi-ltx.sty))
+(/tmp/cs689_cvpr_tex_cache/hpdftex.def
+(/tmp/cs689_cvpr_tex_cache/atveryend-ltx.sty)
+(/tmp/cs689_cvpr_tex_cache/rerunfilecheck.sty
+(/tmp/cs689_cvpr_tex_cache/uniquecounter.sty))) (./tables/expanded_status.tex)
+(/tmp/cs689_cvpr_tex_cache/cleveref.sty)
+(/tmp/cs689_cvpr_tex_cache/l3backend-pdftex.def) (build/main.aux)
+(/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-dist/tex/context/base/mkii/supp-pd
+f.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/tmp/cs689_cvpr_tex_cache/epstopdf-base.sty
+(/tmp/cs689_cvpr_tex_cache/grfext.sty)
+(/tmp/cs689_cvpr_tex_cache/epstopdf-sys.cfg))
+ABD: EveryShipout initializing macros (/tmp/cs689_cvpr_tex_cache/mt-ptm.cfg)
+(build/main.out) (build/main.out) (/tmp/cs689_cvpr_tex_cache/mt-cmr.cfg)
+(/tmp/cs689_cvpr_tex_cache/umsa.fd) (/tmp/cs689_cvpr_tex_cache/mt-msa.cfg)
+(/tmp/cs689_cvpr_tex_cache/umsb.fd) (/tmp/cs689_cvpr_tex_cache/mt-msb.cfg)
+[1{/sw/eb/sw/texlive/20230313-GCC-12.2.0/texmf-var/fonts/map/pdftex/updmap/pdft
+ex.map}{/tmp/cs689_cvpr_tex_cache/8r.enc}] (./tables/expanded_comparison.tex)
+(/tmp/cs689_cvpr_tex_cache/t1pcr.fd) [2 <./figures/output_comparison_compact.pd
+f>] [3] (build/main.bbl) [4] (build/main.aux) )</tmp/cs689_cvpr_tex_cache/cmex1
+0.pfb></tmp/cs689_cvpr_tex_cache/cmmi10.pfb></tmp/cs689_cvpr_tex_cache/cmmi7.pf
+b></tmp/cs689_cvpr_tex_cache/cmmi9.pfb></tmp/cs689_cvpr_tex_cache/cmr10.pfb></t
+mp/cs689_cvpr_tex_cache/cmr6.pfb></tmp/cs689_cvpr_tex_cache/cmr7.pfb></tmp/cs68
+9_cvpr_tex_cache/cmr9.pfb></tmp/cs689_cvpr_tex_cache/cmsy10.pfb></tmp/cs689_cvp
+r_tex_cache/cmsy7.pfb></tmp/cs689_cvpr_tex_cache/cmsy9.pfb></tmp/cs689_cvpr_tex
+_cache/ucrr8a.pfb></tmp/cs689_cvpr_tex_cache/utmb8a.pfb></tmp/cs689_cvpr_tex_ca
+che/utmr8a.pfb></tmp/cs689_cvpr_tex_cache/utmri8a.pfb>
+Output written on build/main.pdf (4 pages, 204900 bytes).
+Transcript written on build/main.log.

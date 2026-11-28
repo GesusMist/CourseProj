@@ -1,0 +1,25 @@
+full_image_l1_float01,interpretation,noise_coupling,slot,view_index
+0.0068047004751861095,descriptive whole-image difference; not action adherence or background stability,shared,1,0
+0.010810984298586845,descriptive whole-image difference; not action adherence or background stability,shared,2,0
+0.020041845738887787,descriptive whole-image difference; not action adherence or background stability,shared,3,0
+0.023999307304620743,descriptive whole-image difference; not action adherence or background stability,shared,4,0
+0.0028719790279865265,descriptive whole-image difference; not action adherence or background stability,shared,1,1
+0.004806466866284609,descriptive whole-image difference; not action adherence or background stability,shared,2,1
+0.014846689067780972,descriptive whole-image difference; not action adherence or background stability,shared,3,1
+0.024613240733742714,descriptive whole-image difference; not action adherence or background stability,shared,4,1
+0.006741801742464304,descriptive whole-image difference; not action adherence or background stability,shared,1,2
+0.030903680250048637,descriptive whole-image difference; not action adherence or background stability,shared,2,2
+0.04733089730143547,descriptive whole-image difference; not action adherence or background stability,shared,3,2
+0.08678917586803436,descriptive whole-image difference; not action adherence or background stability,shared,4,2
+0.021208306774497032,descriptive whole-image difference; not action adherence or background stability,independent,1,0
+0.025393204763531685,descriptive whole-image difference; not action adherence or background stability,independent,2,0
+0.034480657428503036,descriptive whole-image difference; not action adherence or background stability,independent,3,0
+0.0380932055413723,descriptive whole-image difference; not action adherence or background stability,independent,4,0
+0.012887713499367237,descriptive whole-image difference; not action adherence or background stability,independent,1,1
+0.014940431341528893,descriptive whole-image difference; not action adherence or background stability,independent,2,1
+0.0249626561999321,descriptive whole-image difference; not action adherence or background stability,independent,3,1
+0.0345967561006546,descriptive whole-image difference; not action adherence or background stability,independent,4,1
+0.009845593012869358,descriptive whole-image difference; not action adherence or background stability,independent,1,2
+0.03282635658979416,descriptive whole-image difference; not action adherence or background stability,independent,2,2
+0.04927203804254532,descriptive whole-image difference; not action adherence or background stability,independent,3,2
+0.08781173825263977,descriptive whole-image difference; not action adherence or background stability,independent,4,2

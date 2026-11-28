@@ -1,0 +1,19 @@
+{
+  "arrays_compared": 48,
+  "exactly_equal": 0,
+  "max_abs_difference": 3.528594970703125e-05,
+  "reference": "baseline",
+  "relative_rms": {
+    "clean_gradient": {
+      "max": 0.0006485813674691987,
+      "median": 0.0002834024001783498,
+      "min": 3.119480174303167e-05
+    },
+    "latent_gradient": {
+      "max": 0.38531716257786247,
+      "median": 0.08029038804431919,
+      "min": 0.03490360404739586
+    }
+  },
+  "within_tolerance": 0
+}

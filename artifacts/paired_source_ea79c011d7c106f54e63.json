@@ -1,0 +1,7 @@
+{
+  "recorded_source_digest": "4059017b4976c612a3239599849f800b04ceddbbc229178a8e10a4bf66fd9f75",
+  "archived_source_digest": "4059017b4976c612a3239599849f800b04ceddbbc229178a8e10a4bf66fd9f75",
+  "exact_source_digest_match": true,
+  "archive_sha256": "dc939944f97ab691f24fc2394576f0768f5dda4c20aa7830be794c372f94f728",
+  "scope": "All Python files under src and scripts, exactly matching paired run source digest"
+}

@@ -1,0 +1,29 @@
+{
+  "accounting": {
+    "accounting_final": true,
+    "allocated_cpus": 4,
+    "allocated_gpu_hours": 0.2827777777777778,
+    "allocated_gpus": 1,
+    "allocated_tres": "billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=48G,node=1",
+    "application_success": null,
+    "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+    "elapsed_seconds": 1018,
+    "ended": "2026-11-02T01:24:42",
+    "exit_code": "0:0",
+    "gpu_hours_interpretation": "final_allocated_elapsed",
+    "job_id": "3229204",
+    "job_name": "cs689-guidance",
+    "sacct_display_timezone": "UTC",
+    "scheduler_state": "COMPLETED",
+    "scheduler_state_raw": "COMPLETED",
+    "started": "2026-11-02T01:07:44"
+  },
+  "accounting_observed_utc": "2026-11-02T04:04:25.131495+00:00",
+  "config": "configs/milestone2/locality_matrix.yaml",
+  "job_id": "3229204",
+  "name": "cs689-guidance",
+  "reserved_gpu_hours": 0.75,
+  "status": "completed_scheduler_only",
+  "submission_key": "b1d9ee2b4c51fb8625c67fe1e6c87de4c5202ca958dd0aa789ef894e2b29f035",
+  "submission_status": "submitted_not_completed"
+}

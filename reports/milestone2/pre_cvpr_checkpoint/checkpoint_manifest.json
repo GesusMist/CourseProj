@@ -1,0 +1,82 @@
+{
+  "kind": "preserved_pre_cvpr_expanded_report",
+  "source_archive": "milestone2_expanded_20261101.tar.gz",
+  "source_archive_sha256": "36be41258c014c14f5080a84cd70290588d2fba3b62b182da8b1d0ed4467756d",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "f1139bd1e572e07dc22e1f09109a90b7624a1aef159885fd416ce7dff3a39345",
+      "source_member": "reports/milestone2/README.md"
+    },
+    {
+      "path": "build/final_bundle_freeze.json",
+      "sha256": "774122298407dd866e855f3c6084f9afea231f106c1136edb6fa80d287d365ac",
+      "source_member": "reports/milestone2/build/final_bundle_freeze.json"
+    },
+    {
+      "path": "build/report_manifest.json",
+      "sha256": "f07ebf67bbfcf799f056c8cfeb5fc88679fa694f317c421cc28c228fdb41bf24",
+      "source_member": "reports/milestone2/build/report_manifest.json"
+    },
+    {
+      "path": "build/source_checks.json",
+      "sha256": "c1e9a8e82d6847ac142e827a12264e2e0bfd3af90b5664884c6b3d5e8fed8046",
+      "source_member": "reports/milestone2/build/source_checks.json"
+    },
+    {
+      "path": "build/visual_review.json",
+      "sha256": "e41fa4578aa084e9d305e46ef8ef5cb324a28fb06f3df7db3ffb8d19d04e2fe7",
+      "source_member": "reports/milestone2/build/visual_review.json"
+    },
+    {
+      "path": "checklist.md",
+      "sha256": "520610cf8c2c57d0cb7b558e42f1986d3c2a5b84b030adc0c5680e2a0a27f241",
+      "source_member": "reports/milestone2/checklist.md"
+    },
+    {
+      "path": "claims.csv",
+      "sha256": "dd361adf2ace117b0e8a17c70b41d2876b1999b3e491b80ed0765832e6ef1349",
+      "source_member": "reports/milestone2/claims.csv"
+    },
+    {
+      "path": "control.bib",
+      "sha256": "e136078658856d232571e7dfb110e1b5522ffa931ceff03dd2d04c2c5b6d2efe",
+      "source_member": "reports/milestone2/control.bib"
+    },
+    {
+      "path": "evidence/expanded_bundle_manifest.json",
+      "sha256": "9f9df356d200d7a2cbe104ab1645c3446dec5558ff15106c71b8a004d143cdde",
+      "source_member": "reports/milestone2/evidence/expanded_bundle_manifest.json"
+    },
+    {
+      "path": "findings.md",
+      "sha256": "0a8b8352004b07bef75fbddde2be690318dc4f03504b362602b6d642dc6f4b71",
+      "source_member": "reports/milestone2/findings.md"
+    },
+    {
+      "path": "main.pdf",
+      "sha256": "d43c990c8104f59288975fe92bc28bb0708056372eabdb29402596a07d3c2c13",
+      "source_member": "reports/milestone2/main.pdf"
+    },
+    {
+      "path": "main.tex",
+      "sha256": "d8c4a2b0fb0952b9c52770df84905ec3cece9bc4e72f1b3814f3e83e2a95abb7",
+      "source_member": "reports/milestone2/main.tex"
+    },
+    {
+      "path": "references.bib",
+      "sha256": "6e3fc09e96039bc1cbbbb1eebaa4a1254cccf63b97c33e300ada8bc85c45ca5d",
+      "source_member": "reports/milestone2/references.bib"
+    },
+    {
+      "path": "reproduce_report.sh",
+      "sha256": "1562c3b0d34b3ba9e643e3199824f4942474bf64e9a890cbabe917983d5ecba4",
+      "source_member": "reports/milestone2/reproduce_report.sh"
+    },
+    {
+      "path": "submission_notes.md",
+      "sha256": "eb2bba613ce7d89e38dd8d762ed6007966c4f241c4c82ec0c94ccdbbb552010a",
+      "source_member": "reports/milestone2/submission_notes.md"
+    }
+  ]
+}
