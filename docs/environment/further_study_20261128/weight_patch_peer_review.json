@@ -1,0 +1,57 @@
+{
+  "status": "no_additional_scientific_blockers",
+  "reviewed_utc": "2026-11-28T11:12:42.208829+00:00",
+  "patch_status": "unapplied; review did not mutate src/scripts",
+  "patch_sha256": "6509664a2a7244014f134bfeb3a49822fe9bb41dc948df06ec9f57e31bea8d8f",
+  "staged_file_sha256": {
+    "scripts/run_strict_pilot.py": "c243bcb1ef230fa85eb55b6eab6cc09ee6321b038a26fa903996b3ff15103d92",
+    "tests/unit/test_strict_pilot.py": "c5b1442b8b868b024bf1d62db8aeb1986be3c4bf3f8718b37211cb97f2a83495",
+    "configs/milestone2/strict_weight_cache_20261128.json": "6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655",
+    "configs/milestone2/strict_weight_baseline_20261128.yaml": "927993a289adc48a5736d34613546f8717a1b8605195b592ea093ed8080d1e97",
+    "configs/milestone2/strict_weight_zero_pair_20261128.yaml": "ae709f9bceb6ed6b9c1154b02c5397bf63860ce810fe09c930a5bce38b4fb812",
+    "configs/milestone2/strict_weight_quarter_20261128.yaml": "30087aa8dd7108dc32e20744f9e9ff10ed86c5db165b7f06ccab738f6c04ed1f"
+  },
+  "independent_matrix_auditor_sha256_at_review": "bc3f2650760282dff4f20f325c41ab8eecfe16b54f2c843c3d71ca5c94ae3efe",
+  "checks": {
+    "independent_six_cache_assertions": 96,
+    "staged_focused_cpu_tests": 9,
+    "staged_focused_cpu_tests_status": "passed",
+    "matrix_auditor_self_test": "passed"
+  },
+  "scientific_scope": {
+    "development_windows": 3,
+    "case_seed_units": 6,
+    "baseline_pairs": 18,
+    "zero_pair_controls": 6,
+    "quarter_weight_pairs": 6,
+    "independent_scene_count": "not established",
+    "new_holdout_consumption": false
+  },
+  "findings": [
+    "Exactly six ordered original cache identities are pinned by run/cohort/input/provenance/mask/camera and five matched-input hashes.",
+    "Cached conditioning/history/noise are exactly BF16 representable and original history repeats initial conditioning.",
+    "Recorded factual future pixels are retained for evaluation only; guidance receives initial images, cached conditioning/history/noise, actions and frozen masks.",
+    "Old sentinel/process-repeat/zero-pair configuration behavior remains validated by the staged test suite.",
+    "Baseline, zero-pair and quarter campaigns use the same new frozen executable source and shared scientific settings, with exact cross-campaign invariants and six active-zero recoveries required by analysis.",
+    "Common initial-window/seed sample size and exploratory descriptive interpretation are explicit."
+  ],
+  "known_parent_integration_dependency": "Parent will add strict_weight_study_20261128 dispatch to the existing safe submitter, with compatibility tests, after current freezes/gates. This omission is intentional staging and is not silently treated as an executable complete bundle.",
+  "conditional_gates": [
+    "Complete and independently audit strict sentinel, fresh-process full-rollout repetition and active zero-pair control before applying staged source.",
+    "Apply runner/config/submitter extension together, run required checks, freeze fresh source, then generate all18baseline controls before the6zero and6quarter campaigns.",
+    "No retrospective tolerance relaxation or historical control reuse."
+  ],
+  "minor_auditor_recommendation": "Include scheduler_config in campaign invariants as well as already-compared sigmas/solver traces; communicated to matrix auditor author.",
+  "resources": {
+    "maximum_hours_per_campaign": 0.5,
+    "maximum_soft_seconds": 1500,
+    "cleanup_seconds": 90,
+    "reservation_cap_hours": 14,
+    "matrix_max_reserved_hours": 1.5,
+    "matrix_max_su_at_verified_135_per_hour": 202.5
+  },
+  "evidence_files": {
+    "cache_audit": "weight_cache_independent_check.json",
+    "cache_checker": "weight_cache_independent_check.py"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-28T12:07:46.503997+00:00",
+  "source_digest": "9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59",
+  "tests": 246,
+  "historical_files_unchanged": 7,
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "1eff4e360b1dfd396db64d7068bf4d38dd0a25a9c7c373d44b35dc8abfe6fb3d"
+    },
+    {
+      "path": "STATUS.md",
+      "sha256": "f655af5109cd9715193402ff2f478288893428710426790e4829e0624c31862a"
+    },
+    {
+      "path": "docs/further_study_findings_20261128.md",
+      "sha256": "cbc10d7900d5a7691624c26eabe4b2a66b0e3eef434074e22964ca1285dd21d4"
+    },
+    {
+      "path": "docs/blockers.md",
+      "sha256": "f04ba1724160a1e467cbc7b1e4c09afcae415ab8a0e2af4a039188338adfa868"
+    },
+    {
+      "path": "docs/decisions.md",
+      "sha256": "cb05ddc834e5b5ceb80d7aedaa51253c00cc851c386223fcc378e1395f2e29d8"
+    },
+    {
+      "path": "docs/runbook.md",
+      "sha256": "52b14af5dcfcb3e94d0032f235067c848536445dc603e86c234a168a9d47d561"
+    },
+    {
+      "path": "artifacts/README.md",
+      "sha256": "3d84dfc83a41227130a16c6bdf8072f25420d91df324a14d98deec9089014fb9"
+    }
+  ],
+  "existing_local_link_count": 82,
+  "planned_archive_links_pending_builder": [
+    {
+      "document": "README.md",
+      "target": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_further_study_20261128.zip"
+    },
+    {
+      "document": "STATUS.md",
+      "target": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_further_study_20261128.zip"
+    },
+    {
+      "document": "docs/further_study_findings_20261128.md",
+      "target": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_further_study_20261128.zip"
+    },
+    {
+      "document": "artifacts/README.md",
+      "target": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_further_study_20261128.zip"
+    },
+    {
+      "document": "artifacts/README.md",
+      "target": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_further_study_20261128.json"
+    },
+    {
+      "document": "artifacts/README.md",
+      "target": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_further_study_20261128.zip.sha256"
+    }
+  ],
+  "missing_unexpected_links": [],
+  "live_project_queue": [],
+  "ledger_entries": 22,
+  "final_further_jobs": 7,
+  "allocated_gpu_seconds": 2454,
+  "estimated_su": 92.025,
+  "scope": "Final archive links verified by builder after publication; no model reexecution or numeric retesting.",
+  "document_hashes_refreshed_utc": "2026-11-28T12:08:20.228372+00:00",
+  "final_wording_note": "Changed two-primary-metrics wording to two-background-metrics; masked drift remains the prespecified primary endpoint."
+}

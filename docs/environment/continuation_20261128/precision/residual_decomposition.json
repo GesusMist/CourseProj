@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "run_id": "guidance_diagnostic_strict_retry_20261128_1db5cd58472334106183",
+  "run_sha256": "abd152b4ffa33873a931f08d14ad303f5a064536cfd1d3154ad1abad5e9b42be",
+  "script_sha256": "bdc086398a78f4445cc1bd0bb54877e0e3b16495ef2cc36e997eddb1639e6516",
+  "checks": 54,
+  "problems": [],
+  "files": {
+    "b0_denoiser_repeat0.pt": "dbb011ffc64a516f1067cee54f7fa7982e84cc5fca5e688303a89b09d3a58440",
+    "b0_anchor_gradient.pt": "5e8f10d3163eb9340a2088fb5468e5a216f508a5c8893dc7c04a95c1688ea2fe",
+    "b0_pair_gradient.pt": "28ef6da1b637ff12c008ea1a5e96e5aa9f7381d1ad304ce0a3feeafe547e7128",
+    "b0_combined_cotangent.pt": "69cc8627b2514462f52eb432446956a507a896eef25a4e062f640f21e10a37cc",
+    "b0_anchor_cotangent.pt": "985a5020e5b6e4023ed89541a8b234501734302d8b29b93a818273171d55f3ce",
+    "b0_pair_cotangent.pt": "0ff0b98c6f9dc4d2c45fedc18244626a7eaf00ff4ee905b9f9458267830b5303",
+    "b0_decoder_repeat0.pt": "7aab27076b19183423102cb93dcd469867d061f6b0cb6d4a93ac5a08da5727ee",
+    "b1_denoiser_repeat0.pt": "b5e08166515010baf7045e832a7a6e2c342afd47e8b57536256c41d76d56c9fc",
+    "b1_anchor_gradient.pt": "f7ba34c9c14297eb51739266fb0f7df6d2e0ad5f2affb32424d43d5c04400ece",
+    "b1_pair_gradient.pt": "2e2cc64eede37fbf4f5efdf4765a2181ea0e161eedb542b5d56b0561d270fc11",
+    "b1_combined_cotangent.pt": "6a9ba35f3d7f07a7b769f74d6f73ce0dd699e6328d98bd0fa1adab5dcf3e70b7",
+    "b1_anchor_cotangent.pt": "3e51dae29d299cc3ce9ace1edacb2c8fbb3a799f7df151ecfca79d65e379d780",
+    "b1_pair_cotangent.pt": "92ca67ffe6721fb230e326d7343f29f7c88377b1960b8c6f1e9f5f18b8dbe56f",
+    "b1_decoder_repeat0.pt": "6d8fcffd3eaa1ece21016c6a0bf004b9ef64168cb4e291b62836a773bf9f7949"
+  },
+  "branches": {
+    "0": {
+      "latent_total_residual_l2": 6.366026209880956e-05,
+      "reference_sum_latent_l2": 0.0008105803932666485,
+      "relative_latent_residual_l2": 0.07853664192672852,
+      "components": {
+        "direct_path": {
+          "l2": 1.1760745022150512e-05,
+          "ratio_to_total_residual_norm": 0.18474232801455018,
+          "cosine_with_total_residual": 0.032435141204615346
+        },
+        "model_path": {
+          "l2": 6.445487776419396e-05,
+          "ratio_to_total_residual_norm": 1.0124821299691014,
+          "cosine_with_total_residual": 0.9831013615674613
+        },
+        "final_add_rounding": {
+          "l2": 1.4310353544066153e-06,
+          "ratio_to_total_residual_norm": 0.022479256403083132,
+          "cosine_with_total_residual": -0.06070948284486762
+        }
+      },
+      "direct_model_residual_cosine": -0.14973422509215265,
+      "exact_component_sum": true,
+      "image_cotangent_residual": {
+        "exact_zero": false,
+        "l2": 2.4544901379606744e-10,
+        "max_abs": 3.637978807091713e-12
+      },
+      "clean_gradient_residual": {
+        "l2": 0.0002458282969561952,
+        "relative_l2": 0.007759626082336938
+      },
+      "per_objective_cancellation": {
+        "combined": {
+          "direct_l2": 0.0014740584105321483,
+          "model_l2": 0.0015977421464654323,
+          "latent_l2": 0.0007654640227268757,
+          "direct_model_cosine": -0.8788809463875497,
+          "sum_component_norms_over_result": 4.0129914219281675,
+          "final_add_rounding_l2": 1.1253653942662827e-06
+        },
+        "anchor": {
+          "direct_l2": 0.0006450297673421609,
+          "model_l2": 0.0006619583589850318,
+          "latent_l2": 0.00021533352014384147,
+          "direct_model_cosine": -0.946047227153153,
+          "sum_component_norms_over_result": 6.069599036202691,
+          "final_add_rounding_l2": 3.0216233378221073e-07
+        },
+        "pair": {
+          "direct_l2": 0.001019505541488771,
+          "model_l2": 0.0011514595387157086,
+          "latent_l2": 0.0006336838710103309,
+          "direct_model_cosine": -0.836381505413754,
+          "sum_component_norms_over_result": 3.4259434073067747,
+          "final_add_rounding_l2": 9.90427917916196e-07
+        }
+      }
+    },
+    "1": {
+      "latent_total_residual_l2": 6.708884755484465e-05,
+      "reference_sum_latent_l2": 0.0003072837348152804,
+      "relative_latent_residual_l2": 0.21832866485814562,
+      "components": {
+        "direct_path": {
+          "l2": 1.0751024557799917e-05,
+          "ratio_to_total_residual_norm": 0.16025054758931478,
+          "cosine_with_total_residual": 0.06263022913330446
+        },
+        "model_path": {
+          "l2": 6.720987743264182e-05,
+          "ratio_to_total_residual_norm": 1.001804023801396,
+          "cosine_with_total_residual": 0.9870986479050176
+        },
+        "final_add_rounding": {
+          "l2": 7.358379809754854e-07,
+          "ratio_to_total_residual_norm": 0.010968111806868396,
+          "cosine_with_total_residual": 0.09883871943218209
+        }
+      },
+      "direct_model_residual_cosine": -0.09760638624784419,
+      "exact_component_sum": true,
+      "image_cotangent_residual": {
+        "exact_zero": false,
+        "l2": 2.331998331725095e-10,
+        "max_abs": 3.637978807091713e-12
+      },
+      "clean_gradient_residual": {
+        "l2": 0.00022017160264698398,
+        "relative_l2": 0.010301259989005994
+      },
+      "per_objective_cancellation": {
+        "combined": {
+          "direct_l2": 0.0009961514184780198,
+          "model_l2": 0.0010243453820864023,
+          "latent_l2": 0.00030534595530156105,
+          "direct_model_cosine": -0.954716668079536,
+          "sum_component_norms_over_result": 6.617074061351068,
+          "final_add_rounding_l2": 4.629823798218894e-07
+        },
+        "anchor": {
+          "direct_l2": 0.0007176608993021716,
+          "model_l2": 0.000778081263974495,
+          "latent_l2": 0.00032418747176742843,
+          "direct_model_cosine": -0.9091482281770515,
+          "sum_component_norms_over_result": 4.6138185264287745,
+          "final_add_rounding_l2": 4.460237368178417e-07
+        },
+        "pair": {
+          "direct_l2": 0.0011029813715846513,
+          "model_l2": 0.0011428760372396778,
+          "latent_l2": 0.0003447955799504729,
+          "direct_model_cosine": -0.9534597034588749,
+          "sum_component_norms_over_result": 6.513591065021565,
+          "final_add_rounding_l2": 4.7132623757931805e-07
+        }
+      }
+    }
+  },
+  "interpretation": "Exact bookkeeping on stored BF16 terms, evaluated in FP64. Component norm ratios need not sum to one and are not causal fractions explained. Direct/model cancellation can amplify component errors. This does not identify a kernel, isolate precision causes, validate a proposed fix, or establish video/action efficacy."
+}

@@ -1,0 +1,94 @@
+{
+  "status": "passed_before_archive_build",
+  "checked_utc": "2026-11-29T23:03:48.104632+00:00",
+  "source_digest": "cc6f511e7fe79a84a4ac87ac4da9baeeafe5118218b4ca2120a9816d8b10d16c",
+  "cpu_validation_sha256": "a36b16c5f6e8bf99c9063a351a13e79e4667e051509d767818975e0cfca623fd",
+  "cpu_tests": 255,
+  "historical_files_unchanged": 7,
+  "historical_preservation_record_sha256": "03d6f7f6091af9baca6ff90ac91c1927e07172b47caea5663bf140bc0e565c0f",
+  "ledger_entries": 23,
+  "unique_run_ids": 23,
+  "ledger_sha256": "8f05d8f48ba7f5b7a4ea481a84bdcc9d351de9511a86b5fd86105cbe94008029",
+  "queue_command": [
+    "squeue",
+    "-u",
+    "shig",
+    "-h",
+    "-o",
+    "%i|%j|%T"
+  ],
+  "queue_stdout": "",
+  "no_active_user_jobs": true,
+  "git_diff_check_passed": true,
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "717f1db51b3e38d7fe3f61dac5575d832256374180115b3a6e7034a189c3413d"
+    },
+    {
+      "path": "STATUS.md",
+      "sha256": "9413b53d00e117e6b8d68860adf84d794151568e0316e09516deac5e568dabb2"
+    },
+    {
+      "path": "artifacts/README.md",
+      "sha256": "17895b4b07491f142845426a93e6febadd8e5663fb5a0e6e2d0bc009c2742d03"
+    },
+    {
+      "path": "docs/decisions.md",
+      "sha256": "2b03d7b6941a25a2d292bc06dda0862a6f874a94d546094c3e7661e2d8c6b578"
+    },
+    {
+      "path": "docs/blockers.md",
+      "sha256": "bb547d0e6fbf4b6c5c99949daeefabb7e7d4a84b7c8737c4354e3cad9ecf502c"
+    },
+    {
+      "path": "docs/runbook.md",
+      "sha256": "eff4ad2f141f21bf3422495a14b7a48143eed38666a7ff3d9beba05c055faaaf"
+    },
+    {
+      "path": "docs/study_continuation_20261129.md",
+      "sha256": "10108bac0f8a1c7c5ba46b32a95ada53d37531210d263047f777cb0d0a77e184"
+    }
+  ],
+  "local_links_checked": 96,
+  "pending_archive_links": [
+    {
+      "document": "README.md",
+      "target": "artifacts/CS689Zhengzhong_research_update_20261129.zip",
+      "exists": false,
+      "planned_archive_output": true
+    },
+    {
+      "document": "STATUS.md",
+      "target": "artifacts/CS689Zhengzhong_research_update_20261129.zip",
+      "exists": false,
+      "planned_archive_output": true
+    },
+    {
+      "document": "artifacts/README.md",
+      "target": "CS689Zhengzhong_research_update_20261129.zip",
+      "exists": false,
+      "planned_archive_output": true
+    },
+    {
+      "document": "artifacts/README.md",
+      "target": "CS689Zhengzhong_research_update_20261129.json",
+      "exists": false,
+      "planned_archive_output": true
+    },
+    {
+      "document": "artifacts/README.md",
+      "target": "CS689Zhengzhong_research_update_20261129.zip.sha256",
+      "exists": false,
+      "planned_archive_output": true
+    },
+    {
+      "document": "docs/study_continuation_20261129.md",
+      "target": "../artifacts/CS689Zhengzhong_research_update_20261129.zip",
+      "exists": false,
+      "planned_archive_output": true
+    }
+  ],
+  "unexpected_missing_links": [],
+  "archive_build_and_postpublication_link_checks": "Pending; prior-stage status is intentional. Final adjacent archive integrity JSON records member and input verification."
+}

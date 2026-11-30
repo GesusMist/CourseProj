@@ -1,0 +1,1795 @@
+{
+  "status": "completed_interpretation_of_passed_audit",
+  "checked_utc": "2026-11-29T22:54:24.050367+00:00",
+  "run_sha256": "1640b13b11c481e7becb21b77ef865462b3d4dfac83519b26216b00a5a1f560d",
+  "independent_audit_sha256": "86c2fe1fca98515c64e04faa11c021a6466c5d9895794645f1beb2707351e10f",
+  "script_sha256": "2ddc5b7f6fedbbf21d50096920d22b5610d65436d1df1ac0babe03045b936c50",
+  "basis": "All loss values below use the independently reconstructed FP64 losses, not percentages calculated from recorded FP32 reductions.",
+  "scope": "One development case/seed/denoising step,16single-branch clones and8derived joint loss rows; not16independent scenes or a final rollout.",
+  "single_active_objective_counts": {
+    "exact_current_step": {
+      "all_objectives": {
+        "conditions": 8,
+        "decrease": 5,
+        "increase": 3,
+        "zero": 0
+      },
+      "anchor": {
+        "conditions": 4,
+        "decrease": 2,
+        "increase": 2,
+        "zero": 0
+      },
+      "combined": {
+        "conditions": 4,
+        "decrease": 3,
+        "increase": 1,
+        "zero": 0
+      }
+    },
+    "stop_gradient_denoiser": {
+      "all_objectives": {
+        "conditions": 8,
+        "decrease": 3,
+        "increase": 5,
+        "zero": 0
+      },
+      "anchor": {
+        "conditions": 4,
+        "decrease": 2,
+        "increase": 2,
+        "zero": 0
+      },
+      "combined": {
+        "conditions": 4,
+        "decrease": 1,
+        "increase": 3,
+        "zero": 0
+      }
+    }
+  },
+  "joint_active_objective_counts": {
+    "exact_current_step": {
+      "conditions": 4,
+      "decrease": 2,
+      "increase": 2,
+      "zero": 0
+    },
+    "stop_gradient_denoiser": {
+      "conditions": 4,
+      "decrease": 1,
+      "increase": 3,
+      "zero": 0
+    }
+  },
+  "matched_single_mode_comparisons": [
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "step_size": 0.001,
+      "direct_minus_full_active_loss": 9.610190312415307e-06,
+      "direct_has_lower_active_loss": false
+    },
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "step_size": 0.00025,
+      "direct_minus_full_active_loss": -2.8253134160396987e-05,
+      "direct_has_lower_active_loss": true
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "step_size": 0.001,
+      "direct_minus_full_active_loss": 0.00013108495830162908,
+      "direct_has_lower_active_loss": false
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "step_size": 0.00025,
+      "direct_minus_full_active_loss": 0.00031542797855713123,
+      "direct_has_lower_active_loss": false
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "step_size": 0.001,
+      "direct_minus_full_active_loss": 5.246461460403293e-05,
+      "direct_has_lower_active_loss": false
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "step_size": 0.00025,
+      "direct_minus_full_active_loss": 5.189823574042532e-05,
+      "direct_has_lower_active_loss": false
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "step_size": 0.001,
+      "direct_minus_full_active_loss": 0.0001096226473372968,
+      "direct_has_lower_active_loss": false
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "step_size": 0.00025,
+      "direct_minus_full_active_loss": -0.00024169277020734577,
+      "direct_has_lower_active_loss": true
+    }
+  ],
+  "matched_joint_mode_comparisons": [
+    {
+      "objective": "anchor",
+      "step_size": 0.001,
+      "direct_minus_full_active_loss": 6.207480491644823e-05,
+      "direct_has_lower_active_loss": false
+    },
+    {
+      "objective": "anchor",
+      "step_size": 0.00025,
+      "direct_minus_full_active_loss": 2.3645101580028333e-05,
+      "direct_has_lower_active_loss": false
+    },
+    {
+      "objective": "combined",
+      "step_size": 0.001,
+      "direct_minus_full_active_loss": 0.0002207749532599848,
+      "direct_has_lower_active_loss": false
+    },
+    {
+      "objective": "combined",
+      "step_size": 0.00025,
+      "direct_minus_full_active_loss": -0.0001308635626408733,
+      "direct_has_lower_active_loss": true
+    }
+  ],
+  "step_size_comparisons": [
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "gradient_mode": "exact_current_step",
+      "smaller_minus_larger_active_loss": 3.242735944937111e-05
+    },
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "gradient_mode": "stop_gradient_denoiser",
+      "smaller_minus_larger_active_loss": -5.4359650234411805e-06
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "gradient_mode": "exact_current_step",
+      "smaller_minus_larger_active_loss": -7.126041281835943e-05
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "gradient_mode": "stop_gradient_denoiser",
+      "smaller_minus_larger_active_loss": 0.00011308260743714271
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "gradient_mode": "exact_current_step",
+      "smaller_minus_larger_active_loss": -4.793794664776849e-05
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "gradient_mode": "stop_gradient_denoiser",
+      "smaller_minus_larger_active_loss": -4.8504325511376095e-05
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "gradient_mode": "exact_current_step",
+      "smaller_minus_larger_active_loss": 0.00023899910399995464
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "gradient_mode": "stop_gradient_denoiser",
+      "smaller_minus_larger_active_loss": -0.00011231631354468793
+    }
+  ],
+  "single_first_order_and_observed_changes": [
+    {
+      "probe_id": "b0_anchor_exact_current_step_s0p00100",
+      "full_computed_active_projection": -0.00022291250334793844,
+      "used_mode_gradient_projection": -0.00022291250334793844,
+      "actual_active_loss_change_float64": -1.4986952438074408e-05,
+      "actual_decrease": true
+    },
+    {
+      "probe_id": "b0_anchor_exact_current_step_s0p00025",
+      "full_computed_active_projection": -4.460841198228316e-05,
+      "used_mode_gradient_projection": -4.460841198228316e-05,
+      "actual_active_loss_change_float64": 1.7440407011296705e-05,
+      "actual_decrease": false
+    },
+    {
+      "probe_id": "b0_anchor_stop_gradient_denoiser_s0p00100",
+      "full_computed_active_projection": -2.2496685473605282e-05,
+      "used_mode_gradient_projection": -0.0006960628146126524,
+      "actual_active_loss_change_float64": -5.376762125659101e-06,
+      "actual_decrease": true
+    },
+    {
+      "probe_id": "b0_anchor_stop_gradient_denoiser_s0p00025",
+      "full_computed_active_projection": -3.4401244990434066e-06,
+      "used_mode_gradient_projection": -0.0001507485280312082,
+      "actual_active_loss_change_float64": -1.0812727149100282e-05,
+      "actual_decrease": true
+    },
+    {
+      "probe_id": "b0_combined_exact_current_step_s0p00100",
+      "full_computed_active_projection": -0.0003600281189672927,
+      "used_mode_gradient_projection": -0.0003600281189672927,
+      "actual_active_loss_change_float64": -4.2722015589809204e-05,
+      "actual_decrease": true
+    },
+    {
+      "probe_id": "b0_combined_exact_current_step_s0p00025",
+      "full_computed_active_projection": -0.00015286692772953359,
+      "used_mode_gradient_projection": -0.00015286692772953359,
+      "actual_active_loss_change_float64": -0.00011398242840816863,
+      "actual_decrease": true
+    },
+    {
+      "probe_id": "b0_combined_stop_gradient_denoiser_s0p00100",
+      "full_computed_active_projection": -3.195703454395016e-05,
+      "used_mode_gradient_projection": -0.0007647476361860583,
+      "actual_active_loss_change_float64": 8.836294271181988e-05,
+      "actual_decrease": false
+    },
+    {
+      "probe_id": "b0_combined_stop_gradient_denoiser_s0p00025",
+      "full_computed_active_projection": -1.1737914142884165e-05,
+      "used_mode_gradient_projection": -0.0003352232480935413,
+      "actual_active_loss_change_float64": 0.0002014455501489626,
+      "actual_decrease": false
+    },
+    {
+      "probe_id": "b1_anchor_exact_current_step_s0p00100",
+      "full_computed_active_projection": -0.0003426273934836743,
+      "used_mode_gradient_projection": -0.0003426273934836743,
+      "actual_active_loss_change_float64": 2.725547150954008e-05,
+      "actual_decrease": false
+    },
+    {
+      "probe_id": "b1_anchor_exact_current_step_s0p00025",
+      "full_computed_active_projection": -7.716748603026069e-05,
+      "used_mode_gradient_projection": -7.716748603026069e-05,
+      "actual_active_loss_change_float64": -2.0682475138228407e-05,
+      "actual_decrease": true
+    },
+    {
+      "probe_id": "b1_anchor_stop_gradient_denoiser_s0p00100",
+      "full_computed_active_projection": -7.617578251739587e-06,
+      "used_mode_gradient_projection": -0.0003941723528937402,
+      "actual_active_loss_change_float64": 7.972008611357301e-05,
+      "actual_decrease": false
+    },
+    {
+      "probe_id": "b1_anchor_stop_gradient_denoiser_s0p00025",
+      "full_computed_active_projection": -7.827515512204286e-06,
+      "used_mode_gradient_projection": -0.00017088604534665208,
+      "actual_active_loss_change_float64": 3.121576060219691e-05,
+      "actual_decrease": false
+    },
+    {
+      "probe_id": "b1_combined_exact_current_step_s0p00100",
+      "full_computed_active_projection": -0.0003139503950581046,
+      "used_mode_gradient_projection": -0.0003139503950581046,
+      "actual_active_loss_change_float64": -0.00010869450468390697,
+      "actual_decrease": true
+    },
+    {
+      "probe_id": "b1_combined_exact_current_step_s0p00025",
+      "full_computed_active_projection": -6.278603944098737e-05,
+      "used_mode_gradient_projection": -6.278603944098737e-05,
+      "actual_active_loss_change_float64": 0.00013030459931604767,
+      "actual_decrease": false
+    },
+    {
+      "probe_id": "b1_combined_stop_gradient_denoiser_s0p00100",
+      "full_computed_active_projection": -8.978174453222465e-06,
+      "used_mode_gradient_projection": -0.0005141168124296325,
+      "actual_active_loss_change_float64": 9.281426533898351e-07,
+      "actual_decrease": false
+    },
+    {
+      "probe_id": "b1_combined_stop_gradient_denoiser_s0p00025",
+      "full_computed_active_projection": -4.727026674533619e-06,
+      "used_mode_gradient_projection": -0.00023187389788792423,
+      "actual_active_loss_change_float64": -0.0001113881708912981,
+      "actual_decrease": true
+    }
+  ],
+  "joint_rows_improving_both_anchor_and_pair": [
+    {
+      "objective": "anchor",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.00025
+    }
+  ],
+  "all16_cpu_gpu_clone_tensors_exact": true,
+  "all_single_probe_rows": [
+    {
+      "probe_id": "b0_anchor_exact_current_step_s0p00100",
+      "branch": 0,
+      "objective": "anchor",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.001,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009166175519300315,
+          "change_float64": -2.9973904876148816e-05,
+          "recorded_change_float32": -2.997368574142456e-05,
+          "relative_change_float64": -0.0032593973296418666
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00919073075056076,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009178453134930539,
+          "change_float64": -1.4986952438074408e-05,
+          "recorded_change_float32": -1.498684287071228e-05,
+          "relative_change_float64": -0.0016301789423379676
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0016016068127525504,
+          "change_float64": 2.8576873633744115e-05,
+          "recorded_change_float32": 2.8576934710144997e-05,
+          "relative_change_float64": 0.018166770334805404
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.01078005994768309,
+          "change_float64": 1.3589921195669707e-05,
+          "recorded_change_float32": 1.3589859008789062e-05,
+          "relative_change_float64": 0.001262244836258919
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 8.972230005993394e-07,
+        "latent_rms_float64": 4.624980331599639,
+        "realized_delta_rms_float64": 0.004585266235527559,
+        "fraction_latents_changed": 0.054635416666666665,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -0.00022291250334793844,
+        "pair": -0.000494773636426471,
+        "total_from_combined_gradient": -0.0006769535783375247,
+        "used_gradient_objective": -0.00022291250334793844,
+        "total_from_separate_gradients": -0.0007176861397744094
+      },
+      "mode_projection": {
+        "anchor": -0.00022291250334793844,
+        "pair": -0.000494773636426471,
+        "total_from_combined_gradient": -0.0006769535783375247,
+        "used_gradient_objective": -0.00022291250334793844,
+        "total_from_separate_gradients": -0.0007176861397744094
+      },
+      "active_objective_change_float64": -1.4986952438074408e-05,
+      "precision_bridge": true
+    },
+    {
+      "probe_id": "b0_anchor_exact_current_step_s0p00025",
+      "branch": 0,
+      "objective": "anchor",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.00025,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009231030238199057,
+          "change_float64": 3.488081402259341e-05,
+          "recorded_change_float32": 3.488175570964813e-05,
+          "relative_change_float64": 0.0037929803457621425
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00919073075056076,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.00921088049437991,
+          "change_float64": 1.7440407011296705e-05,
+          "recorded_change_float32": 1.7440877854824066e-05,
+          "relative_change_float64": 0.0018970490747265423
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0016434451670765435,
+          "change_float64": 7.041522795773721e-05,
+          "recorded_change_float32": 7.041520439088345e-05,
+          "relative_change_float64": 0.04476407359238377
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010854325661456454,
+          "change_float64": 8.785563496903348e-05,
+          "recorded_change_float32": 8.785631507635117e-05,
+          "relative_change_float64": 0.008160115130854795
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 8.972230005993394e-07,
+        "latent_rms_float64": 4.624980331599639,
+        "realized_delta_rms_float64": 0.0010774927348386793,
+        "fraction_latents_changed": 0.016319444444444445,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -4.460841198228316e-05,
+        "pair": -9.608110506142964e-05,
+        "total_from_combined_gradient": -0.0001327494660849915,
+        "used_gradient_objective": -4.460841198228316e-05,
+        "total_from_separate_gradients": -0.0001406895170437128
+      },
+      "mode_projection": {
+        "anchor": -4.460841198228316e-05,
+        "pair": -9.608110506142964e-05,
+        "total_from_combined_gradient": -0.0001327494660849915,
+        "used_gradient_objective": -4.460841198228316e-05,
+        "total_from_separate_gradients": -0.0001406895170437128
+      },
+      "active_objective_change_float64": 1.7440407011296705e-05,
+      "precision_bridge": false
+    },
+    {
+      "probe_id": "b0_anchor_stop_gradient_denoiser_s0p00100",
+      "branch": 0,
+      "objective": "anchor",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.001,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009185395899925146,
+          "change_float64": -1.0753524251318203e-05,
+          "recorded_change_float32": -1.0753050446510315e-05,
+          "relative_change_float64": -0.001169350752723508
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00919073075056076,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009188063325242954,
+          "change_float64": -5.376762125659101e-06,
+          "recorded_change_float32": -5.3765252232551575e-06,
+          "relative_change_float64": -0.0005848476821039839
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0016278305821906466,
+          "change_float64": 5.4800643071840384e-05,
+          "recorded_change_float32": 5.480065010488033e-05,
+          "relative_change_float64": 0.03483763513270399
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.0108158939074336,
+          "change_float64": 4.9423880946180415e-05,
+          "recorded_change_float32": 4.942435771226883e-05,
+          "relative_change_float64": 0.004590537179278709
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 2.687624030592337e-06,
+        "latent_rms_float64": 4.624980331599639,
+        "realized_delta_rms_float64": 0.004602868959079745,
+        "fraction_latents_changed": 0.016788194444444446,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -2.2496685473605282e-05,
+        "pair": -3.056165773251962e-05,
+        "total_from_combined_gradient": -4.933401125128967e-05,
+        "used_gradient_objective": -0.0006960628146126524,
+        "total_from_separate_gradients": -5.30583432061249e-05
+      },
+      "mode_projection": {
+        "anchor": -0.0006960628146126524,
+        "pair": -0.0006165212538054021,
+        "total_from_combined_gradient": -0.0013092435476025344,
+        "used_gradient_objective": -0.0006960628146126524,
+        "total_from_separate_gradients": -0.0013125840684180545
+      },
+      "active_objective_change_float64": -5.376762125659101e-06,
+      "precision_bridge": false
+    },
+    {
+      "probe_id": "b0_anchor_stop_gradient_denoiser_s0p00025",
+      "branch": 0,
+      "objective": "anchor",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.00025,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009174523969878263,
+          "change_float64": -2.1625454298200564e-05,
+          "recorded_change_float32": -2.162531018257141e-05,
+          "relative_change_float64": -0.0023515770895748966
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00919073075056076,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009182627360219513,
+          "change_float64": -1.0812727149100282e-05,
+          "recorded_change_float32": -1.0812655091285706e-05,
+          "relative_change_float64": -0.0011761350535102189
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0017620828585076344,
+          "change_float64": 0.0001890529193888282,
+          "recorded_change_float32": 0.00018905301112681627,
+          "relative_change_float64": 0.12018392955364443
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010944710218727147,
+          "change_float64": 0.00017824019223972726,
+          "recorded_change_float32": 0.00017824023962020874,
+          "relative_change_float64": 0.016555118975971173
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 2.687624030592337e-06,
+        "latent_rms_float64": 4.624980331599639,
+        "realized_delta_rms_float64": 0.00116033378295078,
+        "fraction_latents_changed": 0.006128472222222223,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -3.4401244990434066e-06,
+        "pair": -3.6657052095989684e-06,
+        "total_from_combined_gradient": -6.344397810664759e-06,
+        "used_gradient_objective": -0.0001507485280312082,
+        "total_from_separate_gradients": -7.105829708642375e-06
+      },
+      "mode_projection": {
+        "anchor": -0.0001507485280312082,
+        "pair": -0.00013942813154699252,
+        "total_from_combined_gradient": -0.00028960306709091554,
+        "used_gradient_objective": -0.0001507485280312082,
+        "total_from_separate_gradients": -0.0002901766595782007
+      },
+      "active_objective_change_float64": -1.0812727149100282e-05,
+      "precision_bridge": false
+    },
+    {
+      "probe_id": "b0_combined_exact_current_step_s0p00100",
+      "branch": 0,
+      "objective": "combined",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.001,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009200608528554281,
+          "change_float64": 4.4591043778172135e-06,
+          "recorded_change_float32": 4.459172487258911e-06,
+          "relative_change_float64": 0.0004848882039796276
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00919073075056076,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009195669639557522,
+          "change_float64": 2.2295521889086067e-06,
+          "recorded_change_float32": 2.2295862436294556e-06,
+          "relative_change_float64": 0.00024251555105814226
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0015280783713400902,
+          "change_float64": -4.4951567778716076e-05,
+          "recorded_change_float32": -4.495156463235617e-05,
+          "relative_change_float64": -0.028576422266887946
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010723748010897611,
+          "change_float64": -4.2722015589809204e-05,
+          "recorded_change_float32": -4.272162914276123e-05,
+          "relative_change_float64": -0.003968061535926437
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 3.1894334280286492e-06,
+        "latent_rms_float64": 4.624980331599639,
+        "realized_delta_rms_float64": 0.002237032524221085,
+        "fraction_latents_changed": 0.03211805555555555,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -8.802038433497472e-05,
+        "pair": -0.0002924197089890779,
+        "total_from_combined_gradient": -0.0003600281189672927,
+        "used_gradient_objective": -0.0003600281189672927,
+        "total_from_separate_gradients": -0.0003804400933240526
+      },
+      "mode_projection": {
+        "anchor": -8.802038433497472e-05,
+        "pair": -0.0002924197089890779,
+        "total_from_combined_gradient": -0.0003600281189672927,
+        "used_gradient_objective": -0.0003600281189672927,
+        "total_from_separate_gradients": -0.0003804400933240526
+      },
+      "active_objective_change_float64": -4.2722015589809204e-05,
+      "precision_bridge": true
+    },
+    {
+      "probe_id": "b0_combined_exact_current_step_s0p00025",
+      "branch": 0,
+      "objective": "combined",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.00025,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009163775235003875,
+          "change_float64": -3.2374189172588996e-05,
+          "recorded_change_float32": -3.237370401620865e-05,
+          "relative_change_float64": -0.003520407039872331
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00919073075056076,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009177252992782318,
+          "change_float64": -1.6187094586294498e-05,
+          "recorded_change_float32": -1.6187317669391632e-05,
+          "relative_change_float64": -0.0017607222576601078
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.001475234605296933,
+          "change_float64": -9.779533382187327e-05,
+          "recorded_change_float32": -9.779527317732573e-05,
+          "relative_change_float64": -0.06217003973659718
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010652487598079251,
+          "change_float64": -0.00011398242840816863,
+          "recorded_change_float32": -0.00011398270726203918,
+          "relative_change_float64": -0.01058679661279427
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 3.1894334280286492e-06,
+        "latent_rms_float64": 4.624980331599639,
+        "realized_delta_rms_float64": 0.001066811657900449,
+        "fraction_latents_changed": 0.017604166666666667,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -3.792215089548634e-05,
+        "pair": -0.00012386265861219492,
+        "total_from_combined_gradient": -0.00015286692772953359,
+        "used_gradient_objective": -0.00015286692772953359,
+        "total_from_separate_gradients": -0.00016178480950768126
+      },
+      "mode_projection": {
+        "anchor": -3.792215089548634e-05,
+        "pair": -0.00012386265861219492,
+        "total_from_combined_gradient": -0.00015286692772953359,
+        "used_gradient_objective": -0.00015286692772953359,
+        "total_from_separate_gradients": -0.00016178480950768126
+      },
+      "active_objective_change_float64": -0.00011398242840816863,
+      "precision_bridge": false
+    },
+    {
+      "probe_id": "b0_combined_stop_gradient_denoiser_s0p00100",
+      "branch": 0,
+      "objective": "combined",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.001,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009102025739039198,
+          "change_float64": -9.412368513726614e-05,
+          "recorded_change_float32": -9.412411600351334e-05,
+          "relative_change_float64": -0.010235119156482675
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00919073075056076,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009146378244799979,
+          "change_float64": -4.706184256863394e-05,
+          "recorded_change_float32": -4.7062523663043976e-05,
+          "relative_change_float64": -0.0051190677397565665
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0017084547243992614,
+          "change_float64": 0.00013542478528045512,
+          "recorded_change_float32": 0.000135424779728055,
+          "relative_change_float64": 0.08609167690496622
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.01085483296919924,
+          "change_float64": 8.836294271181988e-05,
+          "recorded_change_float32": 8.836202323436737e-05,
+          "relative_change_float64": 0.008207234357633597
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 6.1419100438839514e-06,
+        "latent_rms_float64": 4.624980331599639,
+        "realized_delta_rms_float64": 0.00232222614013587,
+        "fraction_latents_changed": 0.012447916666666666,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -1.1319133527365466e-05,
+        "pair": -2.1865404098875274e-05,
+        "total_from_combined_gradient": -3.195703454395016e-05,
+        "used_gradient_objective": -0.0007647476361860583,
+        "total_from_separate_gradients": -3.318453762624074e-05
+      },
+      "mode_projection": {
+        "anchor": -0.0002751582248263773,
+        "pair": -0.0004913633722072319,
+        "total_from_combined_gradient": -0.0007647476361860583,
+        "used_gradient_objective": -0.0007647476361860583,
+        "total_from_separate_gradients": -0.0007665215970336092
+      },
+      "active_objective_change_float64": 8.836294271181988e-05,
+      "precision_bridge": false
+    },
+    {
+      "probe_id": "b0_combined_stop_gradient_denoiser_s0p00025",
+      "branch": 0,
+      "objective": "combined",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.00025,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009331514410354754,
+          "change_float64": 0.00013536498617829074,
+          "recorded_change_float32": 0.00013536587357521057,
+          "relative_change_float64": 0.014719746269282963
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00919073075056076,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009261122580457758,
+          "change_float64": 6.768249308914537e-05,
+          "recorded_change_float32": 6.768293678760529e-05,
+          "relative_change_float64": 0.0073620421132822855
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0017067929961786235,
+          "change_float64": 0.00013376305705981723,
+          "recorded_change_float32": 0.00013376306742429733,
+          "relative_change_float64": 0.08503529000519205
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010967915576636383,
+          "change_float64": 0.0002014455501489626,
+          "recorded_change_float32": 0.00020144600421190262,
+          "relative_change_float64": 0.018710454740817672
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 6.1419100438839514e-06,
+        "latent_rms_float64": 4.624980331599639,
+        "realized_delta_rms_float64": 0.0011279322368481978,
+        "fraction_latents_changed": 0.007291666666666667,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -4.849327601696984e-06,
+        "pair": -7.421458054324148e-06,
+        "total_from_combined_gradient": -1.1737914142884165e-05,
+        "used_gradient_objective": -0.0003352232480935413,
+        "total_from_separate_gradients": -1.2270785656021133e-05
+      },
+      "mode_projection": {
+        "anchor": -0.00012332721738239627,
+        "pair": -0.0002124805812755426,
+        "total_from_combined_gradient": -0.0003352232480935413,
+        "used_gradient_objective": -0.0003352232480935413,
+        "total_from_separate_gradients": -0.00033580779865793886
+      },
+      "active_objective_change_float64": 0.0002014455501489626,
+      "precision_bridge": false
+    },
+    {
+      "probe_id": "b1_anchor_exact_current_step_s0p00100",
+      "branch": 1,
+      "objective": "anchor",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.001,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009196149424176464,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00924524169357984,
+          "change_float64": 5.451094301908016e-05,
+          "recorded_change_float32": 5.451031029224396e-05,
+          "relative_change_float64": 0.00593107822419392
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009220695558878153,
+          "change_float64": 2.725547150954008e-05,
+          "recorded_change_float32": 2.725515514612198e-05,
+          "relative_change_float64": 0.0029646651580388372
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0014417109567776646,
+          "change_float64": -0.00013131898234114165,
+          "recorded_change_float32": -0.00013131892774254084,
+          "relative_change_float64": -0.08348155306866256
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010662406515655818,
+          "change_float64": -0.00010406351083160244,
+          "recorded_change_float32": -0.00010406412184238434,
+          "relative_change_float64": -0.009665518092335512
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 1.3507811323642852e-06,
+        "latent_rms_float64": 4.6259490647929145,
+        "realized_delta_rms_float64": 0.004592781903556983,
+        "fraction_latents_changed": 0.04802083333333333,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -0.0003426273934836743,
+        "pair": 0.00021694766181989955,
+        "total_from_combined_gradient": -7.905448003608928e-05,
+        "used_gradient_objective": -0.0003426273934836743,
+        "total_from_separate_gradients": -0.00012567973166377477
+      },
+      "mode_projection": {
+        "anchor": -0.0003426273934836743,
+        "pair": 0.00021694766181989955,
+        "total_from_combined_gradient": -7.905448003608928e-05,
+        "used_gradient_objective": -0.0003426273934836743,
+        "total_from_separate_gradients": -0.00012567973166377477
+      },
+      "active_objective_change_float64": 2.725547150954008e-05,
+      "precision_bridge": true
+    },
+    {
+      "probe_id": "b1_anchor_exact_current_step_s0p00025",
+      "branch": 1,
+      "objective": "anchor",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.00025,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009196149424176464,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009149365800284304,
+          "change_float64": -4.136495027645681e-05,
+          "recorded_change_float32": -4.1365623474121094e-05,
+          "relative_change_float64": -0.004500724849755056
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009172757612230385,
+          "change_float64": -2.0682475138228407e-05,
+          "recorded_change_float32": -2.0682811737060547e-05,
+          "relative_change_float64": -0.0022496992357240453
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0014733747634928128,
+          "change_float64": -9.965517562599349e-05,
+          "recorded_change_float32": -9.965512435883284e-05,
+          "relative_change_float64": -0.06335237057332754
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010646132375723198,
+          "change_float64": -0.0001203376507642219,
+          "recorded_change_float32": -0.00012033805251121521,
+          "relative_change_float64": -0.011177075723813878
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 1.3507811323642852e-06,
+        "latent_rms_float64": 4.6259490647929145,
+        "realized_delta_rms_float64": 0.0011623020476642337,
+        "fraction_latents_changed": 0.014288194444444444,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -7.716748603026069e-05,
+        "pair": 5.1046346513206053e-05,
+        "total_from_combined_gradient": -1.5263150349664745e-05,
+        "used_gradient_objective": -7.716748603026069e-05,
+        "total_from_separate_gradients": -2.6121139517054637e-05
+      },
+      "mode_projection": {
+        "anchor": -7.716748603026069e-05,
+        "pair": 5.1046346513206053e-05,
+        "total_from_combined_gradient": -1.5263150349664745e-05,
+        "used_gradient_objective": -7.716748603026069e-05,
+        "total_from_separate_gradients": -2.6121139517054637e-05
+      },
+      "active_objective_change_float64": -2.0682475138228407e-05,
+      "precision_bridge": false
+    },
+    {
+      "probe_id": "b1_anchor_stop_gradient_denoiser_s0p00100",
+      "branch": 1,
+      "objective": "anchor",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.001,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009196149424176464,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009350170922787908,
+          "change_float64": 0.00015944017222714775,
+          "recorded_change_float32": 0.00015943963080644608,
+          "relative_change_float64": 0.017347932014809553
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009273160173482186,
+          "change_float64": 7.972008611357301e-05,
+          "recorded_change_float32": 7.972028106451035e-05,
+          "relative_change_float64": 0.008671409761304094
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0014676658577810347,
+          "change_float64": -0.00010536408133777152,
+          "recorded_change_float32": -0.00010536401532590389,
+          "relative_change_float64": -0.06698161218520438
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010740826031263221,
+          "change_float64": -2.5643995224198732e-05,
+          "recorded_change_float32": -2.56439670920372e-05,
+          "relative_change_float64": -0.002381838723472973
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 2.9902537470923817e-06,
+        "latent_rms_float64": 4.6259490647929145,
+        "realized_delta_rms_float64": 0.002417500381491116,
+        "fraction_latents_changed": 0.01032986111111111,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -7.617578251739587e-06,
+        "pair": 5.308624774436055e-06,
+        "total_from_combined_gradient": -1.299635623563944e-06,
+        "used_gradient_objective": -0.0003941723528937402,
+        "total_from_separate_gradients": -2.3089534773035325e-06
+      },
+      "mode_projection": {
+        "anchor": -0.0003941723528937402,
+        "pair": 0.0002968037870028084,
+        "total_from_combined_gradient": -9.653734803438674e-05,
+        "used_gradient_objective": -0.0003941723528937402,
+        "total_from_separate_gradients": -9.736856589093179e-05
+      },
+      "active_objective_change_float64": 7.972008611357301e-05,
+      "precision_bridge": false
+    },
+    {
+      "probe_id": "b1_anchor_stop_gradient_denoiser_s0p00025",
+      "branch": 1,
+      "objective": "anchor",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.00025,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009196149424176464,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009253162271765154,
+          "change_float64": 6.243152120439383e-05,
+          "recorded_change_float32": 6.24312087893486e-05,
+          "relative_change_float64": 0.006792878923211232
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.00922465584797081,
+          "change_float64": 3.121576060219691e-05,
+          "recorded_change_float32": 3.1215138733386993e-05,
+          "relative_change_float64": 0.0033954385198078363
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0012668069860703995,
+          "change_float64": -0.0003062229530484068,
+          "recorded_change_float32": -0.0003062229370698333,
+          "relative_change_float64": -0.19467077226765905
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.01049146283404121,
+          "change_float64": -0.00027500719244621073,
+          "recorded_change_float32": -0.0002750074490904808,
+          "relative_change_float64": -0.025542930205503245
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 2.9902537470923817e-06,
+        "latent_rms_float64": 4.6259490647929145,
+        "realized_delta_rms_float64": 0.0011575754813322103,
+        "fraction_latents_changed": 0.006059027777777778,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -7.827515512204286e-06,
+        "pair": 6.460908447802893e-06,
+        "total_from_combined_gradient": -2.876198885726211e-07,
+        "used_gradient_objective": -0.00017088604534665208,
+        "total_from_separate_gradients": -1.3666070644013928e-06
+      },
+      "mode_projection": {
+        "anchor": -0.00017088604534665208,
+        "pair": 0.00013026456770082184,
+        "total_from_combined_gradient": -4.031211567168125e-05,
+        "used_gradient_objective": -0.00017088604534665208,
+        "total_from_separate_gradients": -4.062147764583024e-05
+      },
+      "active_objective_change_float64": 3.121576060219691e-05,
+      "precision_bridge": false
+    },
+    {
+      "probe_id": "b1_combined_exact_current_step_s0p00100",
+      "branch": 1,
+      "objective": "combined",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.001,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009196149424176464,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00928626416787055,
+          "change_float64": 9.553341730978923e-05,
+          "recorded_change_float32": 9.553320705890656e-05,
+          "relative_change_float64": 0.01039453987964567
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009241206796023506,
+          "change_float64": 4.776670865489288e-05,
+          "recorded_change_float32": 4.776660352945328e-05,
+          "relative_change_float64": 0.005195738287403717
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.001416568725780008,
+          "change_float64": -0.00015646121333879833,
+          "recorded_change_float32": -0.00015646114479750395,
+          "relative_change_float64": -0.09946486678215816
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010657775521803513,
+          "change_float64": -0.00010869450468390697,
+          "recorded_change_float32": -0.0001086946576833725,
+          "relative_change_float64": -0.01009564921617756
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 1.2722748137565045e-06,
+        "latent_rms_float64": 4.6259490647929145,
+        "realized_delta_rms_float64": 0.004603270993945675,
+        "fraction_latents_changed": 0.06440972222222222,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -8.900162305591763e-05,
+        "pair": -0.00021824494627886715,
+        "total_from_combined_gradient": -0.0003139503950581046,
+        "used_gradient_objective": -0.0003139503950581046,
+        "total_from_separate_gradients": -0.0003072465693347848
+      },
+      "mode_projection": {
+        "anchor": -8.900162305591763e-05,
+        "pair": -0.00021824494627886715,
+        "total_from_combined_gradient": -0.0003139503950581046,
+        "used_gradient_objective": -0.0003139503950581046,
+        "total_from_separate_gradients": -0.0003072465693347848
+      },
+      "active_objective_change_float64": -0.00010869450468390697,
+      "precision_bridge": true
+    },
+    {
+      "probe_id": "b1_combined_exact_current_step_s0p00025",
+      "branch": 1,
+      "objective": "combined",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.00025,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009196149424176464,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009427711872011819,
+          "change_float64": 0.00023698112145105824,
+          "recorded_change_float32": 0.00023698154836893082,
+          "relative_change_float64": 0.025784796430533996
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.00931193064809414,
+          "change_float64": 0.00011849056072552738,
+          "recorded_change_float32": 0.00011849123984575272,
+          "relative_change_float64": 0.012888598783422633
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.001584843977709327,
+          "change_float64": 1.1814038590520718e-05,
+          "recorded_change_float32": 1.1814059689640999e-05,
+          "relative_change_float64": 0.0075103710976656135
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010896774625803468,
+          "change_float64": 0.00013030459931604767,
+          "recorded_change_float32": 0.00013030506670475006,
+          "relative_change_float64": 0.012102815407043943
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 1.2722748137565045e-06,
+        "latent_rms_float64": 4.6259490647929145,
+        "realized_delta_rms_float64": 0.0010824737991424341,
+        "fraction_latents_changed": 0.01890625,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -2.1644561867484313e-05,
+        "pair": -4.025491842374329e-05,
+        "total_from_combined_gradient": -6.278603944098737e-05,
+        "used_gradient_objective": -6.278603944098737e-05,
+        "total_from_separate_gradients": -6.18994802912276e-05
+      },
+      "mode_projection": {
+        "anchor": -2.1644561867484313e-05,
+        "pair": -4.025491842374329e-05,
+        "total_from_combined_gradient": -6.278603944098737e-05,
+        "used_gradient_objective": -6.278603944098737e-05,
+        "total_from_separate_gradients": -6.18994802912276e-05
+      },
+      "active_objective_change_float64": 0.00013030459931604767,
+      "precision_bridge": false
+    },
+    {
+      "probe_id": "b1_combined_stop_gradient_denoiser_s0p00100",
+      "branch": 1,
+      "objective": "combined",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.001,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009196149424176464,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009203382204600156,
+          "change_float64": 1.2651454039395299e-05,
+          "recorded_change_float32": 1.265108585357666e-05,
+          "relative_change_float64": 0.0013765449541238706
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009199765814388309,
+          "change_float64": 6.325727019695915e-06,
+          "recorded_change_float32": 6.32554292678833e-06,
+          "relative_change_float64": 0.0006880696409157228
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0015676323547525006,
+          "change_float64": -5.397584366305646e-06,
+          "recorded_change_float32": -5.397596396505833e-06,
+          "relative_change_float64": -0.0034313297109458407
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.01076739816914081,
+          "change_float64": 9.281426533898351e-07,
+          "recorded_change_float32": 9.275972843170166e-07,
+          "relative_change_float64": 8.620677446802283e-05
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 4.150630910325083e-06,
+        "latent_rms_float64": 4.6259490647929145,
+        "realized_delta_rms_float64": 0.0023403211678379387,
+        "fraction_latents_changed": 0.015434027777777777,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -6.675446317716549e-06,
+        "pair": -2.4430495733085422e-06,
+        "total_from_combined_gradient": -8.978174453222465e-06,
+        "used_gradient_objective": -0.0005141168124296325,
+        "total_from_separate_gradients": -9.118495891025091e-06
+      },
+      "mode_projection": {
+        "anchor": -8.192120341887765e-05,
+        "pair": -0.00043264934049513926,
+        "total_from_combined_gradient": -0.0005141168124296325,
+        "used_gradient_objective": -0.0005141168124296325,
+        "total_from_separate_gradients": -0.0005145705439140169
+      },
+      "active_objective_change_float64": 9.281426533898351e-07,
+      "precision_bridge": false
+    },
+    {
+      "probe_id": "b1_combined_stop_gradient_denoiser_s0p00025",
+      "branch": 1,
+      "objective": "combined",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.00025,
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009196149424176464,
+          "change_float64": 0.0,
+          "recorded_change_float32": 0.0,
+          "relative_change_float64": 0.0
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009192218985280222,
+          "change_float64": 1.488234719461759e-06,
+          "recorded_change_float32": 1.4882534742355347e-06,
+          "relative_change_float64": 0.00016192779005863578
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009194184204728343,
+          "change_float64": 7.441173597300121e-07,
+          "recorded_change_float32": 7.441267371177673e-07,
+          "relative_change_float64": 8.094003470504596e-05
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0014608976508677794,
+          "change_float64": -0.00011213228825102681,
+          "recorded_change_float32": -0.00011213228572160006,
+          "relative_change_float64": -0.07128426831713197
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010655081855596122,
+          "change_float64": -0.0001113881708912981,
+          "recorded_change_float32": -0.00011138804256916046,
+          "relative_change_float64": -0.010345839501458065
+        }
+      },
+      "correction": {
+        "gradient_rms_float64": 4.150630910325083e-06,
+        "latent_rms_float64": 4.6259490647929145,
+        "realized_delta_rms_float64": 0.0011486556425183271,
+        "fraction_latents_changed": 0.009010416666666667,
+        "native_updated_bytes_reconstructed": true
+      },
+      "full_reference_projection": {
+        "anchor": -3.7145225180168495e-06,
+        "pair": -1.3294471896685423e-06,
+        "total_from_combined_gradient": -4.727026674533619e-06,
+        "used_gradient_objective": -0.00023187389788792423,
+        "total_from_separate_gradients": -5.043969707685392e-06
+      },
+      "mode_projection": {
+        "anchor": -4.5543089456145935e-05,
+        "pair": -0.00018652098098925762,
+        "total_from_combined_gradient": -0.00023187389788792423,
+        "used_gradient_objective": -0.00023187389788792423,
+        "total_from_separate_gradients": -0.00023206407044540356
+      },
+      "active_objective_change_float64": -0.0001113881708912981,
+      "precision_bridge": false
+    }
+  ],
+  "all_joint_rows": [
+    {
+      "objective": "anchor",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.001,
+      "source_probe_ids": [
+        "b0_anchor_exact_current_step_s0p00100",
+        "b1_anchor_exact_current_step_s0p00100"
+      ],
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009166175519300315,
+          "change_float64": -2.9973904876148816e-05,
+          "recorded_change_float32": -2.997368574142456e-05,
+          "relative_change_float64": -0.0032593973296418666
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00924524169357984,
+          "change_float64": 5.451094301908016e-05,
+          "recorded_change_float32": 5.451031029224396e-05,
+          "relative_change_float64": 0.00593107822419392
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009205708606440079,
+          "change_float64": 1.2268519071465672e-05,
+          "recorded_change_float32": 1.2268312275409698e-05,
+          "relative_change_float64": 0.0013344862157009807
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.001664503832373849,
+          "change_float64": 9.147389325504275e-05,
+          "recorded_change_float32": 9.147392120212317e-05,
+          "relative_change_float64": 0.058151400033927825
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010870212438813927,
+          "change_float64": 0.00010374241232650669,
+          "recorded_change_float32": 0.00010374188423156738,
+          "relative_change_float64": 0.009635694157071217
+        }
+      },
+      "active_objective_change_float64": 1.2268519071465672e-05,
+      "derived_only": true
+    },
+    {
+      "objective": "anchor",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.00025,
+      "source_probe_ids": [
+        "b0_anchor_exact_current_step_s0p00025",
+        "b1_anchor_exact_current_step_s0p00025"
+      ],
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009231030238199057,
+          "change_float64": 3.488081402259341e-05,
+          "recorded_change_float32": 3.488175570964813e-05,
+          "relative_change_float64": 0.0037929803457621425
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009149365800284304,
+          "change_float64": -4.136495027645681e-05,
+          "recorded_change_float32": -4.1365623474121094e-05,
+          "relative_change_float64": -0.004500724849755056
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009190198019241681,
+          "change_float64": -3.242068126931702e-06,
+          "recorded_change_float32": -3.2419338822364807e-06,
+          "relative_change_float64": -0.000352650160997503
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0014573801239773782,
+          "change_float64": -0.0001156498151414281,
+          "recorded_change_float32": -0.00011564977467060089,
+          "relative_change_float64": -0.07352041576920898
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.01064757814321906,
+          "change_float64": -0.00011889188326836067,
+          "recorded_change_float32": -0.00011889170855283737,
+          "relative_change_float64": -0.01104279146051268
+        }
+      },
+      "active_objective_change_float64": -3.242068126931702e-06,
+      "derived_only": true
+    },
+    {
+      "objective": "anchor",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.001,
+      "source_probe_ids": [
+        "b0_anchor_stop_gradient_denoiser_s0p00100",
+        "b1_anchor_stop_gradient_denoiser_s0p00100"
+      ],
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009185395899925146,
+          "change_float64": -1.0753524251318203e-05,
+          "recorded_change_float32": -1.0753050446510315e-05,
+          "relative_change_float64": -0.001169350752723508
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009350170922787908,
+          "change_float64": 0.00015944017222714775,
+          "recorded_change_float32": 0.00015943963080644608,
+          "relative_change_float64": 0.017347932014809553
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009267783411356527,
+          "change_float64": 7.43433239879139e-05,
+          "recorded_change_float32": 7.434282451868057e-05,
+          "relative_change_float64": 0.00808656207920011
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0015065850690994303,
+          "change_float64": -6.644487001937591e-05,
+          "recorded_change_float32": -6.644485983997583e-05,
+          "relative_change_float64": -0.042240054284407025
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010774368480455957,
+          "change_float64": 7.898453968537347e-06,
+          "recorded_change_float32": 7.897615432739258e-06,
+          "relative_change_float64": 0.0007336159343875881
+        }
+      },
+      "active_objective_change_float64": 7.43433239879139e-05,
+      "derived_only": true
+    },
+    {
+      "objective": "anchor",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.00025,
+      "source_probe_ids": [
+        "b0_anchor_stop_gradient_denoiser_s0p00025",
+        "b1_anchor_stop_gradient_denoiser_s0p00025"
+      ],
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009174523969878263,
+          "change_float64": -2.1625454298200564e-05,
+          "recorded_change_float32": -2.162531018257141e-05,
+          "relative_change_float64": -0.0023515770895748966
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009253162271765154,
+          "change_float64": 6.243152120439383e-05,
+          "recorded_change_float32": 6.24312087893486e-05,
+          "relative_change_float64": 0.006792878923211232
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.00921384312082171,
+          "change_float64": 2.040303345309663e-05,
+          "recorded_change_float32": 2.0402483642101288e-05,
+          "relative_change_float64": 0.0022193034662976174
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0016044450930710122,
+          "change_float64": 3.141515395220593e-05,
+          "recorded_change_float32": 3.141514025628567e-05,
+          "relative_change_float64": 0.019971110003032866
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010818288213892722,
+          "change_float64": 5.18181874053017e-05,
+          "recorded_change_float32": 5.181785672903061e-05,
+          "relative_change_float64": 0.004812922645752948
+        }
+      },
+      "active_objective_change_float64": 2.040303345309663e-05,
+      "derived_only": true
+    },
+    {
+      "objective": "combined",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.001,
+      "source_probe_ids": [
+        "b0_combined_exact_current_step_s0p00100",
+        "b1_combined_exact_current_step_s0p00100"
+      ],
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009200608528554281,
+          "change_float64": 4.4591043778172135e-06,
+          "recorded_change_float32": 4.459172487258911e-06,
+          "relative_change_float64": 0.0004848882039796276
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.00928626416787055,
+          "change_float64": 9.553341730978923e-05,
+          "recorded_change_float32": 9.553320705890656e-05,
+          "relative_change_float64": 0.01039453987964567
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009243436348212414,
+          "change_float64": 4.999626084380149e-05,
+          "recorded_change_float32": 4.999618977308273e-05,
+          "relative_change_float64": 0.0054382538384618595
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0013555093107238672,
+          "change_float64": -0.00021752062839493908,
+          "recorded_change_float32": -0.00021752063184976578,
+          "relative_change_float64": -0.13828130220890245
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010598945658936283,
+          "change_float64": -0.0001675243675511376,
+          "recorded_change_float32": -0.00016752444207668304,
+          "relative_change_float64": -0.015559822963236658
+        }
+      },
+      "active_objective_change_float64": -0.0001675243675511376,
+      "derived_only": true
+    },
+    {
+      "objective": "combined",
+      "gradient_mode": "exact_current_step",
+      "step_size": 0.00025,
+      "source_probe_ids": [
+        "b0_combined_exact_current_step_s0p00025",
+        "b1_combined_exact_current_step_s0p00025"
+      ],
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009163775235003875,
+          "change_float64": -3.2374189172588996e-05,
+          "recorded_change_float32": -3.237370401620865e-05,
+          "relative_change_float64": -0.003520407039872331
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009427711872011819,
+          "change_float64": 0.00023698112145105824,
+          "recorded_change_float32": 0.00023698154836893082,
+          "relative_change_float64": 0.025784796430533996
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009295743553507846,
+          "change_float64": 0.00010230346613923288,
+          "recorded_change_float32": 0.00010230392217636108,
+          "relative_change_float64": 0.011127876525762526
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0015592913685744567,
+          "change_float64": -1.3738570544349514e-05,
+          "recorded_change_float32": -1.3738521374762058e-05,
+          "relative_change_float64": -0.008733826485238905
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010855034922082302,
+          "change_float64": 8.856489559488229e-05,
+          "recorded_change_float32": 8.856505155563354e-05,
+          "relative_change_float64": 0.008225991933939136
+        }
+      },
+      "active_objective_change_float64": 8.856489559488229e-05,
+      "derived_only": true
+    },
+    {
+      "objective": "combined",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.001,
+      "source_probe_ids": [
+        "b0_combined_stop_gradient_denoiser_s0p00100",
+        "b1_combined_stop_gradient_denoiser_s0p00100"
+      ],
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009102025739039198,
+          "change_float64": -9.412368513726614e-05,
+          "recorded_change_float32": -9.412411600351334e-05,
+          "relative_change_float64": -0.010235119156482675
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009203382204600156,
+          "change_float64": 1.2651454039395299e-05,
+          "recorded_change_float32": 1.265108585357666e-05,
+          "relative_change_float64": 0.0013765449541238706
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009152703971819677,
+          "change_float64": -4.073611554893629e-05,
+          "recorded_change_float32": -4.0736980736255646e-05,
+          "relative_change_float64": -0.004430998098840733
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.0016670166403765898,
+          "change_float64": 9.398670125778351e-05,
+          "recorded_change_float32": 9.398674592375755e-05,
+          "relative_change_float64": 0.05974883180572754
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010819720612196267,
+          "change_float64": 5.325058570884722e-05,
+          "recorded_change_float32": 5.3250230848789215e-05,
+          "relative_change_float64": 0.004945965165726651
+        }
+      },
+      "active_objective_change_float64": 5.325058570884722e-05,
+      "derived_only": true
+    },
+    {
+      "objective": "combined",
+      "gradient_mode": "stop_gradient_denoiser",
+      "step_size": 0.00025,
+      "source_probe_ids": [
+        "b0_combined_stop_gradient_denoiser_s0p00025",
+        "b1_combined_stop_gradient_denoiser_s0p00025"
+      ],
+      "losses": {
+        "anchor_a": {
+          "before_float64": 0.009196149424176464,
+          "after_float64": 0.009331514410354754,
+          "change_float64": 0.00013536498617829074,
+          "recorded_change_float32": 0.00013536587357521057,
+          "relative_change_float64": 0.014719746269282963
+        },
+        "anchor_b": {
+          "before_float64": 0.00919073075056076,
+          "after_float64": 0.009192218985280222,
+          "change_float64": 1.488234719461759e-06,
+          "recorded_change_float32": 1.4882534742355347e-06,
+          "relative_change_float64": 0.00016192779005863578
+        },
+        "anchor": {
+          "before_float64": 0.009193440087368613,
+          "after_float64": 0.009261866697817488,
+          "change_float64": 6.842661044887538e-05,
+          "recorded_change_float32": 6.842706352472305e-05,
+          "relative_change_float64": 0.0074429821479873315
+        },
+        "pair": {
+          "before_float64": 0.0015730299391188063,
+          "after_float64": 0.00146230466162394,
+          "change_float64": -0.00011072527749486616,
+          "recorded_change_float32": -0.00011072529014199972,
+          "relative_change_float64": -0.07038980933630112
+        },
+        "total": {
+          "before_float64": 0.01076647002648742,
+          "after_float64": 0.010724171359441429,
+          "change_float64": -4.2298667045991e-05,
+          "recorded_change_float32": -4.229787737131119e-05,
+          "relative_change_float64": -0.003928740519588025
+        }
+      },
+      "active_objective_change_float64": -4.2298667045991e-05,
+      "derived_only": true
+    }
+  ],
+  "limits": [
+    "Condition counts are descriptive and dependent; they are not estimated method success probabilities.",
+    "Exact names the saved computational graph, not a higher-precision ground-truth gradient.",
+    "The direct mode omits the denoiser Jacobian but retains decoder differentiation.",
+    "Nominal strengths are not equal realized doses after native quantization/backoff; preserve the per-probe realized RMS and changed fractions.",
+    "Both strength levels were specified before fresh outcomes, but their selection used a previously known state; this remains development diagnosis.",
+    "Direct latent support restricted to one camera does not establish unchanged later outputs in other cameras.",
+    "No camera-mask objective establishes requested robot motion, action accuracy or physical validity.",
+    "No fresh random scenes, final videos, holdout evaluations or new higher-precision model gradients are supplied by this study."
+  ],
+  "recommended_next_study": "Prespecify and test a bounded response-checked correction rule, then compare complete development rollouts and an independently checked action-sensitive measurement. Treat this as proposed future work, not a validated fix.",
+  "new_model_calls_by_this_script": 0,
+  "new_gpu_jobs": 0,
+  "holdout_consumed": false
+}

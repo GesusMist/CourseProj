@@ -1,0 +1,29 @@
+{
+  "decision_utc": "2026-11-28T11:22:10.324892+00:00",
+  "decision": "proceed_with_prespecified_exploratory_weight_study",
+  "control_audits": {
+    "precision_independent_verification.json": "d5741fa6980d911257a09dba740a3472195cea223e68ddc4b6dbb3d5ead40eb7",
+    "strict_sentinel_verification.json": "5031fd70c71a052e2c89ca8426d2453c0646472ea791cb8d3022a033e7f5763a",
+    "strict_process_repeat_verification.json": "9814f940d0b8cf17fd9f085acff6dce0253b92091345a094d242d751e1f76313",
+    "strict_zero_pair_verification.json": "3347c1e09b4872c395e6244db5fba753617443d405a8da0c30bc8f0f91b98521"
+  },
+  "prior_source_digest": "d352e859ba5885159bee6afd269c3f4aff6a4d68cdd4d5494c62bd2f3a36341e",
+  "integrated_source_digest": "9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59",
+  "prepared_patch_sha256": "6509664a2a7244014f134bfeb3a49822fe9bb41dc948df06ec9f57e31bea8d8f",
+  "numerical_formulation": "unchanged native BF16 current-step VJP and bounded correction; strict backend",
+  "local_loss_increases_retained": true,
+  "accurate_gradient_claim": false,
+  "scope": "three original development windows, two seeds, baseline18 + active zero6 + quarter6 pairs",
+  "pair_weights": [
+    0,
+    0.25,
+    1
+  ],
+  "additional_reserved_hours": 1.5,
+  "maximum_additional_estimated_su": 202.5,
+  "phase": 2,
+  "holdout_consumed": false,
+  "zero_matrix_must_pass_before_quarter": true,
+  "submitter_dispatch_added": true,
+  "integration_note": "First record-writing command used system Python3.6, whose subprocess lacks text=. All four audit-status assertions passed before that error; the reviewed patch applied. This rerun under the project interpreter rechecks every audit and confirms no active project jobs before any matrix submission."
+}

@@ -1,0 +1,46 @@
+{
+  "started_utc": "2026-11-30T15:05:20.399500+00:00",
+  "source_digest_before": "e59d43c130cbda2e0695bb4b9f4a329279c0911439cd2e194cd9f72481203439",
+  "gpu_inference": false,
+  "suites": [
+    {
+      "suite": "unit",
+      "command": [
+        "/scratch/user/shig/cs689_causal_guidance/env/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 112,
+      "elapsed_seconds": 194.4244785089977,
+      "log": "docs/environment/user_background_20261130/cpu_validation/unit.txt"
+    },
+    {
+      "suite": "integration",
+      "command": [
+        "/scratch/user/shig/cs689_causal_guidance/env/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/integration",
+        "-v"
+      ],
+      "exit_code": 1,
+      "tests": 165,
+      "elapsed_seconds": 47.18971452204278,
+      "log": "docs/environment/user_background_20261130/cpu_validation/integration.txt"
+    }
+  ],
+  "finished_utc": "2026-11-30T15:09:22.457816+00:00",
+  "source_digest_after": "e59d43c130cbda2e0695bb4b9f4a329279c0911439cd2e194cd9f72481203439",
+  "sources_unchanged": true,
+  "total_tests": 277,
+  "status": "failed"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "generated",
+  "source_results_sha256": "e72edd3f2c2c556bd874eda01add1d49cb666bd10c17446bc30c88d17ed53c07",
+  "script_sha256": "a907c25925ba84f100b851c8ed32fd9f79cb31ea099aacecf9d4a0880ee900f1",
+  "files": {
+    "mask_robustness.pdf": "686895ae0bc4c68af313f3dc0452e046dd1f80c20a80b76926d32178808197e8",
+    "mask_robustness.png": "113d1a221bdc5aafc029395408feb98bd31c693d7feac1e5dd31353870c2bcb2",
+    "mask_robustness.svg": "4bc0423793cceac85e8a6a27c3c19bb5be8da0565cf7501ee33b6e4d8200cbf8",
+    "mask_support.pdf": "662542d370f4bc2c1756f183bc44fb3c79d4b8b3b6f73a1d2ce028b515e0acd3",
+    "mask_support.png": "d4347f2130dbd48a19fd09debaf816bc787ace697e715e312f7a5b2655d70a12",
+    "mask_support.svg": "8fedc0c34a05dd505b6468ef0229910ef5063fbe00a42162b6f7147a417bd6cb"
+  },
+  "visual_review": "passed_png_review_by_root",
+  "note": "Static scientific plots, no confidence intervals or new model measurements.",
+  "visual_review_scope": "Both PNGs inspected; mask-robustness legend revised and inspected again to avoid covering points. PDF/SVG not rendered separately."
+}

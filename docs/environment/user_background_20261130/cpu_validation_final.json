@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "finished_utc": "2026-11-30T15:11:11.387327+00:00",
+  "source_digest": "e59d43c130cbda2e0695bb4b9f4a329279c0911439cd2e194cd9f72481203439",
+  "total_tests": 277,
+  "unit": {
+    "suite": "unit",
+    "command": [
+      "/scratch/user/shig/cs689_causal_guidance/env/bin/python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests/unit",
+      "-v"
+    ],
+    "exit_code": 0,
+    "tests": 112,
+    "elapsed_seconds": 194.4244785089977,
+    "log": "docs/environment/user_background_20261130/cpu_validation/unit.txt"
+  },
+  "integration": {
+    "exit_code": 0,
+    "tests": 165,
+    "elapsed_seconds": 34.23940612003207,
+    "command": [
+      "/scratch/user/shig/cs689_causal_guidance/env/bin/python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests/integration",
+      "-v"
+    ],
+    "log": "docs/environment/user_background_20261130/cpu_validation/integration_retry.txt"
+  },
+  "previous_attempt_preserved": "cpu_validation/validation.json",
+  "correction": "Added the new user_background Slurm file to the synthetic submission fixture. No implementation, tolerance, tested behavior, or model source changed. The original112unit tests already passed on identical production source.",
+  "test_fixture_sha256": "5661f6e957b6599591ea01fb9d842d856d7873d6f3da4efbf2c3666a909549a4"
+}

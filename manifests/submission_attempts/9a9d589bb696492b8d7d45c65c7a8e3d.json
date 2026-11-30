@@ -1,0 +1,27 @@
+{
+  "attempt_id": "9a9d589bb696492b8d7d45c65c7a8e3d",
+  "candidate_job_id": "3285913",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--account=142684264336",
+    "--time=00:30:00",
+    "--export=ALL",
+    "--mem=24G",
+    "--cpus-per-task=4",
+    "--gres=gpu:a100:1",
+    "slurm/strict_pilot.sbatch"
+  ],
+  "config": "configs/milestone2/strict_zero_pair_20261128.yaml",
+  "job_id": "3285913",
+  "name": "cs689-strict-pilot",
+  "reserved_gpu_hours": 0.5,
+  "resolution": "accepted",
+  "returncode": 0,
+  "started_utc": "2026-11-28T11:16:29.457666+00:00",
+  "status": "resolved",
+  "stderr": "",
+  "stdout": "3285913\n",
+  "submission_key": "01fb51f42d1c1e99ac37c72c2eb40471327e916f62f7ca362734c9a5e1e657c9",
+  "updated_utc": "2026-11-28T11:16:31.691758+00:00"
+}

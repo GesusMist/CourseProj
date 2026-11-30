@@ -1,0 +1,297 @@
+{
+  "kind": "actual_browser_synthetic_editor_test",
+  "created_utc": "2026-11-30T13:51:06.276418+00:00",
+  "html_sha256": "ac6e0680f99c188429999448025f5d2996a26750f287eacd0930d9fd1d90ad5c",
+  "script_sha256": "b2b8e75b398a8c2ab7d2880a3697c55456dd9f35eb6f1ec964dcba17f189262d",
+  "synthetic_only": true,
+  "human_annotations_created": false,
+  "project_environment_modified": false,
+  "gpu_requested": false,
+  "checks": [
+    {
+      "label": "file:// opens first case camera1",
+      "passed": true
+    },
+    {
+      "label": "blank export retains30 unreviewed empty tasks",
+      "passed": true
+    },
+    {
+      "label": "previous-mask overlay never copies pixels",
+      "passed": true
+    },
+    {
+      "label": "pixel-center rectangle exact at100% zoom",
+      "passed": true
+    },
+    {
+      "label": "pixel-center rectangle exact at200% zoom",
+      "passed": true
+    },
+    {
+      "label": "pixel-center rectangle exact at400% zoom",
+      "passed": true
+    },
+    {
+      "label": "separate rectangles form exact union",
+      "passed": true
+    },
+    {
+      "label": "undo restores exact first raster",
+      "passed": true
+    },
+    {
+      "label": "redo restores exact union",
+      "passed": true
+    },
+    {
+      "label": "erase rectangle removes only selected native pixels",
+      "passed": true
+    },
+    {
+      "label": "camera isolation retains camera1 and opens blank camera0",
+      "passed": true
+    },
+    {
+      "label": "camera0 drawing and notes leave camera1 unchanged",
+      "passed": true
+    },
+    {
+      "label": "case isolation retains previous case annotations",
+      "passed": true
+    },
+    {
+      "label": "unfinished polygon blocks case navigation",
+      "passed": true
+    },
+    {
+      "label": "unfinished polygon blocks export",
+      "passed": true
+    },
+    {
+      "label": "cancel polygon leaves native raster unchanged",
+      "passed": true
+    },
+    {
+      "label": "interrupted brush autosave serializes pre-stroke valid state",
+      "passed": true
+    },
+    {
+      "label": "pointercancel restores exact pre-brush raster",
+      "passed": true
+    },
+    {
+      "label": "finished polygon uses exact native pixel centers",
+      "passed": true
+    },
+    {
+      "label": "explicit synthetic reviewed transition records confirmation",
+      "passed": true
+    },
+    {
+      "label": "editing reviewed region resets draft and review metadata",
+      "passed": true
+    },
+    {
+      "label": "autosave restore retains exact tasks/preferences/notes",
+      "passed": true
+    },
+    {
+      "label": "restored annotations require import replacement confirmation",
+      "passed": true
+    },
+    {
+      "label": "declining replacement preserves restored work",
+      "passed": true
+    },
+    {
+      "label": "fresh-browser import/export preserves every field except export timestamp",
+      "passed": true
+    },
+    {
+      "label": "malformed wrong_pack rejected atomically",
+      "passed": true
+    },
+    {
+      "label": "malformed short_rle rejected atomically",
+      "passed": true
+    },
+    {
+      "label": "malformed wrong_image rejected atomically",
+      "passed": true
+    },
+    {
+      "label": "malformed missing_task rejected atomically",
+      "passed": true
+    },
+    {
+      "label": "malformed duplicate_key rejected atomically",
+      "passed": true
+    },
+    {
+      "label": "malformed broken_json rejected atomically",
+      "passed": true
+    },
+    {
+      "label": "no browser JavaScript exceptions",
+      "passed": true
+    },
+    {
+      "label": "offline file:// editor makes no external requests",
+      "passed": true
+    },
+    {
+      "label": "tested HTML remained unchanged",
+      "passed": true
+    }
+  ],
+  "downloads": [
+    {
+      "label": "blank",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/01_blank.json",
+      "sha256": "c1f66753fb8372bd98b84301f8499e285d2cba7fae411ad1fc612149453c4701"
+    },
+    {
+      "label": "old_overlay",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/02_old_overlay.json",
+      "sha256": "e4765bbea57e6fe0ac3da54fe9c6a9cb22e19a236a9ac5877ff54a3519dffe88"
+    },
+    {
+      "label": "rectangle_zoom1",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/03_rectangle_zoom1.json",
+      "sha256": "f3773a037a9081cbcd3cc5634545a257b37d040c30cf78da4acfbbfd06556abd"
+    },
+    {
+      "label": "rectangle_zoom2",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/04_rectangle_zoom2.json",
+      "sha256": "39b82cb7d1a12c4bcdf12f251147c01203f86c9aeb687262f75eca9972b0d495"
+    },
+    {
+      "label": "rectangle_zoom4",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/05_rectangle_zoom4.json",
+      "sha256": "0536c24fdde17e1ad8d6ccabaa4037fd3eda29a4981fffa72d2d1a443dd3d3c8"
+    },
+    {
+      "label": "two_regions",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/06_two_regions.json",
+      "sha256": "67c3b9c6951826bd682a32f00f657c7c1b6c0e68b0907c34fe89a4ad3c5e2894"
+    },
+    {
+      "label": "undo",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/07_undo.json",
+      "sha256": "c2ed21b18d40256899e7306367df1c3a02b9795e23d01d209c0158c4561eae1e"
+    },
+    {
+      "label": "redo",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/08_redo.json",
+      "sha256": "01059042d51e3ef8c7f9285e3c68372d642e7b1e0539db245cdc4556674eece5"
+    },
+    {
+      "label": "erased",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/09_erased.json",
+      "sha256": "0edfde5c9f45959ebc5e1e6b8ccf03efafaadbdf555fde022af2b4fdce105c1d"
+    },
+    {
+      "label": "other_camera_blank",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/10_other_camera_blank.json",
+      "sha256": "5fb8074f585c20faecaaf9147f53de454ba2fe1508dd4330c855f0b6322ad9ba"
+    },
+    {
+      "label": "camera0_drawn",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/11_camera0_drawn.json",
+      "sha256": "24f7bdb423fe14c2cd10e5dfc01232a881814fc345d88a4d48114756750e0671"
+    },
+    {
+      "label": "second_case_blank",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/12_second_case_blank.json",
+      "sha256": "fda2e765a974d5dc7ed8f0798edc4be6c78ebc7e2c83a3ca55db82fa05cd894b"
+    },
+    {
+      "label": "cancel_polygon",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/13_cancel_polygon.json",
+      "sha256": "b7e7992d2e5d04015a2f518b3f2284c9cae15bc0a54bd57a53c1e1b7a2e6c6cf"
+    },
+    {
+      "label": "cancel_brush",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/14_cancel_brush.json",
+      "sha256": "49fae97e8dc0a660650e4fddb4b59776abf57dbc3f64272b60ad9d2023961ba7"
+    },
+    {
+      "label": "finished_polygon",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/15_finished_polygon.json",
+      "sha256": "e09ea3fd09741629bed7c0e01ad74a5d1b0e78b170c36851b0c5cfb5607bc24d"
+    },
+    {
+      "label": "marked_reviewed",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/16_marked_reviewed.json",
+      "sha256": "3ebd9d9582dd7138a28463bf4da561beacdf14f1061aa484ec2f4250762e804c"
+    },
+    {
+      "label": "reviewed_then_edited",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/17_reviewed_then_edited.json",
+      "sha256": "e0e76d34d67af5c1deba95a492e7f623519e67b6fab7f98794897f6ca37edb40"
+    },
+    {
+      "label": "DRAWN_SYNTHETIC_RETURN",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/18_DRAWN_SYNTHETIC_RETURN.json",
+      "sha256": "05f8b62a1730adf9d1f4519176df3de9a687ad828c70b4f9d540abb4b414a02d"
+    },
+    {
+      "label": "restored",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/19_restored.json",
+      "sha256": "c8b6c7443fc0b91c6a14b60b846b0c1cb00df33462b621a520b47effa4d64471"
+    },
+    {
+      "label": "declined_replace",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/20_declined_replace.json",
+      "sha256": "11c58488919fda12408f2795c0c1034184bc3b25c9e4d69c28b898c868146f0c"
+    },
+    {
+      "label": "ROUNDTRIP_SYNTHETIC_RETURN",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/21_ROUNDTRIP_SYNTHETIC_RETURN.json",
+      "sha256": "48f90e074e72db7f8442496d5de342bc232af996eeb5c0c47b8a0548dbdea169"
+    },
+    {
+      "label": "after_rejected_wrong_pack",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/22_after_rejected_wrong_pack.json",
+      "sha256": "ef91b59d54869886d7418e380199eaf878ad8d123011d01e214e2c017b5b0d90"
+    },
+    {
+      "label": "after_rejected_short_rle",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/23_after_rejected_short_rle.json",
+      "sha256": "2094397fb42e05304585b20e85d079dcb474bf3d317d5500bbfe93d0c689c59f"
+    },
+    {
+      "label": "after_rejected_wrong_image",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/24_after_rejected_wrong_image.json",
+      "sha256": "859a5055506e0e8e3d877dbcef277463a6e36f68354f1a8f7237559375c0f34f"
+    },
+    {
+      "label": "after_rejected_missing_task",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/25_after_rejected_missing_task.json",
+      "sha256": "bf63524f45d49e7aa11e315e818ad16cba048eacd1efac344813584e3dfd59e2"
+    },
+    {
+      "label": "after_rejected_duplicate_key",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/26_after_rejected_duplicate_key.json",
+      "sha256": "d7f85bc35da0cdd25acb5cc135992445c4bea3d05899b91813288714443a37c8"
+    },
+    {
+      "label": "after_rejected_broken_json",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v2/27_after_rejected_broken_json.json",
+      "sha256": "6ba103c669d7500b80db1f750d1ad2a161c3ad27e8399e461403f64b4a600a7b"
+    }
+  ],
+  "page_errors": [],
+  "external_requests": [],
+  "browser_version": "159.0.8154.6",
+  "status": "passed",
+  "final_synthetic_return": "/tmp/cs689-browser-test-loig3udy/editor_v2/18_DRAWN_SYNTHETIC_RETURN.json",
+  "roundtrip_synthetic_return": "/tmp/cs689-browser-test-loig3udy/editor_v2/21_ROUNDTRIP_SYNTHETIC_RETURN.json",
+  "checks_passed": 34,
+  "dialogs": [
+    "Import replaces the current selections in this browser. Download your current review first if you want to keep it. Continue importing?"
+  ],
+  "html_bytes": 3059192,
+  "finished_utc": "2026-11-30T13:51:11.558150+00:00"
+}

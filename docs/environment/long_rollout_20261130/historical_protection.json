@@ -1,0 +1,75 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-30T10:38:36.776925+00:00",
+  "files": [
+    {
+      "path": "src/causal_guidance/sampling/guided.py",
+      "prior_sha256": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+      "current_sha256": "a0726618fd15ec0c4ceb68a3a5199a01743d3313407d7622c5676f17e149da10",
+      "unchanged": false,
+      "intentional_change": "Optional separate second-branch condition/history, preserving default numerical path"
+    },
+    {
+      "path": "src/causal_guidance/sampling/scheduler_adapter.py",
+      "prior_sha256": "cfac5a2fe573362d4b342acc20c56bf181d398dfd5655278f7a43aaead31c91b",
+      "current_sha256": "cfac5a2fe573362d4b342acc20c56bf181d398dfd5655278f7a43aaead31c91b",
+      "unchanged": true,
+      "intentional_change": null
+    },
+    {
+      "path": "src/causal_guidance/sampling/paired.py",
+      "prior_sha256": "c00fa3cc2df5d532b971e12c4165afbaa726f1e4289057fd6f0335cdb7ec4e82",
+      "current_sha256": "c00fa3cc2df5d532b971e12c4165afbaa726f1e4289057fd6f0335cdb7ec4e82",
+      "unchanged": true,
+      "intentional_change": null
+    },
+    {
+      "path": "src/causal_guidance/measurements/losses.py",
+      "prior_sha256": "c69a03719b1022ee3fb3ffe9fa3b59b3834262580eb9e0ac3268b2752e3cb5bf",
+      "current_sha256": "c69a03719b1022ee3fb3ffe9fa3b59b3834262580eb9e0ac3268b2752e3cb5bf",
+      "unchanged": true,
+      "intentional_change": null
+    },
+    {
+      "path": "src/causal_guidance/backbone/ctrl_world_adapter.py",
+      "prior_sha256": "b522c46224cc7b61027bd0c65bf76435bdb0b514dff6df3efe29b712403d349a",
+      "current_sha256": "b522c46224cc7b61027bd0c65bf76435bdb0b514dff6df3efe29b712403d349a",
+      "unchanged": true,
+      "intentional_change": null
+    },
+    {
+      "path": "reports/milestone2/main.pdf",
+      "prior_sha256": "7974a902a1acab840fbb2cde04826907c562f9a31b580ea8cde09c039bdf13b8",
+      "current_sha256": "7974a902a1acab840fbb2cde04826907c562f9a31b580ea8cde09c039bdf13b8",
+      "unchanged": true,
+      "intentional_change": null
+    },
+    {
+      "path": "reports/milestone2/main.tex",
+      "prior_sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1",
+      "current_sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1",
+      "unchanged": true,
+      "intentional_change": null
+    }
+  ],
+  "prior_archives": [
+    {
+      "path": "artifacts/CS689Zhengzhong_20261128.zip",
+      "recorded_sha256": "45a1049cd4dd738ef38bb650cbfbc17b62186d061b7d93c6dd372e60c65e1f44",
+      "bytes": 3413990084,
+      "basis": "Previous member/hash verification retained; current size checked; oldarchive notmodified/rehashed."
+    },
+    {
+      "path": "artifacts/CS689Zhengzhong_further_study_20261128.zip",
+      "recorded_sha256": "e5b13129fb5d086731343f77a72f6e2b0341a6a7b16219d3ac92298e02bedaf0",
+      "bytes": 818217434,
+      "basis": "Previous member/hash verification retained; current size checked; oldarchive notmodified/rehashed."
+    },
+    {
+      "path": "artifacts/CS689Zhengzhong_research_update_20261129.zip",
+      "recorded_sha256": "66a78d052672030d54821260670485e024dc1d13bfd3ad6b6b63ee88c28472fb",
+      "bytes": 67461421,
+      "basis": "Previous member/hash verification retained; current size checked; oldarchive notmodified/rehashed."
+    }
+  ]
+}

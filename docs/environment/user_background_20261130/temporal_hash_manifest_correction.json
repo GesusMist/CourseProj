@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-11-30T15:13:50.476544+00:00",
+  "issue": "Original hash manifest included its own newly opened empty file. Every nonself data entry remained valid.",
+  "old_manifest": "results/analysis/user_background_20261130/temporal_diagnostic/output_hashes.json",
+  "old_manifest_sha256": "c236f3dcc9bb5ca6a0b9d4415324849f325a4b5bed1e5012b44475f8f8e60240",
+  "old_manifest_preserved": true,
+  "replacement_manifest": "results/analysis/user_background_20261130/temporal_diagnostic/output_hashes_v2.json",
+  "replacement_manifest_sha256": "d315efc1110263838ee99133701b0e6fa3202b89945fe75598c46656cc44475b",
+  "replacement_policy": "Only finalized data artifacts; exclude all hash-manifest filenames.",
+  "data_artifacts_changed": false,
+  "summary_sha256": "8e1fff9dcb8438713342aa4ec2af53e7c789f03950c49df8df1c0b69e3f3978d",
+  "valid_data_entries": 5
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "date_local": "2026-11-29",
+  "reviewer": "root_assistant",
+  "files": {
+    "local_response_comparison.png": "449c5207989eec06ae6383562ba130fcf553a9d2cec9c6f5a1f926b55d5ebe3a",
+    "local_response_comparison.pdf": "d78c64b384b732c3ac86866063cf6c28a71ac7a63b2ff0e87f206582d1ec3d32",
+    "local_response_comparison.svg": "6bddd4a4c6c37a2266dfe2381a36490a2b9cf834806b27c1014b9ce603b51176"
+  },
+  "visually_inspected": [
+    "local_response_comparison.png"
+  ],
+  "checks": [
+    "All eight recombined condition outcomes retained across active-objective panels",
+    "Anchoring component shown separately for combined objective",
+    "Signs and three-decimal labels match recorded FP32 percentages",
+    "Realized-dose and one-state scope limits visible",
+    "Titles, ticks, labels and legend readable without overlaps"
+  ],
+  "scope": "PNG scientific figure review; PDF/SVG hashes recorded but not separately rendered. No human output-quality rating."
+}

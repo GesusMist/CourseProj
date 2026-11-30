@@ -86,3 +86,128 @@ Official operational references checked October31,2026 are recorded in the earli
 snapshot: FASTER batch, Anaconda, WebProxy and AMS accounting documentation. Current
 measured allocation time is in `docs/environment/job_accounting.json`; documented
 SU rates are not actual billed charges.
+
+## November 28 strict continuation and later review
+
+Read `docs/further_study_findings_20261128.md` for the current study, and
+`docs/environment/further_study_20261128/job_accounting.json` for its allocation
+costs. The local reservation cap is now fourteen hours under the user's existing
+approximately 9,000-SU authorization. Earlier reservations remain counted.
+The current model jobs use `scripts/submit_further_study.py`, which checks the
+live account balance/rate, cumulative reservations, active jobs, duplicate keys,
+and submission-pinned source/configuration. Existing completed campaigns should
+not be resubmitted.
+
+The initial controls and the weight matrix deliberately have separate frozen
+source snapshots. The weight matrix reuses the original cached inputs, passes an
+exact numerical comparison with the earlier sentinel, and keeps sampler/model
+code unchanged. Run records and their source archives preserve executed code;
+current workspace files alone are not a substitute for those archives.
+
+The new evidence collectors are deliberately separate from the historical
+`scripts/collect_evidence.py`. That historical collector rewrites the full ledger
+and does not understand fixed-state diagnostic audits. Use the saved dated
+accounting and independent auditors for this continuation. For a newly completed
+and independently audited job, `record_completed_job.py` in the dated evidence
+folder appends its verified record and updates the study-specific accounting.
+It does not regenerate unrelated historical entries.
+
+All following audits run on CPU and do not generate model predictions. Activate
+the project environment first and use new output paths for a recheck. The stored
+audit files remain evidence of the original checks. For the completed precision
+experiment:
+
+```bash
+python docs/environment/further_study_20261128/verify_precision.py \
+  --run results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477 \
+  --output /tmp/cs689_precision_recheck.json
+```
+
+For the complete-rollout reproducibility and active zero-pair controls:
+
+```bash
+python docs/environment/further_study_20261128/verify_strict_rollouts.py \
+  --sentinel results/milestone2/strict_pilot_69ffb77c1783aa0cb137 \
+  --repeat results/milestone2/strict_pilot_2a197612988f373dfe65 \
+  --zero-pair results/milestone2/strict_pilot_efb282fa943d192ae73d \
+  --output /tmp/cs689_strict_controls_recheck.json
+```
+
+The complete three-campaign weight study is independently verified. Its saved
+final audit supplies every case/seed metric and the two plotted comparisons.
+The dated `plot_weight_study.py` and `build_video_review.py` consume that complete
+passing audit; they refuse partial study results. The local review page uses
+relative video links and requires no network or model environment after extraction.
+
+Recheck the complete matrix, including the sentinel bridge and all six zero-pair
+recoveries, without resubmitting model jobs:
+
+```bash
+python docs/environment/further_study_20261128/verify_strict_matrix.py \
+  --sentinel results/milestone2/strict_pilot_69ffb77c1783aa0cb137 \
+  --baseline results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4 \
+  --zero results/milestone2/strict_pilot_ae80e85d52b99f4c4b9d \
+  --quarter results/milestone2/strict_pilot_d50b0002ee26201b1656 \
+  --output /tmp/cs689_weight_matrix_recheck.json
+```
+
+For download, extract the original `CS689Zhengzhong_20261128.zip`, then overlay
+`CS689Zhengzhong_further_study_20261128.zip` into the same parent directory. Both
+use the `CS689Zhengzhong/` root. The new update also includes the earlier strict
+November 28 diagnostic supplement, so the old 32 MB update is unnecessary.
+Keep the relative `docs/` and `results/` paths intact when opening
+`docs/environment/further_study_20261128/video_review.html`. Reading videos and
+figures needs no inference or GPU allocation. Absolute execution paths in audit
+scripts preserve provenance and must be relocated explicitly in another workspace.
+
+
+## November 29 research continuation
+
+The completed gradient-mode run is
+`gradient_modes_20261129_c4ce4a6de443a721fcea` (job 3287175). Current production
+source is pinned by the 255-test record under
+`docs/environment/gradient_modes_20261129/cpu_validation/`. No model job is active.
+Run the independent CPU auditor in the activated environment, with a new output
+path rather than overwriting the stored audit:
+
+```bash
+python docs/environment/gradient_modes_20261129/verify_gradient_modes.py \
+  --run results/milestone2/gradient_modes_20261129_c4ce4a6de443a721fcea \
+  --output /tmp/cs689_gradient_modes_recheck.json
+```
+
+The offline mask-sensitivity scripts were executed earlier on source `9eee3268…`,
+while the new diagnostic uses `cc6f511e…`. Those offline scripts intentionally
+check their original source epoch. Use a separate original-plus-November-28-update
+workspace and copy the dated offline evidence/scripts there for an exact recheck;
+retain the November 28 archive integrity JSON. Never overwrite current sources to
+satisfy an older audit. Native run source snapshots remain authoritative.
+
+The new research ZIP supplements the original full project ZIP and the November
+28 further-study update. Extract these in that order into a new parent directory,
+then apply the November 29 research update. It contains no completed slide deck.
+Reexecution needs the existing pinned environment/model assets; reading the saved
+figures, CSVs and findings needs no GPU. The historical generic ledger collector
+still must not overwrite the appended diagnostic entries.
+
+## November 30 longer-video pilot
+
+The completed genuine five-second run is
+`results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6`. Source digest
+`5a7912fa426739de9c2ca6615b6d5d40dbe44731a9ddc1bdb6c50e4b50dfa642` passed
+268 CPU tests. Its `source_snapshot.tar.gz` contains the exact executed code and
+configuration. Earlier project archives predate this extension.
+
+Recheck saved artifacts without a model allocation using a fresh output path:
+
+```bash
+python -B docs/environment/long_rollout_20261130/verify_long_rollout.py \
+  --run results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6 \
+  --output /tmp/cs689_long_rollout_recheck.json
+```
+
+Use `scripts/run_long_rollout.py --config configs/milestone2/long_rollout_20261130.yaml
+--plan` only for a read-only feasibility/provenance check. A fresh GPU run still
+requires its own preflight and versioned submission; the existing exact submission
+is complete and duplicate-protected. The final protocol/holdout remains untouched.
+The standalone video review is for inspection; it does not contain all native arrays.

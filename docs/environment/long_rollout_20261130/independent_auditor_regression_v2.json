@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-11-30T10:44:20.292716+00:00",
+  "status": "passed",
+  "checks": 341,
+  "exact_array_checks": 45,
+  "problems": [],
+  "script_sha256": "69121acd4e414ba08758447d2c7241de9a1d134c43b582fa6023cb83601ab335",
+  "fixture_script": "/tmp/run_cs689_long_audit_fixture.py",
+  "fixture_script_sha256": "1004b7e4dfd180457d88690ff0057362a119d0008b64064379999625cd7ea362",
+  "fixture_root": "/tmp/cs689_long_auditor_fixture_ir70hdi0",
+  "fixture_basis": "Three historical first chunks adapted to new schema in /tmp; extra activity-only synthetic skipped-update fixtures. Not new model generations.",
+  "production_source_changed": false,
+  "new_model_calls": 0,
+  "new_run_outcomes_read": false
+}

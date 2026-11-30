@@ -1,0 +1,13 @@
+measurement,mask_version,view_scope,method,metric,value,anchoring_reference,absolute_change,relative_percent_change,units_lower,units_higher
+Historical mask / original camera,historical,historical_preferred,M2_full,drift_mean,0.008330767664303403,0.007839588921056533,0.0004911787432468704,6.265363505573641,0,6
+Historical mask / original camera,historical,historical_preferred,M2_full,pair_gap,0.0028890123634337252,0.0015558765340361255,0.0013331358293975997,85.68390873145246,0,6
+Historical mask / original camera,historical,historical_preferred,M2_pair_quarter,drift_mean,0.007914744259741516,0.007839588921056533,7.51553386849832e-05,0.9586642799997043,1,5
+Historical mask / original camera,historical,historical_preferred,M2_pair_quarter,pair_gap,0.0020155475851737436,0.0015558765340361255,0.00045967105113761805,29.544185613827445,1,5
+Your mask / preferred camera,user,user_preferred,M2_full,drift_mean,0.02661162059971499,0.02659271183390612,1.8908765808869216e-05,0.07110506791097644,1,5
+Your mask / preferred camera,user,user_preferred,M2_full,pair_gap,0.0032109032447898683,0.0030671077882722746,0.00014379545651759364,4.688307892778517,0,6
+Your mask / preferred camera,user,user_preferred,M2_pair_quarter,drift_mean,0.026590734575292086,0.02659271183390612,-1.977258614033195e-06,-0.0074353402781289855,2,4
+Your mask / preferred camera,user,user_preferred,M2_pair_quarter,pair_gap,0.0031040542981415845,0.0030671077882722746,3.694650986930991e-05,1.204604220646649,2,4
+Your masks / equal camera mean,user,both_external_equal,M2_full,drift_mean,0.028335862913484628,0.02832507953522422,1.0783378260409426e-05,0.03807007230818025,2,4
+Your masks / equal camera mean,user,both_external_equal,M2_full,pair_gap,0.003681199598919695,0.0035892274516941196,9.197214722557554e-05,2.562449676522021,1,5
+Your masks / equal camera mean,user,both_external_equal,M2_pair_quarter,drift_mean,0.028327044118530254,0.02832507953522422,1.96458330603555e-06,0.0069358439173752475,3,3
+Your masks / equal camera mean,user,both_external_equal,M2_pair_quarter,pair_gap,0.003593016417278805,0.0035892274516941196,3.788965584685354e-06,0.10556493383825419,3,3

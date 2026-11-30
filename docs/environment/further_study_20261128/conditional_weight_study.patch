@@ -1,0 +1,467 @@
+--- a/scripts/run_strict_pilot.py
++++ b/scripts/run_strict_pilot.py
+@@ -35,27 +35,39 @@
+ PROVENANCE_SHA = '1e738e746de3894ac1585f1ca9e8021b4e7ba71fea877eee88053835bf27c6e1'
+ COHORT = 'annotations/validated_review/cohort.json'
+ ROLES = ('sentinel', 'process_repeat', 'zero_pair')
++WEIGHT_POLICY = 'strict_weight_study_20261128'
++WEIGHT_ROLES = {'weight_baseline': 1.0, 'weight_zero_pair': 0.0, 'weight_quarter': 0.25}
++WEIGHT_CASES = ['official_899_start8', 'official_1799_start23', 'official_18599_start14']
++WEIGHT_MANIFEST = 'configs/milestone2/strict_weight_cache_20261128.json'
++WEIGHT_MANIFEST_SHA = '6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655'
+ 
+ 
+ def validate_configuration(config):
+     role = config.get('control_role')
+-    if role not in ROLES:
++    weight_study = role in WEIGHT_ROLES
++    if role not in ROLES and not weight_study:
+         raise ValueError('Unknown strict rollout control role')
+     required = dict(active_phase=2, split='dev', stage='pilot', experiment='locality_pilot',
+-        budget_policy=POLICY, numerical_mode='strict_deterministic', cublas_workspace_config=':4096:8',
+-        case_ids=[CASE], seeds=[0], cohort=COHORT, reference_campaign=REFERENCE,
+-        reference_inputs_sha256=INPUT_SHA, reference_run_sha256=RUN_SHA,
+-        reference_provenance_sha256=PROVENANCE_SHA, phase2_gpu_hours_cap=14.0,
++        budget_policy=WEIGHT_POLICY if weight_study else POLICY,
++        numerical_mode='strict_deterministic', cublas_workspace_config=':4096:8',
++        case_ids=WEIGHT_CASES if weight_study else [CASE], seeds=[0, 1] if weight_study else [0],
++        cohort=COHORT, reference_campaign=REFERENCE, reference_run_sha256=RUN_SHA,
++        phase2_gpu_hours_cap=14.0,
+         host_memory='24G', gpu_type='a100', cleanup_reserve_seconds=90,
+         submission_preflight_path=f'docs/environment/further_study_20261128/strict_{role}_preflight.json')
++    required.update(dict(cache_manifest=WEIGHT_MANIFEST, cache_manifest_sha256=WEIGHT_MANIFEST_SHA)
++                    if weight_study else dict(reference_inputs_sha256=INPUT_SHA,
++                                              reference_provenance_sha256=PROVENANCE_SHA))
+     for key, value in required.items():
+         if config.get(key) != value:
+             raise ValueError('Strict rollout changes a pinned setting: ' + key)
+     if any(type(seed) is not int for seed in config['seeds']):
+         raise ValueError('Seeds must be integer identities')
+-    methods = ['B_anchor', 'M2'] if role == 'zero_pair' else ['M0', 'B_anchor', 'M2']
++    methods = (['M0', 'B_anchor', 'M2'] if role == 'weight_baseline' else ['M2']) if weight_study else (
++        ['B_anchor', 'M2'] if role == 'zero_pair' else ['M0', 'B_anchor', 'M2'])
++    pair_weight = WEIGHT_ROLES[role] if weight_study else (0. if role == 'zero_pair' else 1.)
+     guidance = dict(guidance_steps=[30, 40, 45], step_size=.001, trust_ratio=.001,
+-                    anchor_weight=1., pair_weight=0. if role == 'zero_pair' else 1.,
++                    anchor_weight=1., pair_weight=pair_weight,
+                     gradient_mode='exact_current_step')
+     if config.get('methods') != methods or config.get('guidance') != guidance:
+         raise ValueError('Strict rollout methods/order or guidance differ from the control design')
+@@ -68,8 +80,68 @@
+     return role
+ 
+ 
++def plan_weight_study(config):
++    """Prespecified six-input development matrix, separate from sentinel policy."""
++    import numpy as np
++    from validate_pilot_artifacts import verify_inputs
++    manifest_path = ROOT / WEIGHT_MANIFEST
++    if sha(manifest_path) != WEIGHT_MANIFEST_SHA:
++        raise ValueError('Pinned six-input cache manifest changed')
++    manifest = json.loads(manifest_path.read_text())
++    reference = ROOT / 'results/milestone2' / REFERENCE
++    if sha(reference / 'run.json') != RUN_SHA or manifest.get('reference_run_sha256') != RUN_SHA:
++        raise ValueError('Pinned baseline run changed')
++    baseline = json.loads((reference / 'run.json').read_text())
++    if baseline.get('status') != 'completed' or baseline.get('frozen_state_unchanged') is not True:
++        raise ValueError('Baseline must be completed with unchanged frozen weights')
++    if (manifest.get('reference_campaign') != REFERENCE or manifest.get('split') != 'dev'
++            or manifest.get('heldout_consumed') is not False):
++        raise ValueError('Cache manifest has an invalid source or split')
++    cohort_hash = sha(ROOT / COHORT)
++    if cohort_hash != baseline['cohort_sha256'] or cohort_hash != manifest.get('cohort_sha256'):
++        raise ValueError('Pinned historical cohort changed')
++    cohort = json.loads((ROOT / COHORT).read_text())
++    cohort = cohort['cases'] if isinstance(cohort, dict) else cohort
++    indexed = {case['case_id']: case for case in cohort}
++    expected = [(case, seed) for case in WEIGHT_CASES for seed in (0, 1)]
++    entries = manifest.get('cases', [])
++    if [(item.get('case_id'), item.get('seed')) for item in entries] != expected:
++        raise ValueError('Cache manifest must contain exactly the six ordered identities')
++    units = []
++    for item in entries:
++        case_id, seed = item['case_id'], item['seed']
++        case = indexed[case_id]
++        unit = reference / 'inputs' / f'{case_id}_seed{seed}'
++        if (sha(unit / 'inputs.npz') != item['inputs_sha256']
++                or sha(unit / 'provenance.json') != item['provenance_sha256']):
++            raise ValueError('Pinned cached unit changed: ' + unit.name)
++        provenance = json.loads((unit / 'provenance.json').read_text())
++        if provenance.get('case') != case or item['selected_view'] != case['selected_view']:
++            raise ValueError('Cached cohort/camera identity changed')
++        if sha(ROOT / case['mask_path']) != case['mask_sha256']:
++            raise ValueError('Reviewed mask changed')
++        mask = np.load(ROOT / case['mask_path'], allow_pickle=False) > 0
++        _, matched = verify_inputs(reference.resolve(), case, seed, mask)
++        if matched != item['matched_inputs']:
++            raise ValueError('Cache manifest matched-input hashes differ')
++        units.append(dict(case_id=case_id, seed=seed, reference=str(reference.resolve()),
++            inputs=str(unit.resolve()), inputs_sha256=item['inputs_sha256'],
++            reference_provenance_sha256=item['provenance_sha256'], reference_run_sha256=RUN_SHA,
++            selected_view=case['selected_view'], matched_inputs=matched))
++    return dict(status='planned', control_role=config['control_role'], cases=WEIGHT_CASES,
++        seeds=[0, 1], methods=config['methods'], pairs=6 * len(config['methods']), units=units,
++        reference=str(reference.resolve()), reference_run_sha256=RUN_SHA,
++        cache_manifest=WEIGHT_MANIFEST, cache_manifest_sha256=WEIGHT_MANIFEST_SHA,
++        cohort_sha256=cohort_hash, reference_frozen_state_sha256=baseline['frozen_state_sha256'],
++        holdout_consumed=False, observation_encodings=0, noise_draws=0,
++        numerical_mode='strict_deterministic', maximum_allocated_seconds=config['gpu_walltime_hours'] * 3600,
++        soft_budget_seconds=config['soft_budget_seconds'], cleanup_reserve_seconds=90)
++
++
+ def plan(config):
+     role = validate_configuration(config)
++    if role in WEIGHT_ROLES:
++        return plan_weight_study(config)
+     reference = ROOT / 'results/milestone2' / REFERENCE
+     unit = reference / 'inputs' / (CASE + '_seed0')
+     for path, expected in ((reference / 'run.json', RUN_SHA), (unit / 'inputs.npz', INPUT_SHA),
+@@ -110,12 +182,20 @@
+     import torch
+     from validate_pilot_artifacts import verify_inputs
+     source = Path(specification['inputs'])
+-    if sha(source / 'inputs.npz') != INPUT_SHA or sha(source / 'provenance.json') != PROVENANCE_SHA:
++    input_sha = specification.get('inputs_sha256', INPUT_SHA)
++    provenance_sha = specification.get('reference_provenance_sha256', PROVENANCE_SHA)
++    seed = specification.get('seed', 0)
++    case_id = specification.get('case_id', CASE)
++    if sha(source / 'inputs.npz') != input_sha or sha(source / 'provenance.json') != provenance_sha:
+         raise ValueError('Pinned cached inputs changed after planning')
+     provenance = json.loads((source / 'provenance.json').read_text())
+     case = provenance['case']
++    if case.get('case_id') != case_id or source.name != f'{case_id}_seed{seed}':
++        raise ValueError('Cached unit identity changed after planning')
++    if sha(ROOT / case['mask_path']) != case['mask_sha256']:
++        raise ValueError('Cached mask changed after planning')
+     mask = np.load(ROOT / case['mask_path'], allow_pickle=False) > 0
+-    arrays, matched = verify_inputs(Path(specification['reference']), case, 0, mask)
++    arrays, matched = verify_inputs(Path(specification['reference']), case, seed, mask)
+     restored = {}
+     for key in ('condition_latents', 'history_latents', 'raw_noise'):
+         restored[key] = torch.from_numpy(arrays[key]).to(agent.device, agent.dtype)
+@@ -128,10 +208,10 @@
+             raise ValueError('Native action normalization differs from cached baseline')
+     folder.mkdir(parents=True, exist_ok=False)
+     shutil.copyfile(source / 'inputs.npz', folder / 'inputs.npz')
+-    if sha(folder / 'inputs.npz') != INPUT_SHA:
++    if sha(folder / 'inputs.npz') != input_sha:
+         raise RuntimeError('Copied baseline input archive differs')
+     provenance.update(cached_from_campaign=REFERENCE, cached_source_run_sha256=RUN_SHA,
+-        cached_source_provenance_sha256=PROVENANCE_SHA, observation_reencoded=False, noise_resampled=False)
++        cached_source_provenance_sha256=provenance_sha, observation_reencoded=False, noise_resampled=False)
+     atomic_json(folder / 'provenance.json', provenance)
+     return dict(condition=restored['condition_latents'], history=restored['history_latents'],
+         noise=restored['raw_noise'], initial=arrays['initial'], mask=arrays['mask'], controls=controls,
+@@ -190,9 +270,14 @@
+     output = Path(os.environ['PROJECT_STORAGE']) / 'results/milestone2' / ('strict_pilot_' + identifier)
+     output.mkdir(parents=True, exist_ok=False)
+     paths = sorted((ROOT / 'src').rglob('*.py')) + sorted((ROOT / 'scripts').rglob('*.py'))
+-    provenance = json.loads((Path(specification['inputs']) / 'provenance.json').read_text())
+-    paths += [config_path, ROOT / COHORT, ROOT / provenance['case']['mask_path'],
+-              ROOT / 'scripts/env_paths.sh', ROOT / 'scripts/activate_env.sh', ROOT / 'slurm/strict_pilot.sbatch']
++    units = specification.get('units', [specification])
++    paths += [config_path, ROOT / COHORT, ROOT / 'scripts/env_paths.sh',
++              ROOT / 'scripts/activate_env.sh', ROOT / 'slurm/strict_pilot.sbatch']
++    for unit_specification in units:
++        provenance = json.loads((Path(unit_specification['inputs']) / 'provenance.json').read_text())
++        paths.append(ROOT / provenance['case']['mask_path'])
++    if 'cache_manifest' in specification:
++        paths.append(ROOT / specification['cache_manifest'])
+     sources = {str(path.relative_to(ROOT)): sha(path) for path in paths}
+     record = dict(status='running', run_id=output.name, config=config, specification=specification,
+         source_digest=code_hash, cohort_sha256=specification['cohort_sha256'], source_manifest=sources,
+@@ -280,22 +365,28 @@
+         record['scheduler_config'] = dict(agent.model.pipeline.scheduler.config)
+         record['environment_lock_sha256'] = sha(ROOT / 'docs/environment/requirements.lock.txt')
+         budget(); startup('frozen_model_verified')
+-        inputs, case = prepare_cached_inputs(agent, specification, output / 'inputs' / (CASE + '_seed0'))
+-        checkpoint('cached_inputs_restored_without_encoding_or_noise_sampling')
+-        for method in config['methods']:
++        for unit_specification in units:
+             budget()
+-            name = CASE + '_seed0_' + method
+-            record['pairs'].append(name)
+-            checkpoint('rollout_' + method)
+-            execute_pair(agent, inputs, case, 0, method, config['guidance'], output / name,
+-                dict(source_digest=code_hash, experiment_id=output.name, slurm_job_id=os.environ['SLURM_JOB_ID'],
+-                     gpu=record['gpu'], stage='pilot', human_output_review='unreviewed'))
+-            checkpoint('completed_' + method)
+-        if config['control_role'] == 'zero_pair':
+-            check = compare_zero_pair(output / (CASE + '_seed0_B_anchor'), output / (CASE + '_seed0_M2'))
+-            record['checks']['active_zero_pair_vs_anchor'] = check
+-            if not check['passed']:
+-                raise RuntimeError('Active zero-pair M2 differs from anchoring')
++            case_id, seed = unit_specification.get('case_id', CASE), unit_specification.get('seed', 0)
++            unit_name = f'{case_id}_seed{seed}'
++            inputs, case = prepare_cached_inputs(agent, unit_specification, output / 'inputs' / unit_name)
++            checkpoint('cached_inputs_restored_without_encoding_or_noise_sampling_' + unit_name)
++            for method in config['methods']:
++                budget()
++                name = unit_name + '_' + method
++                record['pairs'].append(name)
++                checkpoint('rollout_' + name)
++                execute_pair(agent, inputs, case, seed, method, config['guidance'], output / name,
++                    dict(source_digest=code_hash, experiment_id=output.name, slurm_job_id=os.environ['SLURM_JOB_ID'],
++                         gpu=record['gpu'], stage='pilot', human_output_review='unreviewed'))
++                checkpoint('completed_' + name)
++            if config['control_role'] == 'zero_pair':
++                check = compare_zero_pair(output / (unit_name + '_B_anchor'), output / (unit_name + '_M2'))
++                record['checks']['active_zero_pair_vs_anchor'] = check
++                if not check['passed']:
++                    raise RuntimeError('Active zero-pair M2 differs from anchoring')
++            del inputs
++            torch.cuda.empty_cache()
+         record['status'] = 'completed'
+     except BaseException as exc:
+         record.update(status='interrupted' if isinstance(exc, InterruptedError) else 'budget_exhausted' if isinstance(exc, TimeoutError) else 'failed',
+--- /dev/null
++++ b/configs/milestone2/strict_weight_cache_20261128.json
+@@ -0,0 +1,93 @@
++{
++  "reference_campaign": "pilot_a7a01624017344a5e44d",
++  "reference_run_sha256": "466df11c12259a90fabf29ade8368cafc206111d8784fec57f3f73c39fab1e91",
++  "cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
++  "split": "dev",
++  "heldout_consumed": false,
++  "cases": [
++    {
++      "case_id": "official_899_start8",
++      "seed": 0,
++      "selected_view": 1,
++      "inputs_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
++      "provenance_sha256": "1e738e746de3894ac1585f1ca9e8021b4e7ba71fea877eee88053835bf27c6e1",
++      "matched_inputs": {
++        "actions_sha256": "3314caa4da127f08b2922a03561b8dacb29ab2e74d037e2dca66b6c8535ccb52",
++        "condition_sha256": "739267455fdcd037a63101c50f7430190d8ab2de29c970b3d1b6a0105db96607",
++        "history_sha256": "1db31628c6f603774d21ae0bd70c83adcbfdb97bf78f2e14f3956b01e199e5f9",
++        "mask_sha256": "edcc84be3a7db260a528ce90ec45ba9b69759f0529662c0f745397601fbb4c0c",
++        "noise_sha256": "888a9756421b0e57c6b35712a3bd584c01d6dab247c813176f549cb5e1e17586"
++      }
++    },
++    {
++      "case_id": "official_899_start8",
++      "seed": 1,
++      "selected_view": 1,
++      "inputs_sha256": "aefcf43d584d6fe418718b0c00540171280507e32c7d4cfcbc3bae550efeb5d4",
++      "provenance_sha256": "c923c08ce93e2c03313c69085804503faa41ae95f605f605e1b3dc6eba87924d",
++      "matched_inputs": {
++        "actions_sha256": "3314caa4da127f08b2922a03561b8dacb29ab2e74d037e2dca66b6c8535ccb52",
++        "condition_sha256": "28325be3ab6036b2a980927c8af869d611ce1ea1b01fa6bdfc153825444d3cd2",
++        "history_sha256": "466d8966f0c95d151ece256fb2a7870bd2b57bc842c5d295044cee308525397f",
++        "mask_sha256": "edcc84be3a7db260a528ce90ec45ba9b69759f0529662c0f745397601fbb4c0c",
++        "noise_sha256": "e415fe159166110e70e7eeb135da0b5b2309074056fb15b82e96863dbc66ca2b"
++      }
++    },
++    {
++      "case_id": "official_1799_start23",
++      "seed": 0,
++      "selected_view": 0,
++      "inputs_sha256": "96151e35969ef763be5c0124f5a8c4298e0baed71aaeb5489e2acb4ef4f94888",
++      "provenance_sha256": "cfce59a4ae54eedd6d15551a6af68716a1110be46f7e5e504d2437b4ce84410f",
++      "matched_inputs": {
++        "actions_sha256": "aa36aab34aedeeb96dc2588ee7e097fdf56b4bd58b80aa0a17e790b6ccb692c3",
++        "condition_sha256": "2acb56c2089f2b09d8bed84932b74b94489c81aaea841056644fc4888ad384c9",
++        "history_sha256": "40cbaa9f15fa28e05a45f8c09c1244110abaf0dc96b76e947eabcf976e3787a4",
++        "mask_sha256": "e6b82af58a38d3e5d8eb032fcdaf2adf8ac554f4d6db68c5c9dfaf4bb7610ced",
++        "noise_sha256": "3d0504e349720b9f0496de2feb699dbb4555e26f2859e91c6998dd29afa0fa5a"
++      }
++    },
++    {
++      "case_id": "official_1799_start23",
++      "seed": 1,
++      "selected_view": 0,
++      "inputs_sha256": "097620cf4cb084e3e252c3873a79e8a973463af99c575ba3a72a5826af3e67fa",
++      "provenance_sha256": "0809aa8c745c54336805aab3714b246ddc301fb81b5bb8c6672659af77eee94a",
++      "matched_inputs": {
++        "actions_sha256": "aa36aab34aedeeb96dc2588ee7e097fdf56b4bd58b80aa0a17e790b6ccb692c3",
++        "condition_sha256": "b50a69b95b5dd0c51fa1873a2bcbc75725760d10f8337cd1b3a4fb34fbc3b089",
++        "history_sha256": "3b66baed9cadf75be3cd6b9c5551ff00b749a87130d5783bc5d647e3d2a3b3ed",
++        "mask_sha256": "e6b82af58a38d3e5d8eb032fcdaf2adf8ac554f4d6db68c5c9dfaf4bb7610ced",
++        "noise_sha256": "78d38c6ee81568df405ae18bd5fc0d3565af7d70a9f799ea0a88a30bc99b92d8"
++      }
++    },
++    {
++      "case_id": "official_18599_start14",
++      "seed": 0,
++      "selected_view": 0,
++      "inputs_sha256": "14230178a834bfbd940b92fb8d3c280c634248e4f42a40f359e32854893e8839",
++      "provenance_sha256": "4089a776c2a497ce0c8a0b97092990d50ce89801d3537753c8c400f0373f98df",
++      "matched_inputs": {
++        "actions_sha256": "9bdd450c69b6a4eaeaa9e63720b9154d51d90585b74824d953f190efaa1394d4",
++        "condition_sha256": "92b1ee1099da78594c391582dbc383ed58fbc26166cc4a91f7bc9a9aa5feb6f7",
++        "history_sha256": "f39dca4535212f5ca5a0118be902364a27c79f23e24ad54cddb4ed0de098b31a",
++        "mask_sha256": "b10bb1fae4583bbac333125ca9917665d3d5bb02300d8f194b8b2446f5055a1b",
++        "noise_sha256": "a2941b3709b487779ccc110e248e043698f5f1cf8b7d18eccec2f221758bc2b2"
++      }
++    },
++    {
++      "case_id": "official_18599_start14",
++      "seed": 1,
++      "selected_view": 0,
++      "inputs_sha256": "e6a6ba25f72eab7f697d071c36ccefb7737d47ed2652ffc9028f496e8a34a081",
++      "provenance_sha256": "ff1c3a711f852d552faab2c4bbb684468b35627cb51ccbf6b7f44fc7c300f189",
++      "matched_inputs": {
++        "actions_sha256": "9bdd450c69b6a4eaeaa9e63720b9154d51d90585b74824d953f190efaa1394d4",
++        "condition_sha256": "8253314a4d03fa996090b3535de9bde6882288b3c87a5685adf6db52a8031590",
++        "history_sha256": "4e0b5434941f09c5a501fe606c6194f0f99caf8c34f6be4efc7d4a7d0a3d75b2",
++        "mask_sha256": "b10bb1fae4583bbac333125ca9917665d3d5bb02300d8f194b8b2446f5055a1b",
++        "noise_sha256": "c1bbc89b4c33118373d0a0353bab00c557f1e8e7e13dd30fed98356d4233c336"
++      }
++    }
++  ]
++}
+--- /dev/null
++++ b/configs/milestone2/strict_weight_baseline_20261128.yaml
+@@ -0,0 +1,41 @@
++active_phase: 2
++experiment: locality_pilot
++split: dev
++stage: pilot
++budget_policy: strict_weight_study_20261128
++control_role: weight_baseline
++numerical_mode: strict_deterministic
++cublas_workspace_config: :4096:8
++cohort: annotations/validated_review/cohort.json
++case_ids:
++- official_899_start8
++- official_1799_start23
++- official_18599_start14
++seeds:
++- 0
++- 1
++methods:
++- M0
++- B_anchor
++- M2
++reference_campaign: pilot_a7a01624017344a5e44d
++reference_run_sha256: 466df11c12259a90fabf29ade8368cafc206111d8784fec57f3f73c39fab1e91
++guidance:
++  guidance_steps:
++  - 30
++  - 40
++  - 45
++  step_size: 0.001
++  trust_ratio: 0.001
++  anchor_weight: 1.0
++  pair_weight: 1.0
++  gradient_mode: exact_current_step
++gpu_walltime_hours: 0.5
++soft_budget_seconds: 1500
++cleanup_reserve_seconds: 90
++phase2_gpu_hours_cap: 14.0
++host_memory: 24G
++gpu_type: a100
++submission_preflight_path: docs/environment/further_study_20261128/strict_weight_baseline_preflight.json
++cache_manifest: configs/milestone2/strict_weight_cache_20261128.json
++cache_manifest_sha256: 6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655
+--- /dev/null
++++ b/configs/milestone2/strict_weight_zero_pair_20261128.yaml
+@@ -0,0 +1,39 @@
++active_phase: 2
++experiment: locality_pilot
++split: dev
++stage: pilot
++budget_policy: strict_weight_study_20261128
++control_role: weight_zero_pair
++numerical_mode: strict_deterministic
++cublas_workspace_config: :4096:8
++cohort: annotations/validated_review/cohort.json
++case_ids:
++- official_899_start8
++- official_1799_start23
++- official_18599_start14
++seeds:
++- 0
++- 1
++methods:
++- M2
++reference_campaign: pilot_a7a01624017344a5e44d
++reference_run_sha256: 466df11c12259a90fabf29ade8368cafc206111d8784fec57f3f73c39fab1e91
++guidance:
++  guidance_steps:
++  - 30
++  - 40
++  - 45
++  step_size: 0.001
++  trust_ratio: 0.001
++  anchor_weight: 1.0
++  pair_weight: 0.0
++  gradient_mode: exact_current_step
++gpu_walltime_hours: 0.5
++soft_budget_seconds: 1500
++cleanup_reserve_seconds: 90
++phase2_gpu_hours_cap: 14.0
++host_memory: 24G
++gpu_type: a100
++submission_preflight_path: docs/environment/further_study_20261128/strict_weight_zero_pair_preflight.json
++cache_manifest: configs/milestone2/strict_weight_cache_20261128.json
++cache_manifest_sha256: 6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655
+--- /dev/null
++++ b/configs/milestone2/strict_weight_quarter_20261128.yaml
+@@ -0,0 +1,39 @@
++active_phase: 2
++experiment: locality_pilot
++split: dev
++stage: pilot
++budget_policy: strict_weight_study_20261128
++control_role: weight_quarter
++numerical_mode: strict_deterministic
++cublas_workspace_config: :4096:8
++cohort: annotations/validated_review/cohort.json
++case_ids:
++- official_899_start8
++- official_1799_start23
++- official_18599_start14
++seeds:
++- 0
++- 1
++methods:
++- M2
++reference_campaign: pilot_a7a01624017344a5e44d
++reference_run_sha256: 466df11c12259a90fabf29ade8368cafc206111d8784fec57f3f73c39fab1e91
++guidance:
++  guidance_steps:
++  - 30
++  - 40
++  - 45
++  step_size: 0.001
++  trust_ratio: 0.001
++  anchor_weight: 1.0
++  pair_weight: 0.25
++  gradient_mode: exact_current_step
++gpu_walltime_hours: 0.5
++soft_budget_seconds: 1500
++cleanup_reserve_seconds: 90
++phase2_gpu_hours_cap: 14.0
++host_memory: 24G
++gpu_type: a100
++submission_preflight_path: docs/environment/further_study_20261128/strict_weight_quarter_preflight.json
++cache_manifest: configs/milestone2/strict_weight_cache_20261128.json
++cache_manifest_sha256: 6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655
+--- a/tests/unit/test_strict_pilot.py
++++ b/tests/unit/test_strict_pilot.py
+@@ -122,6 +122,24 @@
+             np.savez(right / 'gradient_evidence.npz', gradient=np.array([.5], dtype=np.float32))
+             self.assertFalse(runner.compare_zero_pair(left, right)['passed'])
+ 
++    def test_weight_policy_is_separate_and_matrix_is_prespecified(self):
++        for role, weight in runner.WEIGHT_ROLES.items():
++            config = self.config(role)
++            self.assertEqual(runner.validate_configuration(config), role)
++            self.assertEqual(config['case_ids'], runner.WEIGHT_CASES)
++            self.assertEqual(config['seeds'], [0, 1])
++            self.assertEqual(config['guidance']['pair_weight'], weight)
++            for change in ({'case_ids': [runner.CASE]}, {'seeds': [0]},
++                           {'budget_policy': runner.POLICY}, {'cache_manifest_sha256': 'changed'}):
++                with self.subTest(role=role, change=change), self.assertRaises(ValueError):
++                    runner.validate_configuration({**config, **change})
++        for role in runner.ROLES:
++            self.assertEqual(runner.validate_configuration(self.config(role)), role)
++
++    def test_weight_plan_rejects_changed_manifest_before_array_loading(self):
++        with patch.object(runner, 'sha', return_value='changed'), self.assertRaisesRegex(ValueError, 'cache manifest'):
++            runner.plan(self.config('weight_baseline'))
++
+     def test_source_guard_detects_modified_deleted_and_new_python_files(self):
+         with tempfile.TemporaryDirectory() as directory:
+             root = Path(directory)

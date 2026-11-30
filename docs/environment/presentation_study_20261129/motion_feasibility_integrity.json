@@ -1,0 +1,19 @@
+{
+  "schema_version": "offline_motion_feasibility_integrity_v1",
+  "status": "passed",
+  "created_utc": "2026-11-29T22:23:26.167519+00:00",
+  "verifier_sha256": "bfbda64d2d373bd340db10c1554d32c233f63ec2527c3fca5669b92587c5937e",
+  "protocol_sha256": "11ebe592a1e4ce6811f9b0754b51b6e17aa9cbd625920e66cd7c508fddce92f9",
+  "export_sha256": "b58cf738ce80edd06db150e6dd06998cfdf2106b5b3b769bc4a214ce01693597",
+  "checks": {
+    "frame_sources_and_png_pixels_exact": 60,
+    "source_pair_hashes_verified": 24,
+    "source_array_hashes_verified": 24,
+    "source_run_hashes_verified": 2,
+    "sheet_hashes_verified": 12,
+    "initial_images_identical_to_prespecified_camera_images": 3,
+    "old_human_tasks_still_unreviewed": 30,
+    "landmark_or_action_accuracy_validated": false
+  },
+  "scope": "Integrity only; anatomical visibility judgments and human reliability not validated."
+}

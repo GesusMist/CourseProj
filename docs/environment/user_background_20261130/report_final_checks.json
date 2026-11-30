@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "created_utc": "2026-11-30T15:33:51.534923+00:00",
+  "checks": 803,
+  "problems": [],
+  "scope": "Source-linked numerical table/figure data, complete local assets, and real Chromium desktop/mobile render; no native model audit repeated.",
+  "report_manifest_sha256": "43c3a5cb8b154d64b85408a663df87ba7245c94c72f6454d0888d8729223cc56",
+  "html_sha256": "52dcd3ca2f303575f025d8cc6eb5a3098f7e0eef99bf68852ef1b764796a1c7a",
+  "draft": false,
+  "browser_requests": [
+    "file:///home/shig/CS689Zhengzhong/docs/environment/user_background_20261130/report/index.html",
+    "file:///home/shig/CS689Zhengzhong/docs/environment/user_background_20261130/report/figures/same_videos_different_masks.png",
+    "file:///home/shig/CS689Zhengzhong/docs/environment/user_background_20261130/report/figures/starting_frame_and_temporal_change.png",
+    "file:///home/shig/CS689Zhengzhong/docs/environment/user_background_20261130/report/figures/new_generation_outcomes.png",
+    "file:///home/shig/CS689Zhengzhong/results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_B_anchor/a_view0.mp4"
+  ],
+  "browser_errors": [],
+  "screenshots": [
+    {
+      "path": "docs/environment/user_background_20261130/report_browser_final/header.png",
+      "sha256": "e3431f3234d9461c9369413b4ff4b8499a37321dc1009681961e55cb5cec4398"
+    },
+    {
+      "path": "docs/environment/user_background_20261130/report_browser_final/mobile_header.png",
+      "sha256": "852262eec90bb5c8d5074c6fef816a0bf583faca8146a2fff542158e9d5feb1e"
+    },
+    {
+      "path": "docs/environment/user_background_20261130/report_browser_final/new.png",
+      "sha256": "25745662c4f0879d646cebf32798fa4d331a334648c43e55789fbf23962131ec"
+    },
+    {
+      "path": "docs/environment/user_background_20261130/report_browser_final/old.png",
+      "sha256": "1421ed481c0bdbc29edcd61e72900a5f4c1c40bf4f11a9ca46ca0a1c6601ca2e"
+    },
+    {
+      "path": "docs/environment/user_background_20261130/report_browser_final/temporal.png",
+      "sha256": "7c2b90e0e9f719bdbeb6ca8e4ec3da3709d428d7118d0bc39cedf12b45903c9f"
+    },
+    {
+      "path": "docs/environment/user_background_20261130/report_browser_final/video_gallery.png",
+      "sha256": "56713ad8c3ea5d313ce8cd3723ddd0ad7027414f44f4a721496a3f95ca64463f"
+    }
+  ],
+  "validator_sha256": "a819e085de4ee8b9bd24257d0a1fc0a2b6b761cb8992e062c5ec2b7d839526cc"
+}

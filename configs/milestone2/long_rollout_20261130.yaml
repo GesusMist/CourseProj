@@ -1,0 +1,28 @@
+active_phase: 2
+split: dev
+budget_policy: long_rollout_20261130
+case_id: official_899_start8
+seed: 0
+chunks: 6
+methods: [M0, B_anchor, M2]
+numerical_mode: strict_deterministic
+cublas_workspace_config: ':4096:8'
+network_precision: native_bfloat16
+phase2_gpu_hours_cap: 14.0
+host_memory: 24G
+gpu_type: a100
+gpu_walltime_hours: 0.5
+soft_budget_seconds: 1500
+cleanup_reserve_seconds: 90
+zero_pair_control_chunk: 2
+noise_seed_base: 2026113000
+protocol_path: docs/environment/long_rollout_20261130/protocol.json
+protocol_sha256: 9a5929023281c936cf2950310f463cf1786637ebcd5e5880d8c0e2c929fd6903
+submission_preflight_path: docs/environment/long_rollout_20261130/submission_preflight.json
+guidance:
+  guidance_steps: [30, 40, 45]
+  step_size: 0.001
+  trust_ratio: 0.001
+  anchor_weight: 1.0
+  pair_weight: 1.0
+  gradient_mode: exact_current_step

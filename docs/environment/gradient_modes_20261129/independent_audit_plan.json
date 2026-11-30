@@ -1,0 +1,81 @@
+{
+  "recorded_utc": "2026-11-29T22:33:26.977267+00:00",
+  "kind": "prespecified_independent_artifact_audit",
+  "status": "prepared_before_new_run",
+  "scope": {
+    "case_id": "official_899_start8",
+    "seed": 0,
+    "step": 30,
+    "selected_view": 1,
+    "phase": 2,
+    "split": "dev",
+    "weights_frozen": true,
+    "fresh_model_vjps": 0,
+    "fresh_decoder_vjps": 0,
+    "baseline_forwards_decodes": 2,
+    "single_branch_clone_forwards_decodes": 16,
+    "derived_joint_loss_rows": 8,
+    "solver_advances": 0,
+    "final_rollouts": 0
+  },
+  "conditions": {
+    "branches": [
+      0,
+      1
+    ],
+    "objectives": [
+      "anchor",
+      "combined"
+    ],
+    "gradient_modes": [
+      "exact_current_step",
+      "stop_gradient_denoiser"
+    ],
+    "step_sizes": [
+      0.001,
+      0.00025
+    ],
+    "trust_ratio": 0.001,
+    "scale_floor": 0.1,
+    "loop_order": [
+      "branch",
+      "objective",
+      "gradient_mode",
+      "step_size"
+    ]
+  },
+  "reference_precision": {
+    "path": "/home/shig/CS689Zhengzhong/results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477",
+    "run_sha256": "6d897f32b2a5df9c17ea6289bd608f054c417fae69975de84df60a21345dd2c5",
+    "fixed_state_sha256": "3828f3d2e751e4a954d520b0332feaa85bb6c244b39f5b3500b95073da00c54a",
+    "frozen_state_sha256": "4b8600e12583de12b93c12ca4be8f3b795c1e1b462d28bef70e56c49c1f1c5bf",
+    "sigma": 4.521136283874512
+  },
+  "primary_checks": [
+    "Every new file SHA and native tensor fingerprint matches saved metadata.",
+    "Pinned source/cache/config/model state identity; initial-only observed guidance inputs.",
+    "Fresh original forwards exactly match the pinned fixed-state tensors before probes.",
+    "Full direction equals pinned native latent_gradient; stop direction equals pinned native direct_gradient.float(), retaining BF16 rounding.",
+    "Independent replay of every bounded update, backoff, quantized-zero skip and actual changed-latent fraction.",
+    "Independent unclamped FP64 pixel losses at future slots1\u20134 using fixed mask; anchor averages both branches.",
+    "Exact full-mode .001 updated tensors and bridge quantities agree with all four prior precision probes.",
+    "All16 single-branch rows keep the other original branch fixed.",
+    "All8 joint rows pair matching two updated videos and recompute energies directly, without adding their separate pair-loss changes.",
+    "All requested conditions/order present, no duplicates, no scheduler advance, no original-state mutation."
+  ],
+  "interpretation_limits": [
+    "No action correctness, final-video efficacy, or new-scene evidence.",
+    "Approximate direct-path direction is a different method, not validated higher-precision gradient accuracy.",
+    "RMS normalization and BF16 quantization mean requested step ratios do not establish equal realized correction ratios.",
+    "Reported FP32 reductions and independent FP64 reductions have explicit scalar tolerance; exact native comparisons remain byte-for-byte.",
+    "Retain all increases and skips; no selection of only favorable losses.",
+    "The saved CPU preparation already predicts differing realized norms for some direct/full pairs; treat the actual experiment as methods under the fixed controller, not a pure angle or step-matched causal test."
+  ],
+  "cpu_prediction_reference": {
+    "geometry_json_sha256": "7283faf0501e54ba0a5efee5a76783b8280032fd4e5212df11d0b1d578d15637",
+    "tensor_file_sha256": "bf0834d437e657aef2aebc0a0b1673caad21982f4cb4ae221d67ab20b7430c1e",
+    "comparison_policy": "Report exact native agreement or every discrepancy; primary update replay uses checked actual GPU RMS to avoid imposing unverified CPU/GPU scalar-reduction identity."
+  },
+  "prior_first_correction_bridge_sha256": "93f2d93be926ea7a661bca233800fd1598282866931f7758801e2c0b389d56a0",
+  "secondary_consistency_check": "Exact-mode .001 derived joint rows compared to prior first-correction bridge; B_anchor total maps to new anchor component, not new common anchor+pair total. No additional model calls or probe selection."
+}

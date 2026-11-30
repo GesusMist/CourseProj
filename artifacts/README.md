@@ -109,3 +109,121 @@ The adjacent [integrity JSON](CS689Zhengzhong_20261128.json) and
 To fit the home quota, these three artifact paths link to the project's scratch
 `exports` directory. Download a durable copy; scratch working storage is not a
 backup. The ZIP intentionally precedes the November28 source and budget changes.
+
+The earlier November 28 continuation is in the separate
+[study update ZIP](CS689Zhengzhong_study_update_20261128.zip). Extract it over the
+project folder from the full ZIP to add both successful strict diagnostics,
+their audits, 224-test validation, precision analyses, current source/configs,
+and updated research notes. Its integrity JSON and checksum are adjacent.
+The original full ZIP remains unchanged. Large generated bundles are excluded
+from Git scanning after temporary Git packing exhausted the home quota; the
+historical expanded archive's original bytes and home path are preserved.
+
+## Completed further-study update — November 28
+
+Download [CS689Zhengzhong_further_study_20261128.zip](CS689Zhengzhong_further_study_20261128.zip),
+with its [integrity manifest](CS689Zhengzhong_further_study_20261128.json) and
+[SHA256 file](CS689Zhengzhong_further_study_20261128.zip.sha256).
+Extract the original full project ZIP first, then extract this update into the
+same parent directory. Both use the `CS689Zhengzhong/` root. This update includes
+all members from the earlier 32 MB November 28 update and supersedes it; it is
+not a standalone replacement for the original 3.41 GB project backup.
+
+The update includes current source/configurations/tests, both earlier strict
+fixed-state diagnostic runs, all seven further-study runs and their immutable
+execution snapshots, native tensors, 38 new paired rollouts / 228 camera videos,
+independent audits, 246-test validation, final accounting, findings, figures and
+the six-unit video review. The precision diagnostic is separate from the rollout
+count. The 30-pair weight matrix reuses six existing development case/seed units;
+technical controls and weight changes do not add independent scenes.
+
+This round used approximately 92.025 SU of allocated time, not a posted billing
+claim. Pair weight 0.25 improves over weight 1 but still trails independent
+anchoring on average. Action accuracy remains unmeasured and the final holdout
+is unused. Open `docs/further_study_findings_20261128.md` after extraction.
+
+The builder verifies every new ZIP member and unchanged source inputs before
+publishing the sidecar. Earlier archive identities are pinned from their existing
+verified manifests; the older archives are neither modified nor freshly rehashed
+by this supplement build. Model weights, the environment, Git internals and the
+top-level local allocation configuration are excluded. The archive paths link to
+scratch exports to respect the home quota; download a durable copy.
+
+
+## November 29 research update
+
+[CS689Zhengzhong_research_update_20261129.zip](CS689Zhengzhong_research_update_20261129.zip)
+contains today's research source, configurations, tests, native gradient-mode
+artifacts, offline robustness/motion-feasibility evidence, scientific figures,
+independent audits, 255-test validation and final accounting. Its
+[integrity JSON](CS689Zhengzhong_research_update_20261129.json) and
+[checksum](CS689Zhengzhong_research_update_20261129.zip.sha256) are adjacent.
+
+It supplements the original full project ZIP plus the November 28 further-study
+update; extract all three into the same parent directory in that order. Earlier
+ZIPs remain unchanged. The new diagnostic contains 16 clone probes and 8 derived
+paired-loss rows on one saved state, not new completed video rollouts or scenes.
+This round used approximately 15.75 SU of allocated time. No action accuracy or
+final held-out evaluation is claimed. All presentation/report folders are excluded
+from this research-only update.
+
+Older offline robustness scripts pin the November 28 source epoch. Recheck those
+in a separate workspace with that source snapshot and the dated scripts copied
+there, retaining the included predecessor integrity metadata. Do not overwrite the
+current source to run an older audit. The generated bundle README gives detailed
+scope and dependency instructions. Model weights, installed environments, Git
+internals and top-level local allocation settings are not included.
+
+## November 30 genuine five-second video review
+
+Open [the synchronized comparison MP4](CS689Zhengzhong_5second_comparison_view1_20261130.mp4)
+in an ordinary video player, or download
+[CS689Zhengzhong_5second_review_20261130.zip](CS689Zhengzhong_5second_review_20261130.zip)
+and extract the entire folder on your own computer. Open
+`CS689_5second_review/index.html`, keeping its media/assets/evidence folders beside
+it. The ZIP is self-contained for viewing and needs no previous project archive.
+It contains all 18 original camera MP4s plus a labeled derived comparison video,
+frame controls, crops and descriptive background-change curves. It is a review
+package, not a full native-array/source backup. The native run and executed source
+snapshot remain in the workspace. [Findings](../docs/long_rollout_study_20261130.md)
+state the one-case scope, controls, cost and limitations.
+
+## November 30 interactive background-region editor
+
+[Download the self-contained HTML](CS689Zhengzhong_background_region_editor_20261130.html)
+and open it on your own computer. All 30 starting images are embedded: 15 existing
+development inputs, two external cameras each. Start with the first three cases;
+partial reviews and one selected camera per case are supported. Draw with a
+rectangle, polygon, or brush; erase/undo mistakes; mark reviewed views; download
+and return the JSON. A [ZIP copy](CS689Zhengzhong_background_region_editor_20261130.zip)
+contains the same HTML and a short instruction file.
+
+Previous regions are optional read-only overlays. The editor starts with blank
+new masks and does not change historical experiments. Returned masks are exact
+native-pixel, post-output exploratory proposals, pending independent review of
+visibility and unaffected-region assumptions. See the
+[editor source and instructions](../annotations/background_review_20261130/README.txt).
+
+## November 30 five-second source videos for all editor cases
+
+[Download the source-video ZIP](CS689Zhengzhong_5second_source_videos_20261130.zip),
+extract it, and open `index.html` or any MP4 in a video player. It includes all 15
+background-editor cases: one labeled two-camera comparison and two clean camera
+clips per case, each five seconds at the source playback rate. These are existing
+source-video excerpts for region selection, with no new model predictions.
+
+For 1799/start23 and 899/start113, an earlier source window provides the full five
+seconds; the editor image occurs at 1.4 s and 3.4 s and is explicitly labeled. The five
+provided example clips retain 4 FPS; their physical origin and later alignment
+remain unvalidated. Their source-context availability does not make them factual
+evaluation references. Original masks and the existing region-editor pack remain
+unchanged. New selections can be returned through that editor's JSON export.
+
+
+## November 30 user-selected background results
+
+[CS689Zhengzhong_user_background_study_20261130.zip](CS689Zhengzhong_user_background_study_20261130.zip) is a compact offline review of the revised numerical results and completed new generation study. Extract it, then open `CS689Zhengzhong/docs/environment/user_background_20261130/report/index.html` on your own computer. No HPRC web hosting is needed. The plain-language narrative is `docs/user_background_study_20261130.md`; the 45-row historical CSV covers all 15 inputs.
+
+The package preserves exact user masks and propagation, old-output rescoring, temporal diagnostics, the new18 scientific pairs plus2 controls,120 camera MP4 files, numerical tables, executed source snapshot, audits and final accounting. New clips have5 frames at5 FPS; the old five-second example is separately rescored. The bundle excludes model weights, installed environment and all new generated-array/gradient NPZ files. The immutable source snapshot embeds six original cached inputs and one historical M0 array as execution provenance. Full native reanalysis still requires the workspace outputs and earlier evidence archives. This is a review package, not a standalone numerical-reproduction backup.
+
+The adjacent [integrity JSON](CS689Zhengzhong_user_background_study_20261130.integrity.json) and [checksum](CS689Zhengzhong_user_background_study_20261130.zip.sha256) verify every member and the ZIP. Older archives remain unchanged. This round used993 GPU-seconds, approximately 37.2375 SU of estimated allocation usage.

@@ -1,0 +1,2180 @@
+{
+  "created_utc": "2026-11-30T10:56:34.860794+00:00",
+  "run_id": "long_rollout_20261130_4bafd92baebb9851a5e6",
+  "run_sha256": "b8af604b7662d8ed4e9cf246808abc815796b84aaee0198bcf9cff651ae3985f",
+  "scope": "One original development case/seed; six autoregressive chunks, three methods; no action accuracy or general efficacy claim.",
+  "new_model_or_gpu_calls": 0,
+  "approved_launch": {
+    "source_digest": "5a7912fa426739de9c2ca6615b6d5d40dbe44731a9ddc1bdb6c50e4b50dfa642",
+    "config_sha256": "6357c1fd07938eced4fe1497a642505abc518cfd05b1365969e6886929966bfd",
+    "preflight_sha256": "bc119d91b42db47fc07108480f5192a8282e60cb598a9de3766d26961544086c"
+  },
+  "first_chunk_exact_array_checks": 30,
+  "zero_control_branch_conditions_distinct": true,
+  "zero_control_branch_histories_distinct": true,
+  "actual_counts": {
+    "denoiser_forwards": 2056,
+    "solver_advances": 1900,
+    "decoder_vjps": 78,
+    "denoiser_vjps": 78
+  },
+  "correction_activity": {
+    "by_chunk": [
+      {
+        "method": "M0",
+        "chunk_index": 0,
+        "is_zero_control": false,
+        "requested_objective_active": false,
+        "branch_correction_records": 0,
+        "applied_status_count": 0,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 0,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": false,
+        "skip_reasons": {},
+        "rows": []
+      },
+      {
+        "method": "M0",
+        "chunk_index": 1,
+        "is_zero_control": false,
+        "requested_objective_active": false,
+        "branch_correction_records": 0,
+        "applied_status_count": 0,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 0,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": false,
+        "skip_reasons": {},
+        "rows": []
+      },
+      {
+        "method": "M0",
+        "chunk_index": 2,
+        "is_zero_control": false,
+        "requested_objective_active": false,
+        "branch_correction_records": 0,
+        "applied_status_count": 0,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 0,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": false,
+        "skip_reasons": {},
+        "rows": []
+      },
+      {
+        "method": "M0",
+        "chunk_index": 3,
+        "is_zero_control": false,
+        "requested_objective_active": false,
+        "branch_correction_records": 0,
+        "applied_status_count": 0,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 0,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": false,
+        "skip_reasons": {},
+        "rows": []
+      },
+      {
+        "method": "M0",
+        "chunk_index": 4,
+        "is_zero_control": false,
+        "requested_objective_active": false,
+        "branch_correction_records": 0,
+        "applied_status_count": 0,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 0,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": false,
+        "skip_reasons": {},
+        "rows": []
+      },
+      {
+        "method": "M0",
+        "chunk_index": 5,
+        "is_zero_control": false,
+        "requested_objective_active": false,
+        "branch_correction_records": 0,
+        "applied_status_count": 0,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 0,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": false,
+        "skip_reasons": {},
+        "rows": []
+      },
+      {
+        "method": "B_anchor",
+        "chunk_index": 0,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00458526611328125,
+            "fraction_latents_changed": 0.054635416716337204,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004592781886458397,
+            "fraction_latents_changed": 0.04802083596587181,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004584033158607781,
+            "fraction_latents_changed": 0.028159722685813904,
+            "backoffs": 1
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004288743657525629,
+            "fraction_latents_changed": 0.03439236059784889,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0008854506886564195,
+            "fraction_latents_changed": 0.04413194581866264,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00044502440141513944,
+            "fraction_latents_changed": 0.02178819477558136,
+            "backoffs": 1
+          }
+        ]
+      },
+      {
+        "method": "B_anchor",
+        "chunk_index": 1,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00459213275462389,
+            "fraction_latents_changed": 0.05843750014901161,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004549590405076742,
+            "fraction_latents_changed": 0.06755208224058151,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009229517891071737,
+            "fraction_latents_changed": 0.07159722596406937,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00044165633153170347,
+            "fraction_latents_changed": 0.037100695073604584,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00044434546725824475,
+            "fraction_latents_changed": 0.021597223356366158,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00046001854934729636,
+            "fraction_latents_changed": 0.027482639998197556,
+            "backoffs": 1
+          }
+        ]
+      },
+      {
+        "method": "B_anchor",
+        "chunk_index": 2,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004549415782094002,
+            "fraction_latents_changed": 0.0620659738779068,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0022938321344554424,
+            "fraction_latents_changed": 0.02892361208796501,
+            "backoffs": 1
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004329537332523614,
+            "fraction_latents_changed": 0.04114583507180214,
+            "backoffs": 1
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.000906746310647577,
+            "fraction_latents_changed": 0.06984375417232513,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004599823441822082,
+            "fraction_latents_changed": 0.02161458320915699,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004683138395193964,
+            "fraction_latents_changed": 0.02432291768491268,
+            "backoffs": 1
+          }
+        ]
+      },
+      {
+        "method": "B_anchor",
+        "chunk_index": 3,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004536395892500877,
+            "fraction_latents_changed": 0.08045139163732529,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004579013213515282,
+            "fraction_latents_changed": 0.05579861253499985,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.000920552876777947,
+            "fraction_latents_changed": 0.06446180492639542,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004502300580497831,
+            "fraction_latents_changed": 0.03177083283662796,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004583729023579508,
+            "fraction_latents_changed": 0.025329861789941788,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00046803828445263207,
+            "fraction_latents_changed": 0.026875000447034836,
+            "backoffs": 1
+          }
+        ]
+      },
+      {
+        "method": "B_anchor",
+        "chunk_index": 4,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004519667010754347,
+            "fraction_latents_changed": 0.0694965273141861,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004486589226871729,
+            "fraction_latents_changed": 0.06651041656732559,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009299272205680609,
+            "fraction_latents_changed": 0.07543402910232544,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004510760772973299,
+            "fraction_latents_changed": 0.028350695967674255,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004489441926125437,
+            "fraction_latents_changed": 0.023315973579883575,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00045889479224570096,
+            "fraction_latents_changed": 0.028072917833924294,
+            "backoffs": 1
+          }
+        ]
+      },
+      {
+        "method": "B_anchor",
+        "chunk_index": 5,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004594310186803341,
+            "fraction_latents_changed": 0.06991319358348846,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004570233169943094,
+            "fraction_latents_changed": 0.05538194626569748,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009459721040911973,
+            "fraction_latents_changed": 0.0660243034362793,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009062708122655749,
+            "fraction_latents_changed": 0.06411458551883698,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009185659582726657,
+            "fraction_latents_changed": 0.05592013895511627,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00047051525325514376,
+            "fraction_latents_changed": 0.025225695222616196,
+            "backoffs": 1
+          }
+        ]
+      },
+      {
+        "method": "M2",
+        "chunk_index": 0,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0022370326332747936,
+            "fraction_latents_changed": 0.0321180559694767,
+            "backoffs": 1
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004603270906955004,
+            "fraction_latents_changed": 0.06440972536802292,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009132694103755057,
+            "fraction_latents_changed": 0.06534722447395325,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009144414798356593,
+            "fraction_latents_changed": 0.06213541701436043,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0008853002800606191,
+            "fraction_latents_changed": 0.03532986342906952,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00045091594802215695,
+            "fraction_latents_changed": 0.02031250111758709,
+            "backoffs": 1
+          }
+        ]
+      },
+      {
+        "method": "M2",
+        "chunk_index": 1,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004536123014986515,
+            "fraction_latents_changed": 0.06354166567325592,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004603909328579903,
+            "fraction_latents_changed": 0.06625000387430191,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009184983209706843,
+            "fraction_latents_changed": 0.06484375149011612,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009034624672494829,
+            "fraction_latents_changed": 0.06034722551703453,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0008940118714235723,
+            "fraction_latents_changed": 0.05861111357808113,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00044314752449281514,
+            "fraction_latents_changed": 0.031822916120290756,
+            "backoffs": 1
+          }
+        ]
+      },
+      {
+        "method": "M2",
+        "chunk_index": 2,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004438255447894335,
+            "fraction_latents_changed": 0.07668402791023254,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0022597513161599636,
+            "fraction_latents_changed": 0.03532986342906952,
+            "backoffs": 1
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009213066659867764,
+            "fraction_latents_changed": 0.06630208343267441,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009022515150718391,
+            "fraction_latents_changed": 0.05736111104488373,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00047999792150221765,
+            "fraction_latents_changed": 0.020607639104127884,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0008793219458311796,
+            "fraction_latents_changed": 0.04500000178813934,
+            "backoffs": 0
+          }
+        ]
+      },
+      {
+        "method": "M2",
+        "chunk_index": 3,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004557054489850998,
+            "fraction_latents_changed": 0.07999999821186066,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0022204439155757427,
+            "fraction_latents_changed": 0.03704861178994179,
+            "backoffs": 1
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009262047242373228,
+            "fraction_latents_changed": 0.07777778059244156,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0008996870019473135,
+            "fraction_latents_changed": 0.06623264402151108,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004558955552056432,
+            "fraction_latents_changed": 0.02361111156642437,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004374998388811946,
+            "fraction_latents_changed": 0.02300347201526165,
+            "backoffs": 1
+          }
+        ]
+      },
+      {
+        "method": "M2",
+        "chunk_index": 4,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0045035239309072495,
+            "fraction_latents_changed": 0.07001736015081406,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00228434382006526,
+            "fraction_latents_changed": 0.03048611246049404,
+            "backoffs": 1
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009261537343263626,
+            "fraction_latents_changed": 0.04661458358168602,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0008893108461052179,
+            "fraction_latents_changed": 0.06463541835546494,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004585212445817888,
+            "fraction_latents_changed": 0.02250000089406967,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004588680458255112,
+            "fraction_latents_changed": 0.02682291716337204,
+            "backoffs": 1
+          }
+        ]
+      },
+      {
+        "method": "M2",
+        "chunk_index": 5,
+        "is_zero_control": false,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004591305274516344,
+            "fraction_latents_changed": 0.0685763880610466,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004531864542514086,
+            "fraction_latents_changed": 0.05281250178813934,
+            "backoffs": 0
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.00047063431702554226,
+            "fraction_latents_changed": 0.03817708417773247,
+            "backoffs": 1
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.000906960282009095,
+            "fraction_latents_changed": 0.07170139253139496,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0009234356111846864,
+            "fraction_latents_changed": 0.04182291775941849,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004415676521603018,
+            "fraction_latents_changed": 0.023420140147209167,
+            "backoffs": 1
+          }
+        ]
+      },
+      {
+        "method": "M2",
+        "chunk_index": 2,
+        "is_zero_control": true,
+        "requested_objective_active": true,
+        "branch_correction_records": 6,
+        "applied_status_count": 6,
+        "skipped_status_count": 0,
+        "realized_nonzero_count": 6,
+        "realized_zero_count": 0,
+        "all_realized_nonzero": true,
+        "skip_reasons": {},
+        "rows": [
+          {
+            "step": 30,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.004549415782094002,
+            "fraction_latents_changed": 0.0620659738779068,
+            "backoffs": 0
+          },
+          {
+            "step": 30,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0022938321344554424,
+            "fraction_latents_changed": 0.02892361208796501,
+            "backoffs": 1
+          },
+          {
+            "step": 40,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004329537332523614,
+            "fraction_latents_changed": 0.04114583507180214,
+            "backoffs": 1
+          },
+          {
+            "step": 40,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.000906746310647577,
+            "fraction_latents_changed": 0.06984375417232513,
+            "backoffs": 0
+          },
+          {
+            "step": 45,
+            "branch": 0,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004599823441822082,
+            "fraction_latents_changed": 0.02161458320915699,
+            "backoffs": 1
+          },
+          {
+            "step": 45,
+            "branch": 1,
+            "status": "applied",
+            "reason": null,
+            "gradient_nonzero": true,
+            "realized_delta_rms": 0.0004683138395193964,
+            "fraction_latents_changed": 0.02432291768491268,
+            "backoffs": 1
+          }
+        ]
+      }
+    ],
+    "total_branch_correction_records": 78,
+    "applied_status_count": 78,
+    "skipped_status_count": 0,
+    "realized_nonzero_count": 78,
+    "zero_pair_control": {
+      "requested_objective_active": true,
+      "branch_correction_records": 6,
+      "applied_status_count": 6,
+      "skipped_status_count": 0,
+      "realized_nonzero_count": 6,
+      "realized_zero_count": 0,
+      "all_realized_nonzero": true,
+      "skip_reasons": {},
+      "rows": [
+        {
+          "step": 30,
+          "branch": 0,
+          "status": "applied",
+          "reason": null,
+          "gradient_nonzero": true,
+          "realized_delta_rms": 0.004549415782094002,
+          "fraction_latents_changed": 0.0620659738779068,
+          "backoffs": 0
+        },
+        {
+          "step": 30,
+          "branch": 1,
+          "status": "applied",
+          "reason": null,
+          "gradient_nonzero": true,
+          "realized_delta_rms": 0.0022938321344554424,
+          "fraction_latents_changed": 0.02892361208796501,
+          "backoffs": 1
+        },
+        {
+          "step": 40,
+          "branch": 0,
+          "status": "applied",
+          "reason": null,
+          "gradient_nonzero": true,
+          "realized_delta_rms": 0.0004329537332523614,
+          "fraction_latents_changed": 0.04114583507180214,
+          "backoffs": 1
+        },
+        {
+          "step": 40,
+          "branch": 1,
+          "status": "applied",
+          "reason": null,
+          "gradient_nonzero": true,
+          "realized_delta_rms": 0.000906746310647577,
+          "fraction_latents_changed": 0.06984375417232513,
+          "backoffs": 0
+        },
+        {
+          "step": 45,
+          "branch": 0,
+          "status": "applied",
+          "reason": null,
+          "gradient_nonzero": true,
+          "realized_delta_rms": 0.0004599823441822082,
+          "fraction_latents_changed": 0.02161458320915699,
+          "backoffs": 1
+        },
+        {
+          "step": 45,
+          "branch": 1,
+          "status": "applied",
+          "reason": null,
+          "gradient_nonzero": true,
+          "realized_delta_rms": 0.0004683138395193964,
+          "fraction_latents_changed": 0.02432291768491268,
+          "backoffs": 1
+        }
+      ]
+    },
+    "meaning": "Positive objective weights/strength establish requested active guidance; realized nonzero and skipped counts separately describe actual BF16 corrections. Valid skips remain included."
+  },
+  "recomputed_metrics_float64": {
+    "M0": {
+      "background_drift_a": 0.0141009370432145,
+      "background_drift_b": 0.013634446774347971,
+      "background_drift_mean": 0.013867691908781236,
+      "pair_background_difference": 0.004785043446551445,
+      "mask_coverage": 0.020475260416666665,
+      "per_frame_drift_a": [
+        0.008714946848599445,
+        0.009300895378775362,
+        0.009273205116335904,
+        0.009108835192635126,
+        0.009466439382892218,
+        0.010255137870061569,
+        0.01008707593492749,
+        0.011303426351380461,
+        0.013680661682515279,
+        0.01302004672851459,
+        0.015347963458624983,
+        0.016388019437299055,
+        0.015140349968328132,
+        0.014256446625766896,
+        0.016237596137756133,
+        0.017436203442683724,
+        0.016642856598690064,
+        0.015340758139138254,
+        0.013468650148448075,
+        0.015400874074578096,
+        0.016087414757025326,
+        0.01740839081620437,
+        0.018447096346545358,
+        0.017007086082511183,
+        0.01831705936551031
+      ],
+      "per_frame_drift_b": [
+        0.008780273634034235,
+        0.009379734011257397,
+        0.009514727448589536,
+        0.009388133330703981,
+        0.009969950519861465,
+        0.01202181253284137,
+        0.011692657502132177,
+        0.012395864458202873,
+        0.014705790794110513,
+        0.012986536496568118,
+        0.014134387664840407,
+        0.014886854803776956,
+        0.01458519141258357,
+        0.01386487423962996,
+        0.014415791190106463,
+        0.014837932562190006,
+        0.015149564305088415,
+        0.015410790106387257,
+        0.014409183156856735,
+        0.014380122346889424,
+        0.014910490832982015,
+        0.016113769407144728,
+        0.016720480743102693,
+        0.01542917902768448,
+        0.015922903690820785
+      ],
+      "per_frame_drift_mean": [
+        0.008747610241316841,
+        0.00934031469501638,
+        0.00939396628246272,
+        0.009248484261669554,
+        0.009718194951376841,
+        0.011138475201451468,
+        0.010889866718529834,
+        0.011849645404791668,
+        0.014193226238312897,
+        0.013003291612541355,
+        0.014741175561732694,
+        0.015637437120538007,
+        0.014862770690455851,
+        0.014060660432698428,
+        0.015326693663931298,
+        0.016137068002436864,
+        0.01589621045188924,
+        0.015375774122762757,
+        0.013938916652652405,
+        0.014890498210733759,
+        0.01549895279500367,
+        0.01676108011167455,
+        0.017583788544824026,
+        0.016218132555097832,
+        0.017119981528165545
+      ],
+      "per_frame_pair_difference": [
+        0.0009180502595886327,
+        0.001120029079516097,
+        0.001548504286110559,
+        0.0019490495205683625,
+        0.002487627361966746,
+        0.0038932149348337307,
+        0.003663564903368442,
+        0.004401097300195416,
+        0.004017064226450716,
+        0.003036911423141892,
+        0.00437940992750563,
+        0.0044741324792163485,
+        0.004389938249370695,
+        0.004593081491992912,
+        0.006001402223685082,
+        0.005266392742696741,
+        0.005431967180875729,
+        0.006719729732317336,
+        0.007516429357321476,
+        0.005995871215885002,
+        0.00588921333155306,
+        0.006403128053375067,
+        0.007161992027068429,
+        0.006946970055705982,
+        0.007554321612513249
+      ]
+    },
+    "B_anchor": {
+      "background_drift_a": 0.011294215749123348,
+      "background_drift_b": 0.010965132509137611,
+      "background_drift_mean": 0.01112967412913048,
+      "pair_background_difference": 0.0043319243252688,
+      "mask_coverage": 0.020475260416666665,
+      "per_frame_drift_a": [
+        0.008381866333215528,
+        0.008622220547096908,
+        0.008537977160002482,
+        0.008296367572645189,
+        0.0085687440028883,
+        0.00906796117718408,
+        0.008779257622798664,
+        0.010047646035071587,
+        0.011229623067644329,
+        0.010709815759806009,
+        0.01230086001039941,
+        0.013163831598255201,
+        0.012559654513915885,
+        0.011559720196039132,
+        0.013224063827110841,
+        0.013829469378735568,
+        0.013385681535162241,
+        0.011880711522535729,
+        0.010694901768372813,
+        0.011889756993288456,
+        0.01212467564339984,
+        0.012048673923124885,
+        0.013414470017919733,
+        0.012128587336406293,
+        0.012996506769156797
+      ],
+      "per_frame_drift_b": [
+        0.008581057443590978,
+        0.008972367203671526,
+        0.008941336779222958,
+        0.0088439183571254,
+        0.009313064091851234,
+        0.010190072885473127,
+        0.010186445720150285,
+        0.010561303172910031,
+        0.012258625415089148,
+        0.010739985328299947,
+        0.011218796394840396,
+        0.011723868063220158,
+        0.011423010538985126,
+        0.010666386311687233,
+        0.011557541175626483,
+        0.011824407011159969,
+        0.011988151429599091,
+        0.011471407678497489,
+        0.0108285596526105,
+        0.011316069777389652,
+        0.01154031122826873,
+        0.011705315331807513,
+        0.012583654802282714,
+        0.011527567766271197,
+        0.01178101410326278
+      ],
+      "per_frame_drift_mean": [
+        0.008481461888403253,
+        0.008797293875384218,
+        0.00873965696961272,
+        0.008570142964885294,
+        0.008940904047369767,
+        0.009629017031328603,
+        0.009482851671474474,
+        0.01030447460399081,
+        0.011744124241366737,
+        0.010724900544052979,
+        0.011759828202619903,
+        0.01244384983073768,
+        0.011991332526450505,
+        0.011113053253863182,
+        0.012390802501368661,
+        0.01282693819494777,
+        0.012686916482380666,
+        0.011676059600516608,
+        0.010761730710491656,
+        0.011602913385339055,
+        0.011832493435834285,
+        0.011876994627466199,
+        0.012999062410101223,
+        0.011828077551338745,
+        0.01238876043620979
+      ],
+      "per_frame_pair_difference": [
+        0.0011011233832637784,
+        0.0018468552565663089,
+        0.0023721392721995894,
+        0.002219357311125464,
+        0.0028999623762089293,
+        0.0028368733077056836,
+        0.0037809209212084326,
+        0.004020913290358373,
+        0.004480423596275504,
+        0.0026931317950533253,
+        0.003676535278385003,
+        0.003750977468162096,
+        0.0037062765747135004,
+        0.004001490072908387,
+        0.004871863692161831,
+        0.004465819794978803,
+        0.004497453278186275,
+        0.005906663499436937,
+        0.007840721077810347,
+        0.006234189727411235,
+        0.004946888093286301,
+        0.005484414719751921,
+        0.005735881504206413,
+        0.005900906076112877,
+        0.005795525822237679
+      ]
+    },
+    "M2": {
+      "background_drift_a": 0.01252122715936809,
+      "background_drift_b": 0.01194750192162058,
+      "background_drift_mean": 0.012234364540494334,
+      "pair_background_difference": 0.0027429479273189776,
+      "mask_coverage": 0.020475260416666665,
+      "per_frame_drift_a": [
+        0.008665172469066323,
+        0.009015955137524203,
+        0.00940505706985981,
+        0.009282402504703389,
+        0.010063190579761825,
+        0.00986256277475903,
+        0.009774789423398007,
+        0.010548502171267007,
+        0.012347936961912389,
+        0.012196764541433548,
+        0.013800344559712959,
+        0.014824522525924946,
+        0.013545139099974195,
+        0.012445109189109443,
+        0.013921286123071832,
+        0.01514129799252221,
+        0.014437700927289125,
+        0.013607199206577133,
+        0.012048224864747705,
+        0.013497964408452004,
+        0.01367567562131447,
+        0.013891114244779457,
+        0.01489849766853567,
+        0.013629560298116105,
+        0.014648653930087662
+      ],
+      "per_frame_drift_b": [
+        0.00863949905549905,
+        0.00926189381623306,
+        0.009074053264637125,
+        0.009069632263049665,
+        0.009264323818948955,
+        0.010676787701244384,
+        0.010395514539422722,
+        0.011177677343336438,
+        0.0128704089223233,
+        0.011731143480153961,
+        0.012387603059387358,
+        0.012960774402534387,
+        0.012880177213896756,
+        0.012159889424737952,
+        0.012806018773973714,
+        0.013094332797633446,
+        0.013052499201099394,
+        0.012524433311609977,
+        0.011509166447081512,
+        0.01224483965753435,
+        0.012323521267154827,
+        0.013759601772400078,
+        0.014500717325980031,
+        0.013142221698573991,
+        0.013872814615946569
+      ],
+      "per_frame_drift_mean": [
+        0.008652335762282685,
+        0.009138924476878632,
+        0.009239555167248469,
+        0.009176017383876526,
+        0.00966375719935539,
+        0.010269675238001708,
+        0.010085151981410363,
+        0.010863089757301722,
+        0.012609172942117844,
+        0.011963954010793754,
+        0.013093973809550158,
+        0.013892648464229666,
+        0.013212658156935475,
+        0.012302499306923696,
+        0.013363652448522773,
+        0.014117815395077827,
+        0.01374510006419426,
+        0.013065816259093555,
+        0.01177869565591461,
+        0.012871402032993178,
+        0.012999598444234648,
+        0.013825358008589767,
+        0.01469960749725785,
+        0.013385890998345048,
+        0.014260734273017116
+      ],
+      "per_frame_pair_difference": [
+        0.0013506332906895867,
+        0.0026658163793388976,
+        0.0028266199189768814,
+        0.0035768315851467274,
+        0.0038699022221325187,
+        0.0022701714237215154,
+        0.002039082036425212,
+        0.002448069335419979,
+        0.0025645601225076178,
+        0.001975151995975755,
+        0.0029178896339469066,
+        0.0031608577499834395,
+        0.0026737085776033388,
+        0.002285502989202438,
+        0.0028991214042627185,
+        0.0031385073032591413,
+        0.0024527431987364204,
+        0.0025008403250447136,
+        0.002705730201709062,
+        0.002871175259588633,
+        0.0028216872950616056,
+        0.002557751484250795,
+        0.0026750023805975093,
+        0.0028545822361883944,
+        0.003079445196575252
+      ]
+    }
+  },
+  "recomputed_seams_float64": {
+    "M0": [
+      {
+        "branch": "a",
+        "chunk_index": 1,
+        "frame_index": 12,
+        "full_image_l1_by_view": [
+          0.020106954375902812,
+          0.010964688162008922,
+          0.005473516384760539
+        ],
+        "selected_mask_l1": 0.003494335471730922,
+        "max_abs": 0.5322265625,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 2,
+        "frame_index": 16,
+        "full_image_l1_by_view": [
+          0.018641352653503418,
+          0.010433688594235314,
+          0.00445915808280309
+        ],
+        "selected_mask_l1": 0.003209213636890567,
+        "max_abs": 0.47265625,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 3,
+        "frame_index": 20,
+        "full_image_l1_by_view": [
+          0.01935729020171695,
+          0.010370281835397085,
+          0.003200448883904351
+        ],
+        "selected_mask_l1": 0.003665182157111155,
+        "max_abs": 0.5498046875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 4,
+        "frame_index": 24,
+        "full_image_l1_by_view": [
+          0.02147378640042411,
+          0.009714796973599327,
+          0.0030124637815687394
+        ],
+        "selected_mask_l1": 0.0032329872669084525,
+        "max_abs": 0.7109375,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 5,
+        "frame_index": 28,
+        "full_image_l1_by_view": [
+          0.020028181539641487,
+          0.01034592886765798,
+          0.0028911597198910182
+        ],
+        "selected_mask_l1": 0.0035879663771653087,
+        "max_abs": 0.671875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 1,
+        "frame_index": 12,
+        "full_image_l1_by_view": [
+          0.01959423323472341,
+          0.010721169577704536,
+          0.007463294764359792
+        ],
+        "selected_mask_l1": 0.0035463786971714362,
+        "max_abs": 0.5498046875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 2,
+        "frame_index": 16,
+        "full_image_l1_by_view": [
+          0.01842878328429328,
+          0.010557642082373302,
+          0.006977904505199856
+        ],
+        "selected_mask_l1": 0.0033794781109234232,
+        "max_abs": 0.58203125,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 3,
+        "frame_index": 20,
+        "full_image_l1_by_view": [
+          0.01789109226730135,
+          0.010497921208540598,
+          0.006982722547319201
+        ],
+        "selected_mask_l1": 0.003308318946244038,
+        "max_abs": 0.4814453125,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 4,
+        "frame_index": 24,
+        "full_image_l1_by_view": [
+          0.01872063593731986,
+          0.010420113305250804,
+          0.0071978946526845295
+        ],
+        "selected_mask_l1": 0.0031348523098006092,
+        "max_abs": 0.5595703125,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 5,
+        "frame_index": 28,
+        "full_image_l1_by_view": [
+          0.01784409483273824,
+          0.010346209837330712,
+          0.0066902413964271545
+        ],
+        "selected_mask_l1": 0.0037808157997151564,
+        "max_abs": 0.5107421875,
+        "previous_retained_next_current_discarded": true
+      }
+    ],
+    "B_anchor": [
+      {
+        "branch": "a",
+        "chunk_index": 1,
+        "frame_index": 12,
+        "full_image_l1_by_view": [
+          0.020127018127176495,
+          0.010954845282766554,
+          0.005486252407232921
+        ],
+        "selected_mask_l1": 0.0032485129028385004,
+        "max_abs": 0.51953125,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 2,
+        "frame_index": 16,
+        "full_image_l1_by_view": [
+          0.01869646923409568,
+          0.010356637007660336,
+          0.004493941532240974
+        ],
+        "selected_mask_l1": 0.0030037900664911235,
+        "max_abs": 0.4765625,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 3,
+        "frame_index": 20,
+        "full_image_l1_by_view": [
+          0.019467456473244563,
+          0.010316478709379831,
+          0.0031803091367085773
+        ],
+        "selected_mask_l1": 0.003439510569852941,
+        "max_abs": 0.560546875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 4,
+        "frame_index": 24,
+        "full_image_l1_by_view": [
+          0.021549274027347565,
+          0.009642129805352952,
+          0.0030298973123232525
+        ],
+        "selected_mask_l1": 0.0029281834540192766,
+        "max_abs": 0.69921875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 5,
+        "frame_index": 28,
+        "full_image_l1_by_view": [
+          0.019991159604655372,
+          0.01045284950070911,
+          0.0028926854332288108
+        ],
+        "selected_mask_l1": 0.00325646979125265,
+        "max_abs": 0.6796875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 1,
+        "frame_index": 12,
+        "full_image_l1_by_view": [
+          0.019456224309073553,
+          0.010703860057724847,
+          0.007403688298331367
+        ],
+        "selected_mask_l1": 0.003586615970290143,
+        "max_abs": 0.529296875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 2,
+        "frame_index": 16,
+        "full_image_l1_by_view": [
+          0.01836787611246109,
+          0.010503538449605306,
+          0.007006646030479007
+        ],
+        "selected_mask_l1": 0.0033367987846532193,
+        "max_abs": 0.5166015625,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 3,
+        "frame_index": 20,
+        "full_image_l1_by_view": [
+          0.017887223760286966,
+          0.010579992830753327,
+          0.007093117634455363
+        ],
+        "selected_mask_l1": 0.0033618662176652754,
+        "max_abs": 0.4794921875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 4,
+        "frame_index": 24,
+        "full_image_l1_by_view": [
+          0.01867231378952662,
+          0.010436222619480557,
+          0.00718913111421797
+        ],
+        "selected_mask_l1": 0.0030221297239334923,
+        "max_abs": 0.55078125,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 5,
+        "frame_index": 28,
+        "full_image_l1_by_view": [
+          0.01778465857108434,
+          0.010326195922162797,
+          0.006666042241785262
+        ],
+        "selected_mask_l1": 0.003901107133098172,
+        "max_abs": 0.52734375,
+        "previous_retained_next_current_discarded": true
+      }
+    ],
+    "M2": [
+      {
+        "branch": "a",
+        "chunk_index": 1,
+        "frame_index": 12,
+        "full_image_l1_by_view": [
+          0.02022864023844401,
+          0.011026235752635533,
+          0.005489061276117961
+        ],
+        "selected_mask_l1": 0.0034165940843186937,
+        "max_abs": 0.5341796875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 2,
+        "frame_index": 16,
+        "full_image_l1_by_view": [
+          0.018646503653791217,
+          0.010473158293300205,
+          0.004466707342200809
+        ],
+        "selected_mask_l1": 0.0032240115086363936,
+        "max_abs": 0.44921875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 3,
+        "frame_index": 20,
+        "full_image_l1_by_view": [
+          0.01932176666127311,
+          0.010337026913960774,
+          0.0031816032197740343
+        ],
+        "selected_mask_l1": 0.0036106160158320085,
+        "max_abs": 0.5546875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 4,
+        "frame_index": 24,
+        "full_image_l1_by_view": [
+          0.021458556089136334,
+          0.00964140577448739,
+          0.003039366337988112
+        ],
+        "selected_mask_l1": 0.003168507360186473,
+        "max_abs": 0.72265625,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "a",
+        "chunk_index": 5,
+        "frame_index": 28,
+        "full_image_l1_by_view": [
+          0.02003493391805225,
+          0.010331500735547807,
+          0.0028942406177520754
+        ],
+        "selected_mask_l1": 0.0034186803416467937,
+        "max_abs": 0.6796875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 1,
+        "frame_index": 12,
+        "full_image_l1_by_view": [
+          0.019459653562969633,
+          0.010780552526315053,
+          0.0073800600237316554
+        ],
+        "selected_mask_l1": 0.003794885907276762,
+        "max_abs": 0.5498046875,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 2,
+        "frame_index": 16,
+        "full_image_l1_by_view": [
+          0.01842539972729153,
+          0.010518716772397359,
+          0.007000194489955902
+        ],
+        "selected_mask_l1": 0.0037751230665408054,
+        "max_abs": 0.5556640625,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 3,
+        "frame_index": 20,
+        "full_image_l1_by_view": [
+          0.017870714432663387,
+          0.010588285823663076,
+          0.007024961378839281
+        ],
+        "selected_mask_l1": 0.0034536130224894013,
+        "max_abs": 0.462890625,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 4,
+        "frame_index": 24,
+        "full_image_l1_by_view": [
+          0.01881774995062086,
+          0.01049644069539176,
+          0.007130120860205757
+        ],
+        "selected_mask_l1": 0.0029658492936870695,
+        "max_abs": 0.6025390625,
+        "previous_retained_next_current_discarded": true
+      },
+      {
+        "branch": "b",
+        "chunk_index": 5,
+        "frame_index": 28,
+        "full_image_l1_by_view": [
+          0.017982835405402714,
+          0.010310379995240105,
+          0.0066956477032767405
+        ],
+        "selected_mask_l1": 0.003801548992696741,
+        "max_abs": 0.5205078125,
+        "previous_retained_next_current_discarded": true
+      }
+    ]
+  },
+  "display_videos_decoded": 18,
+  "display_video_metadata": [
+    {
+      "path": "M0/a_view0.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.6154937065972224
+    },
+    {
+      "path": "M0/a_view1.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.1969457465277777
+    },
+    {
+      "path": "M0/a_view2.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 1.749775390625
+    },
+    {
+      "path": "M0/b_view0.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.6168033854166666
+    },
+    {
+      "path": "M0/b_view1.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.230064670138889
+    },
+    {
+      "path": "M0/b_view2.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.025544921875
+    },
+    {
+      "path": "B_anchor/a_view0.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.6192667100694442
+    },
+    {
+      "path": "B_anchor/a_view1.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.1927532552083333
+    },
+    {
+      "path": "B_anchor/a_view2.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 1.7531278211805557
+    },
+    {
+      "path": "B_anchor/b_view0.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.6229637586805556
+    },
+    {
+      "path": "B_anchor/b_view1.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.2223776041666667
+    },
+    {
+      "path": "B_anchor/b_view2.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.0267669270833335
+    },
+    {
+      "path": "M2/a_view0.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.6098524305555557
+    },
+    {
+      "path": "M2/a_view1.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.2010731336805556
+    },
+    {
+      "path": "M2/a_view2.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 1.7532430555555556
+    },
+    {
+      "path": "M2/b_view0.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.61498828125
+    },
+    {
+      "path": "M2/b_view1.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.224123046875
+    },
+    {
+      "path": "M2/b_view2.mp4",
+      "frames": 25,
+      "fps": 5.0,
+      "duration_seconds": 5.0,
+      "mean_abs_uint8_compression_difference": 2.0234012586805554
+    }
+  ],
+  "container_duration_checked": true,
+  "main_pairs": 18,
+  "active_zero_control_pairs": 1,
+  "chunks_per_method": 6,
+  "frames_per_stitched_video": 25,
+  "container_duration_seconds": 5,
+  "nominal_first_last_span_seconds": 4.8,
+  "physical_timestamps_validated": false,
+  "fixed_mask_longer_horizon_validated": false,
+  "notes": [
+    "Original requested poses retained, including roll wrap at13\u219214 and gripper changes from27.",
+    "First-arrival stitch keeps original chunk endpoint and drops each later regenerated current-slot image; seam discrepancies remain separate.",
+    "All masks/references remain the original observation; factual future images are evaluation only.",
+    "All methods share original cached inputs and per-chunk noise; subsequent generated conditioning naturally differs."
+  ],
+  "status": "passed",
+  "checks": 3190,
+  "exact_array_checks": 360,
+  "problems": [],
+  "artifact_hashes": {
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/source_snapshot.tar.gz": "dd6ea749cf06e639b9afca07b28e9c5b9582242287b5df0d59e23df7788a5e60",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/inputs/inputs.npz": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/inputs/chunk_noises.npz": "6f8e422fc33ea0da4c2d7cf676e47335e847525e5e5c1e463f7d7a48cde8d665",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/requested_poses.npz": "0d835fd5741823208a313e60403a14f6dcc07562a7752ff3a031720b51a6aeb1",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/reference.npz": "5dee735020184b206ee58e134cddd9c07fca039a808005ae3e7cfac7916c0ad3",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_00/chunk.json": "e5e083be90dcad8f0673eaaa578f5f6387f8ba62972c4cf22372d947e10816bb",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_00/inputs.npz": "fd54012375d9ca20a0b57eda762261dcf2efe880000b574a0df977842c98e10f",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_00/arrays.npz": "e313dd97a4a4075110f4f4a651cec53a69fd9307171cf4adb2a441ef22ba0f40",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_00/diagnostics.json": "4363e88a8ad79174fc86989bfe5d8806a708c85252fff6754baf1fef50830140",
+    "/home/shig/CS689Zhengzhong/results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_M0/arrays.npz": "bfa711ac56385daa6a85b08f246081927253adcc7ed4296bcb10ffc9ac9b3725",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_01/chunk.json": "0d25879281488ee9a1a55a1ddba43a26f4787822d84e249c6953bfdd66d79bb4",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_01/inputs.npz": "22023654886de6693565d13828b98fea66a81190171d14be7c1037361c8833b4",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_01/arrays.npz": "d9964ccf2b1211657b7c358af842e9ac35d26790c23a72704efae5b8c74b2ac4",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_01/diagnostics.json": "c6f129f35a96b67da0d3ea14abe05f8f95759037cd450ae3fc2a7bea8bd8bd5a",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_02/chunk.json": "96cffefbef4fd1314b0bf23670f3a697bc81043daf45ffeb426b812d6ebf3846",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_02/inputs.npz": "dba6ff9bcfbcab7c1f3e33bbf206255844acea8fb3c8e2d33c2611e0f223e380",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_02/arrays.npz": "41057ecaba9afe15ad3557c8ea96e14c20bd612556d431e339281bd5d42fa134",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_02/diagnostics.json": "377bf282b5da0ff83f07392caa5c1b83ecf7e5fcee3839c9aa7065036143ba6b",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_03/chunk.json": "80e97ac174709f0c2ed94a63eea003a14c218939b9caf2ed9c24a1d61f1563fc",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_03/inputs.npz": "06113bd2d02af8b9ec988783048c9f3d48c19e126a3ad4f1a8c432640ed8fdb7",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_03/arrays.npz": "19ec6c67629447bae6b884e06b427df94fc9137a1c765863ba033bd7f6e73af8",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_03/diagnostics.json": "ec9125b972331536375aa4474e81f7873de8382b2be30fd17ca861b3b150982e",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_04/chunk.json": "a96d15037fcab57c67c608daf752cd676242c004bf17a4fb0323444eaa994d4b",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_04/inputs.npz": "011c766af78cf9b8776cabe6448b2a08685af37be3e914d19f101cf698542572",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_04/arrays.npz": "95c5a865d8b7c2428a5c5dae0711574cee4f3b7d52c218ef4bee605fe7f10c35",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_04/diagnostics.json": "aec80e84ae537b2838e625d9bcba0ec7bcd765a6c87cbd5c1b14cd98cb36b7e2",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_05/chunk.json": "a1a1ac186ee06f247c1ea85d6ce57d30441abbd9eb613279f27638a251dd5d38",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_05/inputs.npz": "2bbcca17c44e67ceded7a5e9a6818a8ef6ffc296304ca25a8a87f87323ecb50b",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_05/arrays.npz": "6fa3351692ba66901e48238de9ef2e0bfad77fe1ae2db0b07ca3b7d2a1641d02",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/chunk_05/diagnostics.json": "2b56ab2dc112ad77177926e3134870573f8c8ed028cbb08cdc9213ef849bebd1",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_00/chunk.json": "367adc01fe8f3cf437f99cc11448b8ef473fadf28aa97eb6045ef157728b6c88",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_00/inputs.npz": "fd54012375d9ca20a0b57eda762261dcf2efe880000b574a0df977842c98e10f",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_00/arrays.npz": "af9dbe78223b9420f1267ccfe18a5b7d36f18f529109d9b4d0740bfe30962a09",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_00/diagnostics.json": "205fb4ab21ac0a3f20a5451bcbe9a5913b9a25ae9381dd7ea9095f7597131fca",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_00/gradient_evidence.npz": "08070f6eebf9c761dfef6348e7733c23def8ceea6e0a436bde002e7fc6387deb",
+    "/home/shig/CS689Zhengzhong/results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_B_anchor/arrays.npz": "1e7f884590f6098b232e818d236f8a9a879ed90860e2579e545db26d383df53f",
+    "/home/shig/CS689Zhengzhong/results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_B_anchor/gradient_evidence.npz": "08070f6eebf9c761dfef6348e7733c23def8ceea6e0a436bde002e7fc6387deb",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_01/chunk.json": "e08b5a97b6bda63e21b5a277acfc008cda1a3957e55881ff5ae2743e49f8edd3",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_01/inputs.npz": "099a75fcd9b3b46f743da8444e1c9c8deb874204c46cd4ea8762b3baff23f014",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_01/arrays.npz": "6ddba1aee12f494bcec31d158cf9d10b867fca0cd3ead9cea6e31a6efa514cf6",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_01/diagnostics.json": "386d6e96dfe7b3be7908ce858f26ba82f41ae58a9bdeb5e15eb0d105b9a363d4",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_01/gradient_evidence.npz": "6bb3426f4a92cde016c85c6a6f1c49506bde058017070efa539488ee068c3884",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_02/chunk.json": "81cc9ab9fec54b833c26808d93867a85cd4d302c93feb4a1caa57d8634eb87fb",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_02/inputs.npz": "0f1c35de17cdd9961367aac601e354dd96f71b1899862c34b7915203463cbcb9",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_02/arrays.npz": "45e0a6a54d3b2072d9f927bb36ca843428a743250c4f9a4e62f74c2efd256974",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_02/diagnostics.json": "f417bfdd855dcef2878f2250f046bc19f19d79716482f66cda4bccb674b0c60b",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_02/gradient_evidence.npz": "ea726a6b28dbefb6364c036b09135e76e4e24cd90094a111ad009b3168c7bba8",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_03/chunk.json": "13748694e5f7a717f7f6a40481f288d8e1d985b32181cf7569b499705133f423",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_03/inputs.npz": "dcd2523379e1851e84f2ad5e0e37217b5eb1fda1ac73977495a0104b20058045",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_03/arrays.npz": "0a8a5970712585411bee3b7245769309318f7ffb94fe7a82f723083e5b6f252f",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_03/diagnostics.json": "06a548a5d3e0c126a1e741428adf534986248b212ec8be9289d4b0ee59227a54",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_03/gradient_evidence.npz": "bbcffc74eef49970acf2c7dd7417bf40d9e474beb016b2b02df16102691260fc",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_04/chunk.json": "dd038cb0d3027b2b725cb15db3e39d7ee00ab8042324fe6b4dcdbcca9850582f",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_04/inputs.npz": "a1228bf952a6c448e295db85ff5c4703d0ca6388d6d6ba694ed15a6f64bfec99",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_04/arrays.npz": "e3d6bfff1a94505be01b309fec646c1ff37092ab708f61f75d2d4a9206736fa6",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_04/diagnostics.json": "644c98d1e14486d0ad6f152f75a29032e9a092ef3cee7404b8a3bc30d87f812a",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_04/gradient_evidence.npz": "43c6ac8b699e63bb61aaf269fade5bb8ef9adc695741382ac6e4969d8962d3d5",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_05/chunk.json": "41adf7110e6302fd2bc518074dce89337820ca6536687cd311577dedb99f6603",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_05/inputs.npz": "1df0c19e2b3e9a8100f58b312c8b1d092b6f9c6eb2964787a7cfe0f37ffd9329",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_05/arrays.npz": "a4aecc3b304da7f8b93e023d217927ba35f74d93e64db6f30b4a299004f5bae9",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_05/diagnostics.json": "48bb5b7aa8428a72071f08161687e730a4d2ae5dda2e4ec8d020195f9b17676e",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/chunk_05/gradient_evidence.npz": "3ba6b69f68181fb28f8765ba3ce5292f58c82bdab10f6d1094bac221cf5dbcaa",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_00/chunk.json": "daee4807037f772ea63618ec1e5413ac89454caaedc8caf6a70eace313a68a7f",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_00/inputs.npz": "fd54012375d9ca20a0b57eda762261dcf2efe880000b574a0df977842c98e10f",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_00/arrays.npz": "c79bdf1a517f6db4d2b76f9a2ee25488a6ccaa41b8bbe6919cafb0ecebdf4c60",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_00/diagnostics.json": "8c125c61d9eaa8f1ff6a1e2e51b4c5853613e45cf21345b87ede90125db8b949",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_00/gradient_evidence.npz": "abbe0d41d06df662f4d5b32e2b081186eea29438a1bfc789039cc8c21a4fe1cd",
+    "/home/shig/CS689Zhengzhong/results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_M2/arrays.npz": "5a4dfc73901c135ffaac8126412de0a41509f8aeed189b2abd6274eb5cca6a17",
+    "/home/shig/CS689Zhengzhong/results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_M2/gradient_evidence.npz": "abbe0d41d06df662f4d5b32e2b081186eea29438a1bfc789039cc8c21a4fe1cd",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_01/chunk.json": "0cbc9cc154d5624480aa16a7a9ef2075f44fc8d81315ad3dbb9b0352407a1d34",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_01/inputs.npz": "a13bc1f10939c944de408e7128ffdb0a2145fd7cd87c8785d4244948b1f27755",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_01/arrays.npz": "4794c0d4a594197a525214606d7dd8b8ea33ee06bed5d0cb75a3ba5e41ddafd5",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_01/diagnostics.json": "4358e4a3924ed8652021775c5e2a6e5da21a5349d1e01e5e8f334eb3e41d9dee",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_01/gradient_evidence.npz": "355decd17be61c0d5c63feb20bdc16785628146c76ecb981434e44f50979f9aa",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_02/chunk.json": "1c9f9a7ed183769aee8a549b733553d2ce266df9459c611bc7019649db80cad7",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_02/inputs.npz": "4b5bca2f281e93bb91ba108f4d767709ecd084aebc3aad266f4e5d2dcc3327ca",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_02/arrays.npz": "b3e2b1a65dfd43693c42d2624f906b735be0919bec62fa2ccfc117d94e14e7f2",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_02/diagnostics.json": "dceeef4b322c5820d5e0822319fe5db8c28868bfa74b33075c27721dd51a9f4a",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_02/gradient_evidence.npz": "af82ca1ba48c18b5a88e0b619cb9ec3c2b2dca449a008a43337d6df2d957bb4d",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_03/chunk.json": "32206db697d65011a9e792a1ba13cbc030fa23c183dd6c16bc67deff8a0809f5",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_03/inputs.npz": "e7323a3254c33c43c3292074eea74d280a2dc92a487a43e86e234611ff968d99",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_03/arrays.npz": "7942e69303f89e59888a132ee15dc0a8f71ae5839ccdfa4237825a318b5f10ce",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_03/diagnostics.json": "99a6a84c343e9daa1a40e561b93b285ced6036f30fff5ae1dc59f7d75a6986c4",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_03/gradient_evidence.npz": "8cf27a32da1180bd38de738196fe1f222fd3a7a8a801eb54b87587c49eced92a",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_04/chunk.json": "356a901658db7d93703298c4bfaf6ac201599241016cb8a765f4ad4433ae9171",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_04/inputs.npz": "3e1c36baa5852678268a2bd7320432e2c26ae9dbd58fc1b246f7d98c782d97c5",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_04/arrays.npz": "45efdfe0afde1adc9aa66b9e883410db0828d07d2ea66051f536ac4039cf9493",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_04/diagnostics.json": "edac9bc0896e13e673ae6b776462930b2450d8184298185b6160474d24dac2bd",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_04/gradient_evidence.npz": "199af8671ac203a687ec9671ea6eedac7bad4887e901146541c8170470fe85dc",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_05/chunk.json": "776375939f128a7e2f5c5be55b4811c3e03744c438fc60ca8109413d280278f8",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_05/inputs.npz": "51f0debea5877a46c4c33ad9fd001f2acbc8e610353e8ff99a5a434c32c2866d",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_05/arrays.npz": "1e21fd2fc243bd0c19c1e649e98dcd19ea6be36dcc08b96cf675e6f77e319b59",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_05/diagnostics.json": "c430fe6804a5bed664e96e1055ff0426f670e2b0b00b98e865cf0edd7ae1f2e9",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/chunk_05/gradient_evidence.npz": "b3be0e2e548bfc10612bb30cc31efa7d30a9d3d30d0f30cf2c0ec370ccebed51",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/controls/zero_pair_chunk02/chunk.json": "dc47382df27d829349a6e5450fbfb372687d042e9b162e988eb08ec52ac08070",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/controls/zero_pair_chunk02/inputs.npz": "0f1c35de17cdd9961367aac601e354dd96f71b1899862c34b7915203463cbcb9",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/controls/zero_pair_chunk02/arrays.npz": "45e0a6a54d3b2072d9f927bb36ca843428a743250c4f9a4e62f74c2efd256974",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/controls/zero_pair_chunk02/diagnostics.json": "2915c119fa7d5e32f8535b699a8ceafe92224bc9cae581c0690a3d63cc2c5b4c",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/controls/zero_pair_chunk02/gradient_evidence.npz": "ea726a6b28dbefb6364c036b09135e76e4e24cd90094a111ad009b3168c7bba8",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/rollout.json": "39367fc5876b49e50c41d93e5fd17b730ef2ae3bebf68cf5d63eaa6e52de8ea2",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/rollout.npz": "52be042d2b73d0635b88bf0988026dd2ac38164499b1cf39ae5d6884ae877863",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/a_view0.mp4": "990c466e5d13e07180f78f7c7f090acf244b9d870c9319702de71bb4f6a13532",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/a_view1.mp4": "b5a84570c75fe02f840dc7a75cc9883dc00612c33c88fc44b1345d718b14a5f2",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/a_view2.mp4": "b5c0e1c0dd5dfbdda0929b2c06d4a31085e78f2f24aeb80847294f747c0222b8",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/b_view0.mp4": "47bec2ed67c764b059bb9683ba8904fed479b1a2a57ff12f03f85447321994c1",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/b_view1.mp4": "4fce86b92f33bb5bed56f943c37f788dd63d8a487dc433193b05df9ce15fd289",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M0/b_view2.mp4": "b3daa4149ca5e2fb36956edef5f4d4a9a9ffc1e4e41aef88ba3fae2c666d3359",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/rollout.json": "c1bf2980cdf9c62bb2cc3c504731183e5d2a7d713bc5a5f40526555e760ef046",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/rollout.npz": "6230d3ef2f460b7428279767ef5daaa817c2be35255900c6095822a69482b3b2",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/a_view0.mp4": "a3ab9c87d89bf4dbae5b9a4f0c13b32f5f450389efd848e033964867579ac999",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/a_view1.mp4": "5ca10fe8a7ad04dc0ec51a75b877f05d319b6a46353aaf82ed79aa702fbbcfaa",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/a_view2.mp4": "12f51e75515ccd39bda5d8d79b0bed6605361376ca20e1d125816c74c129d5e3",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/b_view0.mp4": "57e09790aaae29a319372c412bca4f2336b14d8e8ac014608d2e14ae0d0c40f5",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/b_view1.mp4": "e064dde8c5b4cd80a24c0ad404f329327e96a5b2e20b45ff8cf642048072db77",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/B_anchor/b_view2.mp4": "d208b66d3f76bcd2310725442bf0ef6079182e15797921c89485a88d91a495ce",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/rollout.json": "6a7d0797b0eee0d80a8da693f181db66cd01f3b27342a04ec9a73660e3f57568",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/rollout.npz": "3e3ca4127d05ef0e0cab71c6293ca395bbec4fe055c871e3a31620299335d4be",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/a_view0.mp4": "1c9cb69fc9acbee15907336a40c6bcfcd59748c6883e12b28b86c3c8aa7f6391",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/a_view1.mp4": "34c568d84428b9552c5d5baae6387392ec567fe3b1a3fd939c4ee9f222ff05a5",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/a_view2.mp4": "69309621e0fa19cafa74a307f29506905ee36f3457f74556e661d16b737a9d82",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/b_view0.mp4": "1f57a7ac89ecd536a34f397776b971249f8482dda450802acae137832e3245b4",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/b_view1.mp4": "8b90887110e80595722ad539447ca48a5688ea7b35862d333c9a482cb9604dad",
+    "/home/shig/CS689Zhengzhong/results/milestone2/long_rollout_20261130_4bafd92baebb9851a5e6/M2/b_view2.mp4": "9ed82bbd29dc547c70d8a49bdebf51436d75c52857c3a1080df1ce4fc82ad1b7"
+  },
+  "script_sha256": "69121acd4e414ba08758447d2c7241de9a1d134c43b582fa6023cb83601ab335"
+}

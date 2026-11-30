@@ -1,0 +1,37 @@
+{
+  "active_project_jobs": [],
+  "all_recorded_accounting_final": true,
+  "client_date": "2026-11-29",
+  "conservative_reserved_gpu_hours": 12.999999999999998,
+  "estimated_further_study_su": 15.75,
+  "estimated_su_is_not_posted_billing": true,
+  "further_study_gpu_minutes": 7.0,
+  "further_study_gpu_seconds": 420,
+  "jobs": {
+    "3287175": {
+      "accounting_final": true,
+      "allocated_cpus": 4,
+      "allocated_gpu_hours": 0.11666666666666667,
+      "allocated_gpus": 1,
+      "allocated_tres": "billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1",
+      "application_success": null,
+      "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+      "elapsed_seconds": 420,
+      "ended": "2026-11-29T22:49:19",
+      "exit_code": "0:0",
+      "gpu_hours_interpretation": "final_allocated_elapsed",
+      "job_id": "3287175",
+      "job_name": "cs689-gradient-modes",
+      "sacct_display_timezone": "UTC",
+      "scheduler_state": "COMPLETED",
+      "scheduler_state_raw": "COMPLETED",
+      "started": "2026-11-29T22:42:19"
+    }
+  },
+  "observed_utc": "2026-11-29T22:52:59.131836+00:00",
+  "phase2_cap_gpu_hours": 14,
+  "prior_gpu_seconds": 13327,
+  "rate_estimate_su_per_hour": 135.0,
+  "total_allocated_gpu_hours": 3.818611111111111,
+  "total_gpu_seconds": 13747
+}

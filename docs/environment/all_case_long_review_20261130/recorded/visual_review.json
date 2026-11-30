@@ -1,0 +1,27 @@
+{
+  "kind": "source_context_visual_layout_review",
+  "created_utc": "2026-11-30T14:22:32.474426+00:00",
+  "reviewer_type": "assistant_visual_inspection",
+  "status": "passed",
+  "manifest_sha256": "4e4cb1e82b0cf797244f81d142209e7634c545dae9367d92f8c91bbbb6a5abe8",
+  "inspected": [
+    {
+      "path": "review/official_899_start8__selected_frame_comparison.png",
+      "sha256": "c1c1e6b48f1e11ece8e6b7e1f753017f57f5fa0685e81f170c4f8c72e092d101"
+    },
+    {
+      "path": "review/official_1799_start23__selected_frame_comparison.png",
+      "sha256": "0189c8603ff94bbb11b8706ca49faaaed6d6cbca5446051007c7685d173662e3"
+    },
+    {
+      "path": "review/exploratory_0001_start0__selected_frame_comparison.png",
+      "sha256": "04abec8b696f2d34a2842673e40ae8c63bf1ed75ca3b8bef5bf15dd7fa69c0f2"
+    },
+    {
+      "path": "browser_check/desktop_1440.png",
+      "sha256": "246940c34bd7092bc00ed76fa06d8282e999940bb9bcbf7839586d10573175b4"
+    }
+  ],
+  "findings": "Composite scene/camera/time labels are readable and remain outside native images. The offset case identifies the selected editor image at1.4s. Provided example provenance is labeled. Desktop index is readable with ordinary video controls and direct MP4 links. No clipping observed in the inspected captures.",
+  "limits": "Layout review of three representative posters and one desktop capture; not human quality scoring or validation of stable-region choices."
+}

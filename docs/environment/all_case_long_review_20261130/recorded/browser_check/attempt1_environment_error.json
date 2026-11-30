@@ -1,0 +1,13 @@
+{
+  "kind": "real_browser_source_context_check",
+  "created_utc": "2026-11-30T14:20:30.876052+00:00",
+  "html_sha256": "581b1e20cbbea3419c3e09ea11d89ceab80d037fe76e50f5bce90a1ac532a9cf",
+  "manifest_sha256": "4e4cb1e82b0cf797244f81d142209e7634c545dae9367d92f8c91bbbb6a5abe8",
+  "script_sha256": "10c430ed534891dc7a2304916b75e7c830d886f4ebe4d63d6f39ad766cbc04ea",
+  "page_errors": [],
+  "external_requests": [],
+  "checks": [],
+  "status": "failed",
+  "error": "Error(\"BrowserType.launch: ENOENT: no such file or directory, mkdtemp '/tmp/cs689-browser-test-loig3udy/tmp/playwright-artifacts-ESVZLP'\")",
+  "finished_utc": "2026-11-30T14:20:31.219408+00:00"
+}

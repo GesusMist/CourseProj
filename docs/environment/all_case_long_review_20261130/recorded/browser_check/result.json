@@ -1,0 +1,50 @@
+{
+  "kind": "real_browser_source_context_check",
+  "created_utc": "2026-11-30T14:20:55.166748+00:00",
+  "html_sha256": "581b1e20cbbea3419c3e09ea11d89ceab80d037fe76e50f5bce90a1ac532a9cf",
+  "manifest_sha256": "4e4cb1e82b0cf797244f81d142209e7634c545dae9367d92f8c91bbbb6a5abe8",
+  "script_sha256": "40039dd0c36c69520885cf13eb0aa2c88d381faca9d58d2170a59b15b290f3c1",
+  "page_errors": [],
+  "external_requests": [],
+  "checks": [
+    "All 15 source-context cards and video controls rendered",
+    {
+      "case_index": 0,
+      "actual_browser_playback": {
+        "duration": 5,
+        "width": 664,
+        "height": 300,
+        "currentTime": 0.2851,
+        "readyState": 4,
+        "error": null
+      }
+    },
+    {
+      "case_index": 1,
+      "actual_browser_playback": {
+        "duration": 5,
+        "width": 664,
+        "height": 300,
+        "currentTime": 0.2893,
+        "readyState": 4,
+        "error": null
+      }
+    },
+    {
+      "case_index": 10,
+      "actual_browser_playback": {
+        "duration": 5,
+        "width": 664,
+        "height": 300,
+        "currentTime": 0.2905,
+        "readyState": 4,
+        "error": null
+      }
+    },
+    "Case 2 video seeks to editor image at 1.4 seconds",
+    "No JavaScript page errors or external network requests"
+  ],
+  "browser_version": "159.0.8154.6",
+  "status": "passed",
+  "finished_utc": "2026-11-30T14:20:57.340624+00:00"
+}

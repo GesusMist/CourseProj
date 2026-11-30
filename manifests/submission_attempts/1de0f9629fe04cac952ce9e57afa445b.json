@@ -1,0 +1,27 @@
+{
+  "attempt_id": "1de0f9629fe04cac952ce9e57afa445b",
+  "candidate_job_id": "3285917",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--account=142684264336",
+    "--time=00:30:00",
+    "--export=ALL",
+    "--mem=24G",
+    "--cpus-per-task=4",
+    "--gres=gpu:a100:1",
+    "slurm/strict_pilot.sbatch"
+  ],
+  "config": "configs/milestone2/strict_weight_zero_pair_20261128.yaml",
+  "job_id": "3285917",
+  "name": "cs689-strict-weight",
+  "reserved_gpu_hours": 0.5,
+  "resolution": "accepted",
+  "returncode": 0,
+  "started_utc": "2026-11-28T11:39:22.477877+00:00",
+  "status": "resolved",
+  "stderr": "",
+  "stdout": "3285917\n",
+  "submission_key": "2e77f08e99832087e33bc3691463c07c4e31c386eed764c422e00e979c3a8bca",
+  "updated_utc": "2026-11-28T11:39:24.643961+00:00"
+}

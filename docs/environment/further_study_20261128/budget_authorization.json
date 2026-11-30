@@ -1,0 +1,18 @@
+{
+  "authorization": "User: we have enough budget: about 9000 Sus, so continue. Further instruction: Please run further study. I will check them later.",
+  "client_date": "2026-11-28",
+  "recorded_utc": "2026-11-28T10:48:42.047523+00:00",
+  "account": "142684264336",
+  "observed_balance_su": 9281.51,
+  "balance_observed_utc": "2026-11-28T10:41:44.848600+00:00",
+  "prior_cap_gpu_hours": 10,
+  "new_cap_gpu_hours": 14,
+  "prior_reservations_gpu_hours": 9,
+  "maximum_new_reservations_gpu_hours": 5,
+  "verified_rate_su_per_hour": 135,
+  "maximum_additional_estimated_su": 675,
+  "prior_reservations_reclaimed": false,
+  "phase": 2,
+  "holdout_authorized": false,
+  "updated_local_config_sha256": "48f68194397d66569a42f99ed98d4317f1290889e5704b59f800b435aba6e263"
+}

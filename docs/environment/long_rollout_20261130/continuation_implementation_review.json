@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-11-30T10:39:35.671761+00:00",
+  "reviewer": "implementation_audit",
+  "status": "passed",
+  "scope": "Implementation/helper integration review and focused CPU contracts; no GPU work and no efficacy assessment.",
+  "tests": {
+    "command": "OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 PYTHONPATH=src:tests/unit python -m unittest test_long_rollout test_guided -v",
+    "exit_code": 0,
+    "new_tests": 13,
+    "existing_guidance_tests": 10,
+    "total_tests": 23,
+    "unittest_seconds": 78.359,
+    "log": "docs/environment/long_rollout_20261130/continuation_focused_tests.log"
+  },
+  "review_findings": [
+    "Shared condition/history defaults preserve the existing sampler mathematical path; second branch may explicitly use its own current and six history tensors.",
+    "Initial history contains 24 copies; each chunk appends exactly one generated endpoint and requested endpoint pose; selected indices remain [0,0,-8,-6,-4,-2].",
+    "Chunk1 branch conditions can differ while selected histories remain initial; chunk2 selected history first includes generated branch endpoints, enabling the specified zero-pair control.",
+    "Recorded seven-coordinate replay states remain exact, including orientation wraps and gripper changes; hold repeats the original requested state; source exhaustion rejects rather than pads.",
+    "Each five-slot chunk is decoded separately before first-arrival stitching; first chunk retains all five slots, later chunks retain slots1..4, and discarded current-slot seam differences are saved.",
+    "Runner first-chunk bridge compares native latent/raw decoded/clamped outputs, first gradients and scientific diagnostics against prior strict outputs; active chunk2 zero control compares full branch-specific inputs and outputs.",
+    "Runner uses original fixed observation/mask for every chunk, branch- and method-specific generated conditions, and matched per-chunk noise across all methods/branches."
+  ],
+  "limitations": [
+    "CPU synthetic tests do not establish real-model reproducibility; runtime first-chunk and active zero controls must pass before accepting longer output.",
+    "One development case and seed; longer recorded replay changes action/horizon scope, and original background-mask validity over the longer horizon is unverified.",
+    "25 frames at 5 FPS yield 5.0 seconds of playback and 4.8 seconds first-to-last nominal span; physical timestamps are not independently verified.",
+    "First-arrival overlap export deliberately differs from upstream display stitching; both raw chunk overlaps are retained for inspection."
+  ],
+  "sha256": {
+    "src/causal_guidance/sampling/guided.py": "a0726618fd15ec0c4ceb68a3a5199a01743d3313407d7622c5676f17e149da10",
+    "src/causal_guidance/sampling/long_rollout.py": "4070eb3115881f5acca7d73e34b82e95fae86f61d5f290b699b1646c1d2e8a55",
+    "tests/unit/test_long_rollout.py": "98cbefb374ed42a8852ef7e5fc3add07dcf4490dec2ae4fd6d6452a1d91aeb36",
+    "scripts/run_long_rollout.py": "fbfb5ea7e031998f3f1fc71f53989b519b5062ef5aa993dc27255de3d31954be",
+    "docs/environment/long_rollout_20261130/protocol.json": "9a5929023281c936cf2950310f463cf1786637ebcd5e5880d8c0e2c929fd6903",
+    "docs/environment/long_rollout_20261130/continuation_focused_tests.log": "376350739ff23292e62aa5c766e0c89cae7bbafc3ed5031cb95cfcb212455245"
+  }
+}

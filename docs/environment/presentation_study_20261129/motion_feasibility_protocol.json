@@ -1,0 +1,100 @@
+{
+  "schema_version": "offline_motion_feasibility_protocol_v1",
+  "created_utc": "2026-11-29T22:20:37.017134+00:00",
+  "reviewer_type": "assistant",
+  "human_validation": false,
+  "status": "frozen_before_new_alternate_future_inspection",
+  "scope": "retrospective development-only measurement feasibility; no new landmark labels, action scores or method ranking",
+  "prior_exposure": [
+    "Original assistant motion labels and summaries read",
+    "Historical aggregate and strict matrix method outcomes known",
+    "Current three chosen initial images viewed",
+    "Some original selected-view future images inspected in earlier work; alternate future views not used to choose cameras"
+  ],
+  "choices": [
+    {
+      "case_id": "official_899_start8",
+      "view": 0,
+      "historical_background_view": 1,
+      "crop_xyxy": [
+        50,
+        0,
+        170,
+        120
+      ],
+      "basis": "Prior November27 initial-only proposal; gripper assembly clearer than edge-on historical view1.",
+      "initial_image": "annotations/initial_views/official_899_start8__view0.png",
+      "initial_image_sha256": "1ba22f59068f06c19ba2b0b6b358da757fc12f713a73f449d19109f34f6ee6a7"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "view": 0,
+      "historical_background_view": 0,
+      "crop_xyxy": [
+        150,
+        0,
+        270,
+        120
+      ],
+      "basis": "Retain original external camera; jaw region distinguishable in current initial image.",
+      "initial_image": "annotations/initial_views/official_1799_start23__view0.png",
+      "initial_image_sha256": "8b6d8b8219bff389d6d12585be1328b4e5d2bd466128a5602367ba2b8b8f120b"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "view": 1,
+      "historical_background_view": 0,
+      "crop_xyxy": [
+        65,
+        45,
+        185,
+        165
+      ],
+      "basis": "Prior November27 initial-only candidate; larger central framing, anatomical landmark still ambiguous.",
+      "initial_image": "annotations/initial_views/official_18599_start14__view1.png",
+      "initial_image_sha256": "3e07b9abc62bef1282b68edf8f67484e3da0d622aeb10eeff619625a5269cc77"
+    }
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "reference_slots": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "generated_endpoint_slot": 4,
+  "methods": {
+    "M0": "strict_pilot_e345fbd3e50a20b3d9c4/M0",
+    "B_anchor": "strict_pilot_e345fbd3e50a20b3d9c4/B_anchor",
+    "M2_quarter": "strict_pilot_d50b0002ee26201b1656/M2",
+    "M2_full": "strict_pilot_e345fbd3e50a20b3d9c4/M2"
+  },
+  "branches": [
+    "replay",
+    "hold"
+  ],
+  "display": "Native 320x192 full frames plus fixed initial-only 120x120 crops enlarged 2x by nearest-neighbor. Crops provide magnification only, not labels/templates. Full frames govern out-of-crop checks. Same crops for all methods and seeds.",
+  "failure_policy": "Keep all3cases/all6units and every endpoint. Ambiguous/missing/duplicated gripper or tiny motion remains failure/unresolved; do not infer direction, accuracy, or exactzero from visibility. Do not change views/crops in response to outcomes.",
+  "permitted_outputs": [
+    "source hashes and integrity checks",
+    "all-case/seed full-frame and crop sheets",
+    "qualitative assistant visibility and measurement-feasibility notes",
+    "recommendation for independent human endpoint review"
+  ],
+  "prohibited_inference": [
+    "human ground truth",
+    "camera calibration",
+    "physical action correctness",
+    "validated motion direction",
+    "method ranking below localization uncertainty",
+    "new independent cases or statistical significance"
+  ],
+  "source_audit_pins": {
+    "docs/environment/further_study_20261128/strict_weight_quarter_verification.json": "3dec8b43619ce16837f1f7202661d84515282d94c505b86446cbe1dd724e2ea5",
+    "annotations/motion_review_20261127/alternate_view_initial_review.json": "d7a28e32e5b6f88f27c797541bd29198aa8fa67038e191d7dbf3c6ef67682d54",
+    "annotations/motion_review_20261127/assistant_motion_summary.json": "0dfd86a52786789d82259905850a0b3cbd6ce8d346fbcd08d2a25dbfdcd23e6b"
+  }
+}

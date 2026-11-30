@@ -1,0 +1,41 @@
+active_phase: 2
+split: dev
+budget_policy: user_background_20261130
+case_ids:
+- official_899_start8
+- official_1799_start23
+- official_18599_start14
+seeds:
+- 0
+- 1
+methods:
+- B_anchor
+- M2_full
+- M2_quarter
+mask_manifest: annotations/user_background_20261130/manifest.json
+mask_manifest_sha256: fe939c83a9d1cdafacd0f2ac6da9e820365694657c352f23594148ebd1f06d7b
+historical_config: configs/milestone2/strict_weight_baseline_20261128.yaml
+protocol_path: docs/environment/user_background_20261130/protocol.json
+protocol_sha256: 2e5f680d8e7ee618ab59bef2c12717b531e85512957c88241ef737e010eb9f00
+guidance_views:
+- 0
+- 1
+guidance:
+  guidance_steps:
+  - 30
+  - 40
+  - 45
+  step_size: 0.001
+  trust_ratio: 0.001
+  anchor_weight: 1.0
+  gradient_mode: exact_current_step
+numerical_mode: strict_deterministic
+cublas_workspace_config: :4096:8
+network_precision: native_bfloat16
+phase2_gpu_hours_cap: 14.0
+host_memory: 24G
+gpu_type: a100
+gpu_walltime_hours: 0.5
+soft_budget_seconds: 1500
+cleanup_reserve_seconds: 90
+submission_preflight_path: docs/environment/user_background_20261130/submission_preflight.json

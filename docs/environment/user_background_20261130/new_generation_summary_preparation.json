@@ -1,0 +1,30 @@
+{
+  "status": "ready_pending_terminal_native_audit",
+  "created_utc": "2026-11-30T15:18:36.303793+00:00",
+  "script_path": "docs/environment/user_background_20261130/summarize_new_generation.py",
+  "script_sha256": "c62fabc3122067db3451143c3639392daa0d9d37a370501c123f563327764266",
+  "formula_fixture": {
+    "status": "passed",
+    "hand_derived_future_means": {
+      "Dobs_a": 0.2,
+      "Dobs_b": 0.1,
+      "Dobs": 0.15,
+      "pair_gap": 0.1,
+      "R0": 0.15,
+      "Dself": 0.1
+    },
+    "static_frame0_Dobs_equals_R0": true,
+    "static_frame0_Dself_zero": true,
+    "non_additivity": true,
+    "unselected_values_ignored": true
+  },
+  "historical_case_summary_csv_sha256": "2f2431b571d62d23a945e85aa02148568171955c3e3fac8527d41bb75130f9f1",
+  "historical_case_rows": 45,
+  "historical_case_count": 15,
+  "new_model_outputs_read": false,
+  "new_generation_summary_created": false,
+  "static_peer_review": "presentation_research read full script and found no mapping/arithmetic blocker",
+  "intended_run": "results/milestone2/user_background_20261130_b02a3f53072aa9706699",
+  "gate": "Require completed run with finished_utc/final freeze flags and passing independent audit bound to exact run SHA before summarizing.",
+  "production_files_modified": false
+}

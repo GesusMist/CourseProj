@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>CS689 · Background region editor</title>
+<style>
+:root{color-scheme:light;--ink:#172b3b;--muted:#526779;--line:#d6e0e8;--teal:#007f78;--soft:#e9f6f3;--orange:#d37308}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#f3f6f8;color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button,select,input[type=text],textarea{border:1px solid #bcccd7;border-radius:7px;background:white;color:var(--ink);padding:7px 11px}button{cursor:pointer;min-height:38px}button:hover:not(:disabled){border-color:var(--teal);background:#edf8f5}button:disabled{opacity:.45;cursor:default}button.primary{background:var(--teal);color:white;border-color:var(--teal);font-weight:650}button.primary:hover:not(:disabled){background:#006962}button.active,button[aria-pressed=true]{background:var(--soft);border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal);color:#005e59}button.danger{color:#9a331e}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #6aafe4;outline-offset:2px}header{background:#132c3d;color:white;padding:22px max(24px,calc((100vw - 1550px)/2));display:flex;justify-content:space-between;gap:20px;align-items:center}h1{font-size:25px;letter-spacing:-.4px;margin:0 0 3px}header p{margin:0;color:#cbdbe5;font-size:14px}.eyebrow{letter-spacing:1.6px;font-size:11px;font-weight:700;text-transform:uppercase;color:#8fe5d8}.header-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.shell{max-width:1550px;margin:auto;padding:20px 24px}.intro{background:white;border:1px solid var(--line);padding:14px 18px;border-radius:10px;margin-bottom:16px;display:flex;gap:24px;justify-content:space-between}.intro p{margin:2px 0;font-size:14px}.intro strong{color:#125f5b}.workspace{display:grid;grid-template-columns:245px minmax(0,1fr);gap:18px}aside,.main{background:white;border:1px solid var(--line);border-radius:10px}aside{padding:16px 10px;align-self:start}h2{font-size:18px;margin:0}.aside-title{padding:0 6px 12px}.muted{color:var(--muted);font-size:13px}.group-label{padding:12px 8px 5px;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}.case-button{display:block;text-align:left;width:100%;border-color:transparent;margin:4px 0;padding:8px 10px}.case-button .case-label{display:block;font-weight:650;font-size:13px}.case-button .case-meta{display:block;font-size:12px;color:var(--muted)}.case-button.current{background:#ecf7f4;border-color:#6fb9ae;border-left:4px solid var(--teal);padding-left:7px}.main{padding:18px;min-width:0}.case-heading{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:14px}.badge{display:inline-block;border-radius:20px;background:#eaf0f5;color:#465c6e;padding:3px 10px;font-size:12px;font-weight:600}.badge.done{background:#dff3e8;color:#1d6345}.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}.toolbar label{display:flex;gap:6px;align-items:center;font-size:13px}.sep{width:1px;height:27px;background:var(--line);margin:0 3px}.canvas-scroll{background:#182c3b;border:1px solid #20384a;border-radius:8px;overflow:auto;max-height:72vh;min-height:200px;position:relative;padding:0;overscroll-behavior:contain}.canvas-wrap{width:fit-content;margin:auto;position:relative;line-height:0}canvas{display:block;touch-action:none;cursor:crosshair;image-rendering:pixelated}.legend{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin:8px 0;color:var(--muted);font-size:12px}.dot{display:inline-block;width:10px;height:10px;background:#00b9a1;border-radius:2px;margin-right:4px}.dot.old{background:#ffa021}.tool-hint{min-height:22px;font-size:13px;color:var(--muted)}.review-panel{border-top:1px solid var(--line);padding-top:15px;margin-top:15px;display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,1fr);gap:18px}.field{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;margin-bottom:10px}.field input,.field textarea{width:100%;font-size:14px;font-weight:400}.field textarea{resize:vertical;min-height:80px}.review-actions{display:flex;gap:8px;flex-wrap:wrap;margin:9px 0}.footer-nav{display:flex;gap:8px;justify-content:space-between;border-top:1px solid var(--line);padding-top:15px;margin-top:16px}.notice{margin:0 0 14px;padding:10px 13px;border-radius:7px;background:#e9f4f9;border:1px solid #c5dce9;font-size:14px;white-space:pre-wrap}.notice.error{background:#fff1e9;border-color:#ecc4b5;color:#86311d}.notice:empty{display:none}details{font-size:13px;color:var(--muted);margin-top:12px}summary{cursor:pointer;font-weight:600}details p{margin:7px 0}.storage{font-size:12px;color:var(--muted);margin-top:12px}kbd{font:12px monospace;border:1px solid #d2dce3;border-radius:3px;padding:1px 4px;background:#f5f8fa}.coverage{font-weight:650;color:#006a61}progress{width:100%;height:6px;accent-color:var(--teal)}input[type=range]{width:110px}input[type=checkbox]{accent-color:var(--teal)}.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:850px){header{align-items:start;padding:18px;flex-direction:column}.shell{padding:12px}.workspace{grid-template-columns:1fr}aside{max-height:220px;overflow:auto}.case-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.group-label{grid-column:1/-1}.intro{display:block}.review-panel{grid-template-columns:1fr}.main{padding:12px}.case-heading{flex-direction:column}.header-actions{width:100%}}@media(max-width:480px){.case-list{grid-template-columns:1fr}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header><div><div class="eyebrow">CS689 · Region review</div><h1>Select the stable background</h1><p>Draw on each starting image. Send back one JSON file.</p></div><div class="header-actions"><button id="importButton">Import saved JSON</button><input id="importFile" type="file" accept=".json,application/json" hidden><button id="exportButton" class="primary">Download review JSON</button></div></header>
+<div class="shell">
+<div class="intro"><div><strong>Choose areas you expect to stay unchanged under both actions.</strong><p>Avoid the robot, movable objects, likely occlusions, shadows, and reflections. You can select several separate regions.</p></div><div><p><b>Start with the first 3 cases.</b> One suitable camera per case is enough.</p><p>The other 12 cases are available if useful. Partial exports are welcome.</p></div></div>
+<div id="message" class="notice" role="status" aria-live="polite"></div>
+<noscript><p class="notice error">JavaScript must be enabled to draw and export. Download this HTML file and open it in Chrome, Edge, Firefox, or Safari.</p></noscript>
+<div class="workspace">
+<aside><div class="aside-title"><h2>Cases</h2><div id="progressText" class="muted"></div><progress id="progressBar" max="15" value="0"></progress></div><nav id="caseList" class="case-list" aria-label="Choose a case"></nav></aside>
+<section class="main" aria-label="Region editor">
+<div class="case-heading"><div><h2 id="caseTitle"></h2><div id="caseSubtitle" class="muted"></div></div><span id="statusBadge" class="badge">Unreviewed</span></div>
+<div class="toolbar"><button id="camera0" aria-pressed="false">Camera 0</button><button id="camera1" aria-pressed="false">Camera 1</button><span class="sep"></span><label><input type="checkbox" id="preferred">Use this camera for this case</label></div>
+<div class="toolbar" role="group" aria-label="Drawing tools"><button id="rectangleTool" data-tool="rectangle" aria-pressed="true">Rectangle</button><button id="polygonTool" data-tool="polygon" aria-pressed="false">Polygon</button><button id="brushTool" data-tool="brush" aria-pressed="false">Brush</button><span class="sep"></span><button id="addOperation" aria-pressed="true">Add</button><button id="eraseOperation" aria-pressed="false">Erase</button><label id="brushControl" hidden>Size <input type="range" id="brushSize" min="1" max="60" value="10"><span id="brushSizeText">10 px</span></label><button id="finishPolygon" disabled>Finish polygon</button><button id="cancelShape" disabled>Cancel shape</button></div>
+<div class="toolbar"><button id="undo" disabled>Undo</button><button id="redo" disabled>Redo</button><button id="clearMask" class="danger" disabled>Clear region</button><span class="sep"></span><label>Zoom <select id="zoom"><option value="fit">Fit</option><option value="1">100%</option><option value="2">200%</option><option value="3">300%</option><option value="4">400%</option></select></label><label><input type="checkbox" id="showNew" checked>Show my region</label><label><input type="checkbox" id="showOld">Show previous region</label></div>
+<div id="toolHint" class="tool-hint"></div>
+<div id="canvasScroll" class="canvas-scroll"><div class="canvas-wrap"><canvas id="editor" width="960" height="576" aria-label="Starting image. Draw background regions using the selected tool." tabindex="0"></canvas></div></div>
+<div class="legend"><span><span class="dot"></span>Your selection &nbsp; <span class="dot old"></span>Previous region (reference only)</span><span id="coverage" class="coverage">0 pixels selected</span></div>
+<div class="review-panel"><div><label class="field">Your name or initials <input id="reviewer" type="text" maxlength="200" placeholder="Required when marking a view reviewed" autocomplete="off"></label><label class="field">Notes for this camera <textarea id="notes" maxlength="10000" placeholder="Optional: describe uncertain areas or why a region should stay stable."></textarea></label></div><div><b>Finish this view</b><p class="muted">“Mark reviewed” confirms that the highlighted pixels are your intended selection. Editing it again returns this view to a draft.</p><div class="review-actions"><button id="markReviewed" class="primary">Mark this view reviewed</button><button id="markUnsuitable">No suitable region</button></div><div id="reviewInfo" class="muted"></div><details><summary>How to draw and save</summary><p><b>Rectangle:</b> drag between two corners. <b>Polygon:</b> click around the boundary, then choose Finish polygon or press Enter. <b>Brush:</b> drag to paint. Choose Erase to remove pixels with any tool.</p><p>Zoom does not change the saved pixels. Use Undo/Redo to correct drawing. Escape cancels an unfinished shape; Backspace removes the last polygon point.</p><p>Choose “No suitable region” if neither the visible background nor its expected visibility looks reliable; add a reason in Notes. Try the other camera too.</p><p>Export anytime, including incomplete work. Import the exported JSON to resume. Only starting images are shown here; these proposals still need a separate check for the full video duration.</p></details></div></div>
+<div class="footer-nav"><button id="previousCase">← Previous case</button><button id="nextCase">Next case →</button></div>
+<div id="storageStatus" class="storage"></div>
+</section></div>
+</div>
+<script id="packData" type="application/json">__PACK_DATA__</script>
+<script>
+'use strict';
+(() => {
+const PACK = JSON.parse(document.getElementById('packData').textContent);
+const CAT = PACK.catalog, W = 320, H = 192, N = W * H;
+const IDENTITY = ['task_id','case_id','view_index','image_sha256','image_rgb_sha256','image_size_hw','source_frame_index','source_kind'];
+const TASK_FIELDS = [...IDENTITY,'status','mask_rle','selected_pixels','notes','reviewed_at','updated_at','reviewer_name','confirmation','old_mask_overlay_seen','revision_context','horizon_validated'];
+const TOP_FIELDS = ['kind','schema_version','pack_id','catalog_sha256','annotation_purpose','exported_at','reviewer','preferred_views','tasks'];
+const $ = id => document.getElementById(id);
+const canvas = $('editor'), ctx = canvas.getContext('2d'), overlay = document.createElement('canvas');
+overlay.width = W; overlay.height = H;
+const octx = overlay.getContext('2d');
+const definitions = new Map(CAT.tasks.map(t => [t.task_id, t]));
+const preferences = new Map(CAT.cases.map(c => [c.case_id, c.default_view_index]));
+const states = new Map(CAT.tasks.map(t => [t.task_id, {mask:new Uint8Array(N), status:'unreviewed', notes:'', reviewed_at:null, updated_at:null, reviewer_name:null, confirmation:false, old_mask_overlay_seen:false, undo:[], redo:[]}]));
+const oldMasks = new Map(CAT.tasks.map(t => [t.task_id, PACK.assets[t.task_id].old_mask_rle ? decodeRLE(PACK.assets[t.task_id].old_mask_rle) : null]));
+let caseIndex = 0, view = CAT.cases[0].default_view_index, tool = 'rectangle', operation = 1;
+let image = null, imageReady = false, loadToken = 0, drag = null, polygon = [], hover = null, dirty = false, saveTimer = null;
+const STORAGE_KEY = 'cs689-background-review:' + CAT.pack_id;
+function currentCase(){return CAT.cases[caseIndex];}
+function currentId(){return currentCase().case_id + '__view' + view;}
+function current(){return states.get(currentId());}
+function now(){return new Date().toISOString();}
+function count(mask){let n=0;for(const p of mask)n+=p;return n;}
+function tell(message, error=false){$('message').textContent=message;$('message').classList.toggle('error',error);}
+function require(ok, message){if(!ok)throw new Error(message);}
+function exactFields(v, keys, name){require(v && typeof v === 'object' && !Array.isArray(v) && Object.keys(v).sort().join('|')===keys.slice().sort().join('|'),name+' has missing or unexpected fields.');}
+function boundedText(v,n,name){require(typeof v==='string'&&v.length<=n,name+' is not valid text.');}
+function dateOrNull(v,name){require(v===null||(typeof v==='string'&&v.length<=64&&/T.*(?:Z|[+-]\d{2}:\d{2})$/.test(v)&&Number.isFinite(Date.parse(v))),name+' has an invalid timestamp.');}
+function encodeRLE(mask){let runs=[], value=mask[0], length=0;for(const bit of mask){if(bit===value)length++;else{runs.push(length);value=bit;length=1;}}runs.push(length);return {order:'row-major-yx',start_value:mask[0],counts:runs};}
+function decodeRLE(rle){
+ exactFields(rle,['order','start_value','counts'],'Mask');
+ require(rle.order==='row-major-yx'&&(rle.start_value===0||rle.start_value===1)&&Array.isArray(rle.counts)&&rle.counts.length>0&&rle.counts.length<=N,'Invalid mask encoding.');
+ let p=0, bit=rle.start_value;const mask=new Uint8Array(N);
+ for(const len of rle.counts){require(Number.isSafeInteger(len)&&len>0&&p+len<=N,'Invalid mask run length.');if(bit)mask.fill(1,p,p+len);p+=len;bit^=1;}
+ require(p===N,'Mask dimensions do not match the image.');return mask;
+}
+function exportObject(){
+ return {kind:'cs689_background_region_review',schema_version:1,pack_id:CAT.pack_id,catalog_sha256:PACK.catalog_sha256,annotation_purpose:'post_output_exploratory_mask_proposal',exported_at:now(),reviewer:{type:'human_declared',name_or_id:$('reviewer').value.trim()},preferred_views:CAT.cases.map(c=>({case_id:c.case_id,view_index:preferences.get(c.case_id)})),tasks:CAT.tasks.map(t=>{
+  const s=states.get(t.task_id), mask=drag&&t.task_id===currentId()?drag.before:s.mask, identity={};for(const key of IDENTITY)identity[key]=t[key];
+  return {...identity,status:s.status,mask_rle:encodeRLE(mask),selected_pixels:count(mask),notes:s.notes,reviewed_at:s.reviewed_at,updated_at:s.updated_at,reviewer_name:s.reviewer_name,confirmation:s.confirmation,old_mask_overlay_seen:s.old_mask_overlay_seen,revision_context:'after_viewing_prior_model_outputs',horizon_validated:false};
+ })};
+}
+function validateReturn(data){
+ exactFields(data,TOP_FIELDS,'Review');
+ require(data.kind==='cs689_background_region_review'&&data.schema_version===1&&data.pack_id===CAT.pack_id&&data.catalog_sha256===PACK.catalog_sha256,'This JSON belongs to a different review pack.');
+ require(data.annotation_purpose==='post_output_exploratory_mask_proposal','Invalid review purpose.');dateOrNull(data.exported_at,'Export');require(data.exported_at!==null,'Missing export time.');
+ exactFields(data.reviewer,['type','name_or_id'],'Reviewer');require(data.reviewer.type==='human_declared','Invalid reviewer type.');boundedText(data.reviewer.name_or_id,200,'Reviewer');
+ require(Array.isArray(data.preferred_views)&&data.preferred_views.length===CAT.cases.length,'Missing camera preferences.');const prefs=new Map();
+ for(const p of data.preferred_views){exactFields(p,['case_id','view_index'],'Camera preference');require(preferences.has(p.case_id)&&!prefs.has(p.case_id)&&(p.view_index===0||p.view_index===1),'Invalid camera preference.');prefs.set(p.case_id,p.view_index);}
+ require(Array.isArray(data.tasks)&&data.tasks.length===CAT.tasks.length,'The review must retain every case and camera.');const loaded=new Map();
+ for(const task of data.tasks){
+  exactFields(task,TASK_FIELDS,'Task');const d=definitions.get(task.task_id);require(d&&!loaded.has(task.task_id),'Unknown or duplicated case/camera.');
+  for(const key of IDENTITY)require(JSON.stringify(task[key])===JSON.stringify(d[key]),'Image identity mismatch: '+task.task_id+' / '+key);
+  require(['unreviewed','draft','reviewed','unsuitable'].includes(task.status),'Invalid review status.');
+  require(typeof task.confirmation==='boolean'&&typeof task.old_mask_overlay_seen==='boolean'&&task.horizon_validated===false&&task.revision_context==='after_viewing_prior_model_outputs','Invalid review flags.');
+  boundedText(task.notes,10000,'Notes');dateOrNull(task.reviewed_at,'Review');dateOrNull(task.updated_at,'Update');if(task.reviewer_name!==null)boundedText(task.reviewer_name,200,'Reviewer name');
+  const mask=decodeRLE(task.mask_rle), selected=count(mask);require(Number.isSafeInteger(task.selected_pixels)&&task.selected_pixels===selected,'Selected-pixel count does not match the mask.');
+  if(task.status==='reviewed'||task.status==='unsuitable'){
+   require(typeof task.reviewer_name==='string'&&task.reviewer_name.trim()&&task.confirmation===true&&task.reviewed_at!==null&&task.updated_at!==null,'A completed view needs a reviewer and confirmation.');
+   require(task.status==='reviewed'?selected>0:(selected===0&&task.notes.trim()),'A reviewed mask must be nonempty; an unsuitable view needs an empty mask and reason.');
+  }else{require(task.reviewer_name===null&&task.reviewed_at===null&&task.confirmation===false,'An unfinished view cannot claim review.');if(task.status==='unreviewed')require(selected===0,'An edited mask must be a draft.');}
+  loaded.set(task.task_id,{mask,status:task.status,notes:task.notes,reviewed_at:task.reviewed_at,updated_at:task.updated_at,reviewer_name:task.reviewer_name,confirmation:task.confirmation,old_mask_overlay_seen:task.old_mask_overlay_seen,undo:[],redo:[]});
+ }
+ return {loaded,prefs,reviewer:data.reviewer.name_or_id};
+}
+function parseStrictJSON(raw){
+ require(raw.length<=16*1024*1024,'JSON is too large (maximum 16 MB).');const data=JSON.parse(raw);
+ // JSON.parse silently accepts duplicate keys. Scan the already syntax-checked tokens to reject those too.
+ const tokens=raw.match(/"(?:\\.|[^"\\])*"|[{}\[\]:,]|-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?|true|false|null/g)||[];let pos=0;
+ function scan(depth){require(depth<100,'JSON is nested too deeply.');const t=tokens[pos++];if(t==='{'){const keys=new Set();if(tokens[pos]==='}'){pos++;return;}while(true){const key=JSON.parse(tokens[pos++]);require(!keys.has(key),'Duplicate JSON field: '+key);keys.add(key);pos++;scan(depth+1);if(tokens[pos++]==='}')break;}}else if(t==='['){if(tokens[pos]===']'){pos++;return;}while(true){scan(depth+1);if(tokens[pos++]===']')break;}}}
+ scan(0);require(pos===tokens.length,'Invalid JSON token sequence.');return data;
+}
+function applyReturn(valid){for(const [id,s]of valid.loaded)states.set(id,s);for(const [id,v]of valid.prefs)preferences.set(id,v);$('reviewer').value=valid.reviewer;view=preferences.get(currentCase().case_id);}
+function persist(){
+ clearTimeout(saveTimer);try{localStorage.setItem(STORAGE_KEY,JSON.stringify(exportObject()));$('storageStatus').textContent='Saved in this browser. Download the review JSON to keep a portable copy and send it back.';}
+ catch(error){$('storageStatus').textContent='Browser autosave is unavailable. Download the review JSON to save your work.';}
+}
+function changed(){dirty=true;clearTimeout(saveTimer);saveTimer=setTimeout(persist,250);}
+function draft(s){s.status='draft';s.reviewed_at=null;s.reviewer_name=null;s.confirmation=false;s.updated_at=now();}
+function pending(){return polygon.length>0||drag!==null;}
+function hasWork(){return [...states.values()].some(s=>s.status!=='unreviewed'||s.notes.trim()||s.old_mask_overlay_seen||count(s.mask)>0)||CAT.cases.some(c=>preferences.get(c.case_id)!==c.default_view_index);}
+function requireFinished(){if(pending()){tell('Finish the current shape, or press Escape to cancel it, before continuing.',true);return false;}return true;}
+function remember(s,before){s.undo.push(before);if(s.undo.length>60)s.undo.shift();s.redo=[];}
+function commitMask(before){const s=current();let differs=false;for(let i=0;i<N;i++)if(s.mask[i]!==before[i]){differs=true;break;}if(differs){remember(s,before);draft(s);changed();}refresh();}
+function selectCase(index){if(!requireFinished())return;caseIndex=Math.max(0,Math.min(CAT.cases.length-1,index));view=preferences.get(currentCase().case_id);loadCurrent();}
+function selectView(next){if(!requireFinished())return;view=next;loadCurrent();}
+function loadCurrent(){
+ imageReady=false;image=null;hover=null;$('showOld').checked=false;$('notes').value=current().notes;
+ const token=++loadToken, picture=new Image();picture.onload=()=>{if(token!==loadToken)return;image=picture;imageReady=true;fitCanvas();refresh();};picture.onerror=()=>{if(token!==loadToken)return;tell('This embedded image could not be loaded. Reopen the downloaded HTML file.',true);};picture.src=PACK.assets[currentId()].image;
+ refresh();render();
+}
+function labelFor(c){return 'Episode '+c.episode_id+' · frame '+c.source_frame_index;}
+function renderCases(){
+ const list=$('caseList');list.replaceChildren();let lastGroup='';let complete=0;
+ CAT.cases.forEach((c,i)=>{
+  const group=c.priority_recent_study?'Recent study · start here':(c.source_kind==='observed_initial'?'Additional recorded cases':'Additional initial snapshots');
+  if(group!==lastGroup){const heading=document.createElement('div');heading.className='group-label';heading.textContent=group;list.append(heading);lastGroup=group;}
+  const s=states.get(c.case_id+'__view'+preferences.get(c.case_id));const done=s.status==='reviewed'||s.status==='unsuitable';if(done)complete++;
+  const b=document.createElement('button');b.className='case-button'+(i===caseIndex?' current':'');b.setAttribute('aria-current',i===caseIndex?'true':'false');
+  const title=document.createElement('span');title.className='case-label';title.textContent=(i+1)+'. '+labelFor(c);b.append(title);
+  const meta=document.createElement('span');meta.className='case-meta';meta.textContent='Camera '+preferences.get(c.case_id)+' · '+(s.status==='unsuitable'?'No suitable region':s.status[0].toUpperCase()+s.status.slice(1));b.append(meta);b.onclick=()=>selectCase(i);list.append(b);
+ });
+ $('progressText').textContent=complete+' / '+CAT.cases.length+' preferred views completed';$('progressBar').value=complete;
+}
+function refresh(){
+ const s=current(),c=currentCase(),d=definitions.get(currentId());
+ $('caseTitle').textContent=(caseIndex+1)+'. '+labelFor(c);$('caseSubtitle').textContent=c.case_id+' · '+d.camera_name+' · '+W+' × '+H+' pixels';
+ $('statusBadge').textContent=s.status==='unsuitable'?'No suitable region':s.status[0].toUpperCase()+s.status.slice(1);$('statusBadge').classList.toggle('done',s.status==='reviewed'||s.status==='unsuitable');
+ $('camera0').setAttribute('aria-pressed',view===0);$('camera1').setAttribute('aria-pressed',view===1);$('preferred').checked=preferences.get(c.case_id)===view;
+ for(const name of ['rectangle','polygon','brush'])$(name+'Tool').setAttribute('aria-pressed',tool===name);
+ $('addOperation').setAttribute('aria-pressed',operation===1);$('eraseOperation').setAttribute('aria-pressed',operation===0);$('brushControl').hidden=tool!=='brush';
+ $('finishPolygon').disabled=polygon.length<3;$('cancelShape').disabled=!pending();$('undo').disabled=!s.undo.length||pending();$('redo').disabled=!s.redo.length||pending();$('clearMask').disabled=count(s.mask)===0||pending();
+ $('showOld').disabled=!oldMasks.get(currentId());$('showOld').parentElement.title=oldMasks.get(currentId())?'Display the old region without copying it.':'No previous region exists for this camera.';
+ $('previousCase').disabled=caseIndex===0;$('nextCase').disabled=caseIndex===CAT.cases.length-1;
+ $('markReviewed').disabled=!imageReady||pending();$('markUnsuitable').disabled=!imageReady||pending();
+ const selected=count(s.mask);$('coverage').textContent=selected.toLocaleString()+' pixels · '+(100*selected/N).toFixed(2)+'% of image';
+ $('toolHint').textContent=tool==='rectangle'?'Drag two corners to '+(operation?'add a rectangle.':'erase a rectangle.'):tool==='polygon'?'Click boundary points. Finish polygon / Enter applies it; Escape cancels; Backspace removes a point.':'Drag to '+(operation?'paint':'erase')+'. Brush size is measured in original image pixels.';
+ $('reviewInfo').textContent=s.reviewer_name?'Marked by '+s.reviewer_name+' · '+new Date(s.reviewed_at).toLocaleString():s.status==='draft'?'Draft saved. Mark this view reviewed when the region is ready.':'This camera has not been reviewed.';
+ renderCases();render();
+}
+function fitCanvas(){
+ const v=$('zoom').value,available=Math.max(200,$('canvasScroll').clientWidth-2);const scale=v==='fit'?Math.min(4,available/W):Number(v);
+ const width=Math.max(1,Math.round(W*scale)),height=Math.round(width*H/W);canvas.width=width;canvas.height=height;canvas.style.width=width+'px';canvas.style.height=height+'px';render();
+}
+function point(event){const box=canvas.getBoundingClientRect();return {x:Math.max(0,Math.min(W,(event.clientX-box.left)*W/box.width)),y:Math.max(0,Math.min(H,(event.clientY-box.top)*H/box.height))};}
+function render(){
+ ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,canvas.width,canvas.height);ctx.imageSmoothingEnabled=false;
+ if(!imageReady){ctx.fillStyle='#bed4df';ctx.font='16px sans-serif';ctx.fillText('Loading starting image…',20,35);return;}
+ ctx.drawImage(image,0,0,canvas.width,canvas.height);
+ const pixels=octx.createImageData(W,H),s=current(),old=$('showOld').checked?oldMasks.get(currentId()):null,show=$('showNew').checked;
+ for(let i=0;i<N;i++){const j=i*4;if(old&&old[i]){pixels.data[j]=255;pixels.data[j+1]=153;pixels.data[j+2]=22;pixels.data[j+3]=145;}if(show&&s.mask[i]){pixels.data[j]=0;pixels.data[j+1]=214;pixels.data[j+2]=180;pixels.data[j+3]=135;}}
+ octx.putImageData(pixels,0,0);ctx.drawImage(overlay,0,0,canvas.width,canvas.height);
+ const sx=canvas.width/W,sy=canvas.height/H;ctx.save();ctx.scale(sx,sy);ctx.lineWidth=1.5/sx;ctx.strokeStyle=operation?'#65ffe2':'#ff8d80';ctx.fillStyle=operation?'rgba(0,214,180,.16)':'rgba(255,80,60,.18)';ctx.setLineDash([5/sx,3/sx]);
+ if(drag&&tool==='rectangle'){const a=drag.start,b=drag.last;ctx.fillRect(a.x,a.y,b.x-a.x,b.y-a.y);ctx.strokeRect(a.x,a.y,b.x-a.x,b.y-a.y);}
+ if(polygon.length){ctx.beginPath();ctx.moveTo(polygon[0].x,polygon[0].y);for(const p of polygon.slice(1))ctx.lineTo(p.x,p.y);if(hover)ctx.lineTo(hover.x,hover.y);ctx.stroke();ctx.setLineDash([]);ctx.fillStyle='#ffffff';for(const p of polygon){ctx.beginPath();ctx.arc(p.x,p.y,2.8/sx,0,2*Math.PI);ctx.fill();}}
+ if(tool==='brush'&&hover){ctx.setLineDash([]);ctx.beginPath();ctx.arc(hover.x,hover.y,Number($('brushSize').value)/2,0,2*Math.PI);ctx.stroke();}ctx.restore();
+}
+function paintRectangle(mask,a,b,value){const x0=Math.min(a.x,b.x),x1=Math.max(a.x,b.x),y0=Math.min(a.y,b.y),y1=Math.max(a.y,b.y);for(let y=Math.max(0,Math.ceil(y0-.5));y<H&&y+.5<y1;y++)for(let x=Math.max(0,Math.ceil(x0-.5));x<W&&x+.5<x1;x++)mask[y*W+x]=value;}
+function paintPolygon(mask,points,value){for(let y=0;y<H;y++)for(let x=0;x<W;x++){const px=x+.5,py=y+.5;let inside=false;for(let i=0,j=points.length-1;i<points.length;j=i++){const a=points[i],b=points[j];if((a.y>py)!==(b.y>py)&&px<(b.x-a.x)*(py-a.y)/(b.y-a.y)+a.x)inside=!inside;}if(inside)mask[y*W+x]=value;}}
+function paintCircle(mask,p,radius,value){for(let y=Math.max(0,Math.ceil(p.y-radius-.5));y<H&&y+.5<=p.y+radius;y++)for(let x=Math.max(0,Math.ceil(p.x-radius-.5));x<W&&x+.5<=p.x+radius;x++)if((x+.5-p.x)**2+(y+.5-p.y)**2<=radius**2)mask[y*W+x]=value;}
+function paintStroke(mask,a,b,value){const radius=Number($('brushSize').value)/2,distance=Math.hypot(b.x-a.x,b.y-a.y),steps=Math.max(1,Math.ceil(distance/Math.max(.25,radius/3)));for(let k=0;k<=steps;k++)paintCircle(mask,{x:a.x+(b.x-a.x)*k/steps,y:a.y+(b.y-a.y)*k/steps},radius,value);}
+function cancelShape(){if(drag){current().mask=drag.before;const pointer=drag.pointer;drag=null;if(canvas.hasPointerCapture(pointer))canvas.releasePointerCapture(pointer);}polygon=[];hover=null;refresh();}
+function finishPolygon(){if(polygon.length<3){tell('A polygon needs at least three points.',true);return;}const before=current().mask.slice();paintPolygon(current().mask,polygon,operation);polygon=[];commitMask(before);tell('Polygon applied. Add more regions, or mark this view reviewed.');}
+function ensureVisible(){if(!$('showNew').checked){$('showNew').checked=true;tell('Your region is visible while drawing.');}}
+canvas.addEventListener('pointerdown',event=>{
+ if(!imageReady||event.button!==0||drag)return;event.preventDefault();canvas.focus({preventScroll:true});ensureVisible();const p=point(event);hover=p;
+ if(tool==='polygon'){polygon.push(p);refresh();return;}
+ drag={start:p,last:p,before:current().mask.slice(),pointer:event.pointerId};canvas.setPointerCapture(event.pointerId);if(tool==='brush')paintStroke(current().mask,p,p,operation);refresh();
+});
+canvas.addEventListener('pointermove',event=>{const p=point(event);hover=p;if(drag&&drag.pointer===event.pointerId){if(tool==='brush')paintStroke(current().mask,drag.last,p,operation);drag.last=p;}render();});
+canvas.addEventListener('pointerup',event=>{if(!drag||drag.pointer!==event.pointerId)return;const p=point(event),before=drag.before;if(tool==='rectangle')paintRectangle(current().mask,drag.start,p,operation);else if(tool==='brush')paintStroke(current().mask,drag.last,p,operation);drag=null;if(canvas.hasPointerCapture(event.pointerId))canvas.releasePointerCapture(event.pointerId);commitMask(before);});
+canvas.addEventListener('pointercancel',()=>{if(drag)cancelShape();});canvas.addEventListener('lostpointercapture',()=>{if(drag)cancelShape();});canvas.addEventListener('pointerleave',()=>{hover=null;render();});
+function setTool(next){if(!requireFinished())return;tool=next;refresh();}
+function setOperation(next){if(!requireFinished())return;operation=next;refresh();}
+function undo(){if(!requireFinished()||!current().undo.length)return;const s=current();s.redo.push(s.mask.slice());s.mask=s.undo.pop();draft(s);changed();refresh();}
+function redo(){if(!requireFinished()||!current().redo.length)return;const s=current();s.undo.push(s.mask.slice());s.mask=s.redo.pop();draft(s);changed();refresh();}
+$('camera0').onclick=()=>selectView(0);$('camera1').onclick=()=>selectView(1);
+$('preferred').onchange=()=>{if(!requireFinished()){$('preferred').checked=preferences.get(currentCase().case_id)===view;return;}if($('preferred').checked){preferences.set(currentCase().case_id,view);changed();}else{tell('Each case keeps one preferred camera. Open the other camera to choose it instead.');}$('preferred').checked=preferences.get(currentCase().case_id)===view;refresh();};
+for(const name of ['rectangle','polygon','brush'])$(name+'Tool').onclick=()=>setTool(name);
+$('addOperation').onclick=()=>setOperation(1);$('eraseOperation').onclick=()=>setOperation(0);
+$('brushSize').oninput=()=>{$('brushSizeText').textContent=$('brushSize').value+' px';render();};
+$('finishPolygon').onclick=finishPolygon;$('cancelShape').onclick=cancelShape;$('undo').onclick=undo;$('redo').onclick=redo;
+$('clearMask').onclick=()=>{if(!requireFinished())return;const before=current().mask.slice();current().mask.fill(0);commitMask(before);tell('Region cleared. Undo restores it.');};
+$('zoom').onchange=()=>{if(!requireFinished())return;fitCanvas();};
+$('showNew').onchange=render;$('showOld').onchange=()=>{if($('showOld').checked){current().old_mask_overlay_seen=true;changed();}render();};
+$('notes').oninput=()=>{current().notes=$('notes').value;draft(current());changed();refresh();};$('reviewer').oninput=changed;
+function complete(status){
+ if(!requireFinished())return;const name=$('reviewer').value.trim();if(!name){tell('Enter your name or initials before marking this view.',true);$('reviewer').focus();return;}
+ const s=current();if(status==='reviewed'&&!count(s.mask)){tell('Draw at least one background region before marking this view reviewed.',true);return;}
+ if(status==='unsuitable'&&!s.notes.trim()){tell('Add a short reason in Notes before choosing “No suitable region”.',true);$('notes').focus();return;}
+ if(status==='unsuitable'&&count(s.mask)){remember(s,s.mask.slice());s.mask.fill(0);}
+ s.status=status;s.reviewed_at=now();s.updated_at=s.reviewed_at;s.reviewer_name=name;s.confirmation=true;changed();refresh();
+ tell(status==='reviewed'?'This view is marked reviewed. Continue to another case, or download the review JSON.':'Marked as having no suitable region. You can try the other camera.');
+}
+$('markReviewed').onclick=()=>complete('reviewed');$('markUnsuitable').onclick=()=>complete('unsuitable');
+$('previousCase').onclick=()=>selectCase(caseIndex-1);$('nextCase').onclick=()=>selectCase(caseIndex+1);
+$('exportButton').onclick=()=>{
+ if(!requireFinished())return;try{const data=exportObject();validateReturn(data);const blob=new Blob([JSON.stringify(data)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='CS689_background_regions_'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);dirty=false;persist();const completed=data.tasks.filter(t=>t.status==='reviewed'||t.status==='unsuitable').length;tell('JSON download started: '+completed+' completed views. Send that JSON file back; incomplete views are included as drafts or unreviewed.');}catch(error){tell('Could not export: '+error.message,true);}
+};
+$('importButton').onclick=()=>{if(requireFinished())$('importFile').click();};
+$('importFile').onchange=async()=>{
+ const file=$('importFile').files[0];$('importFile').value='';if(!file||!requireFinished())return;
+ try{require(file.size<=16*1024*1024,'JSON is too large (maximum 16 MB).');const valid=validateReturn(parseStrictJSON(await file.text()));if(!requireFinished())return;
+  if((dirty||hasWork())&&!window.confirm('Import replaces the current selections in this browser. Download your current review first if you want to keep it. Continue importing?'))return;
+  applyReturn(valid);changed();loadCurrent();tell('Imported the saved review. All masks were restored at their original pixel coordinates.');
+ }catch(error){tell('Import rejected: '+error.message+' Your current selections were kept.',true);}
+};
+document.addEventListener('keydown',event=>{
+ if(/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)||event.altKey)return;
+ if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='z'){event.preventDefault();event.shiftKey?redo():undo();return;}
+ if(event.ctrlKey||event.metaKey)return;
+ if(event.key==='Escape'){event.preventDefault();cancelShape();return;}
+ if(event.key==='Enter'&&polygon.length){event.preventDefault();finishPolygon();return;}
+ if(event.key==='Backspace'&&polygon.length){event.preventDefault();polygon.pop();refresh();return;}
+ const shortcut={r:'rectangle',p:'polygon',b:'brush'}[event.key.toLowerCase()];if(shortcut){event.preventDefault();setTool(shortcut);}
+});
+window.addEventListener('resize',()=>{if($('zoom').value==='fit')fitCanvas();});
+window.addEventListener('beforeunload',event=>{persist();if(dirty||pending()){event.preventDefault();event.returnValue='';}});
+try{const saved=localStorage.getItem(STORAGE_KEY);if(saved){applyReturn(validateReturn(parseStrictJSON(saved)));tell('Restored your saved review from this browser. You can also import a downloaded JSON file.');}else{$('storageStatus').textContent='Autosave is local to this browser. Download JSON to keep and share your work.';}}catch(error){$('storageStatus').textContent='Browser autosave could not be loaded. You can still draw, download JSON, and import a saved review.';}
+loadCurrent();
+})();
+</script>
+</body>
+</html>

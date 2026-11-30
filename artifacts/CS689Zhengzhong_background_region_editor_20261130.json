@@ -1,0 +1,47 @@
+{
+  "kind": "self_contained_background_region_editor",
+  "created_utc": "2026-11-30T13:53:56.764272+00:00",
+  "pack_id": "cs689_background_20261130_77073c721951e915c8bd",
+  "catalog_sha256": "6f80e13c10f062862da83ea7b3157f1be20278dc677f9272ebcd37edf138b6f1",
+  "case_count": 15,
+  "external_camera_image_count": 30,
+  "html": {
+    "path": "artifacts/CS689Zhengzhong_background_region_editor_20261130.html",
+    "bytes": 3059192,
+    "sha256": "ac6e0680f99c188429999448025f5d2996a26750f287eacd0930d9fd1d90ad5c"
+  },
+  "zip": {
+    "path": "artifacts/CS689Zhengzhong_background_region_editor_20261130.zip",
+    "bytes": 2286627,
+    "sha256": "3ddb849067a8f97fc26168afcbac78164ad5086488b753a76d3a32f4a822131b"
+  },
+  "members": [
+    {
+      "name": "background_region_editor.html",
+      "bytes": 3059192,
+      "sha256": "ac6e0680f99c188429999448025f5d2996a26750f287eacd0930d9fd1d90ad5c"
+    },
+    {
+      "name": "README.txt",
+      "bytes": 3895,
+      "sha256": "713efc2c98e46f6b162417d78733856b0d24be258a07d7c5a552dc44d7d2f702"
+    }
+  ],
+  "member_bytes_verified": true,
+  "gpu_jobs_launched": 0,
+  "human_annotations_created": false,
+  "historical_masks_replaced": false,
+  "final_holdout_used": false,
+  "annotations_status": "blank_new_masks_until_user_reviews",
+  "build_and_check_records": {
+    "annotations/background_review_20261130/browser_checks/browser_test_v1.json": "ac8d7a854244d2595a035503eed632f4033066efd8199776ac5376e42f445387",
+    "annotations/background_review_20261130/browser_checks/browser_test_v2.json": "6879460f1457e10ec410fa6909e0d534c07146b3346bb5bf44f502eecab87a66",
+    "annotations/background_review_20261130/browser_test_environment.json": "229d2b2c5f8a7dbd7bca70ac2edf485dc94929470d10939c4513dddc0fff8132",
+    "annotations/background_review_20261130/build_manifest.json": "0cafe42943055e1a54ecf2af863ce94d9b84550e5a6f28d4675b9413a720f292",
+    "annotations/background_review_20261130/handoff_checks.json": "715c3e7d0b8a66097bb2aa08d09461cb3d572ac007e855ed39f84b0f065e2a4f",
+    "annotations/background_review_20261130/source_audit.json": "f5896f3e1a03f0b8a23581bfccc480915c54b3c88521e5008166849f0d088cef",
+    "annotations/background_review_20261130/validator_browser_integration.json": "df3d2dd50e9c5c69e37c2d634f9bb5bd0e8e95a25f854b098f380433ce8c12ea",
+    "annotations/background_review_20261130/validator_catalog_integration.json": "9f1cc67130eaf7a5b36bae92339747dca67fd1af7a4e853606b3a04bd9607d1c",
+    "annotations/background_review_20261130/validator_test_result.json": "8f7e4b8e0c62ac70adf1865a8529f3881b2ddbf94dac59ad48b82e3ae874c86b"
+  }
+}

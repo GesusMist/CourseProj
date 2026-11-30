@@ -1,0 +1,58 @@
+{
+  "schema_version": "fixed_state_gradient_modes_protocol_v1",
+  "created_utc": "2026-11-29T22:34:59.269786+00:00",
+  "scope": "Phase2 development fixed-state local response only",
+  "case_id": "official_899_start8",
+  "seed": 0,
+  "step": 30,
+  "selected_view": 1,
+  "reference_precision_run": "precision_diagnostic_20261128_761e6b2ea535fa0ea477",
+  "reference_precision_run_sha256": "6d897f32b2a5df9c17ea6289bd608f054c417fae69975de84df60a21345dd2c5",
+  "reference_strict_run": "guidance_diagnostic_strict_retry_20261128_1db5cd58472334106183",
+  "reference_strict_run_sha256": "abd152b4ffa33873a931f08d14ad303f5a064536cfd1d3154ad1abad5e9b42be",
+  "numerics": "strict deterministic original native BF16 model and latents; unchanged Euler v_prediction conversion; no higher precision model",
+  "gradient_modes": [
+    "exact_current_step",
+    "stop_gradient_denoiser"
+  ],
+  "stop_mode_definition": "((g_clean/(1+sigma**2)).to(current_latent.dtype)).float(), using existing staged_latent_gradient; must exactly equal saved direct_gradient.float(). Do not omit the native cast or substitute the sum of separate gradients.",
+  "exact_mode_definition": "Pinned native latent_gradient from prior exact_current_step calculation; exact names the computational graph, not numerical ground truth.",
+  "objectives": [
+    "anchor",
+    "combined"
+  ],
+  "step_sizes": [
+    0.001,
+    0.00025
+  ],
+  "trust_ratio": 0.001,
+  "update_rule": "Existing bounded_correction on independent clones, same scale floor0.1 and BF16 backoff; never force quantized-zero/invalid updates to move. Preserve every worsening, skip and zero.",
+  "single_branch_probes": 16,
+  "probe_order": "branch0,1 then anchor,combined then exact_current_step,stop_gradient_denoiser then0.001,0.00025",
+  "original_model_forwards": 2,
+  "updated_model_forwards": 16,
+  "new_decoder_vjps": 0,
+  "new_denoiser_vjps": 0,
+  "fresh_identity_gate": "Before derivative reuse, fresh model output,clean estimate and selected decode must exactly match the original fixed-state and completed precision reference. Exact0.001 fourprobes must reproduce every native prior response tensor and scientific record exactly.",
+  "losses": "Always report anchor_a,anchor_b,anchor,pair,total with common anchor_weight=pair_weight=1. Active objective is anchor for anchor probes and total for combined probes; no factual future is loaded.",
+  "derivative_projections": "FP64 dot products against actual realized FP32 delta. Report exact anchor/pair/combined projections and mode-specific approximations distinctly; used_gradient_objective means the actual used direction, never a claimed true derivative for stop mode.",
+  "paired_derived_rows": 8,
+  "paired_rule": "Recombine two corresponding independently corrected branch decodes and recompute joint losses; never sum single-branch pair losses. No extra model calls or solver steps.",
+  "preservation": "Original states,scheduler indices,sigmas,model weights,cached inputs and executed sources must remain unchanged. No new observation encoding,noise sampling,training,rollouts or holdout.",
+  "budget": {
+    "gpu": "one A100",
+    "cpu": 4,
+    "memory": "24G",
+    "max_wall_seconds": 1800,
+    "soft_budget_seconds": 1500,
+    "cleanup_reserve_seconds": 90,
+    "phase2_gpu_hours_cap": 14
+  },
+  "interpretation_limits": [
+    "One case,seed,step; no generalization or final-video benefit claim.",
+    "Trust bounds limit latent displacement, not objective increase or gradient accuracy.",
+    "RMS normalization and BF16 backoff can produce different realized magnitudes; report them and do not claim identical effective step lengths.",
+    "Two fixed strengths are prespecified, not selected after outcomes.",
+    "This tests the existing detached-denoiser approximation, not a reproduction of any external method."
+  ]
+}

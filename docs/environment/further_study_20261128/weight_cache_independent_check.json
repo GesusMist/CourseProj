@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-28T11:08:36.338774+00:00",
+  "checks": 96,
+  "manifest_sha256": "6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655",
+  "patch_sha256": "6509664a2a7244014f134bfeb3a49822fe9bb41dc948df06ec9f57e31bea8d8f",
+  "script_sha256": "ad529f297646a255a7c10cda45fff763f78e657afabbe1e6b99fdf67f78c4791",
+  "units": [
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "selected_view": 1,
+      "inputs_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+      "factual_future_pixels_present_for_evaluation": true,
+      "guidance_argument_excludes_factual_reference": true
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 1,
+      "selected_view": 1,
+      "inputs_sha256": "aefcf43d584d6fe418718b0c00540171280507e32c7d4cfcbc3bae550efeb5d4",
+      "factual_future_pixels_present_for_evaluation": true,
+      "guidance_argument_excludes_factual_reference": true
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "selected_view": 0,
+      "inputs_sha256": "96151e35969ef763be5c0124f5a8c4298e0baed71aaeb5489e2acb4ef4f94888",
+      "factual_future_pixels_present_for_evaluation": true,
+      "guidance_argument_excludes_factual_reference": true
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 1,
+      "selected_view": 0,
+      "inputs_sha256": "097620cf4cb084e3e252c3873a79e8a973463af99c575ba3a72a5826af3e67fa",
+      "factual_future_pixels_present_for_evaluation": true,
+      "guidance_argument_excludes_factual_reference": true
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "selected_view": 0,
+      "inputs_sha256": "14230178a834bfbd940b92fb8d3c280c634248e4f42a40f359e32854893e8839",
+      "factual_future_pixels_present_for_evaluation": true,
+      "guidance_argument_excludes_factual_reference": true
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 1,
+      "selected_view": 0,
+      "inputs_sha256": "e6a6ba25f72eab7f697d071c36ccefb7737d47ed2652ffc9028f496e8a34a081",
+      "factual_future_pixels_present_for_evaluation": true,
+      "guidance_argument_excludes_factual_reference": true
+    }
+  ],
+  "scope": "Independent file/array/provenance checks on saved six input caches. Source review confirms execute_pair passes only condition/history/noise, initial images, mask and requested actions to sample_guided_pair; factual future pixels are only retained for evaluation. No model work or patch application."
+}

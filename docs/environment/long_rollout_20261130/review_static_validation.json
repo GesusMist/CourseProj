@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "kind": "synthetic_offline_viewer_control_checks",
+  "checks": [
+    "initial nominal frame label",
+    "all six videos seek to frame24 nominal4.8s",
+    "analysis and recorded images align with nominal slot",
+    "previous frame control",
+    "next frame control",
+    "play at endpoint restarts all six",
+    "playback updates nominal frame and metrics",
+    "shared pause control",
+    "camera switch preserves nominal frame across six clips",
+    "recorded context changes camera while metrics remain explicitly view1",
+    "shared playback rate",
+    "analysis patches toggle",
+    "held-pose trace selector"
+  ],
+  "check_count": 13,
+  "browser_render_test": false,
+  "native_model_data_used": false,
+  "model_calls": 0,
+  "checked_utc": "2026-11-30T10:40:39.274339+00:00",
+  "template_sha256": "076ae39bb107f1590c7574608d6022a6f9cb158a48f7fd15cb191229299e53ec",
+  "builder_sha256": "e849204221dee99c0fd78a209f14e8b34010ed63020951b8fc10f6016ca4e27c",
+  "template_sha256_before_storage_wording_copyedit": "380767447070d5e19608d41688b993feffe62b10acb95da263c503d4832c5098",
+  "inline_javascript_sha256": "7d005927d3d66171990fce5885683725197effadd27a0471ea9294b77d11c371",
+  "copyedit_after_checks": "Clarified that browser storage may be unavailable; inline JavaScript remains byte-identical to tested code.",
+  "later_change": "Added separately derived MP4 mosaic and download link; the 13 checked inline-JavaScript controls are unchanged. Mosaic is validated only when native review is built."
+}

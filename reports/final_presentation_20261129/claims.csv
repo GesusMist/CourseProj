@@ -1,0 +1,10 @@
+claim_id,slides,claim,source,verification_status
+C01,"1,5,6,9",Pairing0.25 worse than anchoring on mean drift0.96% and disagreement29.54%,strict_weight_quarter_verification.json,verified
+C02,"4,11",3windows×2seeds=6units;30pairs60branches180videos,strict_weight_quarter_verification.json,verified
+C03,4,39savedarrays exact in one full-rollout repeat;90arrays exact in6-unit active-zero,strict_process_repeat_verification.json;strict_weight_quarter_verification.json,verified
+C04,7,"Both-branch step30 paired update joint−1.5560%,anchor+0.5438%,pair−13.8281%",docs/environment/further_study_20261128/first_correction_bridge.json,verified_prior_saved_audit
+C05,8,New mask robustness result,docs/environment/presentation_study_20261129/robustness,pending_independent_audit
+C06,12,Computed gradient residual7.8537%replay21.8329%hold;nottrue-gradienterror,precision_independent_verification.json,verified
+C07,13,Old assistant30frames10visible20ambiguous;nodirectionscore,annotations/motion_review_20261127,verified_existing_review
+C08,14,Related work distinctions and primary links,research_refresh.md,primary_sources_verified_20261129
+C09,15,246CPUtests;7allocations2454sec92.025SUestimate,matrix_cpu_validation.json;job_accounting.json,verified

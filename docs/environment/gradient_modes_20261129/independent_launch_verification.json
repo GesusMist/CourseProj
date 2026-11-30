@@ -1,0 +1,12 @@
+{
+  "status": "passed_launch_provenance_only",
+  "observed_utc": "2026-11-29T22:43:30.606266+00:00",
+  "job_id": "3287175",
+  "run_id": "gradient_modes_20261129_c4ce4a6de443a721fcea",
+  "launch_source_digest": "cc6f511e7fe79a84a4ac87ac4da9baeeafe5118218b4ca2120a9816d8b10d16c",
+  "launch_config_sha256": "41153aec063ba675a77272c59061f4fb9e7455bb6c68bf8e5ba594dfdf00d0b0",
+  "archived_source_files": 55,
+  "unchanged_prior_numerical_source_files": 18,
+  "scientific_results_audited": false,
+  "terminal_run_required_before_result_audit": true
+}

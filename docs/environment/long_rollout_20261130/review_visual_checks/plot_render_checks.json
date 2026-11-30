@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "builder_sha256": "e849204221dee99c0fd78a209f14e8b34010ed63020951b8fc10f6016ca4e27c",
+  "plots": [
+    {
+      "family": "mean",
+      "svg_sha256": "cf4ca3260cb5c87086c19cc1c7e477b3a155a2c332d3ccf2f3d03af8fbcc5f55",
+      "raster_path": "docs/environment/long_rollout_20261130/review_visual_checks/drift_mean.png",
+      "raster_sha256": "14e7332272fbf6fadf89a420d667edcae5273d0eabf81d9cb4dd4ecd2f069be4",
+      "method": "Re-rendered with exact pinned Matplotlib plotting function/data; original SVG parsed, not altered.",
+      "all_four_trace_coordinates_exact": true
+    },
+    {
+      "family": "a",
+      "svg_sha256": "863143ab15cabdef52737ae76c829226904082e5859950792ae9d44f2cebbe18",
+      "raster_path": "docs/environment/long_rollout_20261130/review_visual_checks/drift_a.png",
+      "raster_sha256": "974deaa96be128179c8e3ee9c4ab7bfc73ee42491e24861d170a0dabb06ed2f9",
+      "method": "Re-rendered with exact pinned Matplotlib plotting function/data; original SVG parsed, not altered.",
+      "all_four_trace_coordinates_exact": true
+    },
+    {
+      "family": "b",
+      "svg_sha256": "fd12ce58a5a106925e42a3a811f28cee94e36044dd42b7ff3282b9a4b511cfea",
+      "raster_path": "docs/environment/long_rollout_20261130/review_visual_checks/drift_b.png",
+      "raster_sha256": "c0e3fbe5397285ec6882bfd577272252340a3e6dccd795e806859dcd69d413db",
+      "method": "Re-rendered with exact pinned Matplotlib plotting function/data; original SVG parsed, not altered.",
+      "all_four_trace_coordinates_exact": true
+    }
+  ],
+  "plot_box_exact": true,
+  "browser_render_tested": false
+}

@@ -1,0 +1,17 @@
+{
+  "checked_utc": "2026-11-29T22:34:08.536368+00:00",
+  "client_date": "2026-11-29",
+  "home_usage_gb": 7.2,
+  "home_limit_gb": 10,
+  "home_files": 8322,
+  "home_file_limit": 10000,
+  "scratch_usage_gb": 547.4,
+  "scratch_limit_tb": 1,
+  "scratch_files": 220795,
+  "scratch_file_limit": 250000,
+  "active_user_jobs": [],
+  "gpu_partition_up": true,
+  "source": "showquota, squeue, sinfo live commands",
+  "requested_job": "one A100, four CPUs, 24G, thirty minutes",
+  "note": "Live account balance/rate and source/config checks are performed again by the submission helper."
+}

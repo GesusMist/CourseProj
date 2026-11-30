@@ -1,0 +1,27 @@
+{
+  "status": "passed_static_review",
+  "created_utc": "2026-11-30T15:26:01.406572+00:00",
+  "script_sha256": "158cef651b5c752510a38b29edf61dac51585da710f0eb556c374258d3b0114e",
+  "pre_review_script_sha256": "5bf5eedcce13cc41724283b88ee145054c10ab6520744eeabb26e81d062801c6",
+  "source_digest_unchanged": "e59d43c130cbda2e0695bb4b9f4a329279c0911439cd2e194cd9f72481203439",
+  "assertion_gates": 28,
+  "scheduler_read_calls": 2,
+  "first_mutation_line": 119,
+  "last_gate_or_scheduler_read_line": 116,
+  "all_gates_before_all_manifest_ledger_accounting_writes": true,
+  "python_optimization_disable_guard": true,
+  "actual_job_recorder_executed": false,
+  "job_or_ledger_files_modified": false,
+  "findings_fixed": [
+    "Job manifest write moved after20pair/sixunit/source/control gates.",
+    "Ledger append moved after complete accounting construction and final scheduler read.",
+    "Specific18main+2control audit identity, exactrunpath/SHA, terminalfinished/freeze flags required.",
+    "Submittedjob/config/submissionkey/source/config pins checked beforewrite.",
+    "Positive final elapsed time and exactlyoneGPU required; prior14625GPUseconds retained.",
+    "Existing ledger entry must match; repeated job dictionary key prevents doublecounting.",
+    "Approved14hour reservation ceiling checked; SU remains estimatednotpostedbilling.",
+    "Audit/run/preflight bytes checked again immediately beforewrites."
+  ],
+  "accounting_formula": "total_gpu_seconds=14625+sum(final_elapsed_seconds*allocated_gpus), estimated_new_SU=seconds/3600*preflight_rate",
+  "limits": "Static review and compile only; no recorder invocation before nativeaudit passes. Existing atomic_json covers individualJSONfiles; append occurs afterallvalidation."
+}

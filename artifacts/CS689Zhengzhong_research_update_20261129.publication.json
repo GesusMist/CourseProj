@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-29T23:05:56.023271+00:00",
+  "archive": "CS689Zhengzhong_research_update_20261129.zip",
+  "archive_bytes": 67461421,
+  "archive_sha256": "66a78d052672030d54821260670485e024dc1d13bfd3ad6b6b63ee88c28472fb",
+  "members": 318,
+  "local_links_resolve": 96,
+  "documents_unchanged_from_final_check": true,
+  "reports_excluded": true,
+  "member_hashes_basis": "Builder verified every member and rehashed every source before publication; metadata and inventory checked here.",
+  "archive_integrity_record_sha256": "7821808817dcf5c333b054492627bf0ede3e77f70810766c5c422eb993a9207c"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "passed_terminal_gate",
+  "observed_utc": "2026-11-29T22:49:59.193778+00:00",
+  "job_id": "3287175",
+  "run_id": "gradient_modes_20261129_c4ce4a6de443a721fcea",
+  "run_sha256": "1640b13b11c481e7becb21b77ef865462b3d4dfac83519b26216b00a5a1f560d",
+  "run_finished_utc": "2026-11-29T22:49:11.693965+00:00",
+  "frozen_state_unchanged": true,
+  "sources_unchanged": true,
+  "scheduler_rows": [
+    "3287175|COMPLETED|0:0|420",
+    "3287175.batch|COMPLETED|0:0|420",
+    "3287175.extern|COMPLETED|0:0|420",
+    "3287175.0|COMPLETED|0:0|417"
+  ],
+  "allocated_seconds": 420
+}

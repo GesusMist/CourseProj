@@ -1,0 +1,98 @@
+{
+  "schema_version": "independent_final_scientific_document_review_v1",
+  "status": "passed",
+  "created_utc": "2026-11-29T23:03:54.328488+00:00",
+  "reviewer": "implementation_audit assistant",
+  "final_document_sha256": {
+    "docs/study_continuation_20261129.md": "10108bac0f8a1c7c5ba46b32a95ada53d37531210d263047f777cb0d0a77e184",
+    "STATUS.md": "9413b53d00e117e6b8d68860adf84d794151568e0316e09516deac5e568dabb2",
+    "README.md": "717f1db51b3e38d7fe3f61dac5575d832256374180115b3a6e7034a189c3413d",
+    "docs/blockers.md": "bb547d0e6fbf4b6c5c99949daeefabb7e7d4a84b7c8737c4354e3cad9ecf502c",
+    "docs/decisions.md": "2b03d7b6941a25a2d292bc06dda0862a6f874a94d546094c3e7661e2d8c6b578",
+    "docs/runbook.md": "eff4ad2f141f21bf3422495a14b7a48143eed38666a7ff3d9beba05c055faaaf",
+    "artifacts/README.md": "17895b4b07491f142845426a93e6febadd8e5663fb5a0e6e2d0bc009c2742d03"
+  },
+  "supporting_evidence_sha256": {
+    "docs/environment/gradient_modes_20261129/independent_verification.json": "86c2fe1fca98515c64e04faa11c021a6466c5d9895794645f1beb2707351e10f",
+    "docs/environment/gradient_modes_20261129/response_interpretation.md": "d499189d9b3322cdb18978209a763989420647231b29c079f87ed0b81f90d39d",
+    "docs/environment/gradient_modes_20261129/response_interpretation.json": "93a222089bbf2e2b177ae9fe7208c3c0115fcd297de6567ce878468c04b43820",
+    "docs/environment/gradient_modes_20261129/analysis/local_response_comparison.png": "449c5207989eec06ae6383562ba130fcf553a9d2cec9c6f5a1f926b55d5ebe3a",
+    "docs/environment/gradient_modes_20261129/analysis/single_branch.csv": "44e7f48e3359c25ebee6828850279daff66e32c26416ac69aa3679d43b6d5431",
+    "docs/environment/gradient_modes_20261129/analysis/recombined_pair.csv": "8582271d229c17c4f237f318160fad41bbc70fc2c8b855fed7db6c87240b8934",
+    "docs/environment/gradient_modes_20261129/camera_band_shares.md": "7a5d1579959ff71d64fa0a88f6b0e4ace610f1b7fe6ff898895146032117b020",
+    "docs/environment/gradient_modes_20261129/camera_band_shares.json": "90dc1b0eb3b8ac06afe8d2adccc42b9cff414435ffac2b7ae8d6c19da01d71a7",
+    "docs/environment/gradient_modes_20261129/saved_gradient_geometry.md": "bee592cb6e2eaf8fa1902cdf656ba0ed01df480ece2f1fe57b98358b242c11af",
+    "docs/environment/gradient_modes_20261129/cpu_validation/validation.json": "a36b16c5f6e8bf99c9063a351a13e79e4667e051509d767818975e0cfca623fd",
+    "docs/environment/gradient_modes_20261129/job_accounting.json": "a126a408f9e196f0abfb9d9641951d8239b9b7432665b04a7f11780d41a497bf",
+    "docs/environment/presentation_study_20261129/assistant_motion_feasibility_review.json": "bfd789162070860f792506d49628cb498f3dbd68499f2d36a15b8838821e5990",
+    "docs/environment/presentation_study_20261129/robustness/results.json": "e72edd3f2c2c556bd874eda01add1d49cb666bd10c17446bc30c88d17ed53c07",
+    "docs/environment/presentation_study_20261129/robustness/figures/mask_robustness.png": "113d1a221bdc5aafc029395408feb98bd31c693d7feac1e5dd31353870c2bcb2",
+    "docs/environment/presentation_study_20261129/robustness/figures/mask_support.png": "d4347f2130dbd48a19fd09debaf816bc787ace697e715e312f7a5b2655d70a12"
+  },
+  "run_id": "gradient_modes_20261129_c4ce4a6de443a721fcea",
+  "run_sha256": "1640b13b11c481e7becb21b77ef865462b3d4dfac83519b26216b00a5a1f560d",
+  "source_digest": "cc6f511e7fe79a84a4ac87ac4da9baeeafe5118218b4ca2120a9816d8b10d16c",
+  "reviewed_scope": {
+    "docs/study_continuation_20261129.md": "full current findings",
+    "STATUS.md": "current November 29 top section; older dated sections retained as history",
+    "README.md": "full current navigation and study descriptions",
+    "docs/blockers.md": "full current dependencies and explicitly dated November 28 accounting snapshot",
+    "docs/decisions.md": "November 29 entries and preceding November 28 context",
+    "docs/runbook.md": "November 29 reproduction section and preceding source-epoch context",
+    "artifacts/README.md": "November 29 research-update section and predecessor-archive relationship",
+    "figures": "Visually inspected local_response_comparison.png and both robustness PNGs; no claim of separate PDF/SVG inspection"
+  },
+  "independently_recounted_from_run": {
+    "single_branch_probes": 16,
+    "paired_rows_derived_without_extra_forwards": 8,
+    "model_forwards": 18,
+    "selected_view_decodes": 18,
+    "new_vjps": 0,
+    "mode_counts": {
+      "exact_current_step": {
+        "single_conditions": 8,
+        "active_decreases": 5,
+        "active_increases": 3,
+        "active_ties": 0
+      },
+      "stop_gradient_denoiser": {
+        "single_conditions": 8,
+        "active_decreases": 3,
+        "active_increases": 5,
+        "active_ties": 0
+      }
+    },
+    "direct_worse_in_matched_comparisons": 6,
+    "matched_comparisons": 8
+  },
+  "scientific_findings": [
+    "The documents distinguish 16 dependent single-branch conditions from 8 derived joint rows at one case/seed/step.",
+    "Active-objective counts and all 8 joint table percentages agree with recorded FP32 loss scalars; the independent interpretation explicitly uses FP64 reconstruction and the negligible basis difference is disclosed.",
+    "The full 0.001 bridge reproduces prior native tensors/scientific records, and all 16 CPU/GPU updated-latent/delta pairs are independently audited.",
+    "Same requested strengths/trust bounds are not described as identical realized displacement; hold-mode backoff ratios and limits on direction-only causal interpretation are explicit.",
+    "The simpler mode is not promoted as a universal fix, and smaller requested steps are not assumed to improve loss monotonically.",
+    "Camera-band energy shares remain spatial accounting; they do not establish attention, output locality, physical causality or a located numerical bug.",
+    "Mask-sensitivity conclusions remain limited to small fixed background subsets; quarter-weight per-unit sensitivity and whole-image saturation limits are retained.",
+    "Motion observations are explicitly assistant feasibility judgments without new human landmarks, calibrated uncertainty, action scores or method ranking.",
+    "Proposed actual-loss acceptance/backtracking remains future work requiring its own protocol and complete-rollout evaluation; accepting combined loss alone is not claimed to protect anchoring.",
+    "No completed-rollout, new-independent-scene, action-accuracy, derivative-speed or higher-precision-ground-truth benefit is claimed for the new diagnostic."
+  ],
+  "resolved_review_issues": [
+    "README distinguishes earlier 246-test validation from current 255 tests.",
+    "README dates the original full ZIP before the November 28 continuation.",
+    "Blockers item5 is explicitly a November 28 accounting snapshot, avoiding conflict with the November 29 totals.",
+    "The 18599 motion assessment is phrased qualitatively as little apparent recorded motion."
+  ],
+  "remaining_scientific_blockers": [],
+  "not_independently_verified_in_this_review": [
+    "Fresh web/reference verification; performed by separate research reviewer",
+    "Live scheduler/accounting state; parent owns verification",
+    "Research ZIP creation, member hashes, download paths and final artifact availability; parent builder must complete these after this record",
+    "No rerun of all native-tensor arithmetic here; the independently passed 3350-check auditor is pinned above"
+  ],
+  "archive_publication_condition": "Current document ZIP references are prospective until the parent builder finishes verification; this review does not claim the new ZIP has already been built.",
+  "old_artifacts_modified": false,
+  "production_source_modified_during_review": false,
+  "new_gpu_or_model_calls": 0,
+  "no_further_writes_planned": true
+}

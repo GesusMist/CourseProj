@@ -1,0 +1,33 @@
+{
+  "accounting": {
+    "accounting_final": true,
+    "allocated_cpus": 4,
+    "allocated_gpu_hours": 0.12444444444444444,
+    "allocated_gpus": 1,
+    "allocated_tres": "billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1",
+    "application_success": null,
+    "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+    "elapsed_seconds": 448,
+    "ended": "2026-11-28T11:01:06",
+    "exit_code": "0:0",
+    "gpu_hours_interpretation": "final_allocated_elapsed",
+    "job_id": "3285907",
+    "job_name": "cs689-precision",
+    "sacct_display_timezone": "UTC",
+    "scheduler_state": "COMPLETED",
+    "scheduler_state_raw": "COMPLETED",
+    "started": "2026-11-28T10:53:38"
+  },
+  "accounting_observed_utc": "2026-11-28T11:03:40.885151+00:00",
+  "artifact_validation": "passed",
+  "artifact_verification": "docs/environment/further_study_20261128/precision_independent_verification.json",
+  "attempt_id": "68f2eb7624d94c439dd92773a865de5b",
+  "config": "configs/milestone2/precision_diagnostic_20261128.yaml",
+  "job_id": "3285907",
+  "name": "cs689-precision",
+  "reserved_gpu_hours": 0.5,
+  "run_id": "precision_diagnostic_20261128_761e6b2ea535fa0ea477",
+  "run_record_sha256": "6d897f32b2a5df9c17ea6289bd608f054c417fae69975de84df60a21345dd2c5",
+  "status": "completed_validated",
+  "submission_key": "72154f4b51a13b2235ddda04a592d10387f4be47d9c9f91e593494b9ada4a947"
+}

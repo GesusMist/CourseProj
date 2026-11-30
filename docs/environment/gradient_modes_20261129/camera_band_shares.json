@@ -1,0 +1,1019 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-29T22:39:01.705563+00:00",
+  "date_local": "2026-11-29",
+  "script_sha256": "c05a1da26ffc278b3361629808f7780ecbcd25ca899da4d1d06eeaea38248d0a",
+  "scope": "Retrospective per-camera spatial distribution of pinned saved gradients and CPU clone deltas, one case/seed/step.",
+  "case_id": "official_899_start8",
+  "seed": 0,
+  "step": 30,
+  "selected_view": 1,
+  "layout": {
+    "packed": [
+      1,
+      5,
+      4,
+      72,
+      40
+    ],
+    "unpacked": [
+      3,
+      5,
+      4,
+      24,
+      40
+    ],
+    "height_bands": [
+      [
+        0,
+        24
+      ],
+      [
+        24,
+        48
+      ],
+      [
+        48,
+        72
+      ]
+    ],
+    "band_end_exclusive": true,
+    "included_temporal_slots": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "definition": "Sum of squared FP64 tensor entries per camera band, divided by sum across all three camera bands; equal element counts per band.",
+  "gradient_rows": [
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "component": "clean_gradient",
+      "squared_l2_total": 0.0001912585193519958,
+      "squared_l2_per_view": [
+        0.0,
+        0.00019125851935199582,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0000000000000002,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0000000000000002,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        19200,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "component": "direct_gradient",
+      "squared_l2_total": 4.160634007574822e-07,
+      "squared_l2_per_view": [
+        0.0,
+        4.1606340075748217e-07,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        0.9999999999999999,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 0.9999999999999999,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        19200,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "component": "model_gradient",
+      "squared_l2_total": 4.381888690301562e-07,
+      "squared_l2_per_view": [
+        1.380022956832924e-09,
+        4.364793118092693e-07,
+        3.295342640539971e-10
+      ],
+      "squared_l2_share_per_view": [
+        0.0031493793073460083,
+        0.9960985836434626,
+        0.000752037049191495
+      ],
+      "selected_view1_squared_l2_share": 0.9960985836434626,
+      "outside_selected_view_squared_l2_share": 0.003901416356537503,
+      "nonzero_entries_per_view": [
+        19200,
+        19200,
+        19200
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "component": "latent_gradient",
+      "squared_l2_total": 4.636852489753818e-08,
+      "squared_l2_per_view": [
+        1.380022956832924e-09,
+        4.465896767665125e-08,
+        3.295342640539971e-10
+      ],
+      "squared_l2_share_per_view": [
+        0.02976206294857124,
+        0.9631310846168909,
+        0.007106852434537828
+      ],
+      "selected_view1_squared_l2_share": 0.9631310846168909,
+      "outside_selected_view_squared_l2_share": 0.03686891538310907,
+      "nonzero_entries_per_view": [
+        19200,
+        19161,
+        19200
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "component": "clean_gradient",
+      "squared_l2_total": 0.0009993126437203162,
+      "squared_l2_per_view": [
+        0.0,
+        0.0009993126437203164,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0000000000000002,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0000000000000002,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        19200,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "component": "direct_gradient",
+      "squared_l2_total": 2.1728481976605637e-06,
+      "squared_l2_per_view": [
+        0.0,
+        2.1728481976605637e-06,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        19200,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "component": "model_gradient",
+      "squared_l2_total": 2.5527799665919667e-06,
+      "squared_l2_per_view": [
+        1.4537978702362675e-08,
+        2.531343112668188e-06,
+        6.898875221415502e-09
+      ],
+      "squared_l2_share_per_view": [
+        0.005694959570593657,
+        0.9916025453802048,
+        0.002702495049201477
+      ],
+      "selected_view1_squared_l2_share": 0.9916025453802048,
+      "outside_selected_view_squared_l2_share": 0.008397454619795134,
+      "nonzero_entries_per_view": [
+        19200,
+        19200,
+        19200
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "component": "latent_gradient",
+      "squared_l2_total": 5.85935170089211e-07,
+      "squared_l2_per_view": [
+        1.4537978702362675e-08,
+        5.644983161654328e-07,
+        6.898875221415502e-09
+      ],
+      "squared_l2_share_per_view": [
+        0.024811582312338768,
+        0.9634142904913622,
+        0.011774127196299073
+      ],
+      "selected_view1_squared_l2_share": 0.9634142904913622,
+      "outside_selected_view_squared_l2_share": 0.03658570950863784,
+      "nonzero_entries_per_view": [
+        19200,
+        19170,
+        19200
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "component": "clean_gradient",
+      "squared_l2_total": 0.00023692795085518878,
+      "squared_l2_per_view": [
+        0.0,
+        0.00023692795085518878,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        19200,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "component": "direct_gradient",
+      "squared_l2_total": 5.150371663872017e-07,
+      "squared_l2_per_view": [
+        0.0,
+        5.150371663872017e-07,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        19200,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "component": "model_gradient",
+      "squared_l2_total": 6.054104533481478e-07,
+      "squared_l2_per_view": [
+        3.2988606888134647e-09,
+        6.00932517915853e-07,
+        1.1790747434810696e-09
+      ],
+      "squared_l2_share_per_view": [
+        0.005448965525073977,
+        0.9926034718965785,
+        0.0019475625783472062
+      ],
+      "selected_view1_squared_l2_share": 0.9926034718965785,
+      "outside_selected_view_squared_l2_share": 0.007396528103421184,
+      "nonzero_entries_per_view": [
+        19200,
+        19200,
+        19200
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "component": "latent_gradient",
+      "squared_l2_total": 1.0509751685095722e-07,
+      "squared_l2_per_view": [
+        3.2988606888134647e-09,
+        1.0061958141866268e-07,
+        1.1790747434810696e-09
+      ],
+      "squared_l2_share_per_view": [
+        0.03138856927982137,
+        0.9573925667659221,
+        0.011218863954256504
+      ],
+      "selected_view1_squared_l2_share": 0.9573925667659221,
+      "outside_selected_view_squared_l2_share": 0.042607433234077875,
+      "nonzero_entries_per_view": [
+        19200,
+        19169,
+        19200
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "component": "clean_gradient",
+      "squared_l2_total": 0.00045640336615679713,
+      "squared_l2_per_view": [
+        0.0,
+        0.00045640336615679713,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        19200,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "component": "direct_gradient",
+      "squared_l2_total": 9.92317648535771e-07,
+      "squared_l2_per_view": [
+        0.0,
+        9.92317648535771e-07,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        19200,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "component": "model_gradient",
+      "squared_l2_total": 1.0492834618017373e-06,
+      "squared_l2_per_view": [
+        8.335880978582857e-09,
+        1.0394152650777101e-06,
+        1.532315745444223e-09
+      ],
+      "squared_l2_share_per_view": [
+        0.007944355631288818,
+        0.9905952994750509,
+        0.0014603448936601603
+      ],
+      "selected_view1_squared_l2_share": 0.9905952994750509,
+      "outside_selected_view_squared_l2_share": 0.009404700524948979,
+      "nonzero_entries_per_view": [
+        19200,
+        19200,
+        19200
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "component": "latent_gradient",
+      "squared_l2_total": 9.323615241902293e-08,
+      "squared_l2_per_view": [
+        8.335880978582857e-09,
+        8.336795569499586e-08,
+        1.532315745444223e-09
+      ],
+      "squared_l2_share_per_view": [
+        0.08940610227157005,
+        0.8941591167374934,
+        0.016434780990936572
+      ],
+      "selected_view1_squared_l2_share": 0.8941591167374934,
+      "outside_selected_view_squared_l2_share": 0.10584088326250661,
+      "nonzero_entries_per_view": [
+        19200,
+        19131,
+        19200
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    }
+  ],
+  "gradient_cosine_factorizations": [
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "direct_full_whole_cosine": 0.08725899420232541,
+      "direct_full_selected_view1_cosine": 0.08891345837508785,
+      "selected_only_direct_cosine_identity_value": 0.0872589942023254,
+      "identity": "whole cosine = selected-view cosine * sqrt(full selected-view squared-L2 share), because direct is exactly zero in the other views"
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "direct_full_whole_cosine": 0.09127388985912296,
+      "direct_full_selected_view1_cosine": 0.09299080716913219,
+      "selected_only_direct_cosine_identity_value": 0.09127388985912296,
+      "identity": "whole cosine = selected-view cosine * sqrt(full selected-view squared-L2 share), because direct is exactly zero in the other views"
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "direct_full_whole_cosine": 0.031667669635458896,
+      "direct_full_selected_view1_cosine": 0.03236466231016855,
+      "selected_only_direct_cosine_identity_value": 0.031667669635458896,
+      "identity": "whole cosine = selected-view cosine * sqrt(full selected-view squared-L2 share), because direct is exactly zero in the other views"
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "direct_full_whole_cosine": 0.05951156321546369,
+      "direct_full_selected_view1_cosine": 0.06293524884807578,
+      "selected_only_direct_cosine_identity_value": 0.05951156321546368,
+      "identity": "whole cosine = selected-view cosine * sqrt(full selected-view squared-L2 share), because direct is exactly zero in the other views"
+    }
+  ],
+  "realized_update_rows": [
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "mode": "full_computed",
+      "step_size": 0.001,
+      "delta_tensor": "b0_anchor_full_computed_step0p001_delta_fp32",
+      "squared_l2_total": 1.2110207875585388,
+      "squared_l2_per_view": [
+        0.023777579932357185,
+        1.1856053383117455,
+        0.0016378693144361023
+      ],
+      "squared_l2_share_per_view": [
+        0.019634328474487737,
+        0.9790132015008333,
+        0.0013524700246790192
+      ],
+      "selected_view1_squared_l2_share": 0.9790132015008333,
+      "outside_selected_view_squared_l2_share": 0.020986798499166757,
+      "nonzero_entries_per_view": [
+        732,
+        1908,
+        507
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "mode": "direct_nativecast",
+      "step_size": 0.001,
+      "delta_tensor": "b0_anchor_direct_nativecast_step0p001_delta_fp32",
+      "squared_l2_total": 1.2203367928968873,
+      "squared_l2_per_view": [
+        0.0,
+        1.2203367928968873,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        967,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "mode": "full_computed",
+      "step_size": 0.00025,
+      "delta_tensor": "b0_anchor_full_computed_step0p00025_delta_fp32",
+      "squared_l2_total": 0.06687305819309586,
+      "squared_l2_per_view": [
+        0.0011239836894674227,
+        0.06572134521434236,
+        2.7729289286071435e-05
+      ],
+      "squared_l2_share_per_view": [
+        0.016807720774813698,
+        0.982777623606985,
+        0.00041465561820132633
+      ],
+      "selected_view1_squared_l2_share": 0.982777623606985,
+      "outside_selected_view_squared_l2_share": 0.017222376393015024,
+      "nonzero_entries_per_view": [
+        180,
+        634,
+        126
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "mode": "direct_nativecast",
+      "step_size": 0.00025,
+      "delta_tensor": "b0_anchor_direct_nativecast_step0p00025_delta_fp32",
+      "squared_l2_total": 0.0775511705005556,
+      "squared_l2_per_view": [
+        0.0,
+        0.0775511705005556,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        353,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "mode": "full_computed",
+      "step_size": 0.001,
+      "delta_tensor": "b0_combined_full_computed_step0p001_delta_fp32",
+      "squared_l2_total": 0.2882485160307624,
+      "squared_l2_per_view": [
+        0.002240953253931366,
+        0.28555583534125617,
+        0.00045172743557486683
+      ],
+      "squared_l2_share_per_view": [
+        0.007774379153064598,
+        0.9906584751013293,
+        0.001567145745606051
+      ],
+      "selected_view1_squared_l2_share": 0.9906584751013293,
+      "outside_selected_view_squared_l2_share": 0.009341524898670649,
+      "nonzero_entries_per_view": [
+        380,
+        1184,
+        286
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "mode": "direct_nativecast",
+      "step_size": 0.001,
+      "delta_tensor": "b0_combined_direct_nativecast_step0p001_delta_fp32",
+      "squared_l2_total": 0.3106214925655877,
+      "squared_l2_per_view": [
+        0.0,
+        0.3106214925655877,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        717,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "mode": "full_computed",
+      "step_size": 0.00025,
+      "delta_tensor": "b0_combined_full_computed_step0p00025_delta_fp32",
+      "squared_l2_total": 0.06555381773370073,
+      "squared_l2_per_view": [
+        0.0004284778260625899,
+        0.06504891332792795,
+        7.642657971018707e-05
+      ],
+      "squared_l2_share_per_view": [
+        0.0065362757025562625,
+        0.9922978642094675,
+        0.0011658600879761842
+      ],
+      "selected_view1_squared_l2_share": 0.9922978642094675,
+      "outside_selected_view_squared_l2_share": 0.0077021357905324465,
+      "nonzero_entries_per_view": [
+        199,
+        669,
+        146
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "mode": "direct_nativecast",
+      "step_size": 0.00025,
+      "delta_tensor": "b0_combined_direct_nativecast_step0p00025_delta_fp32",
+      "squared_l2_total": 0.07328051314107142,
+      "squared_l2_per_view": [
+        0.0,
+        0.07328051314107142,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        420,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "mode": "full_computed",
+      "step_size": 0.001,
+      "delta_tensor": "b1_anchor_full_computed_step0p001_delta_fp32",
+      "squared_l2_total": 1.214993987345693,
+      "squared_l2_per_view": [
+        0.02721388796658175,
+        1.1840937934541245,
+        0.0036863059249867547
+      ],
+      "squared_l2_share_per_view": [
+        0.022398372543418022,
+        0.9745676157961293,
+        0.0030340116604527017
+      ],
+      "selected_view1_squared_l2_share": 0.9745676157961293,
+      "outside_selected_view_squared_l2_share": 0.02543238420387072,
+      "nonzero_entries_per_view": [
+        610,
+        1547,
+        609
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "mode": "direct_nativecast",
+      "step_size": 0.001,
+      "delta_tensor": "b1_anchor_direct_nativecast_step0p001_delta_fp32",
+      "squared_l2_total": 0.33663214624375826,
+      "squared_l2_per_view": [
+        0.0,
+        0.33663214624375826,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        595,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "mode": "full_computed",
+      "step_size": 0.00025,
+      "delta_tensor": "b1_anchor_full_computed_step0p00025_delta_fp32",
+      "squared_l2_total": 0.07781449248025751,
+      "squared_l2_per_view": [
+        0.002402216014388614,
+        0.07537462566212128,
+        3.7650803747624195e-05
+      ],
+      "squared_l2_share_per_view": [
+        0.03087106190402881,
+        0.9686450847346301,
+        0.00048385336134109807
+      ],
+      "selected_view1_squared_l2_share": 0.9686450847346301,
+      "outside_selected_view_squared_l2_share": 0.03135491526536991,
+      "nonzero_entries_per_view": [
+        159,
+        506,
+        158
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "mode": "direct_nativecast",
+      "step_size": 0.00025,
+      "delta_tensor": "b1_anchor_direct_nativecast_step0p00025_delta_fp32",
+      "squared_l2_total": 0.0771829053109343,
+      "squared_l2_per_view": [
+        0.0,
+        0.0771829053109343,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        349,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "mode": "full_computed",
+      "step_size": 0.001,
+      "delta_tensor": "b1_combined_full_computed_step0p001_delta_fp32",
+      "squared_l2_total": 1.2205499813972125,
+      "squared_l2_per_view": [
+        0.10260039729132586,
+        1.1112669539908921,
+        0.006682630114994481
+      ],
+      "squared_l2_share_per_view": [
+        0.08406079132775462,
+        0.910464111202378,
+        0.005475097469867319
+      ],
+      "selected_view1_squared_l2_share": 0.910464111202378,
+      "outside_selected_view_squared_l2_share": 0.08953588879762193,
+      "nonzero_entries_per_view": [
+        846,
+        2088,
+        776
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "mode": "direct_nativecast",
+      "step_size": 0.001,
+      "delta_tensor": "b1_combined_direct_nativecast_step0p001_delta_fp32",
+      "squared_l2_total": 0.3154811425131072,
+      "squared_l2_per_view": [
+        0.0,
+        0.3154811425131072,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        889,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "mode": "full_computed",
+      "step_size": 0.00025,
+      "delta_tensor": "b1_combined_full_computed_step0p00025_delta_fp32",
+      "squared_l2_total": 0.06749277268779963,
+      "squared_l2_per_view": [
+        0.004509561056977418,
+        0.0628449668449349,
+        0.00013824478588730926
+      ],
+      "squared_l2_share_per_view": [
+        0.06681546597347884,
+        0.9311362438114075,
+        0.002048290215113642
+      ],
+      "selected_view1_squared_l2_share": 0.9311362438114075,
+      "outside_selected_view_squared_l2_share": 0.06886375618859249,
+      "nonzero_entries_per_view": [
+        210,
+        664,
+        215
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": false
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "mode": "direct_nativecast",
+      "step_size": 0.00025,
+      "delta_tensor": "b1_combined_direct_nativecast_step0p00025_delta_fp32",
+      "squared_l2_total": 0.0759980036211374,
+      "squared_l2_per_view": [
+        0.0,
+        0.0759980036211374,
+        0.0
+      ],
+      "squared_l2_share_per_view": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "selected_view1_squared_l2_share": 1.0,
+      "outside_selected_view_squared_l2_share": 0.0,
+      "nonzero_entries_per_view": [
+        0,
+        519,
+        0
+      ],
+      "entries_per_view": 19200,
+      "outside_selected_view_exactly_zero": true
+    }
+  ],
+  "update_cosine_factorizations": [
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "step_size": 0.001,
+      "whole_update_cosine": 0.08620852922724585,
+      "selected_view1_update_cosine": 0.0871276422431353,
+      "selected_only_direct_cosine_identity_value": 0.08620852922724585
+    },
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "step_size": 0.00025,
+      "whole_update_cosine": 0.054266645958849384,
+      "selected_view1_update_cosine": 0.05474007023105583,
+      "selected_only_direct_cosine_identity_value": 0.054266645958849384
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "step_size": 0.001,
+      "whole_update_cosine": 0.07275698722181173,
+      "selected_view1_update_cosine": 0.07309921741485083,
+      "selected_only_direct_cosine_identity_value": 0.07275698722181173
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "step_size": 0.00025,
+      "whole_update_cosine": 0.04077893277094973,
+      "selected_view1_update_cosine": 0.04093688824353599,
+      "selected_only_direct_cosine_identity_value": 0.04077893277094973
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "step_size": 0.001,
+      "whole_update_cosine": 0.011952119292492262,
+      "selected_view1_update_cosine": 0.012107066591617961,
+      "selected_only_direct_cosine_identity_value": 0.01195211929249226
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "step_size": 0.00025,
+      "whole_update_cosine": 0.07154768025213001,
+      "selected_view1_update_cosine": 0.07269645243470813,
+      "selected_only_direct_cosine_identity_value": 0.07154768025213
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "step_size": 0.001,
+      "whole_update_cosine": 0.053664288287648076,
+      "selected_view1_update_cosine": 0.05624111968188507,
+      "selected_only_direct_cosine_identity_value": 0.053664288287648076
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "step_size": 0.00025,
+      "whole_update_cosine": 0.043226915005690765,
+      "selected_view1_update_cosine": 0.04479686544861078,
+      "selected_only_direct_cosine_identity_value": 0.04322691500569077
+    }
+  ],
+  "counts": {
+    "native_files": 5,
+    "native_tensor_fingerprints": 64,
+    "band_layout_crosschecks": 32,
+    "squared_energy_crosschecks": 96
+  },
+  "input_hashes": {
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/run.json": "6d897f32b2a5df9c17ea6289bd608f054c417fae69975de84df60a21345dd2c5",
+    "docs/environment/gradient_modes_20261129/saved_gradient_geometry.json": "7283faf0501e54ba0a5efee5a76783b8280032fd4e5212df11d0b1d578d15637",
+    "src/causal_guidance/sampling/paired.py": "c00fa3cc2df5d532b971e12c4165afbaa726f1e4289057fd6f0335cdb7ec4e82",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b0_denoiser_anchor.pt": "55d7c6b08fc8b9f1a4096270c20c6784874024dde4b4814e3f553749b399e360",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b0_denoiser_combined.pt": "e49758ee99e2761e371bc5ed154c3c022efea587b6a566970d55724d0d6628cd",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b1_denoiser_anchor.pt": "162837e19c7fcec407bbf8a4a10b77ac325962e99d5194673ba724c878f1fb30",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b1_denoiser_combined.pt": "56bccf032df6a0779e0151de5ba618bf6fc15e2b5f315245e449d3ccfefdb9ca",
+    "docs/environment/gradient_modes_20261129/saved_gradient_mode_steps.pt": "bf0834d437e657aef2aebc0a0b1673caad21982f4cb4ae221d67ab20b7430c1e"
+  },
+  "all_inputs_unchanged": true,
+  "source_archive_sha256": "e5b13129fb5d086731343f77a72f6e2b0341a6a7b16219d3ac92298e02bedaf0",
+  "model_calls": 0,
+  "decoder_calls": 0,
+  "gpu_allocations": 0,
+  "solver_advances": 0,
+  "actual_new_losses": null,
+  "holdout_consumed": false,
+  "limits": [
+    "Squared-L2 shares describe spatial support and energy, not attention, causality, damage, or action correctness.",
+    "Latent-camera bands are not image masks; energy shares are not pixel-edit shares.",
+    "The full derivative is computed at native precision, not verified higher-precision ground truth.",
+    "Zero direct latent updates outside view1 do not guarantee unchanged future model outputs in other views.",
+    "Whole and selected-view cosines factor algebraically; this does not locate a numerical fault.",
+    "All five latent temporal slots are included because temporal decoder differentiation can reach slot0 despite future-only loss.",
+    "No GPU outcome from the planned response study is used in this analysis."
+  ]
+}

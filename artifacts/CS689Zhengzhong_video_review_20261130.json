@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "archive": "CS689Zhengzhong_video_review_20261130.zip",
+  "archive_bytes": 990468,
+  "archive_sha256": "0d8b3221c8c2fd25df2f2949eff811c2b0d99730692be1b27db69aa2079aea54",
+  "members": 52,
+  "all_members_verified": true,
+  "all_48_original_media_hashes_match": true,
+  "all_local_media_links_resolve": true,
+  "original_sources_unchanged": true,
+  "html_browser_render_tested": false,
+  "video_reencoding": false,
+  "units": 6,
+  "videos": 48,
+  "builder_sha256": "2dab362ce310f4c4c4a5589fde421f72cbc5a6d80a45a932346593a8d43c3c0d"
+}

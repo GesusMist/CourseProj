@@ -1,0 +1,17 @@
+{
+  "account": "142684264336",
+  "cap_gpu_hours": 14.0,
+  "config": "configs/milestone2/precision_diagnostic_20261128.yaml",
+  "config_sha256": "352cb373b6dfa52c6789a4322ab9b4fc5fcdb7370ab5103626ae1e6dcc8a5735",
+  "holdout_consumed": false,
+  "hourly_rate_su": 135.0,
+  "live_account_balance_su": 9281.51,
+  "maximum_requested_su": 67.5,
+  "requested_gpu_hours": 0.5,
+  "reserved_gpu_hours_before": 9.0,
+  "runner": "scripts/diagnose_precision.py",
+  "slurm": "slurm/precision_diagnostic.sbatch",
+  "slurm_sha256": "2083c4296393ea188a1ff94c1e50e13aa37009619d76a071b9564baaf9d037e1",
+  "source_digest": "d352e859ba5885159bee6afd269c3f4aff6a4d68cdd4d5494c62bd2f3a36341e",
+  "submission_key": "72154f4b51a13b2235ddda04a592d10387f4be47d9c9f91e593494b9ada4a947"
+}

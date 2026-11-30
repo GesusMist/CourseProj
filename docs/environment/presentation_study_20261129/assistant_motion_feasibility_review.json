@@ -1,0 +1,241 @@
+{
+  "schema_version": "assistant_motion_feasibility_review_v1",
+  "created_utc": "2026-11-29T22:24:41.101418+00:00",
+  "reviewer_type": "assistant_visual_inspection",
+  "status": "feasibility_review_complete_action_measurement_unvalidated",
+  "protocol_sha256": "11ebe592a1e4ce6811f9b0754b51b6e17aa9cbd625920e66cd7c508fddce92f9",
+  "export_sha256": "b58cf738ce80edd06db150e6dd06998cfdf2106b5b3b769bc4a214ce01693597",
+  "sheet_hashes": {
+    "motion_sheets/official_1799_start23_view0_seed0_crop.png": "5b2cad11d40165fb4503d131b2a221ed6f7dc87785d41272d123df31b16377b9",
+    "motion_sheets/official_1799_start23_view0_seed0_full.png": "fc060f1396628fc17d3485a29758679455121e55f7d1c7b60b81d31a2c73df60",
+    "motion_sheets/official_1799_start23_view0_seed1_crop.png": "dcb32f468bbf7156bca12e20fc5c4db5f06c3f21e36c4f4c8eb1fde5a689c554",
+    "motion_sheets/official_1799_start23_view0_seed1_full.png": "d341eabdc2f44760def3d99b6de1c91094bca0710ade806d5ab01ea2e428de04",
+    "motion_sheets/official_18599_start14_view1_seed0_crop.png": "96e638a919a5f4b1fe72fd0556160a698b7c4d26d16df6aeacc7e1f3e7e9dcd6",
+    "motion_sheets/official_18599_start14_view1_seed0_full.png": "2c0cb3e69b054a186d50aad1584071c9fa89d628c58fc4a36c874ca7eb36056d",
+    "motion_sheets/official_18599_start14_view1_seed1_crop.png": "07ed0f6c25c31b94641d01b905a5b3950768d5bae2ae1b006a8ff9c2edfbf641",
+    "motion_sheets/official_18599_start14_view1_seed1_full.png": "8cfc2ed2c2c1d2fd639b49228d489013fe5f8f4dc413772e882ba2b1c58d2b92",
+    "motion_sheets/official_899_start8_view0_seed0_crop.png": "a2a459774e5ddc25b5dc6ae2fedbbfd0679361dd6e688386926e6860534362fd",
+    "motion_sheets/official_899_start8_view0_seed0_full.png": "5c90408664a8af47e7da2a394b1bb76e7d6c61408866a8bcff73492e32fb83ca",
+    "motion_sheets/official_899_start8_view0_seed1_crop.png": "3ac74e6c5cf993f5762da33f49f4a800bdf29f34ee4327fcef92f48924b7de59",
+    "motion_sheets/official_899_start8_view0_seed1_full.png": "d90d6cf4366a26cc82c5afe82387d5978459cbd243c4d550aab98019181e7a4e"
+  },
+  "human_validated": false,
+  "independently_blinded": false,
+  "prior_exposure": [
+    "Original assistant motion labels and summaries read",
+    "Historical aggregate and strict matrix method outcomes known",
+    "Current three chosen initial images viewed",
+    "Some original selected-view future images inspected in earlier work; alternate future views not used to choose cameras"
+  ],
+  "inspection_scope": {
+    "all_cases": 3,
+    "all_case_seed_units": 6,
+    "unique_native_resolution_images": 60,
+    "recorded_initial": 3,
+    "recorded_future": 9,
+    "generated_endpoints": 48,
+    "full_frame_sheets": 6,
+    "fixed_crop_sheets": 6,
+    "generated_intermediate_trajectory_frames_inspected": false,
+    "videos_rated": false,
+    "landmark_coordinates_created": 0,
+    "human_labels_created": 0,
+    "action_scores_created": 0
+  },
+  "case_observations": {
+    "official_899_start8": {
+      "view": 0,
+      "assessment": "alternate_view_improves_coarse_visibility_but_endpoint_accuracy_unvalidated",
+      "recorded_frames": "The gripper assembly and two distal prongs are easier to separate than in the previously reviewed edge-on camera. The recorded initial-to-final sequence shows a change in gripper position and orientation; precise tip location remains limited by native resolution and background overlap.",
+      "generated_frames": "Across both seeds and all four methods, the gripper assembly is recognizable. Replay and hold endpoints show visibly different coarse postures. Generated jaw edges are blurred or distorted, so this observation does not establish a consistent anatomical endpoint or action accuracy.",
+      "ranking": "No reliable within-branch method ranking is resolved by this qualitative review. Small visible differences must not be interpreted as improved motion.",
+      "next": "Candidate for a separately versioned independent human endpoint review, with explicit landmark definition and missing/ambiguous choices."
+    },
+    "official_1799_start23": {
+      "view": 0,
+      "assessment": "best_existing_candidate_for_independent_endpoint_review",
+      "recorded_frames": "The open gripper is recognizable in the retained external camera, and its recorded endpoint is lower and slightly left of the initial location. At later slots the distal tips approach the dark table/background boundary.",
+      "generated_frames": "Across both seeds and all four methods, replay endpoints show the gripper nearer the table/cup region while hold endpoints retain a higher posture. The distal tips in replay overlap the dark table region, and generated images are blurred. This limits consistent pinpointing of the same anatomical location.",
+      "ranking": "No reliable within-branch method ranking is resolved. Prior assistant uncertainty already put this case near the operational detectability threshold; this review supplies no smaller calibrated uncertainty.",
+      "next": "Highest-priority endpoint-labeling candidate, but preserve this case in the denominator if independent raters cannot resolve the tips."
+    },
+    "official_18599_start14": {
+      "view": 1,
+      "assessment": "unresolved_even_after_initial_only_alternate_view_choice",
+      "recorded_frames": "The central alternate camera makes the gripper assembly larger, but dark fingers overlap the dark dish-rack region. No convincing large displacement is apparent in the sampled recorded slots. This is not a quantitative zero-motion claim.",
+      "generated_frames": "Both seeds and all four methods retain a dark, poorly separated gripper/rack region. Replay-versus-hold differences cannot be interpreted reliably as jaw-center motion from these endpoints.",
+      "ranking": "No endpoint or action ranking is available. Keep this weak-motion/ambiguous case as an unresolved failure rather than dropping it or changing cameras after viewing outputs.",
+      "next": "Retain explicit unavailable landmark/direction outcomes unless an independent reviewer can localize a consistent point with credible uncertainty."
+    }
+  },
+  "unit_observations": [
+    {
+      "case_id": "official_899_start8",
+      "seed": 0,
+      "view": 0,
+      "methods_reviewed": [
+        "M0",
+        "B_anchor",
+        "M2_quarter",
+        "M2_full"
+      ],
+      "branches_reviewed": [
+        "replay",
+        "hold"
+      ],
+      "generated_endpoint_frames_reviewed": 8,
+      "all_full_and_crop_panels_inspected": true,
+      "crop_changed_after_future_inspection": false,
+      "gross_gripper_region_outside_fixed_crop_seen": false,
+      "assessment": "alternate_view_improves_coarse_visibility_but_endpoint_accuracy_unvalidated",
+      "endpoint_coordinates_created": 0,
+      "direction_scores_created": 0,
+      "human_validated": false,
+      "method_ranking": "unresolved"
+    },
+    {
+      "case_id": "official_899_start8",
+      "seed": 1,
+      "view": 0,
+      "methods_reviewed": [
+        "M0",
+        "B_anchor",
+        "M2_quarter",
+        "M2_full"
+      ],
+      "branches_reviewed": [
+        "replay",
+        "hold"
+      ],
+      "generated_endpoint_frames_reviewed": 8,
+      "all_full_and_crop_panels_inspected": true,
+      "crop_changed_after_future_inspection": false,
+      "gross_gripper_region_outside_fixed_crop_seen": false,
+      "assessment": "alternate_view_improves_coarse_visibility_but_endpoint_accuracy_unvalidated",
+      "endpoint_coordinates_created": 0,
+      "direction_scores_created": 0,
+      "human_validated": false,
+      "method_ranking": "unresolved"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 0,
+      "view": 0,
+      "methods_reviewed": [
+        "M0",
+        "B_anchor",
+        "M2_quarter",
+        "M2_full"
+      ],
+      "branches_reviewed": [
+        "replay",
+        "hold"
+      ],
+      "generated_endpoint_frames_reviewed": 8,
+      "all_full_and_crop_panels_inspected": true,
+      "crop_changed_after_future_inspection": false,
+      "gross_gripper_region_outside_fixed_crop_seen": false,
+      "assessment": "best_existing_candidate_for_independent_endpoint_review",
+      "endpoint_coordinates_created": 0,
+      "direction_scores_created": 0,
+      "human_validated": false,
+      "method_ranking": "unresolved"
+    },
+    {
+      "case_id": "official_1799_start23",
+      "seed": 1,
+      "view": 0,
+      "methods_reviewed": [
+        "M0",
+        "B_anchor",
+        "M2_quarter",
+        "M2_full"
+      ],
+      "branches_reviewed": [
+        "replay",
+        "hold"
+      ],
+      "generated_endpoint_frames_reviewed": 8,
+      "all_full_and_crop_panels_inspected": true,
+      "crop_changed_after_future_inspection": false,
+      "gross_gripper_region_outside_fixed_crop_seen": false,
+      "assessment": "best_existing_candidate_for_independent_endpoint_review",
+      "endpoint_coordinates_created": 0,
+      "direction_scores_created": 0,
+      "human_validated": false,
+      "method_ranking": "unresolved"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 0,
+      "view": 1,
+      "methods_reviewed": [
+        "M0",
+        "B_anchor",
+        "M2_quarter",
+        "M2_full"
+      ],
+      "branches_reviewed": [
+        "replay",
+        "hold"
+      ],
+      "generated_endpoint_frames_reviewed": 8,
+      "all_full_and_crop_panels_inspected": true,
+      "crop_changed_after_future_inspection": false,
+      "gross_gripper_region_outside_fixed_crop_seen": false,
+      "assessment": "unresolved_even_after_initial_only_alternate_view_choice",
+      "endpoint_coordinates_created": 0,
+      "direction_scores_created": 0,
+      "human_validated": false,
+      "method_ranking": "unresolved"
+    },
+    {
+      "case_id": "official_18599_start14",
+      "seed": 1,
+      "view": 1,
+      "methods_reviewed": [
+        "M0",
+        "B_anchor",
+        "M2_quarter",
+        "M2_full"
+      ],
+      "branches_reviewed": [
+        "replay",
+        "hold"
+      ],
+      "generated_endpoint_frames_reviewed": 8,
+      "all_full_and_crop_panels_inspected": true,
+      "crop_changed_after_future_inspection": false,
+      "gross_gripper_region_outside_fixed_crop_seen": false,
+      "assessment": "unresolved_even_after_initial_only_alternate_view_choice",
+      "endpoint_coordinates_created": 0,
+      "direction_scores_created": 0,
+      "human_validated": false,
+      "method_ranking": "unresolved"
+    }
+  ],
+  "conclusion": "Alternate views improve visibility in899 and preserve1799 as the best endpoint-labeling candidate;18599 remains unresolved. This exposes the measurement bottleneck but does not establish action accuracy or a motion ranking among methods.",
+  "failure_modes": [
+    "Low native resolution and blurred generated jaw edges can move an apparent midpoint without genuine anatomical motion.",
+    "Gripper rotation changes which contour or tip is visible; tracking a dark blob or wrist is not guaranteed to track a fixed jaw-center point.",
+    "Background overlap and dark rack/table regions can attract template matching or optical flow.",
+    "Tiny displacement is unstable for direction cosine and relative magnitude; apparent zero cannot earn a favorable direction score.",
+    "A hold branch has no recorded factual future. Pixel similarity or a still-looking endpoint is not physical correctness.",
+    "Selecting a new camera after seeing which method wins would bias the comparison; camera choices here were fixed using initial images.",
+    "Two seeds and multiple methods reuse three recorded windows; they do not add independent physical scenes.",
+    "Full-frame RGB changes include lighting, reconstruction, texture and geometry changes; they cannot substitute for a validated robot-motion measure.",
+    "Synthetic image-translation recovery can check tracker software, but it cannot validate real anatomical tracking on generated occlusions/deformations."
+  ],
+  "limited_followup_protocol": [
+    "Keep these fixed cameras/cases/seeds and all unavailable outcomes. Do not use future images as guidance masks, tracking templates, calibration, or action-loss targets.",
+    "If time permits human assessment, randomize and hide method/branch/source identity, use one anatomical definition, and have two independent reviewers mark initial and endpoint images with visibility, multiplicity and uncertainty; repeat a subset to expose inconsistency.",
+    "Compare observed replay displacement to generated replay only within the same camera. For hold, report image-space displacement and uncertainty without factual-accuracy claims.",
+    "Freeze eligibility before joining identities: use the already documented conservative displacement greater than twice the sum of uncertainty radii, while labeling that operational rule as uncalibrated. Keep ambiguous/below-detectability cases and counts.",
+    "Report per-window/per-seed descriptive outcomes, failure counts and disagreement; no significance or generalization claim from three windows. If uncertainty is not below the method differences, report the motion ranking unavailable."
+  ],
+  "presentation_message": "We verified background-stability effects and numerical controls, but accurate robot-motion evaluation remains a measurement problem. Better camera visibility helps two cases; it does not create ground truth.",
+  "old_artifacts_modified": false,
+  "gpu_jobs_submitted": 0,
+  "model_calls": 0,
+  "heldout_consumed": false
+}

@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-30T10:32:34.519388+00:00",
+  "evaluation_only": true,
+  "rows": [
+    {
+      "view": 0,
+      "source_sha256": "bac822bf28f6dd909dc2cc4db907ac6cdbe9077e9d032f56eedd4b57ab908fda",
+      "decoded_frames": 121,
+      "shape": [
+        25,
+        3,
+        192,
+        320
+      ],
+      "first_chunk_exact": true,
+      "max_abs_first_chunk": 0.0
+    },
+    {
+      "view": 1,
+      "source_sha256": "717635f0d0879fa16d2b737cbcec14afc3cee542ccfb44aad576373e9a3a1308",
+      "decoded_frames": 121,
+      "shape": [
+        25,
+        3,
+        192,
+        320
+      ],
+      "first_chunk_exact": true,
+      "max_abs_first_chunk": 0.0
+    },
+    {
+      "view": 2,
+      "source_sha256": "59ee190f46bced51c615908212c08c50f2603360b2f6aff592812465a2dbac14",
+      "decoded_frames": 121,
+      "shape": [
+        25,
+        3,
+        192,
+        320
+      ],
+      "first_chunk_exact": true,
+      "max_abs_first_chunk": 0.0
+    }
+  ]
+}

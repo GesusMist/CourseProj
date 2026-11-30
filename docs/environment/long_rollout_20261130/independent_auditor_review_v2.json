@@ -1,0 +1,24 @@
+{
+  "status": "peer_review_changes_implemented_before_outcome_audit",
+  "created_utc": "2026-11-30T10:42:42.480290+00:00",
+  "reviewer": "implementation_audit assistant agent",
+  "prior_script": "docs/environment/long_rollout_20261130/verify_long_rollout_pre_launch_review.py",
+  "prior_sha256": "8895508936f8d3932a87745f729e575f6a6d30f9fac68b4d3375534db10b6b53",
+  "updated_script_sha256": "69121acd4e414ba08758447d2c7241de9a1d134c43b582fa6023cb83601ab335",
+  "approved_source_digest": "5a7912fa426739de9c2ca6615b6d5d40dbe44731a9ddc1bdb6c50e4b50dfa642",
+  "approved_config_sha256": "6357c1fd07938eced4fe1497a642505abc518cfd05b1365969e6886929966bfd",
+  "approved_preflight_sha256": "bc119d91b42db47fc07108480f5192a8282e60cb598a9de3766d26961544086c",
+  "changes": [
+    "Bind run and archived executable source/config to independent approved launch constants and pinned preflight.",
+    "Require two branch correction records per guidance step.",
+    "Check applied/skipped consistency and report all realized correction counts with skip reasons.",
+    "Retain valid skipped corrections and distinguish requested active objective from all-realized-nonzero activity.",
+    "Require complete six-key first-gradient evidence and shape/dtype for both latent and clean gradients in each guided chunk."
+  ],
+  "production_source_changes": false,
+  "new_model_calls": 0,
+  "experiment_outcomes_read_for_revision": false,
+  "fixture_regression": "independent_auditor_regression_v2.json",
+  "fixture_checks": 341,
+  "fixture_exact_array_checks": 45
+}

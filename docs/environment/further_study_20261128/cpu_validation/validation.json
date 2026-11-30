@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-11-28T10:56:43.923103+00:00",
+  "source_digest_before": "d352e859ba5885159bee6afd269c3f4aff6a4d68cdd4d5494c62bd2f3a36341e",
+  "gpu_inference": false,
+  "suites": [
+    {
+      "suite": "unit",
+      "command": [
+        "/scratch/user/shig/cs689_causal_guidance/env/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit",
+        "-v"
+      ],
+      "elapsed_seconds": 107.51944126101444,
+      "exit_code": 0,
+      "tests": 79,
+      "log": "docs/environment/further_study_20261128/cpu_validation/unit.txt"
+    },
+    {
+      "suite": "integration",
+      "command": [
+        "/scratch/user/shig/cs689_causal_guidance/env/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/integration",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 165,
+      "elapsed_seconds": 91.22032909397967,
+      "log": "docs/environment/further_study_20261128/cpu_validation_attempt1/integration.txt",
+      "reused_from_identical_source": true
+    }
+  ],
+  "setup_failure": "Initial unit-test subprocess omitted PYTHONPATH; no unit assertions failed. Original logs retained in cpu_validation_attempt1. Passing integration suite reused from the identical source.",
+  "finished_utc": "2026-11-28T10:58:33.053187+00:00",
+  "source_digest_after": "d352e859ba5885159bee6afd269c3f4aff6a4d68cdd4d5494c62bd2f3a36341e",
+  "sources_unchanged": true,
+  "total_tests": 244,
+  "status": "passed"
+}

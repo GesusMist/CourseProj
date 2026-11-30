@@ -1,0 +1,1338 @@
+{
+  "status": "passed",
+  "created_utc": "2026-11-30T15:39:52.032207+00:00",
+  "scope": "Final displayed-value and scientific-claim review against already independently audited frozen evidence; no production, report, model, or mask mutation.",
+  "automated_checks": 293,
+  "problems": [],
+  "inputs": {
+    "docs/user_background_study_20261130.md": "3dc1cb7757d14545894c3b4295ae91756b13c9386678e10128b91dd6a7ec784c",
+    "docs/environment/user_background_20261130/report/index.html": "52dcd3ca2f303575f025d8cc6eb5a3098f7e0eef99bf68852ef1b764796a1c7a",
+    "docs/environment/user_background_20261130/report/report_manifest.json": "43c3a5cb8b154d64b85408a663df87ba7245c94c72f6454d0888d8729223cc56",
+    "docs/environment/user_background_20261130/report_final_checks.json": "aa7225a50a14db5f2a8d76a2f33c10ca748083bf065f9b27507e1248daf5916e",
+    "results/analysis/user_background_20261130/summary.json": "fa7274a244e3f991b9265d236b70ec8becda4f563ad23ac9510095db63436ab0",
+    "results/analysis/user_background_20261130/temporal_diagnostic/summary.json": "8e1fff9dcb8438713342aa4ec2af53e7c789f03950c49df8df1c0b69e3f3978d",
+    "results/analysis/user_background_new_generation_20261130/summary.json": "e3c40cf5113d9036478a5cabf36adc85d8b22672a63f5d832f0851e11125bb8c",
+    "docs/environment/user_background_20261130/historical_case_summary.csv": "2f2431b571d62d23a945e85aa02148568171955c3e3fac8527d41bb75130f9f1",
+    "docs/environment/user_background_20261130/independent_cpu_rescoring_verification.json": "9a22eaea5cc8be9e6f3936f8a0308fe5d9fd495a9af09fdf0f114d1f6dbea636",
+    "docs/environment/user_background_20261130/independent_new_generation_verification.json": "c7b2c058080b8ab29dff475c245df397a620b9000545e9297868985ebaa56e28",
+    "docs/environment/user_background_20261130/independent_new_summary_verification.json": "b09fc7e075eb79f82afd2f564c20b024d2f9897bd38d947c1b2671bd6bca98cf",
+    "docs/environment/user_background_20261130/job_accounting.json": "cbe8f9efee6d158dababbfcd26b067060809a27466873fd132c54ae6d6db142a"
+  },
+  "script_sha256": "882ab8ed3abb3c29c09db9339e0b2551ea3dca52fb4eed0c6dc1c0561db95ff3",
+  "checks": [
+    {
+      "label": "docs/environment/user_background_20261130/independent_cpu_rescoring_verification.json passed",
+      "passed": true
+    },
+    {
+      "label": "docs/environment/user_background_20261130/independent_new_generation_verification.json passed",
+      "passed": true
+    },
+    {
+      "label": "docs/environment/user_background_20261130/independent_new_summary_verification.json passed",
+      "passed": true
+    },
+    {
+      "label": "peer report validation passed",
+      "passed": true
+    },
+    {
+      "label": "peer validation binds current HTML",
+      "passed": true
+    },
+    {
+      "label": "peer validation binds current manifest",
+      "passed": true
+    },
+    {
+      "label": "eight Markdown tables",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'M0', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "strict_matrix Unguided (M0) drift_mean",
+      "passed": true
+    },
+    {
+      "label": "strict_matrix Unguided (M0) pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'B_anchor', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "strict_matrix Independent anchoring drift_mean",
+      "passed": true
+    },
+    {
+      "label": "strict_matrix Independent anchoring pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'M2_full', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "strict_matrix Full pairing + anchoring drift_mean",
+      "passed": true
+    },
+    {
+      "label": "strict_matrix Full pairing + anchoring pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'M2_pair_quarter', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "strict_matrix Quarter pairing + anchoring drift_mean",
+      "passed": true
+    },
+    {
+      "label": "strict_matrix Quarter pairing + anchoring pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'historical_all_15_case_weighted', 'method': 'M0', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "historical_all_15_case_weighted Unguided (M0) drift_mean",
+      "passed": true
+    },
+    {
+      "label": "historical_all_15_case_weighted Unguided (M0) pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'historical_all_15_case_weighted', 'method': 'B_anchor', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "historical_all_15_case_weighted Independent anchoring drift_mean",
+      "passed": true
+    },
+    {
+      "label": "historical_all_15_case_weighted Independent anchoring pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'historical_all_15_case_weighted', 'method': 'M2_full', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "historical_all_15_case_weighted Full pairing + anchoring drift_mean",
+      "passed": true
+    },
+    {
+      "label": "historical_all_15_case_weighted Full pairing + anchoring pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'long_rollout', 'method': 'M0', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "long_rollout Unguided (M0) drift_mean",
+      "passed": true
+    },
+    {
+      "label": "long_rollout Unguided (M0) pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'long_rollout', 'method': 'B_anchor', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "long_rollout Independent anchoring drift_mean",
+      "passed": true
+    },
+    {
+      "label": "long_rollout Independent anchoring pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'long_rollout', 'method': 'M2_full', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "long_rollout Full pairing + anchoring drift_mean",
+      "passed": true
+    },
+    {
+      "label": "long_rollout Full pairing + anchoring pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0001_start0', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0001_start0', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0001_start0', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0001_start0 seeds",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0001_start0 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0001_start0 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0001_start0 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0001_start0 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0001_start0 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0007_start0', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0007_start0', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0007_start0', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0007_start0 seeds",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0007_start0 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0007_start0 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0007_start0 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0007_start0 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0007_start0 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0008_start0', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0008_start0', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0008_start0', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0008_start0 seeds",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0008_start0 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0008_start0 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0008_start0 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0008_start0 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0008_start0 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0010_start0', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0010_start0', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0010_start0', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0010_start0 seeds",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0010_start0 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0010_start0 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0010_start0 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0010_start0 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0010_start0 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0012_start0', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0012_start0', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'exploratory_0012_start0', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0012_start0 seeds",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0012_start0 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0012_start0 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0012_start0 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0012_start0 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "exploratory_0012_start0 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_1799_start14', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_1799_start14', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_1799_start14', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start14 seeds",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start14 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start14 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start14 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start14 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start14 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_1799_start23', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_1799_start23', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_1799_start23', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start23 seeds",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start23 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start23 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start23 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start23 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start23 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_1799_start6', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_1799_start6', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_1799_start6', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start6 seeds",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start6 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start6 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start6 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start6 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "official_1799_start6 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_18599_start1', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_18599_start1', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_18599_start1', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start1 seeds",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start1 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start1 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start1 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start1 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start1 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_18599_start10', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_18599_start10', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_18599_start10', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start10 seeds",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start10 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start10 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start10 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start10 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start10 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_18599_start14', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_18599_start14', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_18599_start14', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start14 seeds",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start14 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start14 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start14 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start14 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "official_18599_start14 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_199_start6', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_199_start6', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_199_start6', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "official_199_start6 seeds",
+      "passed": true
+    },
+    {
+      "label": "official_199_start6 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_199_start6 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_199_start6 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_199_start6 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "official_199_start6 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_899_start113', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_899_start113', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_899_start113', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "official_899_start113 seeds",
+      "passed": true
+    },
+    {
+      "label": "official_899_start113 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_899_start113 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_899_start113 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_899_start113 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "official_899_start113 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_899_start18', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_899_start18', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_899_start18', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "official_899_start18 seeds",
+      "passed": true
+    },
+    {
+      "label": "official_899_start18 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_899_start18 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_899_start18 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_899_start18 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "official_899_start18 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_899_start8', 'method': 'M0'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_899_start8', 'method': 'B_anchor'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'case_id': 'official_899_start8', 'method': 'M2'}",
+      "passed": true
+    },
+    {
+      "label": "official_899_start8 seeds",
+      "passed": true
+    },
+    {
+      "label": "official_899_start8 M0 both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_899_start8 B_anchor both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_899_start8 M2_full both_views_drift",
+      "passed": true
+    },
+    {
+      "label": "official_899_start8 B_anchor both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "official_899_start8 M2_full both_views_pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'campaign': 'strict_matrix', 'method_label': 'M2_pair_quarter', 'branch': 'branch_mean', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "historical temporal M2_pair_quarter R0",
+      "passed": true
+    },
+    {
+      "label": "historical temporal M2_pair_quarter Dobs",
+      "passed": true
+    },
+    {
+      "label": "historical temporal M2_pair_quarter Dself",
+      "passed": true
+    },
+    {
+      "label": "unique {'campaign': 'strict_matrix', 'method_label': 'B_anchor', 'branch': 'branch_mean', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "historical temporal B_anchor R0",
+      "passed": true
+    },
+    {
+      "label": "historical temporal B_anchor Dobs",
+      "passed": true
+    },
+    {
+      "label": "historical temporal B_anchor Dself",
+      "passed": true
+    },
+    {
+      "label": "unique {'campaign': 'strict_matrix', 'method_label': 'M0', 'branch': 'branch_mean', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "historical temporal M0 R0",
+      "passed": true
+    },
+    {
+      "label": "historical temporal M0 Dobs",
+      "passed": true
+    },
+    {
+      "label": "historical temporal M0 Dself",
+      "passed": true
+    },
+    {
+      "label": "unique {'campaign': 'strict_matrix', 'method_label': 'M2_full', 'branch': 'branch_mean', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "historical temporal M2_full R0",
+      "passed": true
+    },
+    {
+      "label": "historical temporal M2_full Dobs",
+      "passed": true
+    },
+    {
+      "label": "historical temporal M2_full Dself",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'reused_M0', 'method': 'M0', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new table Unguided M0 (six historical outputs reused) Dobs",
+      "passed": true
+    },
+    {
+      "label": "new table Unguided M0 (six historical outputs reused) pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'B_anchor', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new table New independent anchoring Dobs",
+      "passed": true
+    },
+    {
+      "label": "new table New independent anchoring pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'M2_full', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new table New full pairing + anchoring Dobs",
+      "passed": true
+    },
+    {
+      "label": "new table New full pairing + anchoring pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'M2_quarter', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new table New quarter pairing + anchoring Dobs",
+      "passed": true
+    },
+    {
+      "label": "new table New quarter pairing + anchoring pair_gap",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'reused_M0', 'method': 'M0', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new table Unguided M0 (six historical outputs reused) R0",
+      "passed": true
+    },
+    {
+      "label": "new table Unguided M0 (six historical outputs reused) Dself",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'B_anchor', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new table New independent anchoring R0",
+      "passed": true
+    },
+    {
+      "label": "new table New independent anchoring Dself",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'M2_full', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new table New full pairing + anchoring R0",
+      "passed": true
+    },
+    {
+      "label": "new table New full pairing + anchoring Dself",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'M2_quarter', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new table New quarter pairing + anchoring R0",
+      "passed": true
+    },
+    {
+      "label": "new table New quarter pairing + anchoring Dself",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'B_anchor', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'reused_M0', 'method': 'M0', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'M2_full', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "M2_full vs new anchor Dobs displayed 1.3954%",
+      "passed": true
+    },
+    {
+      "label": "M2_full vs new anchor pair_gap displayed 5.5880%",
+      "passed": true
+    },
+    {
+      "label": "M2_full vs new anchor Dself displayed 0.2679%",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'M2_quarter', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "M2_quarter vs new anchor Dobs displayed 0.6630%",
+      "passed": true
+    },
+    {
+      "label": "M2_quarter vs new anchor pair_gap displayed 0.1921%",
+      "passed": true
+    },
+    {
+      "label": "M2_quarter vs new anchor Dself displayed 0.0155%",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'B_anchor', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'old', 'method': 'B_anchor', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new vs old B_anchor Dobs displayed 1.8004%",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'B_anchor', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'old', 'method': 'B_anchor', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new vs old B_anchor pair_gap displayed 3.6328%",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'M2_full', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'old', 'method': 'M2_full', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new vs old M2_full Dobs displayed 0.4680%",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'M2_full', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'old', 'method': 'M2_full', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new vs old M2_full pair_gap displayed 6.6900%",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'M2_quarter', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'old', 'method': 'M2_quarter', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new vs old M2_quarter Dobs displayed 1.1561%",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'new', 'method': 'M2_quarter', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'generation': 'old', 'method': 'M2_quarter', 'view_scope': 'both_external_equal'}",
+      "passed": true
+    },
+    {
+      "label": "new vs old M2_quarter pair_gap displayed 3.7224%",
+      "passed": true
+    },
+    {
+      "label": "new anchor vs reused M0 Dobs displayed 1.8875%",
+      "passed": true
+    },
+    {
+      "label": "new anchor vs reused M0 pair_gap displayed 2.9778%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'M2_full', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'B_anchor', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "strict_matrix full vs anchor drift_mean displayed 0.0381%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'M2_full', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'B_anchor', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "strict_matrix full vs anchor pair_gap displayed 2.5624%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'historical_all_15_case_weighted', 'method': 'M2_full', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'historical_all_15_case_weighted', 'method': 'B_anchor', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "historical_all_15_case_weighted full vs anchor drift_mean displayed 0.0221%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'historical_all_15_case_weighted', 'method': 'M2_full', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'historical_all_15_case_weighted', 'method': 'B_anchor', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "historical_all_15_case_weighted full vs anchor pair_gap displayed 0.4070%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'long_rollout', 'method': 'M2_full', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'long_rollout', 'method': 'B_anchor', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "long_rollout full vs anchor drift_mean displayed 0.1830%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'long_rollout', 'method': 'M2_full', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'long_rollout', 'method': 'B_anchor', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "long_rollout full vs anchor pair_gap displayed 1.4118%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'M2_pair_quarter', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'B_anchor', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "strict quarter vs anchor drift_mean displayed 0.00694%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'M2_pair_quarter', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'B_anchor', 'view_scope': 'both_external_equal', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "strict quarter vs anchor pair_gap displayed 0.1056%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'M2_full', 'view_scope': 'historical_preferred', 'mask_version': 'historical'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'B_anchor', 'view_scope': 'historical_preferred', 'mask_version': 'historical'}",
+      "passed": true
+    },
+    {
+      "label": "preferred camera historical full vs anchor drift_mean displayed 6.2654%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'M2_full', 'view_scope': 'historical_preferred', 'mask_version': 'historical'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'B_anchor', 'view_scope': 'historical_preferred', 'mask_version': 'historical'}",
+      "passed": true
+    },
+    {
+      "label": "preferred camera historical full vs anchor pair_gap displayed 85.6839%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'M2_full', 'view_scope': 'historical_preferred', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'B_anchor', 'view_scope': 'historical_preferred', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "preferred camera user full vs anchor drift_mean displayed 0.0711%",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'M2_full', 'view_scope': 'historical_preferred', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "unique {'group': 'strict_matrix', 'method': 'B_anchor', 'view_scope': 'historical_preferred', 'mask_version': 'user'}",
+      "passed": true
+    },
+    {
+      "label": "preferred camera user full vs anchor pair_gap displayed 4.6883%",
+      "passed": true
+    },
+    {
+      "label": "allocation seconds",
+      "passed": true
+    },
+    {
+      "label": "estimated charge",
+      "passed": true
+    },
+    {
+      "label": "no active project jobs at accounting timestamp",
+      "passed": true
+    },
+    {
+      "label": "input unchanged docs/user_background_study_20261130.md",
+      "passed": true
+    },
+    {
+      "label": "input unchanged docs/environment/user_background_20261130/report/index.html",
+      "passed": true
+    },
+    {
+      "label": "input unchanged docs/environment/user_background_20261130/report/report_manifest.json",
+      "passed": true
+    },
+    {
+      "label": "input unchanged docs/environment/user_background_20261130/report_final_checks.json",
+      "passed": true
+    },
+    {
+      "label": "input unchanged results/analysis/user_background_20261130/summary.json",
+      "passed": true
+    },
+    {
+      "label": "input unchanged results/analysis/user_background_20261130/temporal_diagnostic/summary.json",
+      "passed": true
+    },
+    {
+      "label": "input unchanged results/analysis/user_background_new_generation_20261130/summary.json",
+      "passed": true
+    },
+    {
+      "label": "input unchanged docs/environment/user_background_20261130/historical_case_summary.csv",
+      "passed": true
+    },
+    {
+      "label": "input unchanged docs/environment/user_background_20261130/independent_cpu_rescoring_verification.json",
+      "passed": true
+    },
+    {
+      "label": "input unchanged docs/environment/user_background_20261130/independent_new_generation_verification.json",
+      "passed": true
+    },
+    {
+      "label": "input unchanged docs/environment/user_background_20261130/independent_new_summary_verification.json",
+      "passed": true
+    },
+    {
+      "label": "input unchanged docs/environment/user_background_20261130/job_accounting.json",
+      "passed": true
+    }
+  ],
+  "percent_claims": [
+    {
+      "claim": "M2_full vs new anchor Dobs",
+      "computed_percent": 1.3953762020041838,
+      "display_token": "1.3954%"
+    },
+    {
+      "claim": "M2_full vs new anchor pair_gap",
+      "computed_percent": 5.588006651468702,
+      "display_token": "5.5880%"
+    },
+    {
+      "claim": "M2_full vs new anchor Dself",
+      "computed_percent": -0.2679075491609839,
+      "display_token": "0.2679%"
+    },
+    {
+      "claim": "M2_quarter vs new anchor Dobs",
+      "computed_percent": 0.6630479559899038,
+      "display_token": "0.6630%"
+    },
+    {
+      "claim": "M2_quarter vs new anchor pair_gap",
+      "computed_percent": 0.19211309039839364,
+      "display_token": "0.1921%"
+    },
+    {
+      "claim": "M2_quarter vs new anchor Dself",
+      "computed_percent": -0.015541125019014057,
+      "display_token": "0.0155%"
+    },
+    {
+      "claim": "new vs old B_anchor Dobs",
+      "computed_percent": -1.8003947571681223,
+      "display_token": "1.8004%"
+    },
+    {
+      "claim": "new vs old B_anchor pair_gap",
+      "computed_percent": 3.632825462813627,
+      "display_token": "3.6328%"
+    },
+    {
+      "claim": "new vs old M2_full Dobs",
+      "computed_percent": -0.46803272705816523,
+      "display_token": "0.4680%"
+    },
+    {
+      "claim": "new vs old M2_full pair_gap",
+      "computed_percent": 6.689958155152409,
+      "display_token": "6.6900%"
+    },
+    {
+      "claim": "new vs old M2_quarter Dobs",
+      "computed_percent": -1.1561399376712078,
+      "display_token": "1.1561%"
+    },
+    {
+      "claim": "new vs old M2_quarter pair_gap",
+      "computed_percent": 3.7224231790729867,
+      "display_token": "3.7224%"
+    },
+    {
+      "claim": "new anchor vs reused M0 Dobs",
+      "computed_percent": -1.8874698441543436,
+      "display_token": "1.8875%"
+    },
+    {
+      "claim": "new anchor vs reused M0 pair_gap",
+      "computed_percent": 2.977757394397562,
+      "display_token": "2.9778%"
+    },
+    {
+      "claim": "strict_matrix full vs anchor drift_mean",
+      "computed_percent": 0.03807007230818282,
+      "display_token": "0.0381%"
+    },
+    {
+      "claim": "strict_matrix full vs anchor pair_gap",
+      "computed_percent": 2.562449676522016,
+      "display_token": "2.5624%"
+    },
+    {
+      "claim": "historical_all_15_case_weighted full vs anchor drift_mean",
+      "computed_percent": 0.02211175397974774,
+      "display_token": "0.0221%"
+    },
+    {
+      "claim": "historical_all_15_case_weighted full vs anchor pair_gap",
+      "computed_percent": -0.40701872036073006,
+      "display_token": "0.4070%"
+    },
+    {
+      "claim": "long_rollout full vs anchor drift_mean",
+      "computed_percent": 0.18297615065057116,
+      "display_token": "0.1830%"
+    },
+    {
+      "claim": "long_rollout full vs anchor pair_gap",
+      "computed_percent": -1.4117860023875717,
+      "display_token": "1.4118%"
+    },
+    {
+      "claim": "strict quarter vs anchor drift_mean",
+      "computed_percent": 0.006935843917377227,
+      "display_token": "0.00694%"
+    },
+    {
+      "claim": "strict quarter vs anchor pair_gap",
+      "computed_percent": 0.10556493383826471,
+      "display_token": "0.1056%"
+    },
+    {
+      "claim": "preferred camera historical full vs anchor drift_mean",
+      "computed_percent": 6.265363505573651,
+      "display_token": "6.2654%"
+    },
+    {
+      "claim": "preferred camera historical full vs anchor pair_gap",
+      "computed_percent": 85.68390873145246,
+      "display_token": "85.6839%"
+    },
+    {
+      "claim": "preferred camera user full vs anchor drift_mean",
+      "computed_percent": 0.07110506791097038,
+      "display_token": "0.0711%"
+    },
+    {
+      "claim": "preferred camera user full vs anchor pair_gap",
+      "computed_percent": 4.6883078927785204,
+      "display_token": "4.6883%"
+    }
+  ],
+  "manual_review": [
+    "Read the full Markdown report and all non-repeated HTML narrative. Main effect directions and exact six-unit/joint-win statements match the separate independently audited per-unit and aggregate outputs.",
+    "18 scientific pairs and 2 excluded controls; 6 reused historical M0 units and only 1 fresh M0 bridge are disclosed. All 15 historical cases are distinct from the strict 3-window/2-seed study.",
+    "Native versus historical generation, historical rescoring, and the existing single five-second example are separated. New clips are 5 frames at 5 FPS: 1 second display, 0.8 seconds first-to-last frame.",
+    "Equal-camera normalization, unchanged saved outputs during rescoring, and simultaneous mask geometry/guided-camera-count changes are stated. No isolated mask-quality causal claim.",
+    "R0, Dobs, and Dself are nonadditive absolute distances; no subtraction correction or action-accuracy inference from static/agreeing branches.",
+    "Draft mask authorization and exact same-camera propagation remain explicit; masks are not certified action-invariant over the horizon. Five examples have unvalidated factual future provenance.",
+    "No physical action-accuracy, held-action ground truth, heldout/generalization, or significance claim; proposed single-camera isolation and future long reruns are not presented as completed.",
+    "Report browser/render/link validation is attributed to the separate 803-check report_final_checks.json; this review does not independently repeat visual browser validation."
+  ]
+}

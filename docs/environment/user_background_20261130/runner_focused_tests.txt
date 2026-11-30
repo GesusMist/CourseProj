@@ -1,0 +1,14 @@
+test_active_zero_control_requires_native_gradients_and_exercised_updates (test_user_background_study.UserBackgroundStudyContracts.test_active_zero_control_requires_native_gradients_and_exercised_updates) ... ok
+test_both_camera_guidance_and_native50_step_counters (test_user_background_study.UserBackgroundStudyContracts.test_both_camera_guidance_and_native50_step_counters) ... ok
+test_changed_mask_file_raster_count_and_shape_rejected (test_user_background_study.UserBackgroundStudyContracts.test_changed_mask_file_raster_count_and_shape_rejected) ... ok
+test_changed_scope_numerics_and_budget_rejected (test_user_background_study.UserBackgroundStudyContracts.test_changed_scope_numerics_and_budget_rejected) ... ok
+test_equal_camera_metrics_do_not_pool_different_mask_areas (test_user_background_study.UserBackgroundStudyContracts.test_equal_camera_metrics_do_not_pool_different_mask_areas) ... ok
+test_exact_comparison_requires_keys_dtype_shape_and_values (test_user_background_study.UserBackgroundStudyContracts.test_exact_comparison_requires_keys_dtype_shape_and_values) ... ok
+test_exact_user_pixels_above_old_coverage_cap_retained (test_user_background_study.UserBackgroundStudyContracts.test_exact_user_pixels_above_old_coverage_cap_retained) ... ok
+test_prespecified_configuration_and_two_camera_scope (test_user_background_study.UserBackgroundStudyContracts.test_prespecified_configuration_and_two_camera_scope) ... ok
+test_schedule_and_control_gates_precede_expansion (test_user_background_study.UserBackgroundStudyContracts.test_schedule_and_control_gates_precede_expansion) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.114s
+
+OK

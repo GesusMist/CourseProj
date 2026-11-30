@@ -1,0 +1,23 @@
+{
+  "policy": "scheduler_default_name_order_only_v1",
+  "recorded_utc": "2026-11-28T11:13:11.097297+00:00",
+  "recorded_before_repeat_comparison": true,
+  "initial_auditor_sha256": "0a05e3e0a9c627fa6caac2eb07f6cfb2d67dc04e58acf8424f22aa0c2cedcdf8",
+  "preserved_initial_auditor": "docs/environment/further_study_20261128/verify_strict_rollouts_initial.py",
+  "installed_source": "/scratch/user/shig/cs689_causal_guidance/env/lib/python3.11/site-packages/diffusers/configuration_utils.py",
+  "installed_source_sha256": "6cfa5a804dad9ac6908e892c60e45d39a4a231a4a06b1a02c7b8b8883c2503e8",
+  "code_basis": {
+    "lines_689_and_737": "_use_default_values is constructed as list(set(new_kwargs.keys()) - set(init_kwargs))",
+    "lines_466_467": "extract_init_dict consumes it only through membership tests"
+  },
+  "allowed_normalization": "Only _use_default_values list order, requiring unique string names and identical members on both sides.",
+  "required_exactness": [
+    "Every other scheduler configuration field",
+    "Every numeric array and gradient native byte",
+    "Sigma sequences, scheduler advancement, action and correction/loss records",
+    "All other scientific settings and configured numerical backend"
+  ],
+  "raw_differences_preserved": true,
+  "numeric_tolerances_relaxed": false,
+  "failure_policy": "Changed or duplicate default names, changed scheduler values, or any numerical/scientific discrepancy fails the comparison."
+}

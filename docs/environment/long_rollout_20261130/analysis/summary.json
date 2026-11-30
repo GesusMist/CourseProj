@@ -1,0 +1,134 @@
+{
+  "status": "derived_from_passed_independent_audit",
+  "run_id": "long_rollout_20261130_4bafd92baebb9851a5e6",
+  "run_sha256": "b8af604b7662d8ed4e9cf246808abc815796b84aaee0198bcf9cff651ae3985f",
+  "audit_sha256": "0bb6540a9c6da958dc3bbc56043aa4ccc8bdf0e4c480c02d91fdc7ea3932e59b",
+  "single_case_seed": true,
+  "independent_physical_scenes_established": false,
+  "rows": [
+    {
+      "method": "M0",
+      "interval": "original_future_slots",
+      "frames": 4,
+      "nominal_start_seconds": 0.2,
+      "nominal_end_seconds": 0.8,
+      "background_drift_mean": 0.009425240047631372,
+      "pair_gap_mean": 0.001776302562040441
+    },
+    {
+      "method": "M0",
+      "interval": "all_future_slots",
+      "frames": 24,
+      "nominal_start_seconds": 0.2,
+      "nominal_end_seconds": 4.8,
+      "background_drift_mean": 0.013867691908781234,
+      "pair_gap_mean": 0.004785043446551445
+    },
+    {
+      "method": "M0",
+      "interval": "new_later_future_slots",
+      "frames": 20,
+      "nominal_start_seconds": 1.0,
+      "nominal_end_seconds": 4.8,
+      "background_drift_mean": 0.01475618228101121,
+      "pair_gap_mean": 0.005386791623453646
+    },
+    {
+      "method": "M0",
+      "interval": "final_frame",
+      "frames": 1,
+      "nominal_start_seconds": 4.8,
+      "nominal_end_seconds": 4.8,
+      "background_drift_mean": 0.017119981528165545,
+      "pair_gap_mean": 0.007554321612513249
+    },
+    {
+      "method": "B_anchor",
+      "interval": "original_future_slots",
+      "frames": 4,
+      "nominal_start_seconds": 0.2,
+      "nominal_end_seconds": 0.8,
+      "background_drift_mean": 0.008761999464312999,
+      "pair_gap_mean": 0.0023345785540250727
+    },
+    {
+      "method": "B_anchor",
+      "interval": "all_future_slots",
+      "frames": 24,
+      "nominal_start_seconds": 0.2,
+      "nominal_end_seconds": 4.8,
+      "background_drift_mean": 0.011129674129130481,
+      "pair_gap_mean": 0.0043319243252688
+    },
+    {
+      "method": "B_anchor",
+      "interval": "new_later_future_slots",
+      "frames": 20,
+      "nominal_start_seconds": 1.0,
+      "nominal_end_seconds": 4.8,
+      "background_drift_mean": 0.011603209062093976,
+      "pair_gap_mean": 0.004731393479517546
+    },
+    {
+      "method": "B_anchor",
+      "interval": "final_frame",
+      "frames": 1,
+      "nominal_start_seconds": 4.8,
+      "nominal_end_seconds": 4.8,
+      "background_drift_mean": 0.01238876043620979,
+      "pair_gap_mean": 0.005795525822237679
+    },
+    {
+      "method": "M2",
+      "interval": "original_future_slots",
+      "frames": 4,
+      "nominal_start_seconds": 0.2,
+      "nominal_end_seconds": 0.8,
+      "background_drift_mean": 0.009304563556839755,
+      "pair_gap_mean": 0.0032347925263987564
+    },
+    {
+      "method": "M2",
+      "interval": "all_future_slots",
+      "frames": 24,
+      "nominal_start_seconds": 0.2,
+      "nominal_end_seconds": 4.8,
+      "background_drift_mean": 0.012234364540494334,
+      "pair_gap_mean": 0.0027429479273189776
+    },
+    {
+      "method": "M2",
+      "interval": "new_later_future_slots",
+      "frames": 20,
+      "nominal_start_seconds": 1.0,
+      "nominal_end_seconds": 4.8,
+      "background_drift_mean": 0.012820324737225252,
+      "pair_gap_mean": 0.0026445790075030223
+    },
+    {
+      "method": "M2",
+      "interval": "final_frame",
+      "frames": 1,
+      "nominal_start_seconds": 4.8,
+      "nominal_end_seconds": 4.8,
+      "background_drift_mean": 0.014260734273017116,
+      "pair_gap_mean": 0.003079445196575252
+    }
+  ],
+  "all_future_contrasts": {
+    "M0_minus_B_anchor": {
+      "background_drift_mean": 0.0027380177796507525,
+      "pair_gap_mean": 0.0004531191212826455
+    },
+    "M2_minus_B_anchor": {
+      "background_drift_mean": 0.0011046904113638529,
+      "pair_gap_mean": -0.0015889763979498222
+    }
+  },
+  "notes": [
+    "Descriptive one-case/seed data; no statistical significance or generalization claim.",
+    "Original view1 mask is fixed and has not been independently validated as unaffected over longer replay.",
+    "Longer recorded replay includes orientation and gripper changes; duration-only effects are not isolated.",
+    "First current slot excluded from future means; all future means weight each retained nominal frame equally."
+  ]
+}

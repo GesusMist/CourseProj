@@ -1,0 +1,751 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-30T13:53:12.678533+00:00",
+  "kind": "actual_browser_to_python_synthetic_interoperability",
+  "checks": 116,
+  "check_names": [
+    "actual browser fixture is completed and explicitly synthetic",
+    "current HTML equals actual-browser tested bytes",
+    "download SHA blank",
+    "Python accepts all30 task identities and exact RLEs blank",
+    "download SHA old_overlay",
+    "Python accepts all30 task identities and exact RLEs old_overlay",
+    "download SHA rectangle_zoom1",
+    "Python accepts all30 task identities and exact RLEs rectangle_zoom1",
+    "download SHA rectangle_zoom2",
+    "Python accepts all30 task identities and exact RLEs rectangle_zoom2",
+    "download SHA rectangle_zoom4",
+    "Python accepts all30 task identities and exact RLEs rectangle_zoom4",
+    "download SHA two_regions",
+    "Python accepts all30 task identities and exact RLEs two_regions",
+    "download SHA undo",
+    "Python accepts all30 task identities and exact RLEs undo",
+    "download SHA redo",
+    "Python accepts all30 task identities and exact RLEs redo",
+    "download SHA erased",
+    "Python accepts all30 task identities and exact RLEs erased",
+    "download SHA other_camera_blank",
+    "Python accepts all30 task identities and exact RLEs other_camera_blank",
+    "download SHA camera0_drawn",
+    "Python accepts all30 task identities and exact RLEs camera0_drawn",
+    "download SHA second_case_blank",
+    "Python accepts all30 task identities and exact RLEs second_case_blank",
+    "download SHA cancel_polygon",
+    "Python accepts all30 task identities and exact RLEs cancel_polygon",
+    "download SHA cancel_brush",
+    "Python accepts all30 task identities and exact RLEs cancel_brush",
+    "download SHA finished_polygon",
+    "Python accepts all30 task identities and exact RLEs finished_polygon",
+    "download SHA marked_reviewed",
+    "Python accepts all30 task identities and exact RLEs marked_reviewed",
+    "download SHA reviewed_then_edited",
+    "Python accepts all30 task identities and exact RLEs reviewed_then_edited",
+    "download SHA DRAWN_SYNTHETIC_RETURN",
+    "Python accepts all30 task identities and exact RLEs DRAWN_SYNTHETIC_RETURN",
+    "download SHA restored",
+    "Python accepts all30 task identities and exact RLEs restored",
+    "download SHA declined_replace",
+    "Python accepts all30 task identities and exact RLEs declined_replace",
+    "download SHA ROUNDTRIP_SYNTHETIC_RETURN",
+    "Python accepts all30 task identities and exact RLEs ROUNDTRIP_SYNTHETIC_RETURN",
+    "download SHA after_rejected_wrong_pack",
+    "Python accepts all30 task identities and exact RLEs after_rejected_wrong_pack",
+    "download SHA after_rejected_short_rle",
+    "Python accepts all30 task identities and exact RLEs after_rejected_short_rle",
+    "download SHA after_rejected_wrong_image",
+    "Python accepts all30 task identities and exact RLEs after_rejected_wrong_image",
+    "download SHA after_rejected_missing_task",
+    "Python accepts all30 task identities and exact RLEs after_rejected_missing_task",
+    "download SHA after_rejected_duplicate_key",
+    "Python accepts all30 task identities and exact RLEs after_rejected_duplicate_key",
+    "download SHA after_rejected_broken_json",
+    "Python accepts all30 task identities and exact RLEs after_rejected_broken_json",
+    "independent native pixel-center rectangle rectangle_zoom1",
+    "independent native pixel-center rectangle rectangle_zoom2",
+    "independent native pixel-center rectangle rectangle_zoom4",
+    "independent native pixel-center rectangle undo",
+    "independent native region union two_regions",
+    "independent native region union redo",
+    "independent native erasure rectangle",
+    "independent triangle pixel-center raster",
+    "fresh-browser import/reexport preserves every field except export timestamp",
+    "Python native raster roundtrip official_899_start8__view0",
+    "Python native raster roundtrip official_899_start8__view1",
+    "Python native raster roundtrip official_1799_start23__view0",
+    "Python native raster roundtrip official_1799_start23__view1",
+    "Python native raster roundtrip official_18599_start14__view0",
+    "Python native raster roundtrip official_18599_start14__view1",
+    "Python native raster roundtrip official_199_start6__view0",
+    "Python native raster roundtrip official_199_start6__view1",
+    "Python native raster roundtrip official_899_start18__view0",
+    "Python native raster roundtrip official_899_start18__view1",
+    "Python native raster roundtrip official_899_start113__view0",
+    "Python native raster roundtrip official_899_start113__view1",
+    "Python native raster roundtrip official_1799_start6__view0",
+    "Python native raster roundtrip official_1799_start6__view1",
+    "Python native raster roundtrip official_1799_start14__view0",
+    "Python native raster roundtrip official_1799_start14__view1",
+    "Python native raster roundtrip official_18599_start1__view0",
+    "Python native raster roundtrip official_18599_start1__view1",
+    "Python native raster roundtrip official_18599_start10__view0",
+    "Python native raster roundtrip official_18599_start10__view1",
+    "Python native raster roundtrip exploratory_0001_start0__view0",
+    "Python native raster roundtrip exploratory_0001_start0__view1",
+    "Python native raster roundtrip exploratory_0007_start0__view0",
+    "Python native raster roundtrip exploratory_0007_start0__view1",
+    "Python native raster roundtrip exploratory_0008_start0__view0",
+    "Python native raster roundtrip exploratory_0008_start0__view1",
+    "Python native raster roundtrip exploratory_0010_start0__view0",
+    "Python native raster roundtrip exploratory_0010_start0__view1",
+    "Python native raster roundtrip exploratory_0012_start0__view0",
+    "Python native raster roundtrip exploratory_0012_start0__view1",
+    "blank browser download creates no completed annotations",
+    "actual Python CLI blank",
+    "actual Python CLI DRAWN_SYNTHETIC_RETURN",
+    "actual Python CLI ROUNDTRIP_SYNTHETIC_RETURN",
+    "actual CLI stages browser-marked synthetic reviewed export",
+    "only explicit reviewed browser mask is staged",
+    "staged NPY exactly matches independent browser gesture geometry",
+    "staged PNG exactly matches native binary mask",
+    "staging retains original browser JSON bytes",
+    "Python also rejects browser malformed fixture wrong_pack",
+    "Python also rejects browser malformed fixture short_rle",
+    "Python also rejects browser malformed fixture wrong_image",
+    "Python also rejects browser malformed fixture missing_task",
+    "Python also rejects browser malformed fixture duplicate_key",
+    "Python also rejects browser malformed fixture broken_json",
+    "input unchanged through cross-language check browser_test_v2.json",
+    "input unchanged through cross-language check CS689Zhengzhong_background_region_editor_20261130.html",
+    "input unchanged through cross-language check catalog.json",
+    "input unchanged through cross-language check validate_return.py",
+    "input unchanged through cross-language check editor_template.html",
+    "input unchanged through cross-language check test_browser_editor.py"
+  ],
+  "browser_checks": 34,
+  "browser_exports_validated": 27,
+  "native_task_rasters_validated": 810,
+  "exact_roundtrip_task_rasters": 30,
+  "independent_geometry_checks": 8,
+  "malformed_returns_rejected": 6,
+  "synthetic_only": true,
+  "real_human_annotations_created": false,
+  "temporary_staged_fixtures_removed": true,
+  "historical_masks_or_cohorts_changed": false,
+  "new_model_calls": 0,
+  "production_source_changes": false,
+  "catalog_sha256": "6f80e13c10f062862da83ea7b3157f1be20278dc677f9272ebcd37edf138b6f1",
+  "html_sha256": "ac6e0680f99c188429999448025f5d2996a26750f287eacd0930d9fd1d90ad5c",
+  "validator_sha256": "73ceb64105e9bbe49053b3feb51a7cc267cbe5377f6fb2c7b22cd923ff5eac04",
+  "fixture_script_sha256": "085fac136bf468b35c0b5125e9a8d45985a4f8c9b205b054d3c6bb55f93fd121",
+  "input_hashes": {
+    "/home/shig/CS689Zhengzhong/annotations/background_review_20261130/browser_checks/browser_test_v2.json": "6879460f1457e10ec410fa6909e0d534c07146b3346bb5bf44f502eecab87a66",
+    "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_background_region_editor_20261130.html": "ac6e0680f99c188429999448025f5d2996a26750f287eacd0930d9fd1d90ad5c",
+    "/home/shig/CS689Zhengzhong/annotations/background_review_20261130/catalog.json": "6f80e13c10f062862da83ea7b3157f1be20278dc677f9272ebcd37edf138b6f1",
+    "/home/shig/CS689Zhengzhong/annotations/background_review_20261130/validate_return.py": "73ceb64105e9bbe49053b3feb51a7cc267cbe5377f6fb2c7b22cd923ff5eac04",
+    "/home/shig/CS689Zhengzhong/annotations/background_review_20261130/editor_template.html": "7f72b919bd0aabd5f5138f01d8358b3108470320a6572ff400846bfdc181324a",
+    "/home/shig/CS689Zhengzhong/annotations/background_review_20261130/test_browser_editor.py": "b2b8e75b398a8c2ab7d2880a3697c55456dd9f35eb6f1ec964dcba17f189262d"
+  },
+  "exports": [
+    {
+      "label": "blank",
+      "return_sha256": "c1f66753fb8372bd98b84301f8499e285d2cba7fae411ad1fc612149453c4701",
+      "status_counts": {
+        "draft": 0,
+        "reviewed": 0,
+        "unreviewed": 30,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": []
+    },
+    {
+      "label": "old_overlay",
+      "return_sha256": "e4765bbea57e6fe0ac3da54fe9c6a9cb22e19a236a9ac5877ff54a3519dffe88",
+      "status_counts": {
+        "draft": 0,
+        "reviewed": 0,
+        "unreviewed": 30,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": []
+    },
+    {
+      "label": "rectangle_zoom1",
+      "return_sha256": "f3773a037a9081cbcd3cc5634545a257b37d040c30cf78da4acfbbfd06556abd",
+      "status_counts": {
+        "draft": 1,
+        "reviewed": 0,
+        "unreviewed": 29,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1000,
+          "sha256": "d75d5ef7fe3d283cc15b0b7f16d55a7d8a7e604da6b71358d0c069a07afd4f99"
+        }
+      ]
+    },
+    {
+      "label": "rectangle_zoom2",
+      "return_sha256": "39b82cb7d1a12c4bcdf12f251147c01203f86c9aeb687262f75eca9972b0d495",
+      "status_counts": {
+        "draft": 1,
+        "reviewed": 0,
+        "unreviewed": 29,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1000,
+          "sha256": "d75d5ef7fe3d283cc15b0b7f16d55a7d8a7e604da6b71358d0c069a07afd4f99"
+        }
+      ]
+    },
+    {
+      "label": "rectangle_zoom4",
+      "return_sha256": "0536c24fdde17e1ad8d6ccabaa4037fd3eda29a4981fffa72d2d1a443dd3d3c8",
+      "status_counts": {
+        "draft": 1,
+        "reviewed": 0,
+        "unreviewed": 29,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1000,
+          "sha256": "d75d5ef7fe3d283cc15b0b7f16d55a7d8a7e604da6b71358d0c069a07afd4f99"
+        }
+      ]
+    },
+    {
+      "label": "two_regions",
+      "return_sha256": "67c3b9c6951826bd682a32f00f657c7c1b6c0e68b0907c34fe89a4ad3c5e2894",
+      "status_counts": {
+        "draft": 1,
+        "reviewed": 0,
+        "unreviewed": 29,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1600,
+          "sha256": "420f9cf7255523f465c8ad52754d24525baff4aa4bc3d3df2527c3ba01d5f846"
+        }
+      ]
+    },
+    {
+      "label": "undo",
+      "return_sha256": "c2ed21b18d40256899e7306367df1c3a02b9795e23d01d209c0158c4561eae1e",
+      "status_counts": {
+        "draft": 1,
+        "reviewed": 0,
+        "unreviewed": 29,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1000,
+          "sha256": "d75d5ef7fe3d283cc15b0b7f16d55a7d8a7e604da6b71358d0c069a07afd4f99"
+        }
+      ]
+    },
+    {
+      "label": "redo",
+      "return_sha256": "01059042d51e3ef8c7f9285e3c68372d642e7b1e0539db245cdc4556674eece5",
+      "status_counts": {
+        "draft": 1,
+        "reviewed": 0,
+        "unreviewed": 29,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1600,
+          "sha256": "420f9cf7255523f465c8ad52754d24525baff4aa4bc3d3df2527c3ba01d5f846"
+        }
+      ]
+    },
+    {
+      "label": "erased",
+      "return_sha256": "0edfde5c9f45959ebc5e1e6b8ccf03efafaadbdf555fde022af2b4fdce105c1d",
+      "status_counts": {
+        "draft": 1,
+        "reviewed": 0,
+        "unreviewed": 29,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        }
+      ]
+    },
+    {
+      "label": "other_camera_blank",
+      "return_sha256": "5fb8074f585c20faecaaf9147f53de454ba2fe1508dd4330c855f0b6322ad9ba",
+      "status_counts": {
+        "draft": 1,
+        "reviewed": 0,
+        "unreviewed": 29,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        }
+      ]
+    },
+    {
+      "label": "camera0_drawn",
+      "return_sha256": "24f7bdb423fe14c2cd10e5dfc01232a881814fc345d88a4d48114756750e0671",
+      "status_counts": {
+        "draft": 2,
+        "reviewed": 0,
+        "unreviewed": 28,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        }
+      ]
+    },
+    {
+      "label": "second_case_blank",
+      "return_sha256": "fda2e765a974d5dc7ed8f0798edc4be6c78ebc7e2c83a3ca55db82fa05cd894b",
+      "status_counts": {
+        "draft": 2,
+        "reviewed": 0,
+        "unreviewed": 28,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        }
+      ]
+    },
+    {
+      "label": "cancel_polygon",
+      "return_sha256": "b7e7992d2e5d04015a2f518b3f2284c9cae15bc0a54bd57a53c1e1b7a2e6c6cf",
+      "status_counts": {
+        "draft": 2,
+        "reviewed": 0,
+        "unreviewed": 28,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        }
+      ]
+    },
+    {
+      "label": "cancel_brush",
+      "return_sha256": "49fae97e8dc0a660650e4fddb4b59776abf57dbc3f64272b60ad9d2023961ba7",
+      "status_counts": {
+        "draft": 2,
+        "reviewed": 0,
+        "unreviewed": 28,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        }
+      ]
+    },
+    {
+      "label": "finished_polygon",
+      "return_sha256": "e09ea3fd09741629bed7c0e01ad74a5d1b0e78b170c36851b0c5cfb5607bc24d",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 465,
+          "sha256": "cb4ee1b910213177682a00b0db2ffc2ab96e92a0d4a28e717a54b26e9ab940ca"
+        }
+      ]
+    },
+    {
+      "label": "marked_reviewed",
+      "return_sha256": "3ebd9d9582dd7138a28463bf4da561beacdf14f1061aa484ec2f4250762e804c",
+      "status_counts": {
+        "draft": 2,
+        "reviewed": 1,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 465,
+          "sha256": "cb4ee1b910213177682a00b0db2ffc2ab96e92a0d4a28e717a54b26e9ab940ca"
+        }
+      ]
+    },
+    {
+      "label": "reviewed_then_edited",
+      "return_sha256": "e0e76d34d67af5c1deba95a492e7f623519e67b6fab7f98794897f6ca37edb40",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 490,
+          "sha256": "586efe83a7514e7946d846719b35346c81bb4b2f47c76177385cd777b2d5b704"
+        }
+      ]
+    },
+    {
+      "label": "DRAWN_SYNTHETIC_RETURN",
+      "return_sha256": "05f8b62a1730adf9d1f4519176df3de9a687ad828c70b4f9d540abb4b414a02d",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 490,
+          "sha256": "586efe83a7514e7946d846719b35346c81bb4b2f47c76177385cd777b2d5b704"
+        }
+      ]
+    },
+    {
+      "label": "restored",
+      "return_sha256": "c8b6c7443fc0b91c6a14b60b846b0c1cb00df33462b621a520b47effa4d64471",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 490,
+          "sha256": "586efe83a7514e7946d846719b35346c81bb4b2f47c76177385cd777b2d5b704"
+        }
+      ]
+    },
+    {
+      "label": "declined_replace",
+      "return_sha256": "11c58488919fda12408f2795c0c1034184bc3b25c9e4d69c28b898c868146f0c",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 490,
+          "sha256": "586efe83a7514e7946d846719b35346c81bb4b2f47c76177385cd777b2d5b704"
+        }
+      ]
+    },
+    {
+      "label": "ROUNDTRIP_SYNTHETIC_RETURN",
+      "return_sha256": "48f90e074e72db7f8442496d5de342bc232af996eeb5c0c47b8a0548dbdea169",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 490,
+          "sha256": "586efe83a7514e7946d846719b35346c81bb4b2f47c76177385cd777b2d5b704"
+        }
+      ]
+    },
+    {
+      "label": "after_rejected_wrong_pack",
+      "return_sha256": "ef91b59d54869886d7418e380199eaf878ad8d123011d01e214e2c017b5b0d90",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 490,
+          "sha256": "586efe83a7514e7946d846719b35346c81bb4b2f47c76177385cd777b2d5b704"
+        }
+      ]
+    },
+    {
+      "label": "after_rejected_short_rle",
+      "return_sha256": "2094397fb42e05304585b20e85d079dcb474bf3d317d5500bbfe93d0c689c59f",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 490,
+          "sha256": "586efe83a7514e7946d846719b35346c81bb4b2f47c76177385cd777b2d5b704"
+        }
+      ]
+    },
+    {
+      "label": "after_rejected_wrong_image",
+      "return_sha256": "859a5055506e0e8e3d877dbcef277463a6e36f68354f1a8f7237559375c0f34f",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 490,
+          "sha256": "586efe83a7514e7946d846719b35346c81bb4b2f47c76177385cd777b2d5b704"
+        }
+      ]
+    },
+    {
+      "label": "after_rejected_missing_task",
+      "return_sha256": "bf63524f45d49e7aa11e315e818ad16cba048eacd1efac344813584e3dfd59e2",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 490,
+          "sha256": "586efe83a7514e7946d846719b35346c81bb4b2f47c76177385cd777b2d5b704"
+        }
+      ]
+    },
+    {
+      "label": "after_rejected_duplicate_key",
+      "return_sha256": "d7f85bc35da0cdd25acb5cc135992445c4bea3d05899b91813288714443a37c8",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 490,
+          "sha256": "586efe83a7514e7946d846719b35346c81bb4b2f47c76177385cd777b2d5b704"
+        }
+      ]
+    },
+    {
+      "label": "after_rejected_broken_json",
+      "return_sha256": "6ba103c669d7500b80db1f750d1ad2a161c3ad27e8399e461403f64b4a600a7b",
+      "status_counts": {
+        "draft": 3,
+        "reviewed": 0,
+        "unreviewed": 27,
+        "unsuitable": 0
+      },
+      "nonempty_native_rasters": [
+        {
+          "task_id": "official_899_start8__view0",
+          "selected_pixels": 400,
+          "sha256": "7d6d25ebc384eaae95cdda165922d5d421f958a131d6362c6007d7cfc3337999"
+        },
+        {
+          "task_id": "official_899_start8__view1",
+          "selected_pixels": 1500,
+          "sha256": "a0b517039ba0450764190196dfae6355290593eefbda78dc73f28a34d9030de4"
+        },
+        {
+          "task_id": "official_1799_start23__view0",
+          "selected_pixels": 490,
+          "sha256": "586efe83a7514e7946d846719b35346c81bb4b2f47c76177385cd777b2d5b704"
+        }
+      ]
+    }
+  ],
+  "static_review": {
+    "resolved_issue": "Import replacement now asks when restored/current work exists, not only when dirty; the actual browser test verifies decline preserves restored work.",
+    "findings": "No remaining data-loss, native-coordinate or source-misbinding blocker identified in reviewed flow. Pending shapes, stale image callbacks and edit-to-draft transitions are handled explicitly."
+  }
+}

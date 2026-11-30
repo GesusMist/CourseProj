@@ -1,0 +1,33 @@
+{
+  "accounting": {
+    "accounting_final": true,
+    "allocated_cpus": 4,
+    "allocated_gpu_hours": 0.050555555555555555,
+    "allocated_gpus": 1,
+    "allocated_tres": "billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1",
+    "application_success": null,
+    "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+    "elapsed_seconds": 182,
+    "ended": "2026-11-28T11:07:05",
+    "exit_code": "0:0",
+    "gpu_hours_interpretation": "final_allocated_elapsed",
+    "job_id": "3285909",
+    "job_name": "cs689-strict-pilot",
+    "sacct_display_timezone": "UTC",
+    "scheduler_state": "COMPLETED",
+    "scheduler_state_raw": "COMPLETED",
+    "started": "2026-11-28T11:04:03"
+  },
+  "accounting_observed_utc": "2026-11-28T11:08:22.201601+00:00",
+  "artifact_validation": "passed",
+  "artifact_verification": "docs/environment/further_study_20261128/strict_sentinel_verification.json",
+  "attempt_id": "c02552b54ab64b6da8673737a7ed8954",
+  "config": "configs/milestone2/strict_sentinel_20261128.yaml",
+  "job_id": "3285909",
+  "name": "cs689-strict-pilot",
+  "reserved_gpu_hours": 0.5,
+  "run_id": "strict_pilot_69ffb77c1783aa0cb137",
+  "run_record_sha256": "f33c7079a5c4b7f71173151d1f9da7971af086c9489aa5ad091f568e8f535c0e",
+  "status": "completed_validated",
+  "submission_key": "6eb5a6c1310182918f2610b1bce2cf34c992024eba30ecdf24648ffa2ae3e7a6"
+}

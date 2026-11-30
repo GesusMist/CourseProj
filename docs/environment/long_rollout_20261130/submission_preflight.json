@@ -1,0 +1,17 @@
+{
+  "account": "142684264336",
+  "cap_gpu_hours": 14.0,
+  "config": "configs/milestone2/long_rollout_20261130.yaml",
+  "config_sha256": "6357c1fd07938eced4fe1497a642505abc518cfd05b1365969e6886929966bfd",
+  "holdout_consumed": false,
+  "hourly_rate_su": 135.0,
+  "live_account_balance_su": 9173.74,
+  "maximum_requested_su": 67.5,
+  "requested_gpu_hours": 0.5,
+  "reserved_gpu_hours_before": 12.999999999999998,
+  "runner": "scripts/run_long_rollout.py",
+  "slurm": "slurm/long_rollout.sbatch",
+  "slurm_sha256": "70d6a214dd0ee6d77223a852b1f90cf41fdbddc71c7be44ede2a9b40fa45cd40",
+  "source_digest": "5a7912fa426739de9c2ca6615b6d5d40dbe44731a9ddc1bdb6c50e4b50dfa642",
+  "submission_key": "8411a34319539c460d3d6f110ad5daff78a50594ec9ac259bf1b4e12e955f072"
+}

@@ -1,0 +1,118 @@
+{
+  "client_date": "2026-11-30",
+  "study_role": "prospective_revised_user_background_guidance_comparison",
+  "purpose": "After rescoring saved predictions on all15 existing inputs, test guidance using the user-selected backgrounds on the existing strict six-unit development matrix.",
+  "authorization": "User supplied marked backgrounds, instructed same-camera propagation across repeated episode windows, requested evaluation and updated numerical results, then continuation of the study. Prior approximately9000SU compute authorization persists.",
+  "raw_return_path": "artifacts/CS689_marked_background_regions.json",
+  "raw_return_sha256": "60e5defa734e95b197aa7b887e89c6d426e361787d8bb9d7cd349378e12802cd",
+  "mask_manifest": "annotations/user_background_20261130/manifest.json",
+  "mask_manifest_sha256": "fe939c83a9d1cdafacd0f2ac6da9e820365694657c352f23594148ebd1f06d7b",
+  "phase": 2,
+  "split": "dev",
+  "holdout_consumed": false,
+  "training": false,
+  "case_ids": [
+    "official_899_start8",
+    "official_1799_start23",
+    "official_18599_start14"
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "methods": {
+    "B_anchor": {
+      "sampler_method": "B_anchor",
+      "pair_weight": 1.0,
+      "effective_pair_weight": 0.0,
+      "pair_weight_field_semantics": "Requested sampler argument; B_anchor forces effective pair weight to zero."
+    },
+    "M2_full": {
+      "sampler_method": "M2",
+      "pair_weight": 1.0,
+      "effective_pair_weight": 1.0,
+      "pair_weight_field_semantics": "Requested and effective pairing weights agree."
+    },
+    "M2_quarter": {
+      "sampler_method": "M2",
+      "pair_weight": 0.25,
+      "effective_pair_weight": 0.25,
+      "pair_weight_field_semantics": "Requested and effective pairing weights agree."
+    }
+  },
+  "guidance_views": [
+    0,
+    1
+  ],
+  "guidance": {
+    "guidance_steps": [
+      30,
+      40,
+      45
+    ],
+    "step_size": 0.001,
+    "trust_ratio": 0.001,
+    "anchor_weight": 1.0,
+    "gradient_mode": "exact_current_step"
+  },
+  "camera_reduction": "Normalize masked RGB losses separately within each camera; take equal arithmetic mean across external cameras0and1.",
+  "mask_policy": "Keep every native user-selected pixel exactly. Use the same mask at every future slot; no erosion, tracking, registration, shrinking, or method-dependent selection. Preserve original UI draft/reviewed metadata; current explicit conversation authorizes all nonempty drawings. Existing masks and results remain unchanged.",
+  "scope_difference": "Both mask geometry/coverage and guided-camera count change from historical one-camera guidance. This is a revised two-camera objective, not an isolated causal estimate of mask quality.",
+  "cached_inputs": "Restore six historical native BF16 input caches exactly; no encoding or noise draws. Old cached masks remain immutable as historical inputs; new loss masks are separate pinned files.",
+  "initial_targets": "Each case own starting observation, fixed across time; no future camera frame used as a target or model condition.",
+  "future_slots": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "steps_per_branch": 50,
+  "controls": {
+    "m0_bridge": "First unit unguided latents/raw decodes/clamped frames and scientific diagnostics must reproduce the pinned strict M0 before guided sampling.",
+    "active_zero_pair": "First unit M2 pair_weight0 must exactly match revised B_anchor arrays/first gradients/scientific diagnostics before full/quarter or later units.",
+    "frozen_state": "Match reference frozen weights before and after all model calls; preserve source/config/input hashes."
+  },
+  "m0_reference": {
+    "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_M0",
+    "files": {
+      "pair.json": "06423c4e1a43562d14286843aaad8bde34b55f9dee1b20f9162df04a226bd247",
+      "arrays.npz": "bfa711ac56385daa6a85b08f246081927253adcc7ed4296bcb10ffc9ac9b3725",
+      "guidance_diagnostics.json": "0212060e978ca43e699ae4a0737754871574114f6b5829b3f9421d4c8a87325a"
+    }
+  },
+  "reference_run": {
+    "path": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/run.json",
+    "sha256": "551ab042b5df4e51352d9c835b2390bcebd92b2dd2ee2d4d80281cf3c049b8ca"
+  },
+  "main_pairs": 18,
+  "technical_control_pairs": 2,
+  "total_pairs": 20,
+  "expected_counts": {
+    "denoiser_forwards": 2228,
+    "solver_advances": 2000,
+    "decoder_vjps": 114,
+    "denoiser_vjps": 114,
+    "guidance_per_view_decodes": 684
+  },
+  "evaluation": "Native clamped float32 videos, float64 difference arithmetic; RGB L1 drift to eachcase own initial plus paired disagreement overfuture1..4, perview and equal-camera mean. Report old-generation rescoring separately from new-generation outcomes. Preserve all cases, seeds, negative results and controls. Pairweight0.25 is the existing prespecified comparator, not a new post-hoc sweep.",
+  "limitations": [
+    "User selections follow prior outputs and source-video viewing; this is exploratory development research.",
+    "Drawings and same-episode reuse do not independently validate unaffected regions or physical scene independence.",
+    "No calibrated robot-action score, physical causal identification, or new final-holdout generalization claim."
+  ],
+  "budget": {
+    "gpu": "one A10040GB",
+    "cpus": 4,
+    "host_memory": "24G",
+    "max_walltime_seconds": 1800,
+    "soft_budget_seconds": 1500,
+    "cleanup_reserve_seconds": 90,
+    "reserved_gpu_hours_before": 13.5,
+    "reserved_gpu_hours_after": 14.0,
+    "cap_gpu_hours": 14.0,
+    "live_account_and_rate_checks_required": true,
+    "prior_rate_su_per_hour": 135.0,
+    "maximum_estimate_at_prior_rate_su": 67.5
+  },
+  "prior_model_source_digest": "5a7912fa426739de9c2ca6615b6d5d40dbe44731a9ddc1bdb6c50e4b50dfa642"
+}

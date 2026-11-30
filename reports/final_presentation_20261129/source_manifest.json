@@ -1,0 +1,34 @@
+{
+  "source_scope": "Read-only verified project evidence; display copies only; no generation or guidance changes",
+  "source_files": {
+    "docs/further_study_findings_20261128.md": "cbc10d7900d5a7691624c26eabe4b2a66b0e3eef434074e22964ca1285dd21d4",
+    "docs/further_study_protocol_20261128.md": "5cb17e2aed4b91f079ba8605b29c59c894bb25a23c8c663b88cd0f92826cde68",
+    "docs/environment/further_study_20261128/strict_weight_quarter_verification.json": "3dec8b43619ce16837f1f7202661d84515282d94c505b86446cbe1dd724e2ea5",
+    "docs/environment/further_study_20261128/results_summary.json": "216f95fc60df809fe1801a233ea587bc137f3b348ccaf07df8cfa610f43fce40",
+    "docs/environment/further_study_20261128/figures/strict_pair_weight_study_plotted.csv": "35539b9f51109c4d0b637f32b2aa75fb319c948dba7522cba72f0ccaf690e163",
+    "docs/environment/further_study_20261128/strict_process_repeat_verification.json": "9814f940d0b8cf17fd9f085acff6dce0253b92091345a094d242d751e1f76313",
+    "docs/environment/further_study_20261128/precision_independent_verification.json": "d5741fa6980d911257a09dba740a3472195cea223e68ddc4b6dbb3d5ead40eb7",
+    "docs/environment/further_study_20261128/job_accounting.json": "c3b6d73efcf3454718c624d59f20d6b53290122e126f4bd00d4954a565c6b081",
+    "docs/environment/further_study_20261128/matrix_cpu_validation/validation.json": "1da16b715045d4e7824b60aa0e850096c72905d9cc7d29a44f87551a3ad49bde",
+    "docs/environment/presentation_study_20261129/research_refresh.md": "904134b6e1b143c10e90e860cbd398cda4f69e3165e911134eddbb863149a198",
+    "docs/environment/presentation_study_20261129/research_refresh_provenance.json": "c6816676681602dfce58b5ffbaefa5f4470ccc6d3694bbba1bdd5fd3324c77d8",
+    "STATUS.md": "f655af5109cd9715193402ff2f478288893428710426790e4829e0624c31862a",
+    "docs/blockers.md": "f04ba1724160a1e467cbc7b1e4c09afcae415ab8a0e2af4a039188338adfa868",
+    "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_M0/arrays.npz": "bfa711ac56385daa6a85b08f246081927253adcc7ed4296bcb10ffc9ac9b3725",
+    "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_B_anchor/arrays.npz": "1e7f884590f6098b232e818d236f8a9a879ed90860e2579e545db26d383df53f",
+    "results/milestone2/strict_pilot_d50b0002ee26201b1656/official_899_start8_seed0_M2/arrays.npz": "1351cea8c7b56cdb36f950f499a5bb88b298095e7ef09ef2d6dedc4d2720a556",
+    "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_M2/arrays.npz": "5a4dfc73901c135ffaac8126412de0a41509f8aeed189b2abd6274eb5cca6a17"
+  },
+  "source_inputs_unchanged": true,
+  "illustrative_selection": {
+    "case_id": "official_899_start8",
+    "seed": 0,
+    "selected_view": 1,
+    "future_slot": 4,
+    "rule": "Original sentinel fixed before weight study; illustrative only",
+    "mask_coverage": 0.020475260416666665
+  },
+  "author_review": "unreviewed",
+  "course_policy": "not supplied",
+  "new_gpu_calls": 0
+}

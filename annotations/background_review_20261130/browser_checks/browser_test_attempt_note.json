@@ -1,0 +1,42 @@
+{
+  "kind": "synthetic_browser_test_attempt_note",
+  "created_utc": "2026-11-30T13:54:08.795199+00:00",
+  "html_sha256": "ac6e0680f99c188429999448025f5d2996a26750f287eacd0930d9fd1d90ad5c",
+  "status": "passed_final_attempt",
+  "first_attempt": {
+    "report": "browser_test_v1.json",
+    "report_sha256": "ac8d7a854244d2595a035503eed632f4033066efd8199776ac5376e42f445387",
+    "status": "failed",
+    "passed_checks_before_harness_failure": 10,
+    "downloads_before_harness_failure": 9,
+    "failure": "A later Playwright wait_for_function used eval blocked by the editor Content Security Policy. This was a harness-only error after 10 checks, not an editor error."
+  },
+  "correction": "The harness uses locator assertions instead of eval-based waits. The editor CSP was not relaxed. Original attempt and script were preserved.",
+  "final_attempt": {
+    "report": "browser_test_v2.json",
+    "report_sha256": "6879460f1457e10ec410fa6909e0d534c07146b3346bb5bf44f502eecab87a66",
+    "status": "passed",
+    "passed_checks": 34,
+    "downloads": 27,
+    "page_errors": [],
+    "external_requests": []
+  },
+  "visual_review": {
+    "scope": "Final 1440-pixel-wide file:// desktop captures inspected visually; labels and controls readable, images and mask overlays visible, no clipping observed. Synthetic annotations are functional test fixtures only.",
+    "screenshots": [
+      {
+        "path": "initial_final_v2_1440.png",
+        "sha256": "58309dc3636c0e177e0e659f48c9a9bbee6ee4be68ea458efb4e0f4fa0cf744a"
+      },
+      {
+        "path": "drawn_v2_1440.png",
+        "sha256": "9b5b3db4acf1df38e711da29c526ea3d7bc07fa0f872be37cb035f0ad5f85c5e"
+      }
+    ]
+  },
+  "limitations": [
+    "Chromium headless desktop tested; no separate browser-engine, touchscreen, or mobile testing.",
+    "This verifies editor behavior and record transport, not scientific appropriateness of any human-selected region."
+  ],
+  "human_annotations_created": false
+}

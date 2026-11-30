@@ -1,0 +1,17 @@
+{
+  "status": "passed_static_peer_review",
+  "reviewer": "presentation_research assistant agent",
+  "remaining_blockers": [],
+  "changes_from_peer_review": [
+    "Clarified full-versus-direct geometry norm labels in audit output.",
+    "Enforced complete key inventory for both derived joint projection families."
+  ],
+  "script_sha256": "6147338eaced5fa38536ed01eb8d421c314e43c308d3ef4fba84a5ac9dd0912c",
+  "prior_regression_script_sha256": "e18f887792328b61c323ea0cb77f2d10787d76261980b8d5f31509a5fc3f267b",
+  "prior_regression_checks": 725,
+  "regression_exercised_functions_unchanged": true,
+  "synthetic_fixture_checks": 21,
+  "experiment_audit_executed": false,
+  "final_checkpoint_guard": "Requires finished_utc and both final unchanged flags before auditing; caller separately verifies terminal Slurm completion.",
+  "secondary_bridge_added": "Root-requested old first-correction joint response identity with explicit anchor-only objective mapping."
+}

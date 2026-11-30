@@ -2,11 +2,16 @@
   "archive_contents_unchanged": true,
   "bytes": 3307202980,
   "created_utc": "2026-11-28T10:02:34.404358+00:00",
+  "generated_archive_patterns_added_to_gitignore": true,
   "original_project_path": "/home/shig/CS689Zhengzhong/artifacts/milestone2_expanded_20261101.tar.gz",
   "project_path_preserved_as_symlink": true,
   "reason": "Home quota reached after project .git grew to3GB; preserve Git metadata and all research bytes.",
+  "restored_to_original_home_storage": true,
+  "restored_utc": "2026-11-28T10:05:09.208717+00:00",
+  "scratch_safety_copy_retained": true,
   "sha256": "36be41258c014c14f5080a84cd70290588d2fba3b62b182da8b1d0ed4467756d",
   "source_and_destination_verified_before_unlink": true,
-  "storage_note": "Scratch is working storage; user download ZIP contains project evidence. Download original archive separately if exact historical bundle is needed.",
-  "storage_path": "/scratch/user/shig/cs689_causal_guidance/exports/preserved_archives/milestone2_expanded_20261101.tar.gz"
+  "storage_note": "Original expanded archive restored to its original home path and checksum. Verified scratch copy retained. New requested project ZIP remains on scratch with artifacts symlink.",
+  "storage_path": "/scratch/user/shig/cs689_causal_guidance/exports/preserved_archives/milestone2_expanded_20261101.tar.gz",
+  "temporary_git_pack_released_space": true
 }

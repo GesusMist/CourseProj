@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "model_or_gpu_calls": 0,
+  "methods": {
+    "B_anchor": {
+      "gradient_native_bytes_equal": {
+        "branch0_clean_gradient": true,
+        "branch0_latent_gradient": true,
+        "branch1_clean_gradient": true,
+        "branch1_latent_gradient": true
+      },
+      "correction_statistics_exact": true,
+      "joint_losses_reconstructed_from_both_clones": true,
+      "recorded_before": {
+        "anchor": 0.009193439967930317,
+        "anchor_a": 0.009196149185299873,
+        "anchor_b": 0.00919073075056076,
+        "pair": 0.0015730299055576324,
+        "total": 0.009193439967930317
+      },
+      "recorded_after": {
+        "anchor": 0.009205708280205727,
+        "anchor_a": 0.009166175499558449,
+        "anchor_b": 0.009245241060853004,
+        "pair": 0.0016645038267597556,
+        "total": 0.009205708280205727
+      },
+      "reconstructed_before_fp64": {
+        "anchor_a": 0.009196149424176464,
+        "anchor_b": 0.00919073075056076,
+        "anchor": 0.009193440087368613,
+        "pair": 0.0015730299391188063,
+        "total": 0.009193440087368613
+      },
+      "reconstructed_after_fp64": {
+        "anchor_a": 0.009166175519300315,
+        "anchor_b": 0.00924524169357984,
+        "anchor": 0.009205708606440079,
+        "pair": 0.001664503832373849,
+        "total": 0.009205708606440079
+      },
+      "relative_changes_percent": {
+        "anchor_a": -0.32593973296419165,
+        "anchor_b": 0.5931078224193898,
+        "anchor": 0.13344862157009196,
+        "pair": 5.815140003392777,
+        "total": 0.13344862157009196
+      },
+      "guidance_diagnostics_sha256": "2be45a7d0614613fcabffa99edca93b0654951f3e7250d19cc32fed1def8f2e9",
+      "gradient_evidence_sha256": "08070f6eebf9c761dfef6348e7733c23def8ceea6e0a436bde002e7fc6387deb"
+    },
+    "M2": {
+      "gradient_native_bytes_equal": {
+        "branch0_clean_gradient": true,
+        "branch0_latent_gradient": true,
+        "branch1_clean_gradient": true,
+        "branch1_latent_gradient": true
+      },
+      "correction_statistics_exact": true,
+      "joint_losses_reconstructed_from_both_clones": true,
+      "recorded_before": {
+        "anchor": 0.009193439967930317,
+        "anchor_a": 0.009196149185299873,
+        "anchor_b": 0.00919073075056076,
+        "pair": 0.0015730299055576324,
+        "total": 0.01076646987348795
+      },
+      "recorded_after": {
+        "anchor": 0.0092434361577034,
+        "anchor_a": 0.009200608357787132,
+        "anchor_b": 0.009286263957619667,
+        "pair": 0.0013555092737078667,
+        "total": 0.010598945431411266
+      },
+      "reconstructed_before_fp64": {
+        "anchor_a": 0.009196149424176464,
+        "anchor_b": 0.00919073075056076,
+        "anchor": 0.009193440087368613,
+        "pair": 0.0015730299391188063,
+        "total": 0.01076647002648742
+      },
+      "reconstructed_after_fp64": {
+        "anchor_a": 0.009200608528554281,
+        "anchor_b": 0.00928626416787055,
+        "anchor": 0.009243436348212414,
+        "pair": 0.0013555093107238672,
+        "total": 0.010598945658936283
+      },
+      "relative_changes_percent": {
+        "anchor_a": 0.048488820397962776,
+        "anchor_b": 1.039453987964563,
+        "anchor": 0.543825383846186,
+        "pair": -13.828130220890245,
+        "total": -1.5559822963236607
+      },
+      "guidance_diagnostics_sha256": "2788b00c523b724a4d61d6835678766a4bda93c2c5bd11040263972217bfac56",
+      "gradient_evidence_sha256": "abbe0d41d06df662f4d5b32e2b081186eea29438a1bfc789039cc8c21a4fe1cd"
+    }
+  },
+  "precision_run_sha256": "6d897f32b2a5df9c17ea6289bd608f054c417fae69975de84df60a21345dd2c5",
+  "sentinel_run_sha256": "f33c7079a5c4b7f71173151d1f9da7971af086c9489aa5ad091f568e8f535c0e",
+  "script_sha256": "c3b4f425e04c9bfe9f7a634c25ea264853a5a808fbea5ded979b578faa036149",
+  "limitations": [
+    "The sampler saves first-step gradients and scalar losses, not the first-step decoded pixels or latent deltas.",
+    "Pixel losses reconstructed from both diagnostic clones are compared with recorded sampler losses; pixel identity is not directly tested.",
+    "This is one case, seed and correction step; it does not establish action accuracy."
+  ]
+}

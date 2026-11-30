@@ -166,7 +166,8 @@ def sample_guided_pair(agent, poses_a, poses_b, condition, history, raw_noise,
                        initial_images, masks, *, method="M0", guidance_steps=(30,40,45),
                        step_size=0.001, trust_ratio=0.001, scale_floor=0.1,
                        anchor_weight=1.0, pair_weight=1.0, raw_noise_b=None,
-                       gradient_mode="exact_current_step", instruction=NEUTRAL_INSTRUCTION):
+                       gradient_mode="exact_current_step", instruction=NEUTRAL_INSTRUCTION,
+                       condition_b=None, history_b=None):
     """Sample one replay/hold pair with fixed inputs and three native output views.
 
     condition [1,4,72,40], history [1,6,4,72,40], raw_noise [1,5,4,72,40].
@@ -175,6 +176,8 @@ def sample_guided_pair(agent, poses_a, poses_b, condition, history, raw_noise,
     branches and methods. Returns unpacked latents plus serializable diagnostics.
     GPU allocation, provenance, masks' scientific review and final decoding are
     runner responsibilities. This core never changes annotations or model weights.
+    Optional condition_b/history_b provide separate continuation inputs for the
+    second branch; omitted values preserve the original shared-input behavior.
     """
     import torch
     from causal_guidance.measurements.masks import validate_mask
@@ -188,6 +191,12 @@ def sample_guided_pair(agent, poses_a, poses_b, condition, history, raw_noise,
         raise ValueError("Pilot fixes the neutral instruction across branches/methods")
     if tuple(condition.shape)!=(1,4,72,40) or tuple(history.shape)!=(1,6,4,72,40):
         raise ValueError("Unexpected native cached-conditioning shape")
+    if condition_b is None: condition_b=condition
+    if history_b is None: history_b=history
+    if tuple(condition_b.shape)!=(1,4,72,40) or tuple(history_b.shape)!=(1,6,4,72,40):
+        raise ValueError("Unexpected second-branch conditioning shape")
+    if condition_b.dtype!=condition.dtype or history_b.dtype!=history.dtype:
+        raise ValueError("Second-branch conditioning dtype differs")
     if tuple(raw_noise.shape)!=(1,5,4,72,40):
         raise ValueError("Unexpected raw noise shape")
     if tuple(initial_images.shape)!=(3,3,192,320) or not torch.isfinite(initial_images).all():
@@ -200,10 +209,10 @@ def sample_guided_pair(agent, poses_a, poses_b, condition, history, raw_noise,
         validate_mask(mask,(192,320))
         if mask.device!=condition.device:
             raise ValueError("Masks and condition must share the device")
-    for value in (condition,history,raw_noise,initial_images):
+    for value in (condition,history,condition_b,history_b,raw_noise,initial_images):
         if value.device!=condition.device or not value.is_floating_point() or not torch.isfinite(value).all():
             raise ValueError("Inputs must be finite floating tensors on the same device")
-    if condition.requires_grad or history.requires_grad or initial_images.requires_grad:
+    if any(value.requires_grad for value in (condition,history,condition_b,history_b,initial_images)):
         raise ValueError("Observed conditioning and references must remain fixed")
     modules=[agent.model]
     modules.extend(v for v in agent.model.pipeline.components.values() if isinstance(v,torch.nn.Module))
@@ -224,8 +233,9 @@ def sample_guided_pair(agent, poses_a, poses_b, condition, history, raw_noise,
         raise ValueError("Second raw noise must match first shape/dtype/device and be finite")
     if method=="M0": anchor_weight=pair_weight=0.0
     elif method=="B_anchor": pair_weight=0.0
-    states=[_prepare_branch(agent,p,condition,history,n,instruction,50)
-            for p,n in ((poses_a,raw_noise),(poses_b,raw_noise_b))]
+    states=[_prepare_branch(agent,p,c,h,n,instruction,50)
+            for p,c,h,n in ((poses_a,condition,history,raw_noise),
+                            (poses_b,condition_b,history_b,raw_noise_b))]
     if not torch.equal(states[0]["scheduler"].timesteps,states[1]["scheduler"].timesteps):
         raise RuntimeError("Branch schedules diverged")
     active=step_size>0 and trust_ratio>0 and (anchor_weight>0 or pair_weight>0)

@@ -1,0 +1,14 @@
+{
+  "observed_utc": "2026-11-28T10:41:44.848600+00:00",
+  "account": "142684264336",
+  "live_balance_su": 9281.51,
+  "verified_su_per_gpu_hour": 135.0,
+  "resources": "one A100 GPU, four CPU cores,24GiB RAM",
+  "recorded_job_reservations_gpu_hours": 9.0,
+  "current_cap_gpu_hours": 10.0,
+  "remaining_recorded_reservation_gpu_hours": 1.0,
+  "maximum_30_minute_request_su": 67.5,
+  "active_project_jobs": [],
+  "read_only": true,
+  "note": "Recorded reservations are not actual billed time. Submission helper must also account for unresolved submission attempts before scheduling."
+}

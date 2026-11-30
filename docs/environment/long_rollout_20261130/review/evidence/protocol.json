@@ -1,0 +1,135 @@
+{
+  "client_date": "2026-11-30",
+  "purpose": "Genuine longer predictions for exploratory visual inspection, explicitly requested by user; not slowed or repeated short clips.",
+  "phase": 2,
+  "split": "dev",
+  "case_id": "official_899_start8",
+  "seed": 0,
+  "methods": [
+    "M0",
+    "B_anchor",
+    "M2"
+  ],
+  "chunks": 6,
+  "native_slots_per_chunk": 5,
+  "new_future_slots_per_chunk": 4,
+  "nominal_frame_indices": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "nominal_source_fps": 5,
+  "stitched_frames": 25,
+  "container_seconds": 5,
+  "nominal_first_to_last_span_seconds": 4.8,
+  "hardware_timestamps_verified": false,
+  "first_chunk_references": {
+    "M0": {
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_M0",
+      "files": {
+        "pair.json": "06423c4e1a43562d14286843aaad8bde34b55f9dee1b20f9162df04a226bd247",
+        "guidance_diagnostics.json": "0212060e978ca43e699ae4a0737754871574114f6b5829b3f9421d4c8a87325a",
+        "arrays.npz": "bfa711ac56385daa6a85b08f246081927253adcc7ed4296bcb10ffc9ac9b3725"
+      }
+    },
+    "B_anchor": {
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_B_anchor",
+      "files": {
+        "pair.json": "4031f223fe8c4d58d3faa0c5d3d39d3efdecf6c9e0aaa7e24fd0641d747dee20",
+        "guidance_diagnostics.json": "0d179b361739085d2e3ce7a103aa99c66f99948b97becab84ffe91015653ce8c",
+        "gradient_evidence.npz": "08070f6eebf9c761dfef6348e7733c23def8ceea6e0a436bde002e7fc6387deb",
+        "arrays.npz": "1e7f884590f6098b232e818d236f8a9a879ed90860e2579e545db26d383df53f"
+      }
+    },
+    "M2": {
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_M2",
+      "files": {
+        "gradient_evidence.npz": "abbe0d41d06df662f4d5b32e2b081186eea29438a1bfc789039cc8c21a4fe1cd",
+        "arrays.npz": "5a4dfc73901c135ffaac8126412de0a41509f8aeed189b2abd6274eb5cca6a17",
+        "guidance_diagnostics.json": "f6508bb59aac9b3396f2867fa4bf42077cd350f945d32429c70ed38f27e1789d",
+        "pair.json": "b847f6bce1f7323c2f79bacd87fcf35b062b8edc38c9829925e01aae744dde93"
+      }
+    }
+  },
+  "initial_cache": "results/milestone2/pilot_a7a01624017344a5e44d/inputs/official_899_start8_seed0",
+  "initial_cache_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+  "annotation": "third_party/Ctrl-World/dataset_example/droid_subset/annotation/val/899.json",
+  "annotation_sha256": "cc7bf532144fa40492eae9e44e919290ea45fc57283304f0c5d58689785e700c",
+  "history_policy": {
+    "initial_endpoints": 24,
+    "indices": [
+      0,
+      0,
+      -8,
+      -6,
+      -4,
+      -2
+    ],
+    "append": "one generated endpoint and corresponding requested pose after each chunk",
+    "branch_specific": true,
+    "method_specific": true,
+    "future_images_used_as_conditioning": false
+  },
+  "stitch_policy": "Keep all five slots of chunk0, then slots1..4 of each later chunk. Save every discarded later current-slot0 and compare it with previous endpoint. This first-arrival convention differs from upstream display stitching.",
+  "anchor_policy": "Original initial images and original selected-view1 mask remain fixed for all chunks; longer-horizon unaffected-region validity is unverified.",
+  "guidance": {
+    "guidance_steps": [
+      30,
+      40,
+      45
+    ],
+    "step_size": 0.001,
+    "trust_ratio": 0.001,
+    "anchor_weight": 1.0,
+    "pair_weight": 1.0,
+    "gradient_mode": "exact_current_step"
+  },
+  "controls": {
+    "first_chunk": "Exact latents, raw decoded pixels, clamped pixels and first gradient evidence against all three saved strict first-chunk outputs, before later chunks.",
+    "active_zero_pair": "At chunk2, re-run M2 pair_weight0 on identical B_anchor branch-specific conditions/histories/noise; require exact outputs/first gradients and scientific diagnostics.",
+    "timing": "All calls50 Euler steps; no endpoint resets; no duplicate display frames at seams."
+  },
+  "noise_policy": {
+    "chunk0": "Exact original cached native BF16 noise",
+    "chunks1_to5": "One native BF16 noise tensor per chunk, seeds2026113000+chunk; identical across all methods and both branches",
+    "new_draws": 5
+  },
+  "trajectory_scope_change": "Recorded replay states8..32 include orientation/gripper changes, including roll-coordinate wrap at13->14 (-6.261rad) and gripper change from27. Preserve native recorded representation without interpolation/unwrapping. This exploratory longer-replay study does not inherit short noncontact/fixed-gripper eligibility; no duration-only causal effect is claimed. Hold remains original state8.",
+  "evaluation": "Original mask descriptive RGB L1 by time, paired gap, seam differences; reference factual frames only for comparison, never fed back. All methods/cameras/outcomes retained. No robot action accuracy, physical causality, holdout or generalization claim.",
+  "budget": {
+    "one_a100": true,
+    "cpus": 4,
+    "host_memory": "24G",
+    "maximum_reserved_gpu_hours": 0.5,
+    "maximum_estimated_su_at_previous_rate": 67.5,
+    "cumulative_reserved_after": 13.5,
+    "existing_cap": 14,
+    "live_account_and_rate_required": true
+  },
+  "prior_source_digest": "cc6f511e7fe79a84a4ac87ac4da9baeeafe5118218b4ca2120a9816d8b10d16c",
+  "prior_research_zip_sha256": "66a78d052672030d54821260670485e024dc1d13bfd3ad6b6b63ee88c28472fb",
+  "holdout_consumed": false,
+  "training": false
+}

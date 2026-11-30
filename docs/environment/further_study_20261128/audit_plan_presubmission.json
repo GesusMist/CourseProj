@@ -1,0 +1,95 @@
+{
+  "status": "prespecified_audit_design_not_experimental_results",
+  "created_utc": "2026-11-28T10:45:41.492913+00:00",
+  "scope": {
+    "case": "official_899_start8",
+    "seed": 0,
+    "view": 1,
+    "step": 30,
+    "branches": [
+      "replay",
+      "hold"
+    ],
+    "holdout_consumed": false,
+    "final_rollout_efficacy_test": false
+  },
+  "pinned_sources": {
+    "fixed_state_run": "guidance_diagnostic_20261127_89ed5fbd821f44120b3a",
+    "fixed_state_file_sha256": "3828f3d2e751e4a954d520b0332feaa85bb6c244b39f5b3500b95073da00c54a",
+    "clean_gradient_source_run": "guidance_diagnostic_strict_retry_20261128_1db5cd58472334106183",
+    "clean_gradient_source_run_sha256": "abd152b4ffa33873a931f08d14ad303f5a064536cfd1d3154ad1abad5e9b42be"
+  },
+  "controlled_inputs": {
+    "gC": "saved combined decoder clean_gradient, native FP32",
+    "gA": "saved anchor decoder clean_gradient, native FP32",
+    "gP": "saved pair decoder clean_gradient, native FP32",
+    "gS": "native FP32 addition gA+gP, separately saved and compared with the exact FP64 sum"
+  },
+  "minimum_denoiser_call_order": [
+    "gC",
+    "gS",
+    "gA",
+    "gP",
+    "gS_repeat"
+  ],
+  "fresh_decoder_controls": "Preserve source image cotangents and freshly decode their combined/native-FP32-sum forms at identical clean latent. Verify summed cotangent bytes, forwards, and gradients; do not silently replace the saved gC/gA/gP inputs for the denoiser experiment.",
+  "denoiser_mapping": "F(g) returns native direct_gradient, model_gradient, latent_gradient, model_output at fixed restored BF16 z, sigma, conditioning, weights, strict backend; no solver advance.",
+  "residual_definitions": {
+    "reference": "R=FP64(F(gA))+FP64(F(gP)); separately for direct, model, and latent outputs",
+    "upstream_substitution": "U=FP64(F(gC))-FP64(F(gS))",
+    "numerical_additivity": "N=FP64(F(gS))-R",
+    "total": "T=FP64(F(gC))-R",
+    "identity": "T=U+N; report FP64 max-absolute reconstruction error, with exact zero only when observed",
+    "common_denominator": "||R||_2 for U,N,T within each component; undefined relative values when R is zero; always retain raw norms",
+    "interaction": "Report U/N cosine and projection onto T; norm ratios are not additive causal fractions",
+    "native_sum_comparison": "Also report comparisons against native-FP32 F(gA)+F(gP), explicitly distinct from the FP64 reference"
+  },
+  "repeatability_gate": [
+    "Native gS and repeated gS input hashes identical",
+    "Every output tensor in F(gS) repeats byte for byte",
+    "Fresh F(gC),F(gA),F(gP) match prior strict native tensors",
+    "Model forwards remain identical across cotangents and to the fixed snapshot",
+    "Weights, original branch latents, sigma, scheduler indices and input hashes unchanged"
+  ],
+  "energy_probe": {
+    "candidates": [
+      "anchor",
+      "combined"
+    ],
+    "branches": [
+      "replay",
+      "hold"
+    ],
+    "strength": 0.001,
+    "trust_ratio": 0.001,
+    "reference": "Every candidate starts from original branch latent; other branch baseline decode held fixed",
+    "saved_values": [
+      "corrected native BF16 latent",
+      "realized FP32 delta",
+      "fresh model output",
+      "fresh clean latent",
+      "fresh unclamped selected-view decode",
+      "before/after anchor, pair, total energies",
+      "first-order anchor and pair dot products",
+      "first-order total from combined gradient",
+      "first-order total from separately summed anchor and pair gradients"
+    ],
+    "independent_losses": "Joint anchor is mean of two branch masked first-frame drift losses; pair compares branches; slots1:5 only, denominator4*3*mask.sum(); total=anchor+pair. Recompute from saved float32 pixels in FP64 and compare to recorded FP32 energies.",
+    "boundary": "No scheduler solver advance, no prefix rerun, no altered original state; no final-video, action-accuracy or rollout efficacy inference. Keep all increases, decreases, failures and near-zero changes."
+  },
+  "precision_caveats": [
+    "Native FP32 summation of gA and gP may differ from their exact FP64 sum; quantify this input representation error.",
+    "F is the finite-precision implementation. Additivity failure at fixed z is not mathematical nonlinearity of an exact VJP in its cotangent.",
+    "U measures the effect of substituting the observed gC with gS through this implementation; it is not a universal isolated decoder-error fraction.",
+    "Numerical-additivity N includes representation, scaling, backward arithmetic and output accumulation. It does not identify a kernel or prove which precision change repairs it.",
+    "Higher-precision bookkeeping on already saved BF16 terms cannot recover discarded bits or rerun the derivative at higher precision.",
+    "Bitwise repeatability at one development state across two processes does not establish accuracy or generalization."
+  ],
+  "audit_outputs": [
+    "Separate new audit script and JSON; no historical file modification",
+    "Every source/archive/config/input/file/native tensor hash checked",
+    "Explicit counts of completed derivative measurements and energy probes",
+    "Exact equality separated from tolerance-based scalar reconstruction",
+    "Independent arithmetic and scientific interpretation reported separately"
+  ]
+}

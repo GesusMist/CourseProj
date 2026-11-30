@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "created_utc": "2026-11-30T15:24:39.283583+00:00",
+  "checks": 240,
+  "problems": [],
+  "scope": "Source-linked numerical table/figure data, complete local assets, and real Chromium desktop/mobile render; no native model audit repeated.",
+  "report_manifest_sha256": "98668ee67a6a41e538bcd4e8b270f72d26c85402c9d1810cd9d366a083bdd7c8",
+  "html_sha256": "969e33962e87439b515705669512ded0356ffe53c209eaaa90b46048b6b8bb3a",
+  "draft": true,
+  "browser_requests": [
+    "file:///home/shig/CS689Zhengzhong/docs/environment/user_background_20261130/report/index.html",
+    "file:///home/shig/CS689Zhengzhong/docs/environment/user_background_20261130/report/figures/same_videos_different_masks.png",
+    "file:///home/shig/CS689Zhengzhong/docs/environment/user_background_20261130/report/figures/starting_frame_and_temporal_change.png"
+  ],
+  "browser_errors": [],
+  "screenshots": [
+    {
+      "path": "docs/environment/user_background_20261130/report_browser_draft/header.png",
+      "sha256": "0825a19413307057b6389b3027187c86f08671f48de8aae724a02f1c4e798f56"
+    },
+    {
+      "path": "docs/environment/user_background_20261130/report_browser_draft/mobile_header.png",
+      "sha256": "da3459affad4de5efdaa2b11a99fa3ef5f1d5104e3c79990b9e8c0bf2f46bb96"
+    },
+    {
+      "path": "docs/environment/user_background_20261130/report_browser_draft/new.png",
+      "sha256": "cf8b47a51e682327e0528b5a902df6bf2b5672a231801bbc0d12520b9d430788"
+    },
+    {
+      "path": "docs/environment/user_background_20261130/report_browser_draft/old.png",
+      "sha256": "31afa245919f338fd592580932dea80ca6ed21d76995b53bab9c0298616b37b3"
+    },
+    {
+      "path": "docs/environment/user_background_20261130/report_browser_draft/temporal.png",
+      "sha256": "7c2b90e0e9f719bdbeb6ca8e4ec3da3709d428d7118d0bc39cedf12b45903c9f"
+    }
+  ],
+  "validator_sha256": "dd7d32d22d9ccda66aa88cc260eef22ee94c93c2660d9f9e71997db932206b75"
+}

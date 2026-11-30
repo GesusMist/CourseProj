@@ -1,0 +1,80 @@
+{
+  "created_utc": "2026-11-30T11:03:40.774236+00:00",
+  "reviewer": "implementation_audit",
+  "status": "passed",
+  "scope": "Read-only scientific review of the complete November30 study note and latest November30 STATUS/README text against independently audited native results, derived intervals, CPU validation and scheduler accounting. No fresh GPU/model work or visual quality rating.",
+  "resolved_correction": "The study now distinguishes cached five-frame factual-reference validation before sampling from decoding the full25-frame recording after generation. Neither supplies future model conditioning.",
+  "percentages_recomputed": {
+    "M2_vs_B_anchor_mean_drift_percent": 9.925631231847753,
+    "M2_vs_B_anchor_mean_pair_gap_percent": -36.68061301720049,
+    "denominator": "B_anchor metric averaged over the same24 retained future slots; drift averages both branches."
+  },
+  "counts_recomputed": {
+    "future_slots": 24,
+    "display_slots": 25,
+    "original_future_slots": 4,
+    "later_future_slots": 20,
+    "drift_higher_future_slots": 24,
+    "gap_higher_original_slots": 4,
+    "gap_lower_later_slots": 20
+  },
+  "controls_confirmed": {
+    "independent_audit_checks": 3190,
+    "exact_array_comparisons": 360,
+    "first_chunk_exact_array_controls": 30,
+    "main_chunk_pairs": 18,
+    "zero_control_pairs": 1,
+    "realized_nonzero_corrections": 78,
+    "skipped_corrections": 0,
+    "zero_control_nonzero_corrections": 6,
+    "videos": 18,
+    "frames_per_video": 25,
+    "fps": 5,
+    "playback_seconds": 5.0,
+    "first_last_nominal_span_seconds": 4.8,
+    "cpu_unit_tests": 103,
+    "cpu_integration_tests": 165,
+    "source_digest": "5a7912fa426739de9c2ca6615b6d5d40dbe44731a9ddc1bdb6c50e4b50dfa642"
+  },
+  "recorded_context_confirmed": {
+    "mask_pixels": 1258,
+    "mask_percent": 2.0475260416666665,
+    "mean_24_future_rgb_deviation": 0.006028822595349006,
+    "final_rgb_deviation": 0.007386971338122499
+  },
+  "accounting_confirmed": {
+    "job_id": "3289237",
+    "allocated_seconds": 878,
+    "estimated_su": 32.925,
+    "posted_billing_claimed": false,
+    "cumulative_allocated_seconds": 14625,
+    "cumulative_allocated_gpu_hours": 4.0625,
+    "reserved_hours": 13.5,
+    "cap_hours": 14
+  },
+  "limitations_accurately_stated": [
+    "One existing development case/seed;18 camera videos and24 dependent future frames are not independent units.",
+    "Replay extends through orientation-coordinate wrap and gripper changes, so duration alone is not isolated.",
+    "Original fixed small mask is not independently validated as unaffected over the longer horizon.",
+    "Native clamped float32 RGB with FP64 reductions underlies metrics; current slot excluded.",
+    "Counterfactual held-pose accuracy, robot-motion fidelity, physical timing, general method superiority and completed human rating are not established.",
+    "First-arrival seam stitching differs from upstream display policy and preserves every raw overlap for audit."
+  ],
+  "unresolved_scientific_errors": [],
+  "document_sha256": {
+    "docs/long_rollout_study_20261130.md": "663e8396d2dd6d7699c905e6b74a01766d87e28af94e4f8f91197eacbb32ec08",
+    "STATUS.md": "1140067a4bf0721a4d7be44961f390929419f6b42e2eccfd76da80bf01d29e4e",
+    "README.md": "0fe163d65854ddc6eaf7b02427f43983d3e64261104a2b686addbb4bbb351d96"
+  },
+  "evidence_sha256": {
+    "docs/environment/long_rollout_20261130/independent_verification.json": "0bb6540a9c6da958dc3bbc56043aa4ccc8bdf0e4c480c02d91fdc7ea3932e59b",
+    "docs/environment/long_rollout_20261130/analysis/summary.json": "c9221f2a5cd757d5c1cf35cc48930fd416e947117aa59cec9d572976e27cabaf",
+    "docs/environment/long_rollout_20261130/cpu_validation/validation.json": "eef7459ca2ad7d17169c27f256d39151272b3ea75261af28dfcc08de4e47f3b9",
+    "docs/environment/long_rollout_20261130/job_accounting.json": "fb11dbafa92daa808f4dc00a6ebbc7313fd59a7548c2c42be8cb109e440c51da",
+    "docs/environment/long_rollout_20261130/factual_mask_preflight.json": "182c73ed7fd0c4fc9c4ba0d1979a78f44b86b7add377895de75ba2f89cf568d7",
+    "docs/environment/long_rollout_20261130/auditor_peer_review.json": "50285b90c2af5930f1c106005e3bc47c803b43992b440889bcb6ed2ba28cd3c9"
+  },
+  "new_model_calls": 0,
+  "production_source_changes": false,
+  "document_edits_by_reviewer": false
+}

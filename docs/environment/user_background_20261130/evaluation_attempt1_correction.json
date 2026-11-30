@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-11-30T15:02:25.752502+00:00",
+  "attempt1_status": "failed_before_outputs_written",
+  "error": "Incorrect evaluator lookup inputs/reference.npz; native long reference is run-root reference.npz",
+  "attempt1_script_sha256": "9e3c2fe154a4155e4f07755a68cee8bbbcbcda89efcf5e5f972910cdf7ea8775",
+  "attempt1_log_sha256": "05966a30b9727ce2dabdbc453f22b5263a15a9a61a51b12d04959fbdb290c76d",
+  "corrected_script_sha256": "ffbf2ebe23c78c557430c417101aa334c616d794b55e55a05a440110bffbb7b9",
+  "changes": [
+    "Corrected reference-file path only; no metric formulas or tolerances changed.",
+    "Unvalidated example future source_frame_index now null; nominal_model_frame_index remains explicit."
+  ],
+  "native_outputs_modified": false,
+  "scientific_claim_from_failed_attempt": false
+}

@@ -1,0 +1,9 @@
+{
+  "status": "unfinished_stopped_on_user_instruction",
+  "date": "2026-11-29",
+  "reason": "User asked to stop presentation planning and continue the study only.",
+  "presentation_duration_minutes_user_supplied": 10,
+  "deck_build_executed": false,
+  "course_submission": false,
+  "resume_presentation_requires_user_direction": true
+}

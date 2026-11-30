@@ -1,0 +1,39 @@
+active_phase: 2
+experiment: locality_pilot
+split: dev
+stage: pilot
+budget_policy: strict_weight_study_20261128
+control_role: weight_quarter
+numerical_mode: strict_deterministic
+cublas_workspace_config: :4096:8
+cohort: annotations/validated_review/cohort.json
+case_ids:
+- official_899_start8
+- official_1799_start23
+- official_18599_start14
+seeds:
+- 0
+- 1
+methods:
+- M2
+reference_campaign: pilot_a7a01624017344a5e44d
+reference_run_sha256: 466df11c12259a90fabf29ade8368cafc206111d8784fec57f3f73c39fab1e91
+guidance:
+  guidance_steps:
+  - 30
+  - 40
+  - 45
+  step_size: 0.001
+  trust_ratio: 0.001
+  anchor_weight: 1.0
+  pair_weight: 0.25
+  gradient_mode: exact_current_step
+gpu_walltime_hours: 0.5
+soft_budget_seconds: 1500
+cleanup_reserve_seconds: 90
+phase2_gpu_hours_cap: 14.0
+host_memory: 24G
+gpu_type: a100
+submission_preflight_path: docs/environment/further_study_20261128/strict_weight_quarter_preflight.json
+cache_manifest: configs/milestone2/strict_weight_cache_20261128.json
+cache_manifest_sha256: 6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655

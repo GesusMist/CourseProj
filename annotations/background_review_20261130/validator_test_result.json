@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-30T13:40:59.605602+00:00",
+  "tests": 22,
+  "unittest_seconds": 1.14,
+  "exit_code": 0,
+  "kind": "synthetic_validator_contract_tests_not_human_annotations",
+  "new_model_calls": 0,
+  "production_source_changes": false,
+  "historical_masks_or_cohorts_changed": false,
+  "sha256": {
+    "validate_return.py": "73ceb64105e9bbe49053b3feb51a7cc267cbe5377f6fb2c7b22cd923ff5eac04",
+    "test_validate_return.py": "365215c00c91f55b6fd335aab4f5f5724e02c4c2865ecd21f34a9e2c23d3f315",
+    "validator_tests.log": "d63212630930f4c378555da5c689aa330ce9e9df82a62672e79647c3b9dbaf92"
+  },
+  "real_pack_catalog_integration": "validator_catalog_integration.json",
+  "browser_export_integration": "validator_browser_integration.json",
+  "browser_exports_validated": 27,
+  "browser_integration_checks": 116
+}

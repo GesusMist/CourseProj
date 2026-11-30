@@ -1,0 +1,25 @@
+{
+  "status": "passed_visual_spot_check",
+  "created_utc": "2026-11-30T14:20:54.230590+00:00",
+  "reviewer": "assistant",
+  "human_review": false,
+  "scope": "Three selected-image posters and three decoded MP4 frames from two clips; not every frame of all clips.",
+  "posters": {
+    "official_899_start8__selected_frame_comparison.png": "c1c1e6b48f1e11ece8e6b7e1f753017f57f5fa0685e81f170c4f8c72e092d101",
+    "official_1799_start23__selected_frame_comparison.png": "0189c8603ff94bbb11b8706ca49faaaed6d6cbca5446051007c7685d173662e3",
+    "exploratory_0001_start0__selected_frame_comparison.png": "04abec8b696f2d34a2842673e40ae8c63bf1ed75ca3b8bef5bf15dd7fa69c0f2"
+  },
+  "decoded_mp4_frames": {
+    "official_1799_start23__both_cameras__recorded_5s__frame00.png": "8f8609eea24c355c01be8f2a7e52d72ff4de976d086a3c314b534b73fdf60f13",
+    "official_1799_start23__both_cameras__recorded_5s__frame24.png": "37a3b00966ee7f3ef99294a61ec32f7324c6c62d368214c7abc538b5738e6909",
+    "exploratory_0001_start0__both_cameras__provided_example_5s__frame19.png": "51eba2a5413133e826fc6d34e792fee0696cc3d67ad2819d20a650131dfd3a6e"
+  },
+  "findings": [
+    "Case and camera labels readable without covering source images.",
+    "Two-camera views retain full native tiles.",
+    "Offset case1799start23 displays sourceframe16 at0.00s and selected editor image time1.4s; last sourceframe40 at4.80s.",
+    "Provided example label retained; lastframe timestamp4.75s atnative4fps."
+  ],
+  "scientific_mask_approval": false,
+  "new_model_inference": false
+}

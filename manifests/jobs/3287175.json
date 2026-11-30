@@ -1,0 +1,33 @@
+{
+  "accounting": {
+    "accounting_final": true,
+    "allocated_cpus": 4,
+    "allocated_gpu_hours": 0.11666666666666667,
+    "allocated_gpus": 1,
+    "allocated_tres": "billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1",
+    "application_success": null,
+    "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+    "elapsed_seconds": 420,
+    "ended": "2026-11-29T22:49:19",
+    "exit_code": "0:0",
+    "gpu_hours_interpretation": "final_allocated_elapsed",
+    "job_id": "3287175",
+    "job_name": "cs689-gradient-modes",
+    "sacct_display_timezone": "UTC",
+    "scheduler_state": "COMPLETED",
+    "scheduler_state_raw": "COMPLETED",
+    "started": "2026-11-29T22:42:19"
+  },
+  "accounting_observed_utc": "2026-11-29T22:52:59.131836+00:00",
+  "artifact_validation": "passed",
+  "artifact_verification": "docs/environment/gradient_modes_20261129/independent_verification.json",
+  "attempt_id": "02ec5633a4da47858da47ff942a4e879",
+  "config": "configs/milestone2/gradient_modes_20261129.yaml",
+  "job_id": "3287175",
+  "name": "cs689-grad-mode",
+  "reserved_gpu_hours": 0.5,
+  "run_id": "gradient_modes_20261129_c4ce4a6de443a721fcea",
+  "run_record_sha256": "1640b13b11c481e7becb21b77ef865462b3d4dfac83519b26216b00a5a1f560d",
+  "status": "completed_validated",
+  "submission_key": "dfabcce633f98c7d01643cb6cb882c50112b7d23714b8b2b5401cd2247a147b7"
+}

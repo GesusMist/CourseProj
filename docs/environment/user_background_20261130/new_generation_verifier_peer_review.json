@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "created_utc": "2026-11-30T15:14:02.842090+00:00",
+  "reviewed_verifier": "docs/environment/user_background_20261130/verify_new_generation.py",
+  "verifier_sha256": "f95b6451942f4c8f154380f027c3cda404117d2de3613525076d2be31a2d74e5",
+  "verifier_dependency_sha256": "fab614b7ded9acd33c88b668f8d7d6573aa0184d904a6d1a9f69e80edadffd8d",
+  "runner_sha256": "9797f1ea748c38b1abcf902b87bcc6a125737c590d9d1e4accc5e507fb09c0f7",
+  "protocol_sha256": "2e5f680d8e7ee618ab59bef2c12717b531e85512957c88241ef737e010eb9f00",
+  "approved_source_digest": "e59d43c130cbda2e0695bb4b9f4a329279c0911439cd2e194cd9f72481203439",
+  "checks": {
+    "native_exact_exact": true,
+    "native_exact_dtype": true,
+    "native_exact_shape": true,
+    "native_exact_values": true,
+    "masked_rgb_denominator": true,
+    "branch_mean": true,
+    "pair_gap": true,
+    "factual_replay_only": true,
+    "metric_slot_inventory": true,
+    "only_method_and_timing_ignored": true,
+    "pair_weight_difference_retained": true,
+    "independent_source_digest_matches_approved": true
+  },
+  "findings": [],
+  "scope": "Independent static review of actual runner/artifact schema and verifier, plus12small CPU contract checks. Actual new-generation native outputs are not yet available and have not been audited by this record.",
+  "reviewed_contracts": [
+    "All10native array keys and6first-gradient keys match writer; dtype/shape/value exactness is explicit.",
+    "Both-camera masked RGB metrics use separate per-camera denominators, equal means and future slots1..4.",
+    "M0 bridge excludes changed mask metadata while checking outputs/initial/factual arrays and scientific diagnostics.",
+    "Active zero control checks all arrays/firstgradients/scientific records plus6nonzero branchcorrections.",
+    "Complete src/scripts inventory and digest recomputed independently; snapshot bytes, approved YAML, frozen-state/backend records and cached files checked.",
+    "120displayvideos, native50-step traces,2228forwards/2000advances/114VJPs/684selected-viewdecodes verified."
+  ],
+  "peer_requested_hardenings_applied": [
+    "Require dtype andshape for exactnative comparisons.",
+    "Verify full pairsettings and step/trust/scale .001/.001/.1.",
+    "Recompute complete src/scripts digest before and afteraudit, and compare full approvedconfig."
+  ],
+  "production_files_changed": false,
+  "gpu_or_model_work": false
+}

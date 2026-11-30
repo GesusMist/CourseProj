@@ -1,0 +1,30 @@
+{
+  "kind": "independent_pre_launch_runner_review",
+  "status": "no_static_blockers_found",
+  "created_utc": "2026-11-30T15:04:52.698435+00:00",
+  "reviewer": "independent assistant, read-only production review",
+  "files": {
+    "scripts/run_user_background_study.py": "9797f1ea748c38b1abcf902b87bcc6a125737c590d9d1e4accc5e507fb09c0f7",
+    "src/causal_guidance/sampling/guided.py": "a0726618fd15ec0c4ceb68a3a5199a01743d3313407d7622c5676f17e149da10",
+    "docs/environment/user_background_20261130/protocol.json": "2e5f680d8e7ee618ab59bef2c12717b531e85512957c88241ef737e010eb9f00",
+    "configs/milestone2/user_background_20261130.yaml": "4b5beb85ea69f3fe9e4d2834481c3b0ec370db234c58800999a83563ec5e2629",
+    "annotations/user_background_20261130/manifest.json": "fe939c83a9d1cdafacd0f2ac6da9e820365694657c352f23594148ebd1f06d7b"
+  },
+  "checks": [
+    "Exact six cached case/seed units and20ordered calls; native bridge and activezero before expansion.",
+    "Both native user masks, including80.65918%coverage, passed unchanged to existing sampler.",
+    "No sampler edits, encoding, new noise, training, wrist-camera constraints or holdout.",
+    "Equal mean of separately normalized camera losses; slot0 excluded from future objectives.",
+    "Recorded replay-only factual image score; no hold-counterfactual reference claim.",
+    "Native zero-pair compares all saved arrays and first gradients plus non-timing scientific diagnostics.",
+    "Original cache/model source and authorization are hash pinned, including baseline run.json and historical mask files after review hardening.",
+    "20pairs imply2228denoiser evaluations,2000solver advances,114decoder anddenoiser VJPs,684per-view guidance decodes.",
+    "Single30min reservation reaches14.0h;1500s softbudget withcleanup reserve.",
+    "Two changes (mask geometry and guidedcamera count) explicitly limit causal interpretation."
+  ],
+  "limitations": [
+    "Static review does not replace focused/fullCPUtests or native GPU controls.",
+    "Native results and frozenstate/runtime integrity still require independent saved-output verification.",
+    "Returned masks remain post-output exploratory, not validated physical unaffected regions."
+  ]
+}

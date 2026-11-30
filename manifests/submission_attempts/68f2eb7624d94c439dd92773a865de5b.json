@@ -1,0 +1,27 @@
+{
+  "attempt_id": "68f2eb7624d94c439dd92773a865de5b",
+  "candidate_job_id": "3285907",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--account=142684264336",
+    "--time=00:30:00",
+    "--export=ALL",
+    "--mem=24G",
+    "--cpus-per-task=4",
+    "--gres=gpu:a100:1",
+    "slurm/precision_diagnostic.sbatch"
+  ],
+  "config": "configs/milestone2/precision_diagnostic_20261128.yaml",
+  "job_id": "3285907",
+  "name": "cs689-precision",
+  "reserved_gpu_hours": 0.5,
+  "resolution": "accepted",
+  "returncode": 0,
+  "started_utc": "2026-11-28T10:53:38.610235+00:00",
+  "status": "resolved",
+  "stderr": "",
+  "stdout": "3285907\n",
+  "submission_key": "72154f4b51a13b2235ddda04a592d10387f4be47d9c9f91e593494b9ada4a947",
+  "updated_utc": "2026-11-28T10:53:40.811609+00:00"
+}

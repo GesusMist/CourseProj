@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "created_utc": "2026-11-30T13:52:50.617564+00:00",
+  "html_sha256": "ac6e0680f99c188429999448025f5d2996a26750f287eacd0930d9fd1d90ad5c",
+  "rebuild_byte_identical": true,
+  "production_source_digest": "5a7912fa426739de9c2ca6615b6d5d40dbe44731a9ddc1bdb6c50e4b50dfa642",
+  "production_source_unchanged": true,
+  "browser_checks": 34,
+  "root_visually_inspected": [
+    "browser_checks/initial_desktop_1440.png",
+    "browser_checks/drawn_v2_1440.png"
+  ],
+  "visual_result": "Readable case/camera/tool controls, native image visible, synthetic selection overlay visible and no clipping of essential controls in inspected desktop captures.",
+  "new_masks_in_distributed_html": "blank",
+  "human_labels_created": false,
+  "new_gpu_jobs": 0
+}

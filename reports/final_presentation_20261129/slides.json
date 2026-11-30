@@ -1,0 +1,2574 @@
+{
+  "title": "Training-Free Causal Guidance for Action-Conditioned Video Diffusion Models",
+  "author": "Shi Gu",
+  "date": "2026-11-29",
+  "status": "author_review_draft",
+  "main_slide_count": 9,
+  "assumed_duration_minutes": "8–10",
+  "replaceable_slides": [
+    8,
+    13
+  ],
+  "slides": [
+    {
+      "title": "Training-Free Causal Guidance",
+      "backup": false,
+      "sources": [
+        "Shi Gu · Texas A&M University · Author review pending"
+      ],
+      "notes": "[45 sec] The submitted title is unchanged. Here causal means comparing action interventions inside a frozen video model, not proving real-world physical causality. The question is whether a proposed paired feedback term improves over a simpler independent preservation baseline. The short answer is no on the background outcomes tested. This is an AI-assisted author-review draft; the actual course AI policy and talk duration are not available. No submission is made.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "CSCE 689 · FINAL PRESENTATION DRAFT · NOVEMBER 29, 2026",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Training-Free Causal Guidance",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "Shi Gu · Texas A&M University · Author review pending",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 1.68,
+          "w": 12.0,
+          "h": 1.15,
+          "text": "for Action-Conditioned\nVideo Diffusion Models",
+          "size": 31,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.58,
+          "y": 3.07,
+          "w": 11.8,
+          "h": 0.54,
+          "text": "Do paired futures help more than preserving each background?",
+          "size": 23,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 4.12,
+          "w": 12.2,
+          "h": 1.68,
+          "fill": "172B3A",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 0.85,
+          "y": 4.43,
+          "w": 11.6,
+          "h": 0.95,
+          "text": "On this development study,\nindependent anchoring remains the stronger stability baseline.",
+          "size": 25,
+          "color": "FFFFFF",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.58,
+          "y": 6.15,
+          "w": 11.9,
+          "h": 0.4,
+          "text": "Frozen model  •  Matched comparisons  •  Reproducible negative result",
+          "size": 18,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "1",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "Same observation. Two action-conditioned futures.",
+      "backup": false,
+      "sources": [
+        "Ctrl-World: Guo et al., arXiv:2510.10125v3 · DROID examples · native run/cached inputs"
+      ],
+      "notes": "[60 sec] Ctrl-World is the existing action-conditioned multiview model; the project adds sampling-time feedback. We compare recorded pose conditioning with holding the current absolute pose. A hold input is not an all-zero vector. The same realized history encoding and initial random noise are cached across methods and branches. Slot zero corresponds to the current instant and is excluded from future metrics. The replay has an observed future; hold does not. This figure is the original899 sentinel input, not a chosen success.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "SETUP",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Same observation. Two action-conditioned futures.",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "Ctrl-World: Guo et al., arXiv:2510.10125v3 · DROID examples · native run/cached inputs",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "image",
+          "x": 0.6,
+          "y": 2.0,
+          "w": 3.5,
+          "h": 2.1,
+          "path": "figures/initial.png",
+          "alt": "Observed initial external view, official899 start8"
+        },
+        {
+          "type": "text",
+          "x": 0.6,
+          "y": 4.25,
+          "w": 3.5,
+          "h": 0.66,
+          "text": "Observed frame + history\nOne cached noise realization",
+          "size": 18,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 4.7,
+          "y": 2.08,
+          "w": 3.65,
+          "h": 2.05,
+          "fill": "172B3A",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 4.95,
+          "y": 2.45,
+          "w": 3.15,
+          "h": 1.2,
+          "text": "Frozen Ctrl-World\n50 denoising steps\nNo weight updates",
+          "size": 23,
+          "color": "FFFFFF",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 8.65,
+          "y": 2.0,
+          "w": 0.6,
+          "h": 0.5,
+          "text": "→",
+          "size": 30,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 8.65,
+          "y": 3.58,
+          "w": 0.6,
+          "h": 0.5,
+          "text": "→",
+          "size": 30,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 9.35,
+          "y": 1.92,
+          "w": 3.35,
+          "h": 1.05,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 9.55,
+          "y": 2.15,
+          "w": 2.9,
+          "h": 0.6,
+          "text": "Replay poses\nFactual reference exists",
+          "size": 16,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 9.35,
+          "y": 3.47,
+          "w": 3.35,
+          "h": 1.05,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 9.55,
+          "y": 3.7,
+          "w": 2.9,
+          "h": 0.6,
+          "text": "Hold initial pose\nNo counterfactual truth",
+          "size": 16,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.6,
+          "y": 5.47,
+          "w": 12.0,
+          "h": 1.0,
+          "text": "Three camera views; five native slots.\nEvaluate future slots 1–4 on one fixed external-camera mask.",
+          "size": 24,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "2",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "The baseline is the central scientific control",
+      "backup": false,
+      "sources": [
+        "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json"
+      ],
+      "notes": "[70 sec] This is the locality-only path: the action guidance term is disabled because calibration and tracking are unvalidated. B_anchor corrects each video without coupling it to the other. M2 adds the pair term with weight0,0.25,or1. Both losses use the same fixed initial mask. We update current latents at steps30,40,45, recompute model predictions at the same step, and advance the scheduler once. Every method uses sequence-safe decoding; a decoder repair is not counted as a guidance benefit. Drift and disagreement are normalized mean absolute RGB distances. Neither is robot action accuracy.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "METHODS AND METRICS",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "The baseline is the central scientific control",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 1.92,
+          "w": 3.95,
+          "h": 2.2,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 0.79,
+          "y": 2.14,
+          "w": 3.47,
+          "h": 0.5,
+          "text": "M0 · no guidance",
+          "size": 23,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.79,
+          "y": 2.86,
+          "w": 3.47,
+          "h": 1.12,
+          "text": "Native denoising\nCommon audited decoder",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 4.7,
+          "y": 1.92,
+          "w": 3.95,
+          "h": 2.2,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 4.94,
+          "y": 2.14,
+          "w": 3.47,
+          "h": 0.5,
+          "text": "B_anchor · independent",
+          "size": 23,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 4.94,
+          "y": 2.86,
+          "w": 3.47,
+          "h": 1.12,
+          "text": "Keep each background\nclose to its initial image",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 8.85,
+          "y": 1.92,
+          "w": 3.95,
+          "h": 2.2,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 9.09,
+          "y": 2.14,
+          "w": 3.47,
+          "h": 0.5,
+          "text": "M2 · paired locality",
+          "size": 23,
+          "color": "6952A3",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 9.09,
+          "y": 2.86,
+          "w": 3.47,
+          "h": 1.12,
+          "text": "Anchor both backgrounds\n+ encourage their agreement",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.6,
+          "y": 4.53,
+          "w": 12.0,
+          "h": 0.6,
+          "text": "Paired objective = anchoring loss + λ × pair disagreement",
+          "size": 23,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.6,
+          "y": 5.32,
+          "w": 5.92,
+          "h": 1.15,
+          "text": "PRIMARY: background drift\nDistance from the initial image.\nLower is better.",
+          "size": 21,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 6.8,
+          "y": 5.32,
+          "w": 5.95,
+          "h": 1.15,
+          "text": "SECONDARY: pair disagreement\nDistance between the two futures.\nAgreement alone is insufficient.",
+          "size": 20,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "3",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "Six comparison units; strong technical controls",
+      "backup": false,
+      "sources": [
+        "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json"
+      ],
+      "notes": "[60 sec] The historical study already covered15 inputs across seven campaigns, but these latest controls reuse three original windows. The weight matrix has30 paired executions; the statistical comparison unit is a window/seed, giving six matched units. Physical setup independence is not established. Strict backend controls make one full rollout exactly repeatable across processes on the tested A100 node. Turning pairing off exactly recovers independent anchoring across all six units. This supports the comparison technically; it is not a general numerical accuracy or cross-device proof.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "STUDY DESIGN AND RELIABILITY",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Six comparison units; strong technical controls",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 1.95,
+          "w": 5.8,
+          "h": 0.7,
+          "text": "3 windows × 2 seeds = 6 units",
+          "size": 27,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 2.87,
+          "w": 5.65,
+          "h": 1.35,
+          "text": "30 paired rollouts in the weight matrix\n18 baseline + 6 zero-pair + 6 quarter-weight\n60 branches · 180 camera videos",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 6.55,
+          "y": 1.95,
+          "w": 6.2,
+          "h": 3.7,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 6.85,
+          "y": 2.22,
+          "w": 5.58,
+          "h": 0.6,
+          "text": "Verified before interpreting rankings",
+          "size": 22,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 6.85,
+          "y": 3.1,
+          "w": 5.5,
+          "h": 2.25,
+          "text": "Fresh-process repeat: 39 arrays exact\n(one window/seed, same hardware).\n\nPair weight zero: all 90 arrays match\nanchoring across all six units.",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 5.92,
+          "w": 12.0,
+          "h": 0.7,
+          "text": "Development only. Seeds, frames and repeated runs are not independent scenes.",
+          "size": 20,
+          "color": "526575",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "4",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "Weaker pairing helps, but anchoring still wins on drift",
+      "backup": false,
+      "sources": [
+        "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json"
+      ],
+      "notes": "[75 sec] Each point is one matched case/seed, not a video frame. The vertical line is the independent anchoring result. Full pairing increases drift in all six units. Reducing pair weight to0.25 improves over full pairing in every unit but is still0.96percent worse on average than anchoring. Quarter pairing loses on drift in five of six units; the exception is1799 seed0. These percentages are ratios of aggregate means, not averages of per-unit percentages. The absolute means are0.00783959 anchoring and0.00791474 quarter pairing. All six quarter-weight outputs still have less drift than M0.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "PRIMARY RESULT",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Weaker pairing helps, but anchoring still wins on drift",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "image",
+          "x": 0.3,
+          "y": 1.7,
+          "w": 8.25,
+          "h": 4.86,
+          "path": "figures/drift_by_unit.png",
+          "alt": "Every case seed drift contrast for quarter and full pairing versus anchoring"
+        },
+        {
+          "type": "text",
+          "x": 8.88,
+          "y": 2.14,
+          "w": 3.9,
+          "h": 0.6,
+          "text": "+0.96%",
+          "size": 40,
+          "color": "CE7923",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 8.9,
+          "y": 2.95,
+          "w": 3.85,
+          "h": 1.0,
+          "text": "mean drift vs anchoring\nat pair weight 0.25",
+          "size": 21,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 8.88,
+          "y": 4.22,
+          "w": 3.9,
+          "h": 0.6,
+          "text": "+6.27%",
+          "size": 36,
+          "color": "6952A3",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 8.9,
+          "y": 4.95,
+          "w": 3.85,
+          "h": 1.0,
+          "text": "at pair weight 1\nAll six units are worse.",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 6.57,
+          "w": 12.0,
+          "h": 0.25,
+          "text": "Positive = worse. Descriptive means; no confidence interval or held-out generalization claim.",
+          "size": 12,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "5",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "Agreement between futures is a separate outcome",
+      "backup": false,
+      "sources": [
+        "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json"
+      ],
+      "notes": "[65 sec] Pair disagreement also improves when reducing the pairing weight, but remains29.54percent worse than anchoring on average. Full pairing is85.68percent worse. Quarter pairing improves disagreement for899 seed0, a different unit from its drift improvement. No unit improves both outcomes. The unguided model has the lowest mean disagreement but higher drift than anchoring, demonstrating that two predictions agreeing is not the same as either matching the original scene. The pair loss is an intermediate objective, so it need not decrease the finished-video pair metric.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "SECONDARY RESULT",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Agreement between futures is a separate outcome",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "image",
+          "x": 0.3,
+          "y": 1.7,
+          "w": 8.25,
+          "h": 4.86,
+          "path": "figures/pair_gap_by_unit.png",
+          "alt": "Every case seed pair disagreement contrast for quarter and full pairing versus anchoring"
+        },
+        {
+          "type": "text",
+          "x": 8.88,
+          "y": 2.14,
+          "w": 3.9,
+          "h": 0.6,
+          "text": "+29.54%",
+          "size": 40,
+          "color": "CE7923",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 8.9,
+          "y": 2.96,
+          "w": 3.85,
+          "h": 1.2,
+          "text": "mean pair disagreement\nvs anchoring at weight 0.25",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 8.88,
+          "y": 4.44,
+          "w": 3.9,
+          "h": 0.6,
+          "text": "0 / 6",
+          "size": 36,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 8.9,
+          "y": 5.15,
+          "w": 3.85,
+          "h": 1.0,
+          "text": "units improve both metrics\nover anchoring.",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 6.57,
+          "w": 12.0,
+          "h": 0.25,
+          "text": "M0 has lower mean pair disagreement than anchoring, while its background drift is higher.",
+          "size": 12,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "6",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "A lower local objective need not mean a better background",
+      "backup": false,
+      "sources": [
+        "One fixed899/seed0/step30 · first_correction_bridge.json + precision_independent_verification.json"
+      ],
+      "notes": "[65 sec] The controlled diagnostic restores the original latent at one step. Combined versus separate derivatives remain different despite exact repeated execution. Independent clone probes and the saved first-correction gradients link to the actual sampler. When both branches receive the paired correction, the joint objective falls1.5560percent but anchoring loss increases0.5438percent. This is a local tradeoff, not a claim about every step or every final output. Three of four separate clone probes also increased anchoring loss; unfavorable outcomes are retained. We did not measure a higher-precision gradient ground truth or isolate a single faulty kernel.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "NUMERICAL LESSON",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "A lower local objective need not mean a better background",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "One fixed899/seed0/step30 · first_correction_bridge.json + precision_independent_verification.json",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 1.98,
+          "w": 12.0,
+          "h": 0.6,
+          "text": "M2 at the first correction: both branches updated",
+          "size": 25,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.6,
+          "y": 2.95,
+          "w": 3.95,
+          "h": 2.25,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 0.84,
+          "y": 3.1700000000000004,
+          "w": 3.47,
+          "h": 0.5,
+          "text": "Joint objective",
+          "size": 23,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.84,
+          "y": 3.89,
+          "w": 3.47,
+          "h": 1.17,
+          "text": "↓ 1.56%\nThe combined loss falls.",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 4.75,
+          "y": 2.95,
+          "w": 3.95,
+          "h": 2.25,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 4.99,
+          "y": 3.1700000000000004,
+          "w": 3.47,
+          "h": 0.5,
+          "text": "Pair disagreement",
+          "size": 23,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 4.99,
+          "y": 3.89,
+          "w": 3.47,
+          "h": 1.17,
+          "text": "↓ 13.83%\nThe predictions agree more.",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 8.9,
+          "y": 2.95,
+          "w": 3.85,
+          "h": 2.25,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 9.14,
+          "y": 3.1700000000000004,
+          "w": 3.37,
+          "h": 0.5,
+          "text": "Anchoring loss",
+          "size": 23,
+          "color": "CE7923",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 9.14,
+          "y": 3.89,
+          "w": 3.37,
+          "h": 1.17,
+          "text": "↑ 0.54%\nThe background gets worse.",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 5.79,
+          "w": 12.0,
+          "h": 0.85,
+          "text": "Exact repetition is not exact arithmetic.\nRank methods on completed outputs, not one favorable loss trace.",
+          "size": 23,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "7",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "Does the conclusion depend on a small background mask?",
+      "backup": false,
+      "sources": [
+        "Nov 29 fixed-mask robustness analysis · final result must be audited before inclusion"
+      ],
+      "notes": "[55 sec; replace after review] This slide is reserved for the root-led offline fixed-mask robustness study. It uses saved outputs only and must not change guidance masks. Until the independent audit is provided, state the question and prespecified checks, not a result. The original mask overlay is illustrative and does not establish full-scene stability.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "REPLACEABLE SLIDE · AWAITING INDEPENDENT AUDIT",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Does the conclusion depend on a small background mask?",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "Nov 29 fixed-mask robustness analysis · final result must be audited before inclusion",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "image",
+          "x": 0.62,
+          "y": 2.05,
+          "w": 4.9,
+          "h": 2.94,
+          "path": "figures/initial_mask.png",
+          "alt": "Illustrative fixed initial background mask shown in cyan"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 5.22,
+          "w": 5.1,
+          "h": 0.8,
+          "text": "Illustrative899 external view1\nMask overlay only; original mask stays fixed.",
+          "size": 17,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 6.05,
+          "y": 2.05,
+          "w": 6.6,
+          "h": 1.35,
+          "text": "Prespecified evaluation-only checks:\noriginal mask, inner cores, boundary band.",
+          "size": 23,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 6.05,
+          "y": 3.95,
+          "w": 6.4,
+          "h": 1.65,
+          "text": "Replace this panel with the audited\nNov 29 sensitivity result.\nNo result is assumed in this draft.",
+          "size": 22,
+          "color": "CE7923",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "8",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "Keep anchoring. Measure motion before stronger claims.",
+      "backup": false,
+      "sources": [
+        "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json"
+      ],
+      "notes": "[55 sec] The contribution is an honest controlled study rather than a claim that the proposed method must win. A weak pairing term reduces the disadvantage but has not beaten anchoring on mean outcomes. The next bottleneck is independent robot-motion measurement: a model could stabilize the background by suppressing motion. We cannot claim that happened, or that it did not, from current metrics. Keep M1/M3 disabled until their action measurement requirements are met. The final holdout stays unused. The measurement pilot and any newer robustness result belong to a separately dated exploratory analysis, not a retroactive change to historical masks or results.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "CONCLUSION AND NEXT STEP",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Keep anchoring. Measure motion before stronger claims.",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 1.97,
+          "w": 12.0,
+          "h": 1.0,
+          "text": "The tested paired term does not add value\nover independent anchoring on mean background scores.",
+          "size": 27,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.6,
+          "y": 3.38,
+          "w": 5.9,
+          "h": 2.4,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 0.84,
+          "y": 3.6,
+          "w": 5.42,
+          "h": 0.5,
+          "text": "What this study establishes",
+          "size": 23,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.84,
+          "y": 4.32,
+          "w": 5.42,
+          "h": 1.3199999999999998,
+          "text": "A reproducible sampling-time implementation.\nAn audited negative comparison.\nClear technical and measurement controls.",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 6.75,
+          "y": 3.38,
+          "w": 6.0,
+          "h": 2.4,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 6.99,
+          "y": 3.6,
+          "w": 5.52,
+          "h": 0.5,
+          "text": "What remains unmeasured",
+          "size": 23,
+          "color": "CE7923",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 6.99,
+          "y": 4.32,
+          "w": 5.52,
+          "h": 1.3199999999999998,
+          "text": "Calibrated action accuracy.\nIndependent physical-scene generalization.\nA validated stability–motion tradeoff.",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 6.18,
+          "w": 12.0,
+          "h": 0.5,
+          "text": "Next: validate motion measurement, then freeze a new evaluation protocol.",
+          "size": 21,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "9",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "One fixed example: visible outputs are supporting evidence",
+      "backup": true,
+      "sources": [
+        "899/start8 · seed0 · external view1 · final future slot4 · matched caches · display copies only"
+      ],
+      "notes": "Backup only. The case is the original numerical-control sentinel fixed before the weight-study outcome. The same input/noise and one external camera are used for all methods. Rows show replay and hold, with columns unguided, anchoring, quarter pairing, and full pairing. These final-slot stills are display copies of saved float arrays, not the quantitative metric inputs. Differences are often subtle. Avoid assigning action correctness by eye; generated-output human validation has not been completed.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "BACKUP A · ORIGINAL SENTINEL, NOT SELECTED FOR A WIN",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "One fixed example: visible outputs are supporting evidence",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "899/start8 · seed0 · external view1 · final future slot4 · matched caches · display copies only",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 1.9,
+          "w": 2.96,
+          "h": 0.4,
+          "text": "M0",
+          "size": 18,
+          "color": "172B3A",
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "x": 0.62,
+          "y": 2.48,
+          "w": 2.96,
+          "h": 1.776,
+          "path": "figures/M0_a.png",
+          "alt": "Replay endpoint M0"
+        },
+        {
+          "type": "image",
+          "x": 0.62,
+          "y": 4.58,
+          "w": 2.96,
+          "h": 1.776,
+          "path": "figures/M0_b.png",
+          "alt": "Hold endpoint M0"
+        },
+        {
+          "type": "text",
+          "x": 3.74,
+          "y": 1.9,
+          "w": 2.96,
+          "h": 0.4,
+          "text": "Anchoring",
+          "size": 18,
+          "color": "172B3A",
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "x": 3.74,
+          "y": 2.48,
+          "w": 2.96,
+          "h": 1.776,
+          "path": "figures/anchor_a.png",
+          "alt": "Replay endpoint Anchoring"
+        },
+        {
+          "type": "image",
+          "x": 3.74,
+          "y": 4.58,
+          "w": 2.96,
+          "h": 1.776,
+          "path": "figures/anchor_b.png",
+          "alt": "Hold endpoint Anchoring"
+        },
+        {
+          "type": "text",
+          "x": 6.86,
+          "y": 1.9,
+          "w": 2.96,
+          "h": 0.4,
+          "text": "Pair λ = 0.25",
+          "size": 18,
+          "color": "172B3A",
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "x": 6.86,
+          "y": 2.48,
+          "w": 2.96,
+          "h": 1.776,
+          "path": "figures/quarter_a.png",
+          "alt": "Replay endpoint Pair λ = 0.25"
+        },
+        {
+          "type": "image",
+          "x": 6.86,
+          "y": 4.58,
+          "w": 2.96,
+          "h": 1.776,
+          "path": "figures/quarter_b.png",
+          "alt": "Hold endpoint Pair λ = 0.25"
+        },
+        {
+          "type": "text",
+          "x": 9.979999999999999,
+          "y": 1.9,
+          "w": 2.96,
+          "h": 0.4,
+          "text": "Pair λ = 1",
+          "size": 18,
+          "color": "172B3A",
+          "bold": true,
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "x": 9.979999999999999,
+          "y": 2.48,
+          "w": 2.96,
+          "h": 1.776,
+          "path": "figures/full_a.png",
+          "alt": "Replay endpoint Pair λ = 1"
+        },
+        {
+          "type": "image",
+          "x": 9.979999999999999,
+          "y": 4.58,
+          "w": 2.96,
+          "h": 1.776,
+          "path": "figures/full_b.png",
+          "alt": "Hold endpoint Pair λ = 1"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 2.25,
+          "w": 11.95,
+          "h": 0.25,
+          "text": "REPLAY",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 4.35,
+          "w": 11.95,
+          "h": 0.25,
+          "text": "HOLD",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 6.57,
+          "w": 12,
+          "h": 0.23,
+          "text": "One illustrative unit. No visibility, human quality, or action-correctness conclusion is assigned.",
+          "size": 11,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "10",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "Exact mean values and denominators",
+      "backup": true,
+      "sources": [
+        "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json"
+      ],
+      "notes": "The primary background drift averages the two branches relative to the observed initial image. Pair disagreement compares those branch predictions in the same mask. Equal seed counts make the case/seed mean equal to an equal-window average here. No physical-scene independence is established. The active-zero result is exactly equal to anchoring, including native arrays and scientific records; it is not merely rounding to the same displayed mean. Percent penalties use the anchor mean as denominator.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "BACKUP B · ALL SIX MATRIX UNITS",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Exact mean values and denominators",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "Nov 28 strict matrix · independent audit: strict_weight_quarter_verification.json",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.7,
+          "y": 2.05,
+          "w": 6.0,
+          "h": 0.5,
+          "text": "Method",
+          "size": 21,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 7.0,
+          "y": 2.05,
+          "w": 2.5,
+          "h": 0.5,
+          "text": "Drift ↓",
+          "size": 21,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 9.8,
+          "y": 2.05,
+          "w": 2.7,
+          "h": 0.5,
+          "text": "Pair disagreement ↓",
+          "size": 21,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.7,
+          "y": 2.8,
+          "w": 6,
+          "h": 0.42,
+          "text": "M0",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 7,
+          "y": 2.8,
+          "w": 2.5,
+          "h": 0.42,
+          "text": "0.00848631",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 9.8,
+          "y": 2.8,
+          "w": 2.7,
+          "h": 0.42,
+          "text": "0.00132547",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 3.3,
+          "w": 12.2,
+          "h": 0.56,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.7,
+          "y": 3.4,
+          "w": 6,
+          "h": 0.42,
+          "text": "Independent anchoring",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 7,
+          "y": 3.4,
+          "w": 2.5,
+          "h": 0.42,
+          "text": "0.00783959",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 9.8,
+          "y": 3.4,
+          "w": 2.7,
+          "h": 0.42,
+          "text": "0.00155588",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.7,
+          "y": 4.0,
+          "w": 6,
+          "h": 0.42,
+          "text": "M2, λ = 0 (active control)",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 7,
+          "y": 4.0,
+          "w": 2.5,
+          "h": 0.42,
+          "text": "0.00783959",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 9.8,
+          "y": 4.0,
+          "w": 2.7,
+          "h": 0.42,
+          "text": "0.00155588",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.7,
+          "y": 4.6,
+          "w": 6,
+          "h": 0.42,
+          "text": "M2, λ = 0.25",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 7,
+          "y": 4.6,
+          "w": 2.5,
+          "h": 0.42,
+          "text": "0.00791474",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 9.8,
+          "y": 4.6,
+          "w": 2.7,
+          "h": 0.42,
+          "text": "0.00201555",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.7,
+          "y": 5.199999999999999,
+          "w": 6,
+          "h": 0.42,
+          "text": "M2, λ = 1",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 7,
+          "y": 5.199999999999999,
+          "w": 2.5,
+          "h": 0.42,
+          "text": "0.00833077",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 9.8,
+          "y": 5.199999999999999,
+          "w": 2.7,
+          "h": 0.42,
+          "text": "0.00288901",
+          "size": 20,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.7,
+          "y": 6.12,
+          "w": 12.0,
+          "h": 0.6,
+          "text": "Mean across 6 window/seed units; equal seeds per window.\nMean absolute RGB distance on fixed masked pixels, future slots 1–4.",
+          "size": 17,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "11",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "Precision differences are repeatable, not explained away",
+      "backup": true,
+      "sources": [
+        "precision_independent_verification.json · 31 native tensor files / 192 tensors / 2,322 checks"
+      ],
+      "notes": "F(C) is the native denoiser VJP of the combined clean gradient. F(A)+F(P) sums separately computed VJPs. The relative discrepancy is7.8537percent replay and21.8329percent hold. The diagnostic partitions incoming-gradient mismatch and response nonadditivity, but these vector residuals point partly against each other, so their norms cannot be added as causal percentages. Recomputing the final addition in FP64 does not remove already introduced native precision differences. No high-precision model ground truth was measured.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "BACKUP C · ONE RESTORED STATE",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Precision differences are repeatable, not explained away",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "precision_independent_verification.json · 31 native tensor files / 192 tensors / 2,322 checks",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 1.98,
+          "w": 12.0,
+          "h": 0.7,
+          "text": "Computed combined gradient versus sum of computed gradients",
+          "size": 24,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.75,
+          "y": 3.0,
+          "w": 5.7,
+          "h": 0.7,
+          "text": "Replay branch: 7.85%",
+          "size": 30,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 7.0,
+          "y": 3.0,
+          "w": 5.7,
+          "h": 0.7,
+          "text": "Hold branch: 21.83%",
+          "size": 30,
+          "color": "CE7923",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.7,
+          "y": 4.2,
+          "w": 11.9,
+          "h": 1.6,
+          "text": "Relative L2 difference; common separate-gradient-sum denominator.\nFP64 bookkeeping cannot turn BF16 derivatives into ground truth.\nComponent residuals partly cancel; their percentages are not causal shares.",
+          "size": 21,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.7,
+          "y": 6.2,
+          "w": 12,
+          "h": 0.4,
+          "text": "Frozen weights and matching forward values do not guarantee identical derivative arithmetic.",
+          "size": 17,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "12",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "Robot-motion measurement is still a feasibility question",
+      "backup": true,
+      "sources": [
+        "Motion review: annotations/motion_review_20261127 · new Nov 29 pilot remains separately versioned"
+      ],
+      "notes": "The old30-frame package has assistant-derived labels only. None of its replay endpoint pairs passes the operational uncertainty requirement, so a direction score is unavailable. No detected displacement cannot be interpreted as proof of freezing. The new offline camera/visibility pilot may improve the evidence but does not automatically calibrate a tracker. Update this backup only with a reviewed artifact and preserve its distinct denominator and selection protocol. A factual future exists only for replay; it is not counterfactual truth for hold.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "BACKUP D · REPLACEABLE OFFLINE PILOT",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Robot-motion measurement is still a feasibility question",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "Motion review: annotations/motion_review_20261127 · new Nov 29 pilot remains separately versioned",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.6,
+          "y": 2.05,
+          "w": 5.9,
+          "h": 2.6,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 0.84,
+          "y": 2.27,
+          "w": 5.42,
+          "h": 0.5,
+          "text": "Existing fixed-frame review",
+          "size": 23,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.84,
+          "y": 2.9899999999999998,
+          "w": 5.42,
+          "h": 1.52,
+          "text": "30 selected frames\n10 approximate visible landmarks\n20 ambiguous; no eligible direction score",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 6.75,
+          "y": 2.05,
+          "w": 6.0,
+          "h": 2.6,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 6.99,
+          "y": 2.27,
+          "w": 5.52,
+          "h": 0.5,
+          "text": "Rules for the next measurement",
+          "size": 23,
+          "color": "CE7923",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 6.99,
+          "y": 2.9899999999999998,
+          "w": 5.52,
+          "h": 1.52,
+          "text": "Keep ambiguous frames in the denominator.\nValidate localization uncertainty.\nScore only detectable, eligible motion.",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.62,
+          "y": 5.35,
+          "w": 12.0,
+          "h": 1.1,
+          "text": "Assistant labels are not human validation.\nAn unvalidated flow/tracker score is a diagnostic proxy, not action accuracy.",
+          "size": 23,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "13",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "Current literature strengthens the need for this comparison",
+      "backup": true,
+      "sources": [
+        "Primary-source links and transfer limits: evidence/research_refresh.md",
+        "https://arxiv.org/abs/2611.07912v1",
+        "https://arxiv.org/abs/2611.25980v1",
+        "https://arxiv.org/abs/2610.18826v5",
+        "https://arxiv.org/abs/2611.32152v1"
+      ],
+      "notes": "These are preprints; dates are submission or revision dates, not assumed conference acceptance. GuidedWAM uses analytic action-space energy guidance and omits the network Jacobian; its coefficients and speedup do not transfer. AFFECT trains the world model even though feature encoders are frozen. WorldOracle uses real-execution-grounded comparisons; RoboProbe validates targeted physical-plausibility judgments and reports abstention. These papers motivate careful evaluation rather than proving anything about our checkpoint. Backbone: Guo et al., Ctrl-World, https://arxiv.org/abs/2510.10125v3. Dataset: Khazatsky et al., DROID, https://www.roboticsproceedings.org/rss20/p120.html.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "BACKUP E · PRIMARY SOURCES CHECKED NOVEMBER 29",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Current literature strengthens the need for this comparison",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "Primary-source links and transfer limits: evidence/research_refresh.md",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.65,
+          "y": 1.9,
+          "w": 4.15,
+          "h": 0.6,
+          "text": "GuidedWAM · Nov 2026",
+          "size": 20,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 4.95,
+          "y": 1.9,
+          "w": 7.8,
+          "h": 0.82,
+          "text": "Frozen-model energy guidance in action space.\nDifferent derivative and control formulation.",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 4.95,
+          "y": 2.81,
+          "w": 7.8,
+          "h": 0.3,
+          "text": "arxiv.org/abs/2611.07912v1",
+          "size": 11,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.65,
+          "y": 3.4,
+          "w": 4.15,
+          "h": 0.6,
+          "text": "AFFECT · Nov 2026",
+          "size": 20,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 4.95,
+          "y": 3.4,
+          "w": 7.8,
+          "h": 0.82,
+          "text": "Matches action effects by training the world model.\nNot a drop-in inference-only method.",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 4.95,
+          "y": 4.31,
+          "w": 7.8,
+          "h": 0.3,
+          "text": "arxiv.org/abs/2611.25980v1",
+          "size": 11,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.65,
+          "y": 4.9,
+          "w": 4.15,
+          "h": 0.6,
+          "text": "WorldOracle / RoboProbe · 2026",
+          "size": 20,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 4.95,
+          "y": 4.9,
+          "w": 7.8,
+          "h": 0.82,
+          "text": "Ground evaluation in references or validated judgments.\nTrack exclusions and distinguish plausibility from action accuracy.",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 4.95,
+          "y": 5.8100000000000005,
+          "w": 7.8,
+          "h": 0.3,
+          "text": "arxiv.org/abs/2610.18826v5  /  arxiv.org/abs/2611.32152v1",
+          "size": 11,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.65,
+          "y": 6.46,
+          "w": 12,
+          "h": 0.3,
+          "text": "Our contribution: audited controls and a negative result; no first-method or state-of-the-art claim.",
+          "size": 16,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "14",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "title": "Evidence is reproducible; scope remains narrow",
+      "backup": true,
+      "sources": [
+        "job_accounting.json · matrix_cpu_validation.json · historical STATUS snapshot"
+      ],
+      "notes": "The further-study round contains8 reliability-control pairs plus30 weight-matrix pairs, totaling38 paired rollouts and228 camera videos. The two earlier strict fixed-state diagnostics are separate and should not be confused with rollout counts. The full further-study round used2,454 allocated GPU seconds including loading and diagnostics, not inference-only latency. At135SU/hour the estimate is92.025SU. Latest CPU software validation covers81 unit and165 integration tests. The historical135-pair comparison contains15 development inputs,25 case/seed identities and49 campaign/case/seed units; these are not135 independent examples. This presentation is not a held-out final-study result.",
+      "objects": [
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.3,
+          "w": 11.8,
+          "h": 0.28,
+          "text": "BACKUP F · AUDIT AND RESOURCE ACCOUNTING",
+          "size": 11,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 0.87,
+          "w": 12.25,
+          "h": 0.72,
+          "text": "Evidence is reproducible; scope remains narrow",
+          "size": 29,
+          "color": "172B3A",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.55,
+          "y": 6.92,
+          "w": 12.2,
+          "h": 0.012,
+          "fill": "CED8D9",
+          "stroke": null,
+          "round": false
+        },
+        {
+          "type": "text",
+          "x": 0.55,
+          "y": 7.05,
+          "w": 11.9,
+          "h": 0.22,
+          "text": "job_accounting.json · matrix_cpu_validation.json · historical STATUS snapshot",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 0.6,
+          "y": 2.05,
+          "w": 5.9,
+          "h": 2.7,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 0.84,
+          "y": 2.27,
+          "w": 5.42,
+          "h": 0.5,
+          "text": "Latest November 28 round",
+          "size": 23,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.84,
+          "y": 2.9899999999999998,
+          "w": 5.42,
+          "h": 1.62,
+          "text": "7 completed allocations\n38 pairs including technical controls\n40.9 allocated GPU-minutes; ~92.03 SU",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "rect",
+          "x": 6.75,
+          "y": 2.05,
+          "w": 6.0,
+          "h": 2.7,
+          "fill": "E7EFED",
+          "stroke": null,
+          "round": true
+        },
+        {
+          "type": "text",
+          "x": 6.99,
+          "y": 2.27,
+          "w": 5.52,
+          "h": 0.5,
+          "text": "Software and provenance",
+          "size": 23,
+          "color": "007F82",
+          "bold": true,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 6.99,
+          "y": 2.9899999999999998,
+          "w": 5.52,
+          "h": 1.62,
+          "text": "246 CPU tests pass\nAll 30 matrix pairs independently audited\nNative arrays, videos, hashes and sources saved",
+          "size": 19,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.65,
+          "y": 5.35,
+          "w": 12.0,
+          "h": 1.1,
+          "text": "Historical study: 135 pairs across 15 development inputs.\nNew controls reuse inputs; neither count establishes independent physical scenes.",
+          "size": 21,
+          "color": "172B3A",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0.65,
+          "y": 6.58,
+          "w": 12,
+          "h": 0.22,
+          "text": "SU is an allocation-time estimate, not posted billing. Course author review and AI-policy check remain pending.",
+          "size": 11,
+          "color": "526575",
+          "bold": false,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 12.4,
+          "y": 7.05,
+          "w": 0.38,
+          "h": 0.22,
+          "text": "15",
+          "size": 9,
+          "color": "526575",
+          "bold": false,
+          "align": "right"
+        }
+      ]
+    }
+  ]
+}

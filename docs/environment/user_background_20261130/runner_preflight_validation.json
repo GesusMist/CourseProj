@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "created_utc": "2026-11-30T15:04:37.953481+00:00",
+  "focused_unit_tests": 9,
+  "test_log": "docs/environment/user_background_20261130/runner_focused_tests.txt",
+  "test_log_sha256": "8359870c6ecce853f05d52fbe2532526e939defdb31f6d40cd209f3201df0c70",
+  "actual_input_plan": "docs/environment/user_background_20261130/runner_actual_input_plan.json",
+  "actual_input_plan_sha256": "27a26c8a439cb1f9729f575162ec9a3a6ad77b996d7dd225846243cb7804fec5",
+  "source_digest": "e59d43c130cbda2e0695bb4b9f4a329279c0911439cd2e194cd9f72481203439",
+  "runner_sha256": "9797f1ea748c38b1abcf902b87bcc6a125737c590d9d1e4accc5e507fb09c0f7",
+  "test_sha256": "0d269c344624f9005750ac0facc9c8eae5726b6fece00c03d49ff354f6490f55",
+  "config_sha256": "4b5beb85ea69f3fe9e4d2834481c3b0ec370db234c58800999a83563ec5e2629",
+  "protocol_sha256": "2e5f680d8e7ee618ab59bef2c12717b531e85512957c88241ef737e010eb9f00",
+  "pairs": 20,
+  "units": 6,
+  "guidance_views": [
+    0,
+    1
+  ],
+  "model_or_gpu_work_performed": false,
+  "reviewer_note": "Independent static reviewer found no sampler/control/math blocker. Added original baseline run and historical cached-mask files to source snapshot/final integrity pins before final focused validation."
+}

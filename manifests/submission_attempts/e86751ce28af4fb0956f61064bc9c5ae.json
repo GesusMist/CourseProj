@@ -1,0 +1,27 @@
+{
+  "attempt_id": "e86751ce28af4fb0956f61064bc9c5ae",
+  "candidate_job_id": "3289324",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--account=142684264336",
+    "--time=00:30:00",
+    "--export=ALL",
+    "--mem=24G",
+    "--cpus-per-task=4",
+    "--gres=gpu:a100:1",
+    "slurm/user_background.sbatch"
+  ],
+  "config": "configs/milestone2/user_background_20261130.yaml",
+  "job_id": "3289324",
+  "name": "cs689-user-background",
+  "reserved_gpu_hours": 0.5,
+  "resolution": "accepted",
+  "returncode": 0,
+  "started_utc": "2026-11-30T15:12:17.232987+00:00",
+  "status": "resolved",
+  "stderr": "",
+  "stdout": "3289324\n",
+  "submission_key": "021adb78c67fa6ff2cdc2aea81e72f9cdfec4aa405ec6e8b2440f4edc21f662a",
+  "updated_utc": "2026-11-30T15:12:19.368504+00:00"
+}

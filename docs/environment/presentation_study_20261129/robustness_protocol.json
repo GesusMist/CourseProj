@@ -1,0 +1,28 @@
+{
+  "study": "Final-day offline evaluation robustness",
+  "date_local": "2026-11-29",
+  "timezone": "America/Chicago",
+  "status": "definitions_frozen_before_new_region_outcomes",
+  "selection": "All six original strict-matrix case/seed units and all five method settings; retrospective development analysis. Prior original-mask results were known.",
+  "cases": ["official_899_start8", "official_1799_start23", "official_18599_start14"],
+  "seeds": [0, 1],
+  "settings": ["M0", "B_anchor", "M2_zero", "M2_quarter", "M2_full"],
+  "audit": "docs/environment/further_study_20261128/strict_weight_quarter_verification.json",
+  "audit_sha256": "3dec8b43619ce16837f1f7202661d84515282d94c505b86446cbe1dd724e2ea5",
+  "regions": {
+    "original": "The unchanged selected-view initial-image background mask.",
+    "core_1px": "Original mask eroded by one 3x3 all-ones binary erosion, zero outside the image.",
+    "core_3px": "Original mask eroded by three 3x3 all-ones binary erosions, zero outside the image.",
+    "boundary_3px": "Original mask minus core_3px. No region extends outside the reviewed mask."
+  },
+  "minimum_region_pixels": 64,
+  "small_region_handling": "Keep region and pixel count with unavailable metrics if support is below 64; never drop a case silently. This exploratory support threshold is not the guidance minimum-coverage threshold.",
+  "domains": ["clamped_float01", "unclamped_raw_vae_div2_plus_half"],
+  "range_conversion_check": "Clipping native FP32 raw_vae/2+0.5 must exactly recover generated pixels for every branch/view/slot.",
+  "metrics": "FP64 mean absolute RGB differences on future slots 1-4, selected view. Drift is branch-average difference from original initial image; pair disagreement is difference between branches. Both domain variants use the same original initial image.",
+  "contrasts": "Each pairing setting minus independent anchoring, retained per case/seed and region/domain. Means are descriptive over six reused units; no hypothesis testing or independent-scene inference.",
+  "edit_locality": "For each guided setting versus matched M0, average absolute pixel edit over both branches and future slots. Report selected-view per-pixel means inside/outside the unchanged mask and inside share of total absolute edit; also whole-frame mean per camera. Outside-mask content is not validated robot foreground. Edits are not automatically harmful.",
+  "saturation": "Report fraction of raw mapped values outside [0,1] by case/method/branch/view. Clamped and raw outcomes remain separate, never choose whichever favors a method.",
+  "verification": "Pin source audit/run/NPZ hashes, independently recover original-mask results, verify zero-pair equality, exact core/boundary partition, and absence of source/run changes. No generator calls, training, modified masks, new annotations or final holdout use.",
+  "interpretation": "Robustness to a fixed geometric subset of an existing mask is not new physical-background validation, causal localization, motion accuracy, or generalization. Future images are used only for evaluation, never for guidance or masks."
+}

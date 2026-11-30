@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-29T22:51:39.970209+00:00",
+  "classification": "independent_auditor_supplemental_percentage_basis_error",
+  "preserved_failed_attempt": "independent_verification_attempt1.json",
+  "preserved_auditor": "verify_gradient_modes_attempt1.py",
+  "cause": "Prior first_correction_bridge relative_changes_percent is calculated from reconstructed FP64 pixel losses. Attempt1 incorrectly compared percentages calculated from recorded FP32 loss scalars.",
+  "evidence": "All10 before/after recorded scalar comparisons were exactly equal, all FP64 reconstructed energies passed, and all core native/response checks passed. Only10 supplemental percentage comparisons failed.",
+  "correction": "Compare FP64-reconstructed percentage with the prior FP64-based percentage; also retain recordedFP32 percentage separately.",
+  "tolerance_changed": false,
+  "production_code_changed": false,
+  "new_model_calls": 0,
+  "original_auditor_sha256": "6147338eaced5fa38536ed01eb8d421c314e43c308d3ef4fba84a5ac9dd0912c",
+  "corrected_auditor_sha256": "2d447552ed715cd4087e6852900c68c228cf7bbdca51bca5404e379f1365848a"
+}

@@ -1,0 +1,41 @@
+{
+  "checked_utc": "2026-11-28T10:52:09.666409+00:00",
+  "status": "passed",
+  "checked": [
+    {
+      "path": "src/causal_guidance/sampling/guided.py",
+      "sha256": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+      "unchanged": true
+    },
+    {
+      "path": "src/causal_guidance/sampling/scheduler_adapter.py",
+      "sha256": "cfac5a2fe573362d4b342acc20c56bf181d398dfd5655278f7a43aaead31c91b",
+      "unchanged": true
+    },
+    {
+      "path": "src/causal_guidance/sampling/paired.py",
+      "sha256": "c00fa3cc2df5d532b971e12c4165afbaa726f1e4289057fd6f0335cdb7ec4e82",
+      "unchanged": true
+    },
+    {
+      "path": "src/causal_guidance/measurements/losses.py",
+      "sha256": "c69a03719b1022ee3fb3ffe9fa3b59b3834262580eb9e0ac3268b2752e3cb5bf",
+      "unchanged": true
+    },
+    {
+      "path": "src/causal_guidance/backbone/ctrl_world_adapter.py",
+      "sha256": "b522c46224cc7b61027bd0c65bf76435bdb0b514dff6df3efe29b712403d349a",
+      "unchanged": true
+    },
+    {
+      "path": "reports/milestone2/main.pdf",
+      "sha256": "7974a902a1acab840fbb2cde04826907c562f9a31b580ea8cde09c039bdf13b8",
+      "unchanged": true
+    },
+    {
+      "path": "reports/milestone2/main.tex",
+      "sha256": "419498ad6a74c40e45ace15ffd7b30159e773e2193ce82fbf8c3e6e2fb8658c1",
+      "unchanged": true
+    }
+  ]
+}

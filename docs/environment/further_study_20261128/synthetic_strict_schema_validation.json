@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "artifact_validation": "passed",
+  "run_id": "cs689_synthetic_strict_schema_x1lujq7g",
+  "pairs": 3,
+  "branches": 6,
+  "cases": 1,
+  "seeds": [
+    0
+  ],
+  "methods": [
+    "M0",
+    "B_anchor",
+    "M2"
+  ],
+  "declared_scene_labels": 1,
+  "physical_scene_independence_verified": false,
+  "equivalence_controls": 0,
+  "source_snapshot_sha256": "66ec700165ecbce89132ec6c22e7b0b329b1bd815a8b7938402cd271d64f79d7",
+  "source_digest": "d352e859ba5885159bee6afd269c3f4aff6a4d68cdd4d5494c62bd2f3a36341e",
+  "run_record_sha256": "958c97c97b84ede442d5f40d4f6582673268a6c1d5667c5b56fb5ddb0a98e24e",
+  "all_artifact_hashes_verified": true,
+  "display_videos_redecoded": true,
+  "frozen_state_unchanged": true,
+  "applied_branch_corrections": 12,
+  "skipped_branch_corrections": 0,
+  "evidence_type": "synthetic_schema_integration_only",
+  "historical_outputs_reused": true,
+  "new_model_or_gpu_calls": 0,
+  "strict_numerical_behavior_tested": false,
+  "source_unchanged": true
+}

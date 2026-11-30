@@ -47,3 +47,19 @@ automatic transition to final testing, calibrated action guidance, or training.
 
 All work remains Phase 2 development. The final holdout stays unused. The
 assistant motion review remains uncertain and cannot rank action accuracy.
+
+## Recorded result and subsequent decision
+
+Jobs 3285902 and 3285904 completed, and all 82 saved native tensors match between
+fresh processes on fc024. Independent audits pass 988 and 1,491 checks. The
+original state/forwards, frozen weights, and executed source were preserved.
+Both jobs together used 585 allocated seconds; conservative reservations total
+nine hours. No project GPU job remains active.
+
+Repeatable combined-versus-separate gradient residuals remain 7.85% replay and
+21.83% hold. Two independent CPU analyses show higher-precision final addition of
+the same saved BF16 components does not remove that discrepancy. The next
+controlled derivative check should separate incoming-clean-gradient differences
+from denoiser VJP precision before outcome tuning. This is a post-diagnostic
+decision, not a retroactive change to either completed experiment. See the
+[full findings](continuation_findings_20261128.md).

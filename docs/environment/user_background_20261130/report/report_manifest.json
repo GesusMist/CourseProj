@@ -1,0 +1,270 @@
+{
+  "status": "completed",
+  "created_utc": "2026-11-30T15:33:37.240954+00:00",
+  "scope": "Local research results overview; historical rescoring, separate temporal diagnostics, and audited new guidance generation kept distinct. No presentation/slides.",
+  "inputs": {
+    "results/analysis/user_background_20261130/summary.json": "fa7274a244e3f991b9265d236b70ec8becda4f563ad23ac9510095db63436ab0",
+    "results/analysis/user_background_20261130/temporal_diagnostic/summary.json": "8e1fff9dcb8438713342aa4ec2af53e7c789f03950c49df8df1c0b69e3f3978d",
+    "annotations/user_background_20261130/manifest.json": "fe939c83a9d1cdafacd0f2ac6da9e820365694657c352f23594148ebd1f06d7b",
+    "docs/environment/user_background_20261130/historical_case_summary.csv": "2f2431b571d62d23a945e85aa02148568171955c3e3fac8527d41bb75130f9f1",
+    "annotations/background_review_20261130/catalog.json": "6f80e13c10f062862da83ea7b3157f1be20278dc677f9272ebcd37edf138b6f1",
+    "docs/environment/user_background_20261130/independent_cpu_rescoring_verification.json": "9a22eaea5cc8be9e6f3936f8a0308fe5d9fd495a9af09fdf0f114d1f6dbea636",
+    "docs/environment/user_background_20261130/independent_temporal_verification.json": "8814e79d8990f1ca5d46f4b60107d0f530a4fa1d065b5370458240fda5efb38d",
+    "results/analysis/user_background_new_generation_20261130/summary.json": "e3c40cf5113d9036478a5cabf36adc85d8b22672a63f5d832f0851e11125bb8c",
+    "docs/environment/user_background_20261130/independent_new_summary_verification.json": "b09fc7e075eb79f82afd2f564c20b024d2f9897bd38d947c1b2671bd6bca98cf",
+    "docs/environment/user_background_20261130/independent_new_generation_verification.json": "c7b2c058080b8ab29dff475c245df397a620b9000545e9297868985ebaa56e28",
+    "results/analysis/user_background_new_generation_20261130/output_hashes.json": "98e0e8b1750e7744fb56386d8e1ac347aa9b2f3745739076f78654f9e0ef9526",
+    "results/analysis/user_background_new_generation_20261130/per_unit.csv": "b5edaef0b5f03fe5581f3c570a7babe6eaf17e1d1d488ab0709fea01618e2c6c",
+    "results/analysis/user_background_new_generation_20261130/contrasts.csv": "2fc35adca1357425be9d84340fbc840d9d5ace514c8804c8c325e1e566e28075",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M0_control/a_view0.mp4": "6c84267272b1a6c399a103e31040c56dd2bd773a3b55230eb041eb0b83a8d07f",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M0_control/a_view1.mp4": "e21d85dcb8f26c04a785ba7643fba585127bb138b5bdd71267a9874912343529",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M0_control/a_view2.mp4": "e92d2223f3a1e07fa3ae0a3748e894a6a7dbbe5ea74f4af49323780f5425eafb",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M0_control/b_view0.mp4": "fdccd5fe1268072b5e185dca01a480661ddc17ded3897063c283e06d1a3ff620",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M0_control/b_view1.mp4": "2a4de7b88201a23b4606580b91e95095ed6aa5e895b85bb50758a6abe777267f",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M0_control/b_view2.mp4": "c62929238ddad9dd9e1fd9c73257276686be5440bb79dc0bb83fdc456e9b02cd",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_B_anchor/a_view0.mp4": "92567a9770f3b7899c41db124c6b716a35a2ec4949d9b66f6cea3a808647b77e",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_B_anchor/a_view1.mp4": "1dae2b8bf082113f554f7d71cc28d55acf59c017509cd5aee6094c4909306a14",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_B_anchor/a_view2.mp4": "5d926ae803b76aafbdfd080d0bc1e1e69b1b18587b254011087352928fccd600",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_B_anchor/b_view0.mp4": "0a3c52a19bcac1c0f2520359aace17ff857815f10247af69adbef0bba44d7dbd",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_B_anchor/b_view1.mp4": "53220e3cea6d2c0d6d3703e02e49b75d074bce134a301b7f305bb2a58dff501a",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_B_anchor/b_view2.mp4": "658ee9614b57f24c42e6d802c1ca96924792244cbd55b3a5f6c147a2d519d278",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_zero_control/a_view0.mp4": "92567a9770f3b7899c41db124c6b716a35a2ec4949d9b66f6cea3a808647b77e",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_zero_control/a_view1.mp4": "1dae2b8bf082113f554f7d71cc28d55acf59c017509cd5aee6094c4909306a14",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_zero_control/a_view2.mp4": "5d926ae803b76aafbdfd080d0bc1e1e69b1b18587b254011087352928fccd600",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_zero_control/b_view0.mp4": "0a3c52a19bcac1c0f2520359aace17ff857815f10247af69adbef0bba44d7dbd",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_zero_control/b_view1.mp4": "53220e3cea6d2c0d6d3703e02e49b75d074bce134a301b7f305bb2a58dff501a",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_zero_control/b_view2.mp4": "658ee9614b57f24c42e6d802c1ca96924792244cbd55b3a5f6c147a2d519d278",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_full/a_view0.mp4": "725761c6fb1f50ee4e5114f34d638c1df11dd996c9740a595529c73d18bd5ed3",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_full/a_view1.mp4": "b477b5149c1cf50e23fbf09682fcf97c7cc964f1638577b076fcd64e4dcbb0d6",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_full/a_view2.mp4": "1d4fa095ad6ea3d6c53d7531e5c604d7744cd6d9c9213123e443a848606d9b7e",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_full/b_view0.mp4": "a0d11ed55078371fe819d4a8ebba0cbfd53927086b5055d634b3a5a85922769e",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_full/b_view1.mp4": "bbead03cf8070e64e2021084454a5448f837450dd80d7849550a665bcf46971b",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_full/b_view2.mp4": "3a775dcb232b54d95f274ab61e35dd7f842a7d41e7126bb321bd560c316468d5",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_quarter/a_view0.mp4": "8b43c51b867c47ce9a9e97ccf3c79648425ad4b988d670016a7efb5a574b11e7",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_quarter/a_view1.mp4": "edb830875763ce8fdf1e8d04263a7bc766b820505e63316adb9578f0955016d6",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_quarter/a_view2.mp4": "c49af0899e8463b0a3b23a519cff86a7576d37a645a4aa85aad1e6747105c407",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_quarter/b_view0.mp4": "ed5d4a19d5b821271d49f2f01dfa7775b15d8237632bb93ece906be5bfa767dd",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_quarter/b_view1.mp4": "30d11a3d66e22a4a8c5864077160e7da28ee50d9bef2842a322396c391c57647",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_quarter/b_view2.mp4": "b910ff60eea28c876885b14a2fb9f33d30c91a5d6f95f4986ffcf992cddfe6d9",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_B_anchor/a_view0.mp4": "a87798459cdbb200b8593e256dafdd51fa6e180e81a6474be6ba789519f34bcd",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_B_anchor/a_view1.mp4": "8bce2eec71d1c1efbaeea3cb56131420d668d76a06e6585dee6fbb984c9536ff",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_B_anchor/a_view2.mp4": "ef9c413732b8d88caf53fd1cc6c734b00f88141380def032835955860203f0e8",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_B_anchor/b_view0.mp4": "f7fb14f7247544b1981b6815c6f24da8573812da65fbc3964a83c01106d5b376",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_B_anchor/b_view1.mp4": "a2d39616d97a9362ff6ef71c6c168222a90f71350b0b6109d8eebd972dc315f2",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_B_anchor/b_view2.mp4": "934aed2a3d31d06e4ac825c7e6ca2d03ca3a867045c0685a20f2524825386dfc",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_full/a_view0.mp4": "2e59e3869044c4d09ffe986a702fbd8b21390a5a6df78240a69cb8dff7184bf8",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_full/a_view1.mp4": "e4a4545fec23a0ab26258530d2bad0ec6c6c279fd9d582d3a89aed2a42a518c6",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_full/a_view2.mp4": "244e186cb203c3b2a97c5dc7e94fd1a1c969862703322b3988e95e3f956ca71f",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_full/b_view0.mp4": "7716a427812547d878a9eb4c49e702e742cd7bdb14c18b95bc837da68558a046",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_full/b_view1.mp4": "004dd05105736e89d935cd361d637688a18cfcb3df0993ada5d47072ad99d5c2",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_full/b_view2.mp4": "ff89bbe37a6442790be3941a71c6c231dc974507726318c3909f5a43de38c7f3",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_quarter/a_view0.mp4": "248e44fac091c1d3e66ed73edede2f84acd5f699c9a0b7546712e711874b4fa5",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_quarter/a_view1.mp4": "3e4a536c367a0d4a9def3b5afa541e1fcda422227592a81fe0aaf03316a554c5",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_quarter/a_view2.mp4": "ae786b0eb5a964824b76f66486bbbe1e9f0310edcf3f708e136c755cc2063505",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_quarter/b_view0.mp4": "cc23e5f1ed1aea7b10ed71869310f3de13c2e1bcc7722078ed0cfee1a48785a2",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_quarter/b_view1.mp4": "d21d204bc8228a8bf54f6dfcdf5711b66dffbfca95e46706fcac2d87bb51d491",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_quarter/b_view2.mp4": "7ff528af446955e73351197af2ae3bca5db717c2d3393c0bb5505ebe2d583c0f",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_B_anchor/a_view0.mp4": "e518207555c4a699f9426343d471adae1cbe782954f23b05d876f957c4359d9b",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_B_anchor/a_view1.mp4": "1457e0dcbe9b0aab34126b146492c7b1c08a7219242c6f98cf9bd21678620817",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_B_anchor/a_view2.mp4": "66692e87e1006c537db3c1570d1a12f6034faf9cdcbd56e4a96dd63ae4a20061",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_B_anchor/b_view0.mp4": "503e4ac13314672841471f3f028cb92f5223b125d8f529fbc54b8c01114ad5b9",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_B_anchor/b_view1.mp4": "313e8d3607445ae095d9edd7464b7863d8c4b51f68e463d33dbc626872bd66dc",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_B_anchor/b_view2.mp4": "fd10d39e089ee272957087c3009fd77d663f41ada4cc1309cfd449aea3ec26ca",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_full/a_view0.mp4": "f67c85f4f62cd68e81984efbc4e7480eefb82e060f9cced0cee9f6886ef45d65",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_full/a_view1.mp4": "1e6b0b05655fbbbbd27a9612192e10367bf0c409235caf6cc1cb893f9d73e01a",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_full/a_view2.mp4": "9a3904e53fdeef616303af6d6829606d21f1be6726435cde9ec0c1ebac49ae53",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_full/b_view0.mp4": "2f3efa4212051cda9f5a9d3d71380800e0a2f5e5130717a0ceba001d9b93f5aa",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_full/b_view1.mp4": "3991cb2297762914d64244d54538e1abbe16c4cbf74a5daa20be98a92448f89d",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_full/b_view2.mp4": "4c1aa9b5ef7704d312c191ce060556c566a3f8c781a979c1a662cad480255f3e",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_quarter/a_view0.mp4": "61e3f947d567070469df1712de00afbd659cc4b112dc95439ea9bfaef82de02f",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_quarter/a_view1.mp4": "55777b78949d4b647ec52e424b861d3dc1f0d8d8e480af759f99900efd028fd2",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_quarter/a_view2.mp4": "150509e049e2e9d082b67fc6d95ef60f8ff52d56e7eef5fdec04769e7434dcd1",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_quarter/b_view0.mp4": "945a6e137c58adc9de657dcd3b909be81dc3b98b10df2f21a5b654634317e053",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_quarter/b_view1.mp4": "0f91b2c7cc53c14f83afafa14452057924e88cb26bcfd4239496ba76ccfd8788",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_quarter/b_view2.mp4": "72e9cf490885b2172c40a4dd5e7f1ef246435f3ee372101a9622fbd9dcdf9c48",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_B_anchor/a_view0.mp4": "1a3c5a356c6a12312dead62885c7030c5cdf6456f90d8462e7512c6fc59d0adf",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_B_anchor/a_view1.mp4": "1a06651a903ed886c7f21d03b2c8353465d1c07ec2efea3e85b693d8b504569b",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_B_anchor/a_view2.mp4": "f9f30d81e88abd7ede94e7e84934bb9e86386a4992fdfc43c5096d1ad914cab6",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_B_anchor/b_view0.mp4": "b79b92fde1d0bd443aae166f23fa84761aed038d644a60ca863144dbf02722e7",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_B_anchor/b_view1.mp4": "4c380b9a7f7937ca968fe2b31e4447711a8ee10b8eb03d9e6af870dfbaed2d70",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_B_anchor/b_view2.mp4": "f04ff259dd1cf37cea395563553c14fb0461a1286c8a7a0ee66763873551735c",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_full/a_view0.mp4": "af3756123d8b6818597eceabd72953a6d832d7a179ed9e9949b3e6400be4f849",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_full/a_view1.mp4": "1e3d71a0cfb9eb73c7c25a3f7a35149b6e3da8114ccffa180e070c255271ac93",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_full/a_view2.mp4": "7c27513fbaa26532ef1537a1208f7cc7dbb128ce01fee08cc88b956a3aa72720",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_full/b_view0.mp4": "facf6454265d74c9667e6b7f6cea2ed94e335dd9877bf0126128190562b31054",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_full/b_view1.mp4": "afddcb46fa1d4fca906b55e1a1efca911e11bc16de038a0c764c8fbaf77f45f6",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_full/b_view2.mp4": "185868c91ff39f1653d7902882b08f532c2f88173ee17b1b49ec0bea8c25a16c",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_quarter/a_view0.mp4": "1eb9fe991acf304b72303d3c0ddf54a7a3ec92b1722bafe003defbdd83835568",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_quarter/a_view1.mp4": "0a6c5c764be1ec2b3cc26d341c6c4f80bda210184b66cce95cb247e1180734ee",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_quarter/a_view2.mp4": "596d1010702fd03f0f9532dbc7680949ce1b028aae4ef0ef569aab708367cabc",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_quarter/b_view0.mp4": "a290b9558c44c5fa78c5495e4c7f50ed796121c3fc8601fe7e6892f260fad79a",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_quarter/b_view1.mp4": "40f2129a78e80915b0521fe104375311d03d4ec563453f5d4c9a052c88676ad3",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_quarter/b_view2.mp4": "cd4eb9325f1867d5618a42e7709bad249b5ab22b3f476044d6be819ec288f237",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_B_anchor/a_view0.mp4": "78da58462ec6230c52282389799cca1a6cc409cf01d22d6c974ae31bcb434519",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_B_anchor/a_view1.mp4": "a76daeab071f701225fbf25510c9ce64d1dc8c3af239d26f30d5eb275dc15244",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_B_anchor/a_view2.mp4": "ef50267a329f4fe19ff11cf24d62cdbbdae60f7f04818f3ff7bc151218c957fd",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_B_anchor/b_view0.mp4": "795e4219eb88fedc384428af17c99ae91eae4ea882a0505699850341f82150ac",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_B_anchor/b_view1.mp4": "43ee571b322497b85db5a58959ced7c40320f0aa6ab0fd0fb8bc55c88f9cac99",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_B_anchor/b_view2.mp4": "5abdc996009d0db39405b87b085aab42eabcfde223b833f2f4f800b9e010751a",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_full/a_view0.mp4": "7f36577d283387de7f58103caecc8fa4f118d434f131c5c19854a8f1c8764d51",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_full/a_view1.mp4": "85c3afdb9cd6492821c340359cbc197a2cec3f5fad18e69f922c4be0cc13c3f0",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_full/a_view2.mp4": "59b64ff17492f5e577de49bc27b97f40c5c30950a2c0a9dbd33ed5edd96b5a94",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_full/b_view0.mp4": "6ed77f2fc3f466d6dcb7bf712eeb4e18ff7adf71e50c3f7e44a5c8a76bd11b5d",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_full/b_view1.mp4": "6547733d3c7641c2983df3a845e098a0a2fa378e102e373e441ea66eb58b3578",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_full/b_view2.mp4": "6129c12456458854041c076216df04556da2a7acfbf64b8a99b387e323ddc0d9",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_quarter/a_view0.mp4": "c44c07dc3d777b029b0923dabe9e3d564956953760cfca61fe32bab85450e7ac",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_quarter/a_view1.mp4": "0be336b26f2ff5eac7d420bb3c9bb9af619ad065feb614f343a4d1b0b82a2dd5",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_quarter/a_view2.mp4": "46c8da3f18147f6c95cd26722e7da652d13e01184cc9b7a48b1a7c42422834a0",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_quarter/b_view0.mp4": "597a5bda4360f3c71473b150f33ec8bd925a3ed550dff3c1bf2768ff4daab524",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_quarter/b_view1.mp4": "f120cbdd0b5be31fdd59294ea1c0dc824d1e4436c6103ed36f46cd3687de7f02",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_quarter/b_view2.mp4": "fefa469c50d921a702c72f875ba80e5c214f7fcc14554b62c6288582ef11431e",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_B_anchor/a_view0.mp4": "989ff6e4209d2b02e66bc8067e541e9b55c94db00f67b24cedfb0a499573e048",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_B_anchor/a_view1.mp4": "7cf6844dc03e92a380c0e4e648bad8f3821798385ce374c489f5f8615cbd1c7b",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_B_anchor/a_view2.mp4": "4ecbcc838bc649a29ac3795748ef2a39115f9e3c92003d4d31abf5efc4e66ebd",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_B_anchor/b_view0.mp4": "69ccead12ff7d336812d47d0609be007174ef842249498b19cf567439f2f25ce",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_B_anchor/b_view1.mp4": "3db33a4bfc50b39e1a653026196a06021d9c91af5f37d325a38944ee975ba374",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_B_anchor/b_view2.mp4": "770c0a4fd56026a0c552a855c6803567b81044abcb93c95cf25ef3d35befac73",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_full/a_view0.mp4": "18725d7af9fb0907dd756d38aa9e707eb6fd509ff35a10fef4c55b27e35ad603",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_full/a_view1.mp4": "3b049880aa351eda436c8729319235555c58f4c7fd8acbe5a9444c902c4ac933",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_full/a_view2.mp4": "a4729a5acb3fe8d52f37bde00c92388016db88cf6ece38862eaefa0c56453961",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_full/b_view0.mp4": "685adb449f389c59ffa753d167c950791cf4147f357a293b81129e9051b1344d",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_full/b_view1.mp4": "6f7fb03061f259cf141edec104feb246be3ce7edc9598177535856dfe97dc447",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_full/b_view2.mp4": "c2525e3c43c87be02be6c5b6e004ec5ea238c5815adc797f5f271c72973f085e",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_quarter/a_view0.mp4": "ac488fae9eee4a529b45d593a70f50e073636865109751d415756a0160d5e351",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_quarter/a_view1.mp4": "2cb083aa136599e11d2bbe729e45e2137b6f98ee2dd9419ca7e724d66f4e0ba0",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_quarter/a_view2.mp4": "9cce77b28544360f530a20fa932f2f686ba88c1284e5fcb2eb264d4f247aa1fe",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_quarter/b_view0.mp4": "e76f5e1550016619f8373fdb495d91fa591ef496508f492e72b0dc4f850c8d37",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_quarter/b_view1.mp4": "cf4bc4db85ea95a2edacb92c01b4781239547a77ae9aba4b9a545138a0b4436e",
+    "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_quarter/b_view2.mp4": "cc8e6c587e220ea072f490daa52984a68bcb8987912a16a9ef86f2c284620091"
+  },
+  "old_strict_units": 6,
+  "historical_case_table_rows": 45,
+  "historical_case_count": 15,
+  "new_generation_included": true,
+  "linked_video_count": 120,
+  "video_link_scope": "Project-relative paths; preserve results/milestone2 alongside docs in the downloadable review ZIP. Native arrays are not required by this HTML.",
+  "plotting_library": "Matplotlib 3.11.2",
+  "plot_choices": [
+    "Linear axes and zero reference; explicitly labeled magnified user-mask detail.",
+    "All absolute-value bars start at zero.",
+    "No error bars or confidence claims from the small development set.",
+    "Separate R0/Dobs/Dself bars, never stacked or assigned additive fractions."
+  ],
+  "members": [
+    {
+      "path": "build_report.py",
+      "sha256": "4ae719705afd14164b2e1ca408b099e76a78a7b5389cc401b855fe1c86b04b31",
+      "bytes": 37104
+    },
+    {
+      "path": "data/historical_case_summary.csv",
+      "sha256": "2f2431b571d62d23a945e85aa02148568171955c3e3fac8527d41bb75130f9f1",
+      "bytes": 14897
+    },
+    {
+      "path": "data/historical_rescoring_audit.json",
+      "sha256": "9a22eaea5cc8be9e6f3936f8a0308fe5d9fd495a9af09fdf0f114d1f6dbea636",
+      "bytes": 111973
+    },
+    {
+      "path": "data/historical_summary.json",
+      "sha256": "fa7274a244e3f991b9265d236b70ec8becda4f563ad23ac9510095db63436ab0",
+      "bytes": 565766
+    },
+    {
+      "path": "data/mask_sensitivity_values.csv",
+      "sha256": "bd1cc9a9a38d8e9ca00a31497b6be9dc2e4a7a69f149ab02b596d724e2b7d903",
+      "bytes": 2159
+    },
+    {
+      "path": "data/new_generation_aggregate_values.csv",
+      "sha256": "c24a08def9ef9c57116a2b0c450b8bcf14c72036a649baea3fc960b57f23f1ef",
+      "bytes": 1836
+    },
+    {
+      "path": "data/new_generation_contrasts.csv",
+      "sha256": "2fc35adca1357425be9d84340fbc840d9d5ace514c8804c8c325e1e566e28075",
+      "bytes": 245418
+    },
+    {
+      "path": "data/new_generation_figure_values.csv",
+      "sha256": "656ec063ed80210c70fff106bdddf2102c9434823d4037fe153de4b5f3f4e2f8",
+      "bytes": 2531
+    },
+    {
+      "path": "data/new_generation_native_audit.json",
+      "sha256": "c7b2c058080b8ab29dff475c245df397a620b9000545e9297868985ebaa56e28",
+      "bytes": 214544
+    },
+    {
+      "path": "data/new_generation_per_unit.csv",
+      "sha256": "b5edaef0b5f03fe5581f3c570a7babe6eaf17e1d1d488ab0709fea01618e2c6c",
+      "bytes": 45979
+    },
+    {
+      "path": "data/new_generation_summary.json",
+      "sha256": "e3c40cf5113d9036478a5cabf36adc85d8b22672a63f5d832f0851e11125bb8c",
+      "bytes": 144891
+    },
+    {
+      "path": "data/new_generation_summary_audit.json",
+      "sha256": "b09fc7e075eb79f82afd2f564c20b024d2f9897bd38d947c1b2671bd6bca98cf",
+      "bytes": 28604
+    },
+    {
+      "path": "data/temporal_audit.json",
+      "sha256": "8814e79d8990f1ca5d46f4b60107d0f530a4fa1d065b5370458240fda5efb38d",
+      "bytes": 11479
+    },
+    {
+      "path": "data/temporal_summary.json",
+      "sha256": "8e1fff9dcb8438713342aa4ec2af53e7c789f03950c49df8df1c0b69e3f3978d",
+      "bytes": 43579
+    },
+    {
+      "path": "data/temporal_values.csv",
+      "sha256": "cd6a7a95b8a7aa10a82aa33e52d59e0c3833d91ca74ef1f15feee644ba231626",
+      "bytes": 680
+    },
+    {
+      "path": "data/video_gallery_manifest.json",
+      "sha256": "eae3240e659d9170e9d8bbea0ab41f38f428a7956f36be2a4cde556dc4e5aa2f",
+      "bytes": 67539
+    },
+    {
+      "path": "figures/new_generation_outcomes.png",
+      "sha256": "cca7eb0a973c60eda0cae522101db9ced95e25c54329cdf3d31e9f21c07ca75b",
+      "bytes": 344160
+    },
+    {
+      "path": "figures/new_generation_outcomes.svg",
+      "sha256": "16d14190132959ef71e7c8c8dc579990a91d42a3f67e3f9571274e664dc7e61c",
+      "bytes": 158087
+    },
+    {
+      "path": "figures/same_videos_different_masks.png",
+      "sha256": "28c59c5aead5889096171ab15de83d07d900f405aca058e69a2035c0b606e9de",
+      "bytes": 247876
+    },
+    {
+      "path": "figures/same_videos_different_masks.svg",
+      "sha256": "1933c1c2ac3eb6e242eabe336bfd652ddaa7d6dfa1511ba6803abf8a93a9f888",
+      "bytes": 123735
+    },
+    {
+      "path": "figures/starting_frame_and_temporal_change.png",
+      "sha256": "9adde664455757af5a735cf678f59ac6ef06171a6f941a408bb555c59d2b01d1",
+      "bytes": 202703
+    },
+    {
+      "path": "figures/starting_frame_and_temporal_change.svg",
+      "sha256": "5606a33a198c07e67cb8597eab19a07085ca587960a61d77967403ab4da719d1",
+      "bytes": 104432
+    },
+    {
+      "path": "index.html",
+      "sha256": "52dcd3ca2f303575f025d8cc6eb5a3098f7e0eef99bf68852ef1b764796a1c7a",
+      "bytes": 65961
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "created_utc": "2026-11-30T15:16:41.934558+00:00",
+  "cases": 15,
+  "rows": 45,
+  "primary_model_pairs": 75,
+  "source_summary_sha256": "fa7274a244e3f991b9265d236b70ec8becda4f563ad23ac9510095db63436ab0",
+  "source_pair_metrics_sha256": "f870de01ffa21cc5140af9439c9289730f643ece41dd2933a0a32d5086ce9fa4",
+  "mask_manifest_sha256": "fe939c83a9d1cdafacd0f2ac6da9e820365694657c352f23594148ebd1f06d7b",
+  "csv_sha256": "2f2431b571d62d23a945e85aa02148568171955c3e3fac8527d41bb75130f9f1",
+  "script_sha256": "c62fabc3122067db3451143c3639392daa0d9d37a370501c123f563327764266",
+  "aggregation": "Equal seeds within each case/method. Each camera score is pixel-normalized; both_views is their equal mean.",
+  "scope": "Historical generation only; all numerical values rescored with exact user masks. Strict repeats, ablations and technical controls excluded."
+}

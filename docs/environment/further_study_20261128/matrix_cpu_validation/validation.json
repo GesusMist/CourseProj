@@ -1,0 +1,46 @@
+{
+  "started_utc": "2026-11-28T11:22:56.981523+00:00",
+  "source_digest_before": "9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59",
+  "gpu_inference": false,
+  "suites": [
+    {
+      "suite": "unit",
+      "command": [
+        "/scratch/user/shig/cs689_causal_guidance/env/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 81,
+      "elapsed_seconds": 202.88784714002395,
+      "log": "docs/environment/further_study_20261128/matrix_cpu_validation/unit.txt"
+    },
+    {
+      "suite": "integration",
+      "command": [
+        "/scratch/user/shig/cs689_causal_guidance/env/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/integration",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 165,
+      "elapsed_seconds": 74.6986980480142,
+      "log": "docs/environment/further_study_20261128/matrix_cpu_validation/integration.txt"
+    }
+  ],
+  "finished_utc": "2026-11-28T11:27:36.043502+00:00",
+  "source_digest_after": "9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59",
+  "sources_unchanged": true,
+  "total_tests": 246,
+  "status": "passed"
+}

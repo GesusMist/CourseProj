@@ -1,0 +1,33 @@
+{
+  "accounting": {
+    "accounting_final": true,
+    "allocated_cpus": 4,
+    "allocated_gpu_hours": 0.24388888888888888,
+    "allocated_gpus": 1,
+    "allocated_tres": "billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1",
+    "application_success": null,
+    "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+    "elapsed_seconds": 878,
+    "ended": "2026-11-30T10:55:05",
+    "exit_code": "0:0",
+    "gpu_hours_interpretation": "final_allocated_elapsed",
+    "job_id": "3289237",
+    "job_name": "cs689-long-rollout",
+    "sacct_display_timezone": "UTC",
+    "scheduler_state": "COMPLETED",
+    "scheduler_state_raw": "COMPLETED",
+    "started": "2026-11-30T10:40:27"
+  },
+  "accounting_observed_utc": "2026-11-30T10:58:12.038278+00:00",
+  "artifact_validation": "passed",
+  "artifact_verification": "docs/environment/long_rollout_20261130/independent_verification.json",
+  "attempt_id": "3c71206f867a4fecb2f7af41dac4e166",
+  "config": "configs/milestone2/long_rollout_20261130.yaml",
+  "job_id": "3289237",
+  "name": "cs689-long-rollout",
+  "reserved_gpu_hours": 0.5,
+  "run_id": "long_rollout_20261130_4bafd92baebb9851a5e6",
+  "run_record_sha256": "b8af604b7662d8ed4e9cf246808abc815796b84aaee0198bcf9cff651ae3985f",
+  "status": "completed_validated",
+  "submission_key": "8411a34319539c460d3d6f110ad5daff78a50594ec9ac259bf1b4e12e955f072"
+}

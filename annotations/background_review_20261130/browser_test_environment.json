@@ -1,0 +1,17 @@
+{
+  "kind": "temporary_browser_availability_check",
+  "created_utc": "2026-11-30T13:41:31.085022+00:00",
+  "isolated_paths": {
+    "temporary_root": "/tmp/cs689-browser-test-loig3udy",
+    "site_packages": "/tmp/cs689-browser-test-loig3udy/site",
+    "browser_cache": "/tmp/cs689-browser-test-loig3udy/browsers",
+    "python": "/scratch/user/shig/cs689_causal_guidance/env/bin/python"
+  },
+  "project_environment_modified": false,
+  "gpu_requested": false,
+  "status": "passed",
+  "browser_version": "159.0.8154.6",
+  "file_protocol_loaded": true,
+  "canvas_executed": true,
+  "playwright_version": "1.65.2"
+}

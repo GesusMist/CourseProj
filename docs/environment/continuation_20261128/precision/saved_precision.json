@@ -1,0 +1,432 @@
+{
+  "source_run": "guidance_diagnostic_strict_retry_20261128_1db5cd58472334106183",
+  "run_json_sha256": "abd152b4ffa33873a931f08d14ad303f5a064536cfd1d3154ad1abad5e9b42be",
+  "device": "cpu",
+  "threads": 1,
+  "new_derivative_evaluations": 0,
+  "inference_updates_applied": 0,
+  "reference_convention": "separately summed anchor + pair, FP64 unless specified",
+  "limitations": [
+    "Saved BF16 components already contain upstream rounding; reconstructing their sum cannot recover an exact gradient.",
+    "Combined and separate denoiser calls receive different saved clean-gradient vectors; model residual does not isolate denoiser rounding.",
+    "Vector components interact and cancel; their norms are not additive causal shares.",
+    "No loss after an applied update or final-video outcome is evaluated."
+  ],
+  "branches": {
+    "0": {
+      "combined_vs_separate_sum": {
+        "clean_gradient": {
+          "reference_l2": 0.03168043077691187,
+          "value_l2": 0.03161190667644577,
+          "difference_l2": 0.0002458282969561952,
+          "relative_l2": 0.007759626082336938,
+          "max_abs": 3.814697265625e-05,
+          "fraction_different": 0.32046875,
+          "value_equal": false,
+          "cosine": 0.9999721731513137
+        },
+        "direct_gradient": {
+          "reference_l2": 0.0014773637008942799,
+          "value_l2": 0.0014740584105321483,
+          "difference_l2": 1.1760745022150512e-05,
+          "relative_l2": 0.007960629474672676,
+          "max_abs": 1.6093254089355469e-06,
+          "fraction_different": 0.3202951388888889,
+          "value_equal": false,
+          "cosine": 0.9999707514840389
+        },
+        "model_gradient": {
+          "reference_l2": 0.0016206332656025998,
+          "value_l2": 0.001597742146465432,
+          "difference_l2": 6.445487776419396e-05,
+          "relative_l2": 0.039771414750164165,
+          "max_abs": 1.1682510375976562e-05,
+          "fraction_different": 0.9956770833333334,
+          "value_equal": false,
+          "cosine": 0.9992989703550172
+        },
+        "latent_gradient": {
+          "reference_l2": 0.0008105803932666485,
+          "value_l2": 0.0007654640227268757,
+          "difference_l2": 6.366026209880956e-05,
+          "relative_l2": 0.07853664192672852,
+          "max_abs": 1.0967254638671875e-05,
+          "fraction_different": 0.9953645833333333,
+          "value_equal": false,
+          "cosine": 0.9983745050833917
+        }
+      },
+      "same_component_accumulation": {
+        "combined": {
+          "fp64_sum_vs_saved_bf16_sum": {
+            "reference_l2": 0.0007653812374365438,
+            "value_l2": 0.0007654640227268757,
+            "difference_l2": 1.1253653942662827e-06,
+            "relative_l2": 0.0014703331349425514,
+            "max_abs": 2.384185791015625e-07,
+            "fraction_different": 0.1492013888888889,
+            "value_equal": false,
+            "cosine": 0.9999989250260345
+          },
+          "fp64_sum_vs_fp32_sum": {
+            "reference_l2": 0.0007653812374365438,
+            "value_l2": 0.0007653812374365438,
+            "difference_l2": 0.0,
+            "relative_l2": 0.0,
+            "max_abs": 0.0,
+            "fraction_different": 0.0,
+            "value_equal": true,
+            "cosine": 0.9999999999999998
+          },
+          "direct_model_cancellation_ratio": 0.24916371464709866,
+          "saved_bf16_sum_reconstructs_exactly": true
+        },
+        "anchor": {
+          "fp64_sum_vs_saved_bf16_sum": {
+            "reference_l2": 0.00021531464010926494,
+            "value_l2": 0.00021533352014384147,
+            "difference_l2": 3.0216233378221073e-07,
+            "relative_l2": 0.0014033524781634612,
+            "max_abs": 1.1920928955078125e-07,
+            "fraction_different": 0.1396875,
+            "value_equal": false,
+            "cosine": 0.9999990192313095
+          },
+          "fp64_sum_vs_fp32_sum": {
+            "reference_l2": 0.00021531464010926494,
+            "value_l2": 0.00021531464010835226,
+            "difference_l2": 5.684341886080802e-14,
+            "relative_l2": 2.6400164351091913e-10,
+            "max_abs": 5.684341886080802e-14,
+            "fraction_different": 1.736111111111111e-05,
+            "value_equal": false,
+            "cosine": 1.0000000000000002
+          },
+          "direct_model_cancellation_ratio": 0.16474108354322026,
+          "saved_bf16_sum_reconstructs_exactly": true
+        },
+        "pair": {
+          "fp64_sum_vs_saved_bf16_sum": {
+            "reference_l2": 0.000633688962344319,
+            "value_l2": 0.0006336838710103309,
+            "difference_l2": 9.90427917916196e-07,
+            "relative_l2": 0.0015629559243893545,
+            "max_abs": 2.384185791015625e-07,
+            "fraction_different": 0.14848958333333334,
+            "value_equal": false,
+            "cosine": 0.999998778606852
+          },
+          "fp64_sum_vs_fp32_sum": {
+            "reference_l2": 0.000633688962344319,
+            "value_l2": 0.000633688962344319,
+            "difference_l2": 0.0,
+            "relative_l2": 0.0,
+            "max_abs": 0.0,
+            "fraction_different": 0.0,
+            "value_equal": true,
+            "cosine": 0.9999999999999999
+          },
+          "direct_model_cancellation_ratio": 0.29189274766438567,
+          "saved_bf16_sum_reconstructs_exactly": true
+        },
+        "zero_pair": {
+          "fp64_sum_vs_saved_bf16_sum": {
+            "reference_l2": 0.00021531464010926494,
+            "value_l2": 0.00021533352014384147,
+            "difference_l2": 3.0216233378221073e-07,
+            "relative_l2": 0.0014033524781634612,
+            "max_abs": 1.1920928955078125e-07,
+            "fraction_different": 0.1396875,
+            "value_equal": false,
+            "cosine": 0.9999990192313095
+          },
+          "fp64_sum_vs_fp32_sum": {
+            "reference_l2": 0.00021531464010926494,
+            "value_l2": 0.00021531464010835226,
+            "difference_l2": 5.684341886080802e-14,
+            "relative_l2": 2.6400164351091913e-10,
+            "max_abs": 5.684341886080802e-14,
+            "fraction_different": 1.736111111111111e-05,
+            "value_equal": false,
+            "cosine": 1.0000000000000002
+          },
+          "direct_model_cancellation_ratio": 0.16474108354322026,
+          "saved_bf16_sum_reconstructs_exactly": true
+        }
+      },
+      "cotangent_identity": {
+        "view1": {
+          "fp64_separate_sum_vs_combined": {
+            "reference_l2": 0.007517307472444441,
+            "value_l2": 0.007517307691336126,
+            "difference_l2": 2.4544901379606744e-10,
+            "relative_l2": 3.2651187236359444e-08,
+            "max_abs": 3.637978807091713e-12,
+            "fraction_different": 0.004939236111111111,
+            "value_equal": false,
+            "cosine": 0.9999999999999613
+          },
+          "native_fp32_separate_sum_vs_combined": {
+            "reference_l2": 0.007517307691336126,
+            "value_l2": 0.007517307691336126,
+            "difference_l2": 0.0,
+            "relative_l2": 0.0,
+            "max_abs": 0.0,
+            "fraction_different": 0.0,
+            "value_equal": true,
+            "cosine": 0.999999999999975
+          }
+        }
+      },
+      "fp64_accumulated_combined_vs_separate_sum": {
+        "reference_l2": 0.0008106083928524459,
+        "value_l2": 0.0007653812374365438,
+        "difference_l2": 6.376314069161573e-05,
+        "relative_l2": 0.07866084443961889,
+        "max_abs": 1.099705696105957e-05,
+        "fraction_different": 0.9964236111111111,
+        "value_equal": false,
+        "cosine": 0.9983718867718531
+      },
+      "exact_residual_decomposition": {
+        "identity_max_abs_error": 0.0,
+        "components": {
+          "direct_component_defect": {
+            "l2": 1.1760745022150512e-05,
+            "relative_to_separate_latent_sum": 0.014509042063988955,
+            "projection_on_total_residual_over_residual_squared": 0.005992143495621299
+          },
+          "model_component_defect": {
+            "l2": 6.445487776419396e-05,
+            "relative_to_separate_latent_sum": 0.07951694649859473,
+            "projection_on_total_residual_over_residual_squared": 0.9953725605353468
+          },
+          "final_addition_rounding_defect": {
+            "l2": 1.4310353544066153e-06,
+            "relative_to_separate_latent_sum": 0.0017654453109080593,
+            "projection_on_total_residual_over_residual_squared": -0.0013647040309683561
+          }
+        },
+        "final_rounding_defect_norm_over_total_residual_norm": 0.022479256403083132
+      }
+    },
+    "1": {
+      "combined_vs_separate_sum": {
+        "clean_gradient": {
+          "reference_l2": 0.021373269180853784,
+          "value_l2": 0.021363599091838367,
+          "difference_l2": 0.00022017160264698398,
+          "relative_l2": 0.010301259989005994,
+          "max_abs": 4.780292510986328e-05,
+          "fraction_different": 0.31885416666666666,
+          "value_equal": false,
+          "cosine": 0.999947020401592
+        },
+        "direct_gradient": {
+          "reference_l2": 0.000996852979027425,
+          "value_l2": 0.0009961514184780198,
+          "difference_l2": 1.0751024557799917e-05,
+          "relative_l2": 0.01078496506906074,
+          "max_abs": 2.175569534301758e-06,
+          "fraction_different": 0.3193229166666667,
+          "value_equal": false,
+          "cosine": 0.9999420491297043
+        },
+        "model_gradient": {
+          "reference_l2": 0.001025043071805831,
+          "value_l2": 0.001024345382086402,
+          "difference_l2": 6.720987743264182e-05,
+          "relative_l2": 0.06556785688452813,
+          "max_abs": 2.3484230041503906e-05,
+          "fraction_different": 0.9951909722222222,
+          "value_equal": false,
+          "cosine": 0.9978491957774892
+        },
+        "latent_gradient": {
+          "reference_l2": 0.0003072837348152804,
+          "value_l2": 0.00030534595530156105,
+          "difference_l2": 6.708884755484465e-05,
+          "relative_l2": 0.21832866485814562,
+          "max_abs": 2.3663043975830078e-05,
+          "fraction_different": 0.9947916666666666,
+          "value_equal": false,
+          "cosine": 0.9760350541454204
+        }
+      },
+      "same_component_accumulation": {
+        "combined": {
+          "fp64_sum_vs_saved_bf16_sum": {
+            "reference_l2": 0.0003053021529744733,
+            "value_l2": 0.00030534595530156105,
+            "difference_l2": 4.629823798218894e-07,
+            "relative_l2": 0.0015164726986402876,
+            "max_abs": 2.384185791015625e-07,
+            "fraction_different": 0.10076388888888889,
+            "value_equal": false,
+            "cosine": 0.999998860610863
+          },
+          "fp64_sum_vs_fp32_sum": {
+            "reference_l2": 0.0003053021529744733,
+            "value_l2": 0.0003053021529744733,
+            "difference_l2": 0.0,
+            "relative_l2": 0.0,
+            "max_abs": 0.0,
+            "fraction_different": 0.0,
+            "value_equal": true,
+            "cosine": 1.0000000000000002
+          },
+          "direct_model_cancellation_ratio": 0.1511025174052182,
+          "saved_bf16_sum_reconstructs_exactly": true
+        },
+        "anchor": {
+          "fp64_sum_vs_saved_bf16_sum": {
+            "reference_l2": 0.00032421228634523674,
+            "value_l2": 0.00032418747176742843,
+            "difference_l2": 4.460237368178417e-07,
+            "relative_l2": 0.0013757150965676061,
+            "max_abs": 1.1920928955078125e-07,
+            "fraction_different": 0.1545659722222222,
+            "value_equal": false,
+            "cosine": 0.9999990565608144
+          },
+          "fp64_sum_vs_fp32_sum": {
+            "reference_l2": 0.00032421228634523674,
+            "value_l2": 0.00032421228634523674,
+            "difference_l2": 0.0,
+            "relative_l2": 0.0,
+            "max_abs": 0.0,
+            "fraction_different": 0.0,
+            "value_equal": true,
+            "cosine": 1.0000000000000002
+          },
+          "direct_model_cancellation_ratio": 0.21675680094154529,
+          "saved_bf16_sum_reconstructs_exactly": true
+        },
+        "pair": {
+          "fp64_sum_vs_saved_bf16_sum": {
+            "reference_l2": 0.0003448568959803063,
+            "value_l2": 0.00034479557995047296,
+            "difference_l2": 4.7132623757931805e-07,
+            "relative_l2": 0.0013667299192017142,
+            "max_abs": 1.4901161193847656e-07,
+            "fraction_different": 0.11246527777777778,
+            "value_equal": false,
+            "cosine": 0.9999990816680476
+          },
+          "fp64_sum_vs_fp32_sum": {
+            "reference_l2": 0.0003448568959803063,
+            "value_l2": 0.0003448568959803063,
+            "difference_l2": 0.0,
+            "relative_l2": 0.0,
+            "max_abs": 0.0,
+            "fraction_different": 0.0,
+            "value_equal": true,
+            "cosine": 1.0000000000000002
+          },
+          "direct_model_cancellation_ratio": 0.1535524448815446,
+          "saved_bf16_sum_reconstructs_exactly": true
+        },
+        "zero_pair": {
+          "fp64_sum_vs_saved_bf16_sum": {
+            "reference_l2": 0.00032421228634523674,
+            "value_l2": 0.00032418747176742843,
+            "difference_l2": 4.460237368178417e-07,
+            "relative_l2": 0.0013757150965676061,
+            "max_abs": 1.1920928955078125e-07,
+            "fraction_different": 0.1545659722222222,
+            "value_equal": false,
+            "cosine": 0.9999990565608144
+          },
+          "fp64_sum_vs_fp32_sum": {
+            "reference_l2": 0.00032421228634523674,
+            "value_l2": 0.00032421228634523674,
+            "difference_l2": 0.0,
+            "relative_l2": 0.0,
+            "max_abs": 0.0,
+            "fraction_different": 0.0,
+            "value_equal": true,
+            "cosine": 1.0000000000000002
+          },
+          "direct_model_cancellation_ratio": 0.21675680094154529,
+          "saved_bf16_sum_reconstructs_exactly": true
+        }
+      },
+      "cotangent_identity": {
+        "view1": {
+          "fp64_separate_sum_vs_combined": {
+            "reference_l2": 0.0072541062715252855,
+            "value_l2": 0.007254106476283611,
+            "difference_l2": 2.331998331725095e-10,
+            "relative_l2": 3.214728657724443e-08,
+            "max_abs": 3.637978807091713e-12,
+            "fraction_different": 0.004458550347222222,
+            "value_equal": false,
+            "cosine": 0.9999999999999613
+          },
+          "native_fp32_separate_sum_vs_combined": {
+            "reference_l2": 0.007254106476283611,
+            "value_l2": 0.007254106476283611,
+            "difference_l2": 0.0,
+            "relative_l2": 0.0,
+            "max_abs": 0.0,
+            "fraction_different": 0.0,
+            "value_equal": true,
+            "cosine": 0.9999999999999739
+          }
+        }
+      },
+      "fp64_accumulated_combined_vs_separate_sum": {
+        "reference_l2": 0.00030731114456466406,
+        "value_l2": 0.0003053021529744733,
+        "difference_l2": 6.70201184429794e-05,
+        "relative_l2": 0.21808554498705174,
+        "max_abs": 2.3670494556427002e-05,
+        "fraction_different": 0.9963368055555556,
+        "value_equal": false,
+        "cosine": 0.9760843716780139
+      },
+      "exact_residual_decomposition": {
+        "identity_max_abs_error": 0.0,
+        "components": {
+          "direct_component_defect": {
+            "l2": 1.0751024557799917e-05,
+            "relative_to_separate_latent_sum": 0.034987288097961824,
+            "projection_on_total_residual_over_residual_squared": 0.010036528514256293
+          },
+          "model_component_defect": {
+            "l2": 6.720987743264182e-05,
+            "relative_to_separate_latent_sum": 0.21872253496607674,
+            "projection_on_total_residual_over_residual_squared": 0.9888793973601641
+          },
+          "final_addition_rounding_defect": {
+            "l2": 7.358379809754854e-07,
+            "relative_to_separate_latent_sum": 0.00239465320680844,
+            "projection_on_total_residual_over_residual_squared": 0.001084074125579869
+          }
+        },
+        "final_rounding_defect_norm_over_total_residual_norm": 0.010968111806868396
+      }
+    }
+  },
+  "verified_files": {
+    "b0_denoiser_repeat0.pt": "dbb011ffc64a516f1067cee54f7fa7982e84cc5fca5e688303a89b09d3a58440",
+    "b0_decoder_repeat0.pt": "7aab27076b19183423102cb93dcd469867d061f6b0cb6d4a93ac5a08da5727ee",
+    "b0_anchor_gradient.pt": "5e8f10d3163eb9340a2088fb5468e5a216f508a5c8893dc7c04a95c1688ea2fe",
+    "b0_pair_gradient.pt": "28ef6da1b637ff12c008ea1a5e96e5aa9f7381d1ad304ce0a3feeafe547e7128",
+    "b0_zero_pair_gradient.pt": "e519d2aa335a67d5a0aa1c8c50a465bf0d4b04eb712073ca17dca3f3d9d83653",
+    "b0_combined_cotangent.pt": "69cc8627b2514462f52eb432446956a507a896eef25a4e062f640f21e10a37cc",
+    "b0_anchor_cotangent.pt": "985a5020e5b6e4023ed89541a8b234501734302d8b29b93a818273171d55f3ce",
+    "b0_pair_cotangent.pt": "0ff0b98c6f9dc4d2c45fedc18244626a7eaf00ff4ee905b9f9458267830b5303",
+    "b0_zero_pair_cotangent.pt": "9cf95b8be772231e8ae8eb603fb78df6c38e552fef53f1feaa4e2cd0b835c97b",
+    "b1_denoiser_repeat0.pt": "b5e08166515010baf7045e832a7a6e2c342afd47e8b57536256c41d76d56c9fc",
+    "b1_decoder_repeat0.pt": "6d8fcffd3eaa1ece21016c6a0bf004b9ef64168cb4e291b62836a773bf9f7949",
+    "b1_anchor_gradient.pt": "f7ba34c9c14297eb51739266fb0f7df6d2e0ad5f2affb32424d43d5c04400ece",
+    "b1_pair_gradient.pt": "2e2cc64eede37fbf4f5efdf4765a2181ea0e161eedb542b5d56b0561d270fc11",
+    "b1_zero_pair_gradient.pt": "e8e9595e0f3d7301854da9fcb2b40f95fcecf493e79a9caaa9b76eb8dee65db9",
+    "b1_combined_cotangent.pt": "6a9ba35f3d7f07a7b769f74d6f73ce0dd699e6328d98bd0fa1adab5dcf3e70b7",
+    "b1_anchor_cotangent.pt": "3e51dae29d299cc3ce9ace1edacb2c8fbb3a799f7df151ecfca79d65e379d780",
+    "b1_pair_cotangent.pt": "92ca67ffe6721fb230e326d7343f29f7c88377b1960b8c6f1e9f5f18b8dbe56f",
+    "b1_zero_pair_cotangent.pt": "6e1b6f5dc8463ce41112df90e31efbd83f511c23238fd896e6b9c59a3477d444"
+  },
+  "script_sha256": "2111466ae95354bfdf747a6b37df4584c01f81eb20e92f11ee96b8918b65ac40"
+}

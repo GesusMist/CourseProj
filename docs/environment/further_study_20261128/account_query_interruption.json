@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-28T11:10:08.263645+00:00",
+  "config": "configs/milestone2/strict_process_repeat_20261128.yaml",
+  "stage": "live account preflight before sbatch test or submission RPC",
+  "reason": "myproject -l temporarily returned empty stdout; unique-account guard raised ValueError",
+  "new_job_submitted_by_failed_invocation": false,
+  "source_or_policy_changed": false,
+  "recovered_read_only_query": true,
+  "recovered_balance_su": 9281.51,
+  "account": "142684264336"
+}

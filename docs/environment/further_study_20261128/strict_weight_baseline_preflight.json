@@ -1,0 +1,17 @@
+{
+  "account": "142684264336",
+  "cap_gpu_hours": 14.0,
+  "config": "configs/milestone2/strict_weight_baseline_20261128.yaml",
+  "config_sha256": "927993a289adc48a5736d34613546f8717a1b8605195b592ea093ed8080d1e97",
+  "holdout_consumed": false,
+  "hourly_rate_su": 135.0,
+  "live_account_balance_su": 9281.51,
+  "maximum_requested_su": 67.5,
+  "requested_gpu_hours": 0.5,
+  "reserved_gpu_hours_before": 10.999999999999998,
+  "runner": "scripts/run_strict_pilot.py",
+  "slurm": "slurm/strict_pilot.sbatch",
+  "slurm_sha256": "6226af3aa92d51c0879f1dd2641f54c4ea57e628308b05cf9bb6f7f4185c48a8",
+  "source_digest": "9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59",
+  "submission_key": "fc294dd7a04ee82220372ca3feb7168daf3dff5761f7b1741d2f151e68c78547"
+}

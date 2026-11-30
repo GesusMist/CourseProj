@@ -1,0 +1,47 @@
+{
+  "status": "no_blockers_found",
+  "reviewed_utc": "2026-11-28T10:54:27.521932+00:00",
+  "reviewer": "independent_evidence_audit_agent",
+  "scope": "Scientific/reference reconstruction, cotangent controls, residual definitions, loss averaging and clone-response arithmetic; read-only source review.",
+  "reviewed_files": {
+    "scripts/diagnose_precision.py": "5cc06c6482ea094cabdda91c791a796faaff019d587b5e1053d72f798ed1ddcc",
+    "src/causal_guidance/diagnostics/precision.py": "7c8db151f52f73b9e822048f82033212bed7ddf76b237aba1658475a4cbab7b8",
+    "configs/milestone2/precision_diagnostic_20261128.yaml": "352cb373b6dfa52c6789a4322ab9b4fc5fcdb7370ab5103626ae1e6dcc8a5735"
+  },
+  "findings": [
+    "Saved FP32 clean-gradient and pixel-cotangent inputs are loaded from the pinned completed strict record with file/native hashes.",
+    "The original BF16 latent and strict forward snapshot are restored without solver updates.",
+    "C,S,A,P,S-repeat controls preserve native network precision and separate FP32 input sum representation from FP64 residual reporting.",
+    "Both branch additivity cores precede all four response probes.",
+    "Clone probes retain original/other-branch snapshots, correct averaged anchor and symmetric pair energies, separate combined and summed-component first-order predictions, and unchanged state/sigma/scheduler checks.",
+    "All response increases and near-zero changes must remain reported; no positive efficacy inference follows from repeatability or local energy decreases."
+  ],
+  "planned_measurements": {
+    "decoder_vjps": 10,
+    "denoiser_vjps": 10,
+    "clone_responses": 4,
+    "native_pt_artifacts": 31,
+    "saved_tensors": 192
+  },
+  "limitations": [
+    "No full-precision reference derivative is measured.",
+    "This is one original development state and two action branches; local response is not a complete rollout or action-validation measure.",
+    "Numerical component norms can cancel and are not additive causal shares."
+  ],
+  "verifier": {
+    "path": "docs/environment/further_study_20261128/verify_precision.py",
+    "sha256": "a54677383b211e1d2950c646f37891370c68c56ab6f0d1f8a016c3de1653b3a9",
+    "validation": "Python syntax and CPU imports/CLI passed; completed native artifact audit passed2,322 independent checks."
+  },
+  "artifact_verification": {
+    "status": "passed",
+    "checks": 2322,
+    "run_id": "precision_diagnostic_20261128_761e6b2ea535fa0ea477",
+    "result_path": "docs/environment/further_study_20261128/precision_independent_verification.json",
+    "result_sha256": "d5741fa6980d911257a09dba740a3472195cea223e68ddc4b6dbb3d5ead40eb7",
+    "artifact_files": 31,
+    "tensor_count": 192,
+    "all_local_loss_increases_retained": true,
+    "efficacy_established": false
+  }
+}

@@ -1,5 +1,16 @@
 # Implementation decisions
 
+- 2026-11-28 result: strict jobs 3285902 and 3285904 completed; all 82 saved native
+  tensors agree across fresh processes on fc024, with unchanged executable source
+  and scientific settings. Preserve the successful retry and its replication as
+  fixed-state evidence, not additional rollouts or cases. Repeatable gradient
+  nonadditivity remains; two CPU reconstructions show that changing final addition
+  alone does not resolve it. Prioritize controlled upstream derivative precision
+  and repeated full rollouts before the proposed pair-weight matrix. Total new
+  allocation use is 585 seconds, approximately 21.94 SU; reservations total nine
+  GPU-hours. The requested full ZIP remains the pre-continuation checkpoint;
+  distribute today's source/evidence as a separate small ZIP supplement.
+
 - 2026-11-28: the user states approximately 9,000 SU are available and explicitly
   authorizes continuation after first producing a project ZIP. Complete and
   verify that ZIP before any new study change. Live allocation verification
@@ -156,7 +167,7 @@
   with unchanged frozen weights. Strict archive/input/output validation and
   independent video decoding pass. All72 branch corrections were applied within
   bounds. Anchor local total loss increases in2/18 steps; M2 increases in10/18.
-  At this single setting M2 worsens drift and pair gap versus anchoring in all6
+  At this single setting M2 worsens drift and pair gap versus anchoring in all 6
   matched case/seed units. Preserve this negative result; do not retune or replace
   it with favorable samples. Independent direct NumPy recomputation of both primary
   metrics agrees with the evaluator to floating-point roundoff.
@@ -219,3 +230,128 @@
   failures/errors/skips and unchanged source throughout. All 16 project jobs are
   terminal; 11 model campaigns were attempted and 10 completed/validated. Total
   allocated GPU use is 9,210 seconds (2.558333 hours); reservations total 7.5 hours.
+
+- November 28 further-study authorization: the user asked to run further study
+  for later review, under the existing approximately 9,000-SU authorization.
+  Increase the local cumulative reservation cap from ten to fourteen hours;
+  preserve all nine previously reserved hours. Limit each new allocation to
+  thirty minutes, one A100, four CPUs and 24 GiB, with live account/rate checks
+  and durable scheduler journaling. The current account balance is 9,281.51 SU;
+  at most five further reserved hours cost 675 SU at the checked rate.
+- Prespecify controlled native-precision derivative partition and four actual
+  clone-only local response probes at the original case/seed/step. Reuse exact
+  saved cotangents and model state; retain both combined and component first-order
+  predictions. Then test complete-rollout strict replication and active zero-pair
+  recovery before any pairing-weight exploration. See
+  `docs/further_study_protocol_20261128.md`. These remain development-only numerical
+  and locality controls, without action-accuracy or final-holdout claims.
+
+- November 28 reliability gates passed: controlled precision job 3285907 passed
+  2,322 independent checks; full sentinel 3285909 and independent process 3285911
+  agree on all 39 saved arrays and scientific records; active zero-pair 3285913
+  reproduces anchoring exactly with 12 applied branch corrections. Retain all
+  local loss increases and do not equate deterministic execution with accurate
+  derivatives. These controls cover one development case/seed.
+- Proceed with the prespecified three-window/two-seed weight study under the same
+  native BF16 mathematical formulation and strict backend. Run 18 baseline pairs,
+  then 6 active zero-pair controls, then 6 quarter-weight pairs only if the preceding
+  audits pass. No sampler/model changes or holdout use. New frozen executable
+  source is 9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59;
+  all 246 CPU tests pass. This is an exploratory development comparison, not a
+  selected final method or action-accuracy claim. Gate evidence is recorded in
+  docs/environment/further_study_20261128/weight_study_gate_decision.json.
+
+- November 28 final weight study: all seven further-study allocations and audits
+  completed. The 30-pair matrix reuses six case/seed units from three windows;
+  zero-pair recovers anchoring exactly in all six. Quarter-weight pairing improves
+  both background metrics over weight 1 in every unit, but averages 0.96% more drift
+  and 29.54% more disagreement than anchoring. Each metric loses in five of six
+  units, with different exceptions; no unit wins both. Do not select a paired
+  method as superior or count technical repeats as new scenes.
+- Retain anchoring as the working stability baseline and stop broad tuning of the
+  existing pairing objective. Prioritize independent robot-motion measurement
+  before action–stability claims or a redesigned pairing study. Keep M1/M3 off and
+  the final holdout unused. Preserve the historical report and earlier archives.
+- Final further-study accounting is 2,454 allocated seconds / 40.9 minutes /
+  approximately 92.025 SU, with 12.5 cumulative reserved hours against the local
+  14-hour cap. All 246 CPU tests pass; no project job remains active. Package this
+  round plus the earlier November 28 strict diagnostics as one verified update
+  overlay for the original full project ZIP. No additional GPU work is queued.
+
+- November 29: user clarified the final talk is ten minutes but explicitly requested
+  research only. Stop presentation preparation; preserve the unexecuted renderer
+  as an unfinished artifact, with no completed slide deck or submission.
+- Complete a retrospective fixed-mask sensitivity and edit-locality audit on all
+  six strict case/seed units. Freeze original/core1/core3/boundary3 regions before
+  new outcomes, retain raw/clamped domains and every unit. Independent arithmetic
+  passes; pairing remains worse on means, but quarter-weight individual drift
+  rankings depend on region. Do not turn this into physical-mask or action validation.
+- Prespecify a native fixed-state comparison of exact_current_step and the existing
+  stop_gradient_denoiser approximation at 899/seed 0/step 30. Use saved derivatives
+  only after exact fresh-forward gates. Anchor/combined objectives, both branches,
+  requested steps 0.001/0.00025 and trust 0.001 give 16 clone probes; recompute 8 joint
+  rows from corresponding saved decodes. No new backwards, solver steps or rollout.
+  Keep unequal realized magnitudes from BF16 backoff explicit. Positive local results
+  would motivate, not establish, a full-rollout benefit or action accuracy.
+- Full CPU validation passes 255 tests on source cc6f511e7fe79a84a4ac87ac4da9baeeafe5118218b4ca2120a9816d8b10d16c.
+  The guarded helper accepted job 3287175 after live account/rate/resource checks.
+  Reserve 0.5 hours within cumulative 13/14 hours, maximum 67.5 SU. Preserve failures and
+  require independent artifact verification before recording a successful result.
+
+- November 29 gradient-mode job 3287175 completed and passed 3,350 independent
+  checks. Full and detached modes use one fixed state, not new cases: 16 local
+  probes plus 8 derived joint rows. Detached mode reduces active loss in 3/8
+  single probes versus 5/8 full; it is worse in 6/8 matched comparisons. Smaller
+  steps do not guarantee monotonic improvement. Keep all outcomes and unequal
+  realized doses; do not promote a new default or claim full-video/action benefits.
+- A supplemental verifier percentage comparison mixed recorded FP32 scalars with
+  the earlier FP64 reconstruction. Preserve the failed attempt and correction note;
+  matching the intended basis fixes the auditor without changing tolerances or model
+  results. Four prior native response bridges and all 32 CPU/GPU latent/delta
+  identities pass. No additional GPU retry was needed.
+- Final November 29 allocation is 420 seconds, approximately 15.75 SU, with 13
+  cumulative reserved hours out of 14 and no active jobs. Archive today's research
+  only, excluding the unfinished presentation preparation. Any future acceptance
+  rule must evaluate actual losses, distinguish anchoring from pair agreement,
+  and receive a separate complete-rollout and action-sensitive evaluation.
+
+- November 30: user explicitly requests genuine five-second predictions for visual
+  drift inspection. Run one bounded development pilot on existing case 899/start8,
+  seed 0, with M0/B_anchor/M2 and six chunks, after 268 passing CPU tests. Add
+  optional second-branch condition/history inputs while preserving defaults;
+  retain native endpoint-history selection, first-arrival display stitching,
+  original masks/references, first-chunk identity gates and a third-chunk active
+  zero-pair control. Job 3289237 is submitted; outcomes are pending. Preserve
+  the native longer replay's orientation/gripper changes and label the broader
+  scope explicitly. New observations are evaluation-only, never continuation
+  conditioning. Reserve 0.5 GPU-hour under the existing 14-hour cap and SU budget.
+
+- November 30 completion: job 3289237 passed 3,190 independent checks/360 exact
+  array comparisons; all 18 five-second camera videos decode. Three first-chunk
+  bridges and the third-chunk active zero-pair control pass exactly. All 78
+  corrections are nonzero, with zero skips. Preserve the one-trajectory tradeoff:
+  paired guidance has 9.93% more masked drift but 36.68% less pair disagreement
+  than anchoring over 24 future slots. No duration-only, action-accuracy or
+  generalization claim follows. The allocation used 878 seconds, approximately
+  32.925 SU, with 13.5/14 reserved hours and no remaining active project jobs.
+
+- November 30 user mask revision: preserve the returned JSON unchanged and use all
+  18 nonempty drawings under the user's explicit instruction, including seven UI
+  drafts without fabricating completed-review timestamps. Reuse the two marked
+  masks for each of episodes 899, 1799 and 18599 across their other existing windows
+  at identical coordinates, yielding 30 masks/15 inputs. Do not erode, register,
+  trim, or silently replace user pixels. Keep old masks and prior results immutable.
+- Recompute all eligible saved-output background metrics and report them as
+  retrospective, post-output exploratory evaluation. Separate source-video
+  variability, initial generated appearance discrepancy, and within-video change;
+  none establishes action accuracy or an additive correction to the RGB error.
+- Continue with a bounded prospective six-unit comparison of anchoring, full and
+  quarter pairing using both user camera masks. Freeze the existing two pairing
+  strengths, cached observations/actions/noise, deterministic backend and model.
+  Require exact native and active-zero controls. The two-camera objective changes
+  geometry and camera scope together. Job 3289324 is running under the existing
+  fourteen-hour reservation cap; no sampler or final-holdout change is authorized
+  by these mask revisions. Source and model checks remain required before results
+  can be called completed and validated.
+
+- 2026-11-30 completion: job 3289324 passed independent native verification for20 pairs/120 MP4, including exact M0 and active-zero controls. The18 scientific pairs show full/quarter pairing higher in Dobs than new anchoring across all 6 units. Final scheduler993 seconds recorded once in the experiment ledger; estimated 37.2375 SU. Historical rescoring and new generation remain separately tabulated. Retain new anchoring as the background fidelity reference, without claiming action accuracy or isolated mask-quality causality.

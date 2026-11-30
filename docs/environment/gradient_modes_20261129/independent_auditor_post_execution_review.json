@@ -1,0 +1,21 @@
+{
+  "status": "passed_post_execution_peer_review",
+  "created_utc": "2026-11-29T22:55:41.018602+00:00",
+  "reviewer": "presentation_research assistant agent",
+  "review_scope": "Secondary historical joint-response bridge percentage basis correction; original full static peer review remains separately preserved.",
+  "script_sha256": "2d447552ed715cd4087e6852900c68c228cf7bbdca51bca5404e379f1365848a",
+  "audit_sha256": "86c2fe1fca98515c64e04faa11c021a6466c5d9895794645f1beb2707351e10f",
+  "audit_checks": 3350,
+  "audit_problems": 0,
+  "first_attempt_sha256": "7309f43edb45b4965af08ac6598f32453e48a6327bf5a0fec14cda37826df268",
+  "first_attempt_problems": 10,
+  "correction_note_sha256": "5946f524fc39d09f0838edf7fc0756bbc43ba6e384d9664d93b36da3f336be65",
+  "findings": [
+    "Old first-correction relative_changes_percent uses reconstructed FP64 decoded-pixel energies.",
+    "B_anchor old total uses pair weight zero, so maps to new common anchor component.",
+    "New percentage check now compares independently reconstructed FP64 energies on the same basis.",
+    "Recorded FP32 scalar percentages remain separate and explicitly labeled.",
+    "No audit tolerance was changed, no experiment outcome was selected or excluded, and no production source or model execution changed."
+  ],
+  "remaining_blockers": []
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "independent_robustness_code_figure_review_v1",
+  "status": "passed_with_scope_limits",
+  "created_utc": "2026-11-29T22:26:24.109572+00:00",
+  "reviewer": "implementation_audit assistant",
+  "files_sha256": {
+    "robustness_protocol.json": "670725538625d09a0a8ed9a86791163eab54c40feb4ac818b020ca4b515dfdaa",
+    "analyze_robustness.py": "bd11958da4e874da060cdba43042062d5600dbc3e781f06b9a39a919cf9167a4",
+    "plot_robustness.py": "76d79cc51f812f60b1d67440bdf8d0a57017da7cf543eb870835079d0c356765",
+    "robustness/results.json": "e72edd3f2c2c556bd874eda01add1d49cb666bd10c17446bc30c88d17ed53c07",
+    "robustness/figures/mask_robustness.png": "113d1a221bdc5aafc029395408feb98bd31c693d7feac1e5dd31353870c2bcb2",
+    "robustness/figures/mask_support.png": "d4347f2130dbd48a19fd09debaf816bc787ace697e715e312f7a5b2655d70a12",
+    "robustness/figures/provenance.json": "f95858d818aa3329f18d20802a662807175d5760fcfae3d91e21a924f529ece9"
+  },
+  "actual_scope": [
+    "Read complete frozen protocol and analysis source",
+    "Read saved aggregate contrasts and support/saturation/edit statistics",
+    "Visually inspected both PNG figures at native returned resolution",
+    "Independently recomputed all aggregate means and sign counts from saved per-unit region rows",
+    "Independently checked original equals pixel-weighted core3+boundary3 for every method/unit/domain and both metrics"
+  ],
+  "not_claimed": [
+    "No independent re-execution of all native array region metrics in this review",
+    "No separate PDF/SVG visual inspection",
+    "No new physical-background validation or motion ratings"
+  ],
+  "checks": {
+    "weighted_partition_metric_checks": 120,
+    "weighted_partition_max_abs_error": 1.734723475976807e-18,
+    "aggregate_rows_checked": 24,
+    "png_figures_inspected": 2
+  },
+  "findings": [
+    "Full-weight pairing is worse than anchoring in all six units for both metrics in each evaluated region and domain.",
+    "Quarter-weight primary-drift signs are region-sensitive:5worse/1better in original mask but3worse/3better in core3. The mean remains worse in every region.",
+    "Raw/clamped masked outcomes are identical; this supports no observed range sensitivity on those masks, not a claim of no whole-image saturation.",
+    "Figures correctly distinguish primary drift from secondary disagreement, show all six points per setting and descriptive means, and disclose no confidence intervals or new-scene/action validation.",
+    "Inside absolute-edit share is dominated partly by small mask area; the per-pixel inside/outside ratio must accompany any locality interpretation.",
+    "Output edits outside the mask cannot be called harm, robot foreground or action motion without further evidence."
+  ],
+  "remaining_scientific_blockers": []
+}

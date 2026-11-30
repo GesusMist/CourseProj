@@ -1,0 +1,18 @@
+{
+  "status": "derived_from_passed_independent_audit",
+  "rows": 24,
+  "single_branch_rows": 16,
+  "paired_derived_rows": 8,
+  "audit_sha256": "86c2fe1fca98515c64e04faa11c021a6466c5d9895794645f1beb2707351e10f",
+  "run_sha256": "1640b13b11c481e7becb21b77ef865462b3d4dfac83519b26216b00a5a1f560d",
+  "csv_sha256": "e6b46ff181acff36190c0ffa1bd267b8331f913a153e4a11c5664299195fb116",
+  "percentage_basis": "100 * (FP64 pixel-loss after / before - 1); raw unclamped decoded images, future slots only",
+  "active_objective_definition": "anchor for anchor objective; anchor + pair for combined objective",
+  "pipe_separated_update_fields": "For derived paired rows, branch0 then branch1; no extra forward calls",
+  "limitations": [
+    "One previously used development case, seed, and denoising state.",
+    "Full and direct paths are not matched by realized update norm.",
+    "Computed negative first-order projection does not imply observed descent.",
+    "No final-rollout, physical-action, or true-gradient-accuracy claim."
+  ]
+}

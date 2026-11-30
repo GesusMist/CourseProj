@@ -1,0 +1,27 @@
+{
+  "attempt_id": "02ec5633a4da47858da47ff942a4e879",
+  "candidate_job_id": "3287175",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--account=142684264336",
+    "--time=00:30:00",
+    "--export=ALL",
+    "--mem=24G",
+    "--cpus-per-task=4",
+    "--gres=gpu:a100:1",
+    "slurm/gradient_modes.sbatch"
+  ],
+  "config": "configs/milestone2/gradient_modes_20261129.yaml",
+  "job_id": "3287175",
+  "name": "cs689-grad-mode",
+  "reserved_gpu_hours": 0.5,
+  "resolution": "accepted",
+  "returncode": 0,
+  "started_utc": "2026-11-29T22:42:16.447795+00:00",
+  "status": "resolved",
+  "stderr": "",
+  "stdout": "3287175\n",
+  "submission_key": "dfabcce633f98c7d01643cb6cb882c50112b7d23714b8b2b5401cd2247a147b7",
+  "updated_utc": "2026-11-29T22:42:18.639313+00:00"
+}

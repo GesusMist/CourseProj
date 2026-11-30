@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-30T11:03:51.503569+00:00",
+  "source_digest": "5a7912fa426739de9c2ca6615b6d5d40dbe44731a9ddc1bdb6c50e4b50dfa642",
+  "cpu_tests": 268,
+  "audit_checks": 3190,
+  "run_sha256": "b8af604b7662d8ed4e9cf246808abc815796b84aaee0198bcf9cff651ae3985f",
+  "audit_sha256": "0bb6540a9c6da958dc3bbc56043aa4ccc8bdf0e4c480c02d91fdc7ea3932e59b",
+  "local_links_checked": 100,
+  "missing_links": [],
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "0fe163d65854ddc6eaf7b02427f43983d3e64261104a2b686addbb4bbb351d96"
+    },
+    {
+      "path": "STATUS.md",
+      "sha256": "1140067a4bf0721a4d7be44961f390929419f6b42e2eccfd76da80bf01d29e4e"
+    },
+    {
+      "path": "artifacts/README.md",
+      "sha256": "69973aaf63d6469581a89c1ce19ee7b8269cbcafaa1ddf17007f2c10b31bdc21"
+    },
+    {
+      "path": "docs/decisions.md",
+      "sha256": "112bf1680a65cd2fa223cf8caa1483723663696dfc38ffc0825b56feb290a888"
+    },
+    {
+      "path": "docs/blockers.md",
+      "sha256": "4707c14a1c052d98cbcf1bbab26b85706683b4a008da1ec3fede80dbfe861e96"
+    },
+    {
+      "path": "docs/runbook.md",
+      "sha256": "665bc70d6957cce1d5de51db99237a8a7704470655cb23cbaad73f9550b1952d"
+    },
+    {
+      "path": "docs/long_rollout_study_20261130.md",
+      "sha256": "663e8396d2dd6d7699c905e6b74a01766d87e28af94e4f8f91197eacbb32ec08"
+    }
+  ],
+  "ledger_unique_rows": 24,
+  "no_active_project_jobs": true,
+  "historical_protection_rechecked": true,
+  "movie_sha256": "1799c60083dab83c7d72549a01478d258258a226d27252de930b79253bf69445",
+  "review_zip_sha256": "74ce9c0f1c72287bc8e751bbd3f92cacbb5e29f4bd38e043092ff4c3b0071aa5",
+  "root_visual_inspection": [
+    "comparison poster: labels/tiles/footer readable",
+    "decoded final comparison frame: correct labels25frames5FPS; no clipping"
+  ],
+  "actual_browser_render_tested": false
+}

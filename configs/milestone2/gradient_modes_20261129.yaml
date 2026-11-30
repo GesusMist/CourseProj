@@ -1,0 +1,29 @@
+active_phase: 2
+split: dev
+experiment: fixed_state_gradient_mode_response
+budget_policy: gradient_modes_20261129
+case_id: official_899_start8
+seed: 0
+step: 30
+reference_strict_run: guidance_diagnostic_strict_retry_20261128_1db5cd58472334106183
+reference_strict_run_sha256: abd152b4ffa33873a931f08d14ad303f5a064536cfd1d3154ad1abad5e9b42be
+reference_precision_run: precision_diagnostic_20261128_761e6b2ea535fa0ea477
+reference_precision_run_sha256: 6d897f32b2a5df9c17ea6289bd608f054c417fae69975de84df60a21345dd2c5
+numerical_mode: strict_deterministic
+cublas_workspace_config: ':4096:8'
+network_precision: native_bfloat16
+gradient_modes: [exact_current_step, stop_gradient_denoiser]
+objectives: [anchor, combined]
+step_sizes: [0.001, 0.00025]
+trust_ratio: 0.001
+new_backward_calls: 0
+soft_budget_seconds: 1500
+cleanup_reserve_seconds: 90
+output_prefix: gradient_modes_20261129
+submission_preflight_path: docs/environment/gradient_modes_20261129/submission_preflight.json
+protocol_path: docs/environment/gradient_modes_20261129/protocol.json
+protocol_sha256: e05472fed596df46174130ec5a553cb25fe064d0ba0d2510631a912bb938ce7f
+gpu_walltime_hours: 0.5
+phase2_gpu_hours_cap: 14.0
+host_memory: 24G
+gpu_type: a100

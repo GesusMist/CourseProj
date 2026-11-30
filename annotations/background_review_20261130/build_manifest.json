@@ -1,0 +1,14 @@
+{
+  "kind": "offline_annotation_editor_build",
+  "pack_id": "cs689_background_20261130_77073c721951e915c8bd",
+  "catalog_sha256": "6f80e13c10f062862da83ea7b3157f1be20278dc677f9272ebcd37edf138b6f1",
+  "case_count": 15,
+  "image_count": 30,
+  "html_path": "artifacts/CS689Zhengzhong_background_region_editor_20261130.html",
+  "html_sha256": "ac6e0680f99c188429999448025f5d2996a26750f287eacd0930d9fd1d90ad5c",
+  "html_bytes": 3059192,
+  "template_sha256": "7f72b919bd0aabd5f5138f01d8358b3108470320a6572ff400846bfdc181324a",
+  "builder_sha256": "b8c77d12224b1275596f87640744df56c9c64fa85daa9ab747a63b06d5b0a639",
+  "historical_masks_changed": false,
+  "initial_human_labels_created": false
+}

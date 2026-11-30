@@ -1,0 +1,27 @@
+{
+  "attempt_id": "3c71206f867a4fecb2f7af41dac4e166",
+  "candidate_job_id": "3289237",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--account=142684264336",
+    "--time=00:30:00",
+    "--export=ALL",
+    "--mem=24G",
+    "--cpus-per-task=4",
+    "--gres=gpu:a100:1",
+    "slurm/long_rollout.sbatch"
+  ],
+  "config": "configs/milestone2/long_rollout_20261130.yaml",
+  "job_id": "3289237",
+  "name": "cs689-long-rollout",
+  "reserved_gpu_hours": 0.5,
+  "resolution": "accepted",
+  "returncode": 0,
+  "started_utc": "2026-11-30T10:40:19.430939+00:00",
+  "status": "resolved",
+  "stderr": "",
+  "stdout": "3289237\n",
+  "submission_key": "8411a34319539c460d3d6f110ad5daff78a50594ec9ac259bf1b4e12e955f072",
+  "updated_utc": "2026-11-30T10:40:21.578717+00:00"
+}

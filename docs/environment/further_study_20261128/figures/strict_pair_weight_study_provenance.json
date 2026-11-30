@@ -1,0 +1,311 @@
+{
+  "audit_path": "/home/shig/CS689Zhengzhong/docs/environment/further_study_20261128/strict_weight_quarter_verification.json",
+  "audit_sha256": "3dec8b43619ce16837f1f7202661d84515282d94c505b86446cbe1dd724e2ea5",
+  "audit_script_sha256": "536490cc1150c91403a5a0d398ddfa8e56a0553d1bfe6a742e94c15bfd8bf05a",
+  "generator_path": "/home/shig/CS689Zhengzhong/docs/environment/further_study_20261128/plot_weight_study.py",
+  "generator_sha256": "e62719a62edcd5def26f9147b414435547cf1f2b933a687ec31e144ccf23c4e0",
+  "cache_manifest_sha256": "6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655",
+  "matplotlib_version": "3.11.2",
+  "metrics": [
+    "background_drift_mean",
+    "pair_background_difference"
+  ],
+  "pair_weights": [
+    0.0,
+    0.25,
+    1.0
+  ],
+  "windows": 3,
+  "case_seed_units": 6,
+  "individual_points_per_panel": 18,
+  "descriptive_means_per_panel": 3,
+  "plotted_csv_rows": 42,
+  "mean_definition": "Equal-window mean after averaging the two seeds within each window",
+  "x_axis": "Equally spaced weight categories; fixed horizontal offsets separate six case/seed units",
+  "uncertainty_intervals": "None",
+  "physical_scene_independence_claimed": false,
+  "holdout_consumed": false,
+  "input_runs": {
+    "weight_zero_pair": {
+      "archived_config_path": "configs/milestone2/strict_weight_zero_pair_20261128.yaml",
+      "artifact_validation": {
+        "all_artifact_hashes_verified": true,
+        "applied_branch_corrections": 36,
+        "artifact_validation": "passed",
+        "branches": 12,
+        "cases": 3,
+        "declared_scene_labels": 3,
+        "display_videos_redecoded": true,
+        "equivalence_controls": 0,
+        "frozen_state_unchanged": true,
+        "methods": [
+          "M2"
+        ],
+        "pairs": 6,
+        "physical_scene_independence_verified": false,
+        "run_id": "strict_pilot_ae80e85d52b99f4c4b9d",
+        "run_record_sha256": "3a911835392aeca7820d3a7d47d80463bf1af14441ab75479c88ea53c2630cc4",
+        "seeds": [
+          0,
+          1
+        ],
+        "skipped_branch_corrections": 0,
+        "source_digest": "9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59",
+        "source_snapshot_sha256": "d663ceb40a8197772048f4b3fbddbef49860158ced60a1005aa793fb8d124bb3",
+        "status": "completed"
+      },
+      "cache_manifest_sha256": "6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655",
+      "gpu": "NVIDIA A100-PCIE-40GB",
+      "host": "fc024",
+      "inputs": [
+        {
+          "case_id": "official_899_start8",
+          "inputs_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+          "seed": 0,
+          "selected_view": 1
+        },
+        {
+          "case_id": "official_899_start8",
+          "inputs_sha256": "aefcf43d584d6fe418718b0c00540171280507e32c7d4cfcbc3bae550efeb5d4",
+          "seed": 1,
+          "selected_view": 1
+        },
+        {
+          "case_id": "official_1799_start23",
+          "inputs_sha256": "96151e35969ef763be5c0124f5a8c4298e0baed71aaeb5489e2acb4ef4f94888",
+          "seed": 0,
+          "selected_view": 0
+        },
+        {
+          "case_id": "official_1799_start23",
+          "inputs_sha256": "097620cf4cb084e3e252c3873a79e8a973463af99c575ba3a72a5826af3e67fa",
+          "seed": 1,
+          "selected_view": 0
+        },
+        {
+          "case_id": "official_18599_start14",
+          "inputs_sha256": "14230178a834bfbd940b92fb8d3c280c634248e4f42a40f359e32854893e8839",
+          "seed": 0,
+          "selected_view": 0
+        },
+        {
+          "case_id": "official_18599_start14",
+          "inputs_sha256": "e6a6ba25f72eab7f697d071c36ccefb7737d47ed2652ffc9028f496e8a34a081",
+          "seed": 1,
+          "selected_view": 0
+        }
+      ],
+      "launch_config_sha256": "ae709f9bceb6ed6b9c1154b02c5397bf63860ce810fe09c930a5bce38b4fb812",
+      "role": "weight_zero_pair",
+      "run": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/strict_pilot_ae80e85d52b99f4c4b9d",
+      "run_sha256": "3a911835392aeca7820d3a7d47d80463bf1af14441ab75479c88ea53c2630cc4",
+      "source_digest": "9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59",
+      "strict_backend": {
+        "cublas_workspace_config": ":4096:8",
+        "cuda_runtime": "12.6",
+        "cudnn_allow_tf32": true,
+        "cudnn_benchmark": false,
+        "cudnn_deterministic": true,
+        "cudnn_version": 90501,
+        "deterministic_algorithms": true,
+        "deterministic_warn_only": false,
+        "float32_matmul_precision": "highest",
+        "matmul_allow_tf32": false
+      }
+    },
+    "weight_quarter": {
+      "archived_config_path": "configs/milestone2/strict_weight_quarter_20261128.yaml",
+      "artifact_validation": {
+        "all_artifact_hashes_verified": true,
+        "applied_branch_corrections": 36,
+        "artifact_validation": "passed",
+        "branches": 12,
+        "cases": 3,
+        "declared_scene_labels": 3,
+        "display_videos_redecoded": true,
+        "equivalence_controls": 0,
+        "frozen_state_unchanged": true,
+        "methods": [
+          "M2"
+        ],
+        "pairs": 6,
+        "physical_scene_independence_verified": false,
+        "run_id": "strict_pilot_d50b0002ee26201b1656",
+        "run_record_sha256": "16f08d40bebefb9a93ecc90754c6ad403ab84bf20779824588d41be0264fa38a",
+        "seeds": [
+          0,
+          1
+        ],
+        "skipped_branch_corrections": 0,
+        "source_digest": "9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59",
+        "source_snapshot_sha256": "6ed108986dce42bd3ea1e730622f92907518e6318a2a6d8ed5aa1f60ea63350f",
+        "status": "completed"
+      },
+      "cache_manifest_sha256": "6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655",
+      "gpu": "NVIDIA A100-PCIE-40GB",
+      "host": "fc024",
+      "inputs": [
+        {
+          "case_id": "official_899_start8",
+          "inputs_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+          "seed": 0,
+          "selected_view": 1
+        },
+        {
+          "case_id": "official_899_start8",
+          "inputs_sha256": "aefcf43d584d6fe418718b0c00540171280507e32c7d4cfcbc3bae550efeb5d4",
+          "seed": 1,
+          "selected_view": 1
+        },
+        {
+          "case_id": "official_1799_start23",
+          "inputs_sha256": "96151e35969ef763be5c0124f5a8c4298e0baed71aaeb5489e2acb4ef4f94888",
+          "seed": 0,
+          "selected_view": 0
+        },
+        {
+          "case_id": "official_1799_start23",
+          "inputs_sha256": "097620cf4cb084e3e252c3873a79e8a973463af99c575ba3a72a5826af3e67fa",
+          "seed": 1,
+          "selected_view": 0
+        },
+        {
+          "case_id": "official_18599_start14",
+          "inputs_sha256": "14230178a834bfbd940b92fb8d3c280c634248e4f42a40f359e32854893e8839",
+          "seed": 0,
+          "selected_view": 0
+        },
+        {
+          "case_id": "official_18599_start14",
+          "inputs_sha256": "e6a6ba25f72eab7f697d071c36ccefb7737d47ed2652ffc9028f496e8a34a081",
+          "seed": 1,
+          "selected_view": 0
+        }
+      ],
+      "launch_config_sha256": "30087aa8dd7108dc32e20744f9e9ff10ed86c5db165b7f06ccab738f6c04ed1f",
+      "role": "weight_quarter",
+      "run": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/strict_pilot_d50b0002ee26201b1656",
+      "run_sha256": "16f08d40bebefb9a93ecc90754c6ad403ab84bf20779824588d41be0264fa38a",
+      "source_digest": "9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59",
+      "strict_backend": {
+        "cublas_workspace_config": ":4096:8",
+        "cuda_runtime": "12.6",
+        "cudnn_allow_tf32": true,
+        "cudnn_benchmark": false,
+        "cudnn_deterministic": true,
+        "cudnn_version": 90501,
+        "deterministic_algorithms": true,
+        "deterministic_warn_only": false,
+        "float32_matmul_precision": "highest",
+        "matmul_allow_tf32": false
+      }
+    },
+    "weight_baseline": {
+      "archived_config_path": "configs/milestone2/strict_weight_baseline_20261128.yaml",
+      "artifact_validation": {
+        "all_artifact_hashes_verified": true,
+        "applied_branch_corrections": 72,
+        "artifact_validation": "passed",
+        "branches": 36,
+        "cases": 3,
+        "declared_scene_labels": 3,
+        "display_videos_redecoded": true,
+        "equivalence_controls": 0,
+        "frozen_state_unchanged": true,
+        "methods": [
+          "M0",
+          "B_anchor",
+          "M2"
+        ],
+        "pairs": 18,
+        "physical_scene_independence_verified": false,
+        "run_id": "strict_pilot_e345fbd3e50a20b3d9c4",
+        "run_record_sha256": "551ab042b5df4e51352d9c835b2390bcebd92b2dd2ee2d4d80281cf3c049b8ca",
+        "seeds": [
+          0,
+          1
+        ],
+        "skipped_branch_corrections": 0,
+        "source_digest": "9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59",
+        "source_snapshot_sha256": "320790c979b348bc4e215dc718280f7aadbd65d6b72ccce715f9bbc525ddf1d6",
+        "status": "completed"
+      },
+      "cache_manifest_sha256": "6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655",
+      "gpu": "NVIDIA A100-PCIE-40GB",
+      "host": "fc024",
+      "inputs": [
+        {
+          "case_id": "official_899_start8",
+          "inputs_sha256": "203228a92525ff37b8318fa381a62390f1b65455299f15e41a75f9d80bc09ec8",
+          "seed": 0,
+          "selected_view": 1
+        },
+        {
+          "case_id": "official_899_start8",
+          "inputs_sha256": "aefcf43d584d6fe418718b0c00540171280507e32c7d4cfcbc3bae550efeb5d4",
+          "seed": 1,
+          "selected_view": 1
+        },
+        {
+          "case_id": "official_1799_start23",
+          "inputs_sha256": "96151e35969ef763be5c0124f5a8c4298e0baed71aaeb5489e2acb4ef4f94888",
+          "seed": 0,
+          "selected_view": 0
+        },
+        {
+          "case_id": "official_1799_start23",
+          "inputs_sha256": "097620cf4cb084e3e252c3873a79e8a973463af99c575ba3a72a5826af3e67fa",
+          "seed": 1,
+          "selected_view": 0
+        },
+        {
+          "case_id": "official_18599_start14",
+          "inputs_sha256": "14230178a834bfbd940b92fb8d3c280c634248e4f42a40f359e32854893e8839",
+          "seed": 0,
+          "selected_view": 0
+        },
+        {
+          "case_id": "official_18599_start14",
+          "inputs_sha256": "e6a6ba25f72eab7f697d071c36ccefb7737d47ed2652ffc9028f496e8a34a081",
+          "seed": 1,
+          "selected_view": 0
+        }
+      ],
+      "launch_config_sha256": "927993a289adc48a5736d34613546f8717a1b8605195b592ea093ed8080d1e97",
+      "role": "weight_baseline",
+      "run": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4",
+      "run_sha256": "551ab042b5df4e51352d9c835b2390bcebd92b2dd2ee2d4d80281cf3c049b8ca",
+      "source_digest": "9eee3268d7bbaf0e1e252c6a705415b61295d44deb2856b9d2faaef60de88b59",
+      "strict_backend": {
+        "cublas_workspace_config": ":4096:8",
+        "cuda_runtime": "12.6",
+        "cudnn_allow_tf32": true,
+        "cudnn_benchmark": false,
+        "cudnn_deterministic": true,
+        "cudnn_version": 90501,
+        "deterministic_algorithms": true,
+        "deterministic_warn_only": false,
+        "float32_matmul_precision": "highest",
+        "matmul_allow_tf32": false
+      }
+    }
+  },
+  "outputs": {
+    "strict_pair_weight_study.png": {
+      "sha256": "af89db8c9ba5c66d7cd6cc7055bf355196505644f35ed7babc5d79bf89198ec5",
+      "bytes": 277290
+    },
+    "strict_pair_weight_study.pdf": {
+      "sha256": "e6cbb3632670c07bc559319b4f1a78ddd4d5da45e78ded13ece5667c191583d4",
+      "bytes": 27014
+    },
+    "strict_pair_weight_study.svg": {
+      "sha256": "8e675cfeca59d3178e2963c0fbde4328c1aa07e87574501e74c763061e1d9e92",
+      "bytes": 33519
+    },
+    "strict_pair_weight_study_plotted.csv": {
+      "sha256": "35539b9f51109c4d0b637f32b2aa75fb319c948dba7522cba72f0ccaf690e163",
+      "bytes": 20142
+    }
+  }
+}

@@ -1,0 +1,94 @@
+/scratch/user/shig/cs689_causal_guidance/env/lib/python3.11/site-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+test_cpu_foundations (unittest.loader._FailedTest.test_cpu_foundations) ... ERROR
+test_guidance_diagnostics (unittest.loader._FailedTest.test_guidance_diagnostics) ... ERROR
+test_guided (unittest.loader._FailedTest.test_guided) ... ERROR
+test_precision_diagnostics (unittest.loader._FailedTest.test_precision_diagnostics) ... ERROR
+test_cache_copy_restores_exact_values_without_encoding_or_sampling (test_strict_pilot.StrictPilotControls.test_cache_copy_restores_exact_values_without_encoding_or_sampling) ... ok
+test_cache_rejects_changed_archive_lossy_cast_and_action_mapping (test_strict_pilot.StrictPilotControls.test_cache_rejects_changed_archive_lossy_cast_and_action_mapping) ... ok
+test_configs_preserve_scientific_settings_and_separate_control (test_strict_pilot.StrictPilotControls.test_configs_preserve_scientific_settings_and_separate_control) ... ok
+test_plan_rechecks_source_archive_before_model_work (test_strict_pilot.StrictPilotControls.test_plan_rechecks_source_archive_before_model_work) ... ok
+test_scope_settings_order_and_resource_bounds_fail_closed (test_strict_pilot.StrictPilotControls.test_scope_settings_order_and_resource_bounds_fail_closed) ... ok
+test_source_guard_detects_modified_deleted_and_new_python_files (test_strict_pilot.StrictPilotControls.test_source_guard_detects_modified_deleted_and_new_python_files) ... ok
+test_zero_pair_checks_arrays_gradients_and_scientific_records (test_strict_pilot.StrictPilotControls.test_zero_pair_checks_arrays_gradients_and_scientific_records) ... ok
+test_complete_partial_validates_without_network (test_workflow.TestAssetPartialRecovery.test_complete_partial_validates_without_network) ... ok
+test_resume_valid_content_range_and_server_restart (test_workflow.TestAssetPartialRecovery.test_resume_valid_content_range_and_server_restart) ... ok
+test_same_size_non_lfs_stale_file_is_not_verified (test_workflow.TestAssetPartialRecovery.test_same_size_non_lfs_stale_file_is_not_verified) ... ok
+test_wrong_range_does_not_append_and_oversize_is_preserved (test_workflow.TestAssetPartialRecovery.test_wrong_range_does_not_append_and_oversize_is_preserved) ... ok
+test_holdout_phase_and_weight_updates_are_blocked (test_workflow.TestConfigBoundaries.test_holdout_phase_and_weight_updates_are_blocked) ... ok
+test_native_accepts_one_seed_and_rejects_unexecuted_extra_seeds (test_workflow.TestConfigBoundaries.test_native_accepts_one_seed_and_rejects_unexecuted_extra_seeds) ... ok
+test_native_reproduction_and_allocation_cap_guards (test_workflow.TestConfigBoundaries.test_native_reproduction_and_allocation_cap_guards) ... ok
+test_package_root_is_project_root (test_workflow.TestConfigBoundaries.test_package_root_is_project_root) ... ok
+test_direct_pilot_campaign_routes_to_its_strict_validator (test_workflow.TestEvaluationIntegrity.test_direct_pilot_campaign_routes_to_its_strict_validator) ... ok
+test_parent_directory_separates_smoke_and_individual_pilot_comparisons (test_workflow.TestEvaluationIntegrity.test_parent_directory_separates_smoke_and_individual_pilot_comparisons) ... ok
+test_stale_completion_is_not_validated_and_test_split_is_excluded (test_workflow.TestEvaluationIntegrity.test_stale_completion_is_not_validated_and_test_split_is_excluded) ... ok
+test_duplicate_case_seed_and_method_cannot_inflate_plan (test_workflow.TestPilotPlanning.test_duplicate_case_seed_and_method_cannot_inflate_plan) ... ok
+test_exact_case_pair_seed_method_counts (test_workflow.TestPilotPlanning.test_exact_case_pair_seed_method_counts) ... ok
+test_test_record_and_scene_overlap_are_rejected (test_workflow.TestPilotPlanning.test_test_record_and_scene_overlap_are_rejected) ... ok
+test_exact_identity_rejects_stale_revision_and_storage (test_workflow.TestPinnedAssetIdentity.test_exact_identity_rejects_stale_revision_and_storage) ... ok
+test_same_size_stale_metadata_is_rejected (test_workflow.TestPinnedAssetIdentity.test_same_size_stale_metadata_is_rejected) ... ok
+
+======================================================================
+ERROR: test_cpu_foundations (unittest.loader._FailedTest.test_cpu_foundations)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_cpu_foundations
+Traceback (most recent call last):
+  File "/sw/eb/sw/Anaconda3/2024.02-1/lib/python3.11/unittest/loader.py", line 419, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sw/eb/sw/Anaconda3/2024.02-1/lib/python3.11/unittest/loader.py", line 362, in _get_module_from_name
+    __import__(name)
+  File "/home/shig/CS689Zhengzhong/tests/unit/test_cpu_foundations.py", line 7, in <module>
+    from causal_guidance.data.actions import hold_pose, translation_path, clip_and_normalize, validate_distinct_actions
+ModuleNotFoundError: No module named 'causal_guidance'
+
+
+======================================================================
+ERROR: test_guidance_diagnostics (unittest.loader._FailedTest.test_guidance_diagnostics)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_guidance_diagnostics
+Traceback (most recent call last):
+  File "/sw/eb/sw/Anaconda3/2024.02-1/lib/python3.11/unittest/loader.py", line 419, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sw/eb/sw/Anaconda3/2024.02-1/lib/python3.11/unittest/loader.py", line 362, in _get_module_from_name
+    __import__(name)
+  File "/home/shig/CS689Zhengzhong/tests/unit/test_guidance_diagnostics.py", line 14, in <module>
+    from causal_guidance.diagnostics.guidance import (
+ModuleNotFoundError: No module named 'causal_guidance'
+
+
+======================================================================
+ERROR: test_guided (unittest.loader._FailedTest.test_guided)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_guided
+Traceback (most recent call last):
+  File "/sw/eb/sw/Anaconda3/2024.02-1/lib/python3.11/unittest/loader.py", line 419, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sw/eb/sw/Anaconda3/2024.02-1/lib/python3.11/unittest/loader.py", line 362, in _get_module_from_name
+    __import__(name)
+  File "/home/shig/CS689Zhengzhong/tests/unit/test_guided.py", line 5, in <module>
+    from causal_guidance.sampling.guided import (
+ModuleNotFoundError: No module named 'causal_guidance'
+
+
+======================================================================
+ERROR: test_precision_diagnostics (unittest.loader._FailedTest.test_precision_diagnostics)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_precision_diagnostics
+Traceback (most recent call last):
+  File "/sw/eb/sw/Anaconda3/2024.02-1/lib/python3.11/unittest/loader.py", line 419, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sw/eb/sw/Anaconda3/2024.02-1/lib/python3.11/unittest/loader.py", line 362, in _get_module_from_name
+    __import__(name)
+  File "/home/shig/CS689Zhengzhong/tests/unit/test_precision_diagnostics.py", line 13, in <module>
+    from causal_guidance.diagnostics.guidance import denoiser_vjp, tensor_fingerprint
+ModuleNotFoundError: No module named 'causal_guidance'
+
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.205s
+
+FAILED (errors=4)

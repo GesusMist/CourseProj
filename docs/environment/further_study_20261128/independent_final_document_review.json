@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "reviewer": "independent implementation/audit agent",
+  "reviewed_utc": "2026-11-28T12:09:23.166238+00:00",
+  "document_sha256": {
+    "docs/further_study_findings_20261128.md": "cbc10d7900d5a7691624c26eabe4b2a66b0e3eef434074e22964ca1285dd21d4",
+    "STATUS.md": "f655af5109cd9715193402ff2f478288893428710426790e4829e0624c31862a",
+    "README.md": "1eff4e360b1dfd396db64d7068bf4d38dd0a25a9c7c373d44b35dc8abfe6fb3d",
+    "docs/blockers.md": "f04ba1724160a1e467cbc7b1e4c09afcae415ab8a0e2af4a039188338adfa868",
+    "docs/decisions.md": "cb05ddc834e5b5ceb80d7aedaa51253c00cc851c386223fcc378e1395f2e29d8",
+    "docs/runbook.md": "52b14af5dcfcb3e94d0032f235067c848536445dc603e86c234a168a9d47d561",
+    "artifacts/README.md": "3d84dfc83a41227130a16c6bdf8072f25420d91df324a14d98deec9089014fb9"
+  },
+  "review_scope": {
+    "docs/further_study_findings_20261128.md": "complete final scientific narrative, tables, caveats and proposed next step",
+    "STATUS.md": "current top section; dated older snapshots treated as historical",
+    "README.md": "complete current project overview and completed-study claims",
+    "docs/blockers.md": "complete current dependencies and limitations",
+    "docs/decisions.md": "November28 continuation/reliability/matrix/final decisions; historical entries not rewritten",
+    "docs/runbook.md": "November28 current audit, evidence, and artifact instructions; relevant preceding operational context",
+    "artifacts/README.md": "final further-study update section and its relationship to preceding archives"
+  },
+  "evidence_sha256": {
+    "docs/environment/further_study_20261128/strict_weight_quarter_verification.json": "3dec8b43619ce16837f1f7202661d84515282d94c505b86446cbe1dd724e2ea5",
+    "docs/environment/further_study_20261128/precision_independent_verification.json": "d5741fa6980d911257a09dba740a3472195cea223e68ddc4b6dbb3d5ead40eb7",
+    "docs/environment/further_study_20261128/first_correction_bridge.json": "93f2d93be926ea7a661bca233800fd1598282866931f7758801e2c0b389d56a0",
+    "docs/environment/further_study_20261128/independent_final_evidence_review.json": "52be0c9897df48717fea4eac5443bda10bf6692ab86f11796ba7401ccf94f085"
+  },
+  "verified_scientific_claims": [
+    "Thirty matrix pairs/sixty branches/180camera videos reuse three windows and six case/seed units.",
+    "All144matrix branch corrections applied with no skips; sentinel bridge and allsix zero recoveries passed.",
+    "Quarter weight improves both background metrics versus weight1 in allsix units, but each metric is worse than anchoring in fiveofsix with different exceptions.",
+    "No quarter-weight unit improves both outcomes against anchoring; everytwo-seed windowmean remains worse on both.",
+    "Mean table values and quoted relative penalties agree with audited metrics.",
+    "Strict full-rollout empirical repeatability is scoped to the tested onecase/seed; no cross-device or separately repeatedquarter claim.",
+    "Computed-gradient discrepancies are not true-gradient error bounds or additive causal percentages; no unique kernel/cause is claimed.",
+    "Clone probes and reconstructed joint-step scalar-loss bridge are distinguished from direct intermediate-pixel identity.",
+    "Local objective increases are reported without treating them as final-video rankings; objectives differ acrossweights.",
+    "Action accuracy, independentphysical-scene generalization, calibratedtracking, and finalholdout evaluation remain unestablished.",
+    "Next priority is independent image-space motionmeasurement; independentanchoring stays a workingreference, not a heldout-validated winner."
+  ],
+  "computed_relative_penalties_percent": {
+    "weight_baseline": {
+      "drift_penalty_percent": 6.265363505573624,
+      "pair_disagreement_penalty_percent": 85.68390873145246
+    },
+    "weight_zero_pair": {
+      "drift_penalty_percent": 0.0,
+      "pair_disagreement_penalty_percent": 0.0
+    },
+    "weight_quarter": {
+      "drift_penalty_percent": 0.9586642799996766,
+      "pair_disagreement_penalty_percent": 29.54418561382746
+    }
+  },
+  "resolved_review_finding": {
+    "path": "docs/decisions.md",
+    "issue": "The latest decision called drift and pair disagreement both primary metrics.",
+    "resolution": "Changed to both background metrics; primary drift/secondary disagreement prespecification retained.",
+    "status": "verified_resolved"
+  },
+  "remaining_scientific_blockers": [],
+  "separate_checks_owned_by_parent": [
+    "Link checking and historical-byte preservation",
+    "Scheduler/accounting provenance",
+    "Final ZIP build, member verification and downloadable-artifact availability"
+  ],
+  "archive_review_limit": "The final archive is to be built after this record. This review does not claim that the not-yet-built ZIP has passed verification.",
+  "production_source_modified": false,
+  "further_review_writes_planned": false
+}

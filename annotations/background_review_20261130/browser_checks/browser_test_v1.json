@@ -1,0 +1,106 @@
+{
+  "kind": "actual_browser_synthetic_editor_test",
+  "created_utc": "2026-11-30T13:49:25.468154+00:00",
+  "html_sha256": "ac6e0680f99c188429999448025f5d2996a26750f287eacd0930d9fd1d90ad5c",
+  "script_sha256": "87eb650b9296e7c173e737c9acb223a17d2db8b79fa3dc371dd3104cbe6125dd",
+  "synthetic_only": true,
+  "human_annotations_created": false,
+  "project_environment_modified": false,
+  "gpu_requested": false,
+  "checks": [
+    {
+      "label": "file:// opens first case camera1",
+      "passed": true
+    },
+    {
+      "label": "blank export retains30 unreviewed empty tasks",
+      "passed": true
+    },
+    {
+      "label": "previous-mask overlay never copies pixels",
+      "passed": true
+    },
+    {
+      "label": "pixel-center rectangle exact at100% zoom",
+      "passed": true
+    },
+    {
+      "label": "pixel-center rectangle exact at200% zoom",
+      "passed": true
+    },
+    {
+      "label": "pixel-center rectangle exact at400% zoom",
+      "passed": true
+    },
+    {
+      "label": "separate rectangles form exact union",
+      "passed": true
+    },
+    {
+      "label": "undo restores exact first raster",
+      "passed": true
+    },
+    {
+      "label": "redo restores exact union",
+      "passed": true
+    },
+    {
+      "label": "erase rectangle removes only selected native pixels",
+      "passed": true
+    }
+  ],
+  "downloads": [
+    {
+      "label": "blank",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v1/01_blank.json",
+      "sha256": "360493b702278c884210a54e1b228868d4b7cc3ed1218f8565c4e03473c734ed"
+    },
+    {
+      "label": "old_overlay",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v1/02_old_overlay.json",
+      "sha256": "cf61521907ae27fc93ce0541858926a455e08e3105edb678ee566eca2cd178b3"
+    },
+    {
+      "label": "rectangle_zoom1",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v1/03_rectangle_zoom1.json",
+      "sha256": "f17111865d5c9e15a974828d59f39930159773d25e9217f28d6902a64ebde89e"
+    },
+    {
+      "label": "rectangle_zoom2",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v1/04_rectangle_zoom2.json",
+      "sha256": "e47e7e86382ec8175d64c4823625e154347889f568b227c213faff91c086b752"
+    },
+    {
+      "label": "rectangle_zoom4",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v1/05_rectangle_zoom4.json",
+      "sha256": "2086594fee1ab77cd905eb7b5e088c5373a873e3949caac9c3d57a746c83fdc2"
+    },
+    {
+      "label": "two_regions",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v1/06_two_regions.json",
+      "sha256": "3000e62e5fed8788539a31e8cb82b4f992e9554027aa05d9ef26516859dab209"
+    },
+    {
+      "label": "undo",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v1/07_undo.json",
+      "sha256": "c4a212e5c8324590323dbf0eeeb62f4a0dbc03362cc50ccde09dc2bdd946e3b4"
+    },
+    {
+      "label": "redo",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v1/08_redo.json",
+      "sha256": "5ddf704e0483d2102be2276bf9cd1935bff5f9936ddf5d8a139e239a266a85c1"
+    },
+    {
+      "label": "erased",
+      "path": "/tmp/cs689-browser-test-loig3udy/editor_v1/09_erased.json",
+      "sha256": "5c1ad168f02c4b3c0b608b5f8aa340653dfb8d5078036559297e0e324d2f8bbd"
+    }
+  ],
+  "page_errors": [],
+  "external_requests": [],
+  "browser_version": "159.0.8154.6",
+  "status": "failed",
+  "error": "Page.wait_for_function: EvalError: Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: script-src 'unsafe-inline'\".\n\n    at eval (<anonymous>)\n    at predicate (eval at evaluate (:370:30), <anonymous>:4:60)\n    at next (eval at evaluate (:370:30), <anonymous>:29:33)",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/shig/CS689Zhengzhong/annotations/background_review_20261130/test_browser_editor.py\", line 62, in <module>\n    page.locator('#camera0').click();ready(page);d,_=export(page,'other_camera_blank');check(task(d,view=0)['selected_pixels']==0 and np.array_equal(raster(task(d)),erased),'camera isolation retains camera1 and opens blank camera0')\n                                     ^^^^^^^^^^^\n  File \"/home/shig/CS689Zhengzhong/annotations/background_review_20261130/test_browser_editor.py\", line 34, in ready\n    def ready(page):page.wait_for_function('!document.getElementById(\"markReviewed\").disabled')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/cs689-browser-test-loig3udy/site/playwright/sync_api/_generated.py\", line 21268, in wait_for_function\n    self._sync(\n  File \"/tmp/cs689-browser-test-loig3udy/site/playwright/_impl/_sync_base.py\", line 124, in _sync\n    return task.result()\n           ^^^^^^^^^^^^^\n  File \"/tmp/cs689-browser-test-loig3udy/site/playwright/_impl/page.py\", line 1609, in wait_for_function\n    return await self._main_frame.wait_for_function(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/cs689-browser-test-loig3udy/site/playwright/_impl/frame.py\", line 1209, in wait_for_function\n    result = await self._channel.waitForFunction(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/cs689-browser-test-loig3udy/site/playwright/_impl/channel_owner.py\", line 398, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\n  File \"/tmp/cs689-browser-test-loig3udy/site/playwright/_impl/channel_owner.py\", line 387, in finish\n    raise e from None\n  File \"/tmp/cs689-browser-test-loig3udy/site/playwright/_impl/channel_owner.py\", line 352, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/cs689-browser-test-loig3udy/site/playwright/_impl/utils/zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.Error: Page.wait_for_function: EvalError: Evaluating a string as JavaScript violates the following Content Security Policy directive because 'unsafe-eval' is not an allowed source of script: script-src 'unsafe-inline'\".\n\n    at eval (<anonymous>)\n    at predicate (eval at evaluate (:370:30), <anonymous>:4:60)\n    at next (eval at evaluate (:370:30), <anonymous>:29:33)\n",
+  "finished_utc": "2026-11-30T13:49:27.833851+00:00"
+}

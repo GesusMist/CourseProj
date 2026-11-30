@@ -1,0 +1,15 @@
+{
+  "kind": "current_user_conversation_authorization",
+  "recorded_utc": "2026-11-30T14:55:05.161525+00:00",
+  "instruction_summary": "The user supplied CS689_marked_background_regions.json, stated all backgrounds were marked, directed reuse of the first marked frame across repeated-scene windows, and requested evaluation with updated numbers and continued study.",
+  "source": "Current user instruction as relayed by the coordinating assistant; summary, not a fabricated verbatim quote.",
+  "nonempty_draft_masks_authorized": true,
+  "raw_ui_statuses_rewritten": false,
+  "propagation": "Use the explicit first marked case for the same episode and camera at unchanged native pixel coordinates.",
+  "first_means": "First marked editor case, not the chronologically earliest frame in the recording.",
+  "post_output_exploratory": true,
+  "human_identity_authenticated": false,
+  "scientific_mask_eligibility_approved": false,
+  "horizon_validated": false,
+  "raw_return_sha256": "60e5defa734e95b197aa7b887e89c6d426e361787d8bb9d7cd349378e12802cd"
+}

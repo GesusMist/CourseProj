@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "checks": 502,
+  "manifest_sha256": "fe939c83a9d1cdafacd0f2ac6da9e820365694657c352f23594148ebd1f06d7b",
+  "counts": {
+    "cases": 15,
+    "tasks": 30,
+    "direct_masks": 18,
+    "inherited_masks": 12,
+    "direct_nonempty_drafts": 7
+  },
+  "raw_ui_status_counts": {
+    "draft": 7,
+    "reviewed": 11,
+    "unreviewed": 12,
+    "unsuitable": 0
+  },
+  "all_rasters_equal_authorized_source": true,
+  "all12_inherited_masks_exact_source_npy_and_png": true,
+  "no_morphology_registration_or_subsetting": true,
+  "original_ui_metadata_preserved": true,
+  "raw_return_copy_byte_exact": true,
+  "protected_inputs_unchanged": true,
+  "coverage_warnings": [
+    {
+      "task_id": "official_18599_start14__view0",
+      "coverage": 0.806591796875,
+      "meaning": "Outside historical 1%-80% configured range; explicit user raster retained unchanged, no scientific validity inferred."
+    },
+    {
+      "task_id": "official_18599_start1__view0",
+      "coverage": 0.806591796875,
+      "meaning": "Outside historical 1%-80% configured range; explicit user raster retained unchanged, no scientific validity inferred."
+    },
+    {
+      "task_id": "official_18599_start10__view0",
+      "coverage": 0.806591796875,
+      "meaning": "Outside historical 1%-80% configured range; explicit user raster retained unchanged, no scientific validity inferred."
+    }
+  ],
+  "import_script_sha256": "728f75c0794261a14b20bb032d17207945982ff81d444d1e5d7daa69f5fab136"
+}

@@ -1,0 +1,99 @@
+{
+  "verified_client_date": "2026-11-29",
+  "timezone": "America/Chicago",
+  "scope": "Focused primary-source metadata and relevant method/evaluation passages, not exhaustive review or experimental reproduction.",
+  "note_sha256": "904134b6e1b143c10e90e860cbd398cda4f69e3165e911134eddbb863149a198",
+  "sources": [
+    {
+      "arxiv": "2611.07912v1",
+      "title": "GuidedWAM: Training-Free Energy Guidance for World Action Models in Autonomous Driving",
+      "first_submitted": "2026-11-05",
+      "latest_observed_revision": "2026-11-05",
+      "checked_sections": [
+        "3.2",
+        "3.3",
+        "5"
+      ],
+      "record_url": "https://arxiv.org/abs/2611.07912v1",
+      "paper_url": "https://arxiv.org/html/2611.07912v1"
+    },
+    {
+      "arxiv": "2611.25980v1",
+      "title": "Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models",
+      "first_submitted": "2026-11-19",
+      "latest_observed_revision": "2026-11-19",
+      "checked_sections": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "A.2"
+      ],
+      "record_url": "https://arxiv.org/abs/2611.25980v1",
+      "paper_url": "https://arxiv.org/html/2611.25980v1"
+    },
+    {
+      "arxiv": "2610.18826v5",
+      "title": "WorldOracle: Benchmarking Action-Conditioned World Models against Real-World Executions",
+      "first_submitted": "2026-10-13",
+      "latest_observed_revision": "2026-11-15",
+      "checked_sections": [
+        "3.2",
+        "5",
+        "E"
+      ],
+      "record_url": "https://arxiv.org/abs/2610.18826v5",
+      "paper_url": "https://arxiv.org/html/2610.18826v5"
+    },
+    {
+      "arxiv": "2608.09298v1",
+      "title": "WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation",
+      "first_submitted": "2026-08-10",
+      "latest_observed_revision": "2026-08-10",
+      "checked_sections": [
+        "abstract",
+        "B.1",
+        "B.3",
+        "C.1"
+      ],
+      "record_url": "https://arxiv.org/abs/2608.09298v1",
+      "paper_url": "https://arxiv.org/html/2608.09298v1"
+    },
+    {
+      "arxiv": "2611.32152v1",
+      "title": "RoboProbe: Benchmarking Physical Plausibility of Robot World Models",
+      "first_submitted": "2026-11-24",
+      "latest_observed_revision": "2026-11-24",
+      "checked_sections": [
+        "abstract",
+        "3.1",
+        "9.3",
+        "9.4",
+        "9.9"
+      ],
+      "record_url": "https://arxiv.org/abs/2611.32152v1",
+      "paper_url": "https://arxiv.org/html/2611.32152v1"
+    },
+    {
+      "arxiv": "2510.10125v3",
+      "title": "Ctrl-World: A Controllable Generative World Model for Robot Manipulation",
+      "first_submitted": "2025-10-11",
+      "latest_observed_revision": "2026-03-01",
+      "checked_sections": [
+        "abstract",
+        "submission history"
+      ],
+      "role": "backbone metadata only",
+      "record_url": "https://arxiv.org/abs/2510.10125v3",
+      "paper_url": "https://arxiv.org/html/2510.10125v3"
+    }
+  ],
+  "discovery_queries": [
+    "Ctrl-World",
+    "action conditioned world models inference time guidance",
+    "robot world model evaluation November 2026",
+    "training free world model guidance 2026",
+    "robot world model inference time guidance; arxiv domain; recency 7",
+    "action conditioned world model evaluation; arxiv domain; recency 7"
+  ],
+  "search_limitations": "Date-filtered discovery also returned older papers; publication dates above were checked from primary submission histories, not search labels. Exact date/title query variants initially returned no results. No inference of exhaustive coverage."
+}

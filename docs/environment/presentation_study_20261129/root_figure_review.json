@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "review_date_local": "2026-11-29",
+  "reviewer": "root_assistant",
+  "files": {
+    "mask_robustness.png": "113d1a221bdc5aafc029395408feb98bd31c693d7feac1e5dd31353870c2bcb2",
+    "mask_support.png": "d4347f2130dbd48a19fd09debaf816bc787ace697e715e312f7a5b2655d70a12"
+  },
+  "checks": [
+    "All six unit points visible",
+    "Primary and secondary endpoints distinguished",
+    "Descriptive means and no confidence intervals disclosed",
+    "Axes and tick labels readable",
+    "Mask support overlays match original initial images",
+    "Figure legend clear of observations"
+  ],
+  "scope": "PNG visual inspection; no human output ratings or physical-region validation."
+}

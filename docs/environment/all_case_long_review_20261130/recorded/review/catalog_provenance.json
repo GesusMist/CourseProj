@@ -1,0 +1,7 @@
+{
+  "catalog": "annotations/background_review_20261130/catalog.json",
+  "catalog_sha256": "6f80e13c10f062862da83ea7b3157f1be20278dc677f9272ebcd37edf138b6f1",
+  "inventory": "annotations/background_review_20261130/source_inventory.json",
+  "inventory_sha256": "2158c6a6e2db1854acbf65f4218b43bdf0031c4fe853f3862b003b73556e244c",
+  "pack_id": "cs689_background_20261130_77073c721951e915c8bd"
+}

@@ -1,0 +1,82 @@
+{
+  "run_sha256": "b8af604b7662d8ed4e9cf246808abc815796b84aaee0198bcf9cff651ae3985f",
+  "audit_sha256": "0bb6540a9c6da958dc3bbc56043aa4ccc8bdf0e4c480c02d91fdc7ea3932e59b",
+  "source_review_file": "/home/shig/CS689Zhengzhong/docs/environment/long_rollout_20261130/review/comparison_view1.mp4",
+  "path": "comparison_view1.mp4",
+  "sha256": "1799c60083dab83c7d72549a01478d258258a226d27252de930b79253bf69445",
+  "bytes": 163289,
+  "kind": "derived_labeled_display_mosaic",
+  "layout": "three method columns, two prediction-branch rows",
+  "method_columns": [
+    "M0",
+    "B_anchor",
+    "M2"
+  ],
+  "branch_rows": [
+    "replay_prediction",
+    "hold_prediction"
+  ],
+  "tile_rectangles_xyxy": {
+    "M0_a": [
+      12,
+      88,
+      332,
+      280
+    ],
+    "M0_b": [
+      12,
+      312,
+      332,
+      504
+    ],
+    "B_anchor_a": [
+      344,
+      88,
+      664,
+      280
+    ],
+    "B_anchor_b": [
+      344,
+      312,
+      664,
+      504
+    ],
+    "M2_a": [
+      676,
+      88,
+      996,
+      280
+    ],
+    "M2_b": [
+      676,
+      312,
+      996,
+      504
+    ]
+  },
+  "width": 1008,
+  "height": 544,
+  "frames": 25,
+  "fps": 5,
+  "container_duration_seconds": 5,
+  "nominal_first_last_span_seconds": 4.8,
+  "source": "Native generated_a/generated_b view1 float32 arrays, in original stitched temporal order.",
+  "rgb_conversion": "(generated_float01 * 255).astype(uint8), same truncation used for original display encoding; no rescaling of tiles.",
+  "temporal_interpolation": false,
+  "temporal_repetition_added": false,
+  "speed_change": false,
+  "new_video_encoding": true,
+  "assembled_uint8_frames_sha256": "42fbd0e96fb765e71fab30981f18c58a6bd74d1d0cda966b4315633c30ad92d0",
+  "source_tile_sha256": {
+    "M0_a": "4e513e4b16c66c753318ee122daf95d5ddf352d6374e1a969addcc68e4a3ea1d",
+    "M0_b": "1649794308c2bcd58b80c3ded4a69a66084c5763abfcb9fcf8bcfd3299629d6c",
+    "B_anchor_a": "c5569c773cafb3e544a5262e8835af69bdb6ea6c693e1f52c16b0832d19af67f",
+    "B_anchor_b": "3820d50955402c14c193cbab82beb48c5b84dd361220fb644cc70d23c3c6e529",
+    "M2_a": "19d1198da622f01312520b6aaf3742b3acc69f2004797d42043ca3e8730c3ffc",
+    "M2_b": "c890e408b20e7f8dfca6955a1512e8b14be95a4c7432d6c749db97f31d9505b1"
+  },
+  "display_encode_mean_abs_uint8": 2.744023814386866,
+  "encoder_file_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+  "font_file_sha256": "ebe4d1641ff8d3b279f759135ab4f8dd887a1d237c6a3a73d961391c53c766af",
+  "mediapy_version": "1.2.4"
+}

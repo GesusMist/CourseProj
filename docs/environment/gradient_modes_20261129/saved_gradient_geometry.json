@@ -1,0 +1,1197 @@
+{
+  "status": "passed",
+  "date_local": "2026-11-29",
+  "checked_utc": "2026-11-29T22:33:06.497396+00:00",
+  "scope": "Retrospective CPU geometry and clone-update study on one existing development case/seed/step; not new model responses.",
+  "case_id": "official_899_start8",
+  "seed": 0,
+  "step": 30,
+  "sigma": 4.521136283874512,
+  "euler_coefficients": {
+    "a": 0.04664032636152435,
+    "b": -0.9764013896131425
+  },
+  "selection": "Both branches, anchor and combined objectives, steps 0.001 and 0.00025 with trust ratio 0.001; prior outcomes were already known.",
+  "native_run": "precision_diagnostic_20261128_761e6b2ea535fa0ea477",
+  "native_run_sha256": "6d897f32b2a5df9c17ea6289bd608f054c417fae69975de84df60a21345dd2c5",
+  "script_sha256": "ca7bd2c1b372430b61b76d75c15ccf127b6107d0f06b296afbc8ee0de8630623",
+  "bounded_correction_source_sha256": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+  "inputs_unchanged": true,
+  "original_samples_unchanged": true,
+  "counts": {
+    "native_files": 11,
+    "native_tensors": 84,
+    "geometry_numpy_crosschecks": 24,
+    "clone_updates": 16
+  },
+  "geometry": [
+    {
+      "branch": 0,
+      "branch_name": "replay",
+      "objective": "anchor",
+      "direct_semantics": "((a * clean_gradient).to(torch.bfloat16)).float()",
+      "direct_l2": 0.0006450297673421608,
+      "model_l2": 0.0006619583589850318,
+      "full_computed_l2": 0.00021533352014384147,
+      "direct_over_full_l2": 2.9954916768707673,
+      "model_over_direct_l2": 1.0262446673005885,
+      "direct_full_cosine": 0.08725899420232541,
+      "direct_model_cosine": -0.9460472271531531,
+      "direct_minus_full_relative_l2": 3.0741182808199947,
+      "fp64_component_sum_cancellation_ratio": 0.16474108354322026,
+      "fp64_component_sum_vs_native_full_relative_l2": 0.0014032294348802182
+    },
+    {
+      "branch": 0,
+      "branch_name": "replay",
+      "objective": "combined",
+      "direct_semantics": "((a * clean_gradient).to(torch.bfloat16)).float()",
+      "direct_l2": 0.0014740584105321483,
+      "model_l2": 0.001597742146465432,
+      "full_computed_l2": 0.0007654640227268757,
+      "direct_over_full_l2": 1.9257056723332187,
+      "model_over_direct_l2": 1.0839069436119786,
+      "direct_full_cosine": 0.09127388985912296,
+      "direct_model_cosine": -0.8788809463875497,
+      "direct_minus_full_relative_l2": 2.087297065963796,
+      "fp64_component_sum_cancellation_ratio": 0.24916371464709866,
+      "fp64_component_sum_vs_native_full_relative_l2": 0.0014701741177296623
+    },
+    {
+      "branch": 1,
+      "branch_name": "hold",
+      "objective": "anchor",
+      "direct_semantics": "((a * clean_gradient).to(torch.bfloat16)).float()",
+      "direct_l2": 0.0007176608993021716,
+      "model_l2": 0.0007780812639744948,
+      "full_computed_l2": 0.00032418747176742843,
+      "direct_over_full_l2": 2.213721879471704,
+      "model_over_direct_l2": 1.0841906877343797,
+      "direct_full_cosine": 0.031667669635458896,
+      "direct_model_cosine": -0.9091482281770515,
+      "direct_minus_full_relative_l2": 2.4000745266270247,
+      "fp64_component_sum_cancellation_ratio": 0.21675680094154529,
+      "fp64_component_sum_vs_native_full_relative_l2": 0.0013758203991850076
+    },
+    {
+      "branch": 1,
+      "branch_name": "hold",
+      "objective": "combined",
+      "direct_semantics": "((a * clean_gradient).to(torch.bfloat16)).float()",
+      "direct_l2": 0.0009961514184780198,
+      "model_l2": 0.001024345382086402,
+      "full_computed_l2": 0.00030534595530156105,
+      "direct_over_full_l2": 3.262369784771559,
+      "model_over_direct_l2": 1.0283028895862625,
+      "direct_full_cosine": 0.05951156321546369,
+      "direct_model_cosine": -0.9547166680795363,
+      "direct_minus_full_relative_l2": 3.3548113451031982,
+      "fp64_component_sum_cancellation_ratio": 0.1511025174052182,
+      "fp64_component_sum_vs_native_full_relative_l2": 0.0015162551583977784
+    }
+  ],
+  "clone_steps": [
+    {
+      "branch": 0,
+      "branch_name": "replay",
+      "objective": "anchor",
+      "mode": "full_computed",
+      "step_size": 0.001,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 8.972230034487438e-07,
+        "latent_rms": 4.6249799728393555,
+        "requested_delta_rms": 0.0046249799728393555,
+        "realized_delta_rms": 0.00458526611328125,
+        "trust_bound": 0.0046249799728393555,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.054635416716337204,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.004585266235527559,
+      "changed_entries": 3147,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.9406910023678932,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -0.00022291250334793844,
+        "pair": -0.000494773636426471,
+        "combined": -0.0006769535783375247,
+        "anchor_plus_pair_separately_computed": -0.0007176861397744094
+      },
+      "first_order_used_computed_direction_dot_delta": -0.00022291250334793844,
+      "updated_tensor": "b0_anchor_full_computed_step0p001_updated_bf16",
+      "delta_tensor": "b0_anchor_full_computed_step0p001_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 0,
+      "branch_name": "replay",
+      "objective": "anchor",
+      "mode": "direct_nativecast",
+      "step_size": 0.001,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 2.687624146346934e-06,
+        "latent_rms": 4.6249799728393555,
+        "requested_delta_rms": 0.0046249799728393555,
+        "realized_delta_rms": 0.004602869041264057,
+        "trust_bound": 0.0046249799728393555,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.016788193956017494,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.004602868959079745,
+      "changed_entries": 967,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.9768521199995338,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -2.2496685473605282e-05,
+        "pair": -3.056165773251962e-05,
+        "combined": -4.933401125128967e-05,
+        "anchor_plus_pair_separately_computed": -5.30583432061249e-05
+      },
+      "first_order_used_computed_direction_dot_delta": -0.0006960628146126524,
+      "updated_tensor": "b0_anchor_direct_nativecast_step0p001_updated_bf16",
+      "delta_tensor": "b0_anchor_direct_nativecast_step0p001_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 0,
+      "branch_name": "replay",
+      "objective": "anchor",
+      "mode": "full_computed",
+      "step_size": 0.00025,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 8.972230034487438e-07,
+        "latent_rms": 4.6249799728393555,
+        "requested_delta_rms": 0.0011562449932098389,
+        "realized_delta_rms": 0.0010774927213788033,
+        "trust_bound": 0.0046249799728393555,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.01631944440305233,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.0010774927348386793,
+      "changed_entries": 940,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.8010867171445922,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -4.460841198228316e-05,
+        "pair": -9.608110506142964e-05,
+        "combined": -0.0001327494660849915,
+        "anchor_plus_pair_separately_computed": -0.0001406895170437128
+      },
+      "first_order_used_computed_direction_dot_delta": -4.460841198228316e-05,
+      "updated_tensor": "b0_anchor_full_computed_step0p00025_updated_bf16",
+      "delta_tensor": "b0_anchor_full_computed_step0p00025_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 0,
+      "branch_name": "replay",
+      "objective": "anchor",
+      "mode": "direct_nativecast",
+      "step_size": 0.00025,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 2.687624146346934e-06,
+        "latent_rms": 4.6249799728393555,
+        "requested_delta_rms": 0.0011562449932098389,
+        "realized_delta_rms": 0.0011603337479755282,
+        "trust_bound": 0.0046249799728393555,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.006128472276031971,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.00116033378295078,
+      "changed_entries": 353,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.8392264138128158,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -3.4401244990434066e-06,
+        "pair": -3.6657052095989684e-06,
+        "combined": -6.344397810664759e-06,
+        "anchor_plus_pair_separately_computed": -7.105829708642375e-06
+      },
+      "first_order_used_computed_direction_dot_delta": -0.0001507485280312082,
+      "updated_tensor": "b0_anchor_direct_nativecast_step0p00025_updated_bf16",
+      "delta_tensor": "b0_anchor_direct_nativecast_step0p00025_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 0,
+      "branch_name": "replay",
+      "objective": "combined",
+      "mode": "full_computed",
+      "step_size": 0.001,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 3.1894333005766384e-06,
+        "latent_rms": 4.6249799728393555,
+        "requested_delta_rms": 0.0046249799728393555,
+        "realized_delta_rms": 0.0022370326332747936,
+        "trust_bound": 0.0046249799728393555,
+        "backoffs": 1,
+        "status": "applied",
+        "fraction_latents_changed": 0.0321180559694767,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.002237032524221085,
+      "changed_entries": 1850,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.8760483943065311,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -8.802038433497472e-05,
+        "pair": -0.0002924197089890779,
+        "combined": -0.0003600281189672927,
+        "anchor_plus_pair_separately_computed": -0.0003804400933240526
+      },
+      "first_order_used_computed_direction_dot_delta": -0.0003600281189672927,
+      "updated_tensor": "b0_combined_full_computed_step0p001_updated_bf16",
+      "delta_tensor": "b0_combined_full_computed_step0p001_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 0,
+      "branch_name": "replay",
+      "objective": "combined",
+      "mode": "direct_nativecast",
+      "step_size": 0.001,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 6.141910034784814e-06,
+        "latent_rms": 4.6249799728393555,
+        "requested_delta_rms": 0.0046249799728393555,
+        "realized_delta_rms": 0.0023222260642796755,
+        "trust_bound": 0.0046249799728393555,
+        "backoffs": 1,
+        "status": "applied",
+        "fraction_latents_changed": 0.012447916902601719,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.00232222614013587,
+      "changed_entries": 717,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.9308671385061024,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -1.1319133527365466e-05,
+        "pair": -2.1865404098875274e-05,
+        "combined": -3.195703454395016e-05,
+        "anchor_plus_pair_separately_computed": -3.318453762624074e-05
+      },
+      "first_order_used_computed_direction_dot_delta": -0.0007647476361860583,
+      "updated_tensor": "b0_combined_direct_nativecast_step0p001_updated_bf16",
+      "delta_tensor": "b0_combined_direct_nativecast_step0p001_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 0,
+      "branch_name": "replay",
+      "objective": "combined",
+      "mode": "full_computed",
+      "step_size": 0.00025,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 3.1894333005766384e-06,
+        "latent_rms": 4.6249799728393555,
+        "requested_delta_rms": 0.0011562449932098389,
+        "realized_delta_rms": 0.001066811615601182,
+        "trust_bound": 0.0046249799728393555,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.017604166641831398,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.001066811657900449,
+      "changed_entries": 1014,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.7799913012519372,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -3.792215089548634e-05,
+        "pair": -0.00012386265861219492,
+        "combined": -0.00015286692772953359,
+        "anchor_plus_pair_separately_computed": -0.00016178480950768126
+      },
+      "first_order_used_computed_direction_dot_delta": -0.00015286692772953359,
+      "updated_tensor": "b0_combined_full_computed_step0p00025_updated_bf16",
+      "delta_tensor": "b0_combined_full_computed_step0p00025_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 0,
+      "branch_name": "replay",
+      "objective": "combined",
+      "mode": "direct_nativecast",
+      "step_size": 0.00025,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 6.141910034784814e-06,
+        "latent_rms": 4.6249799728393555,
+        "requested_delta_rms": 0.0011562449932098389,
+        "realized_delta_rms": 0.001127932220697403,
+        "trust_bound": 0.0046249799728393555,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.0072916666977107525,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.0011279322368481978,
+      "changed_entries": 420,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.8400887827202739,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -4.849327601696984e-06,
+        "pair": -7.421458054324148e-06,
+        "combined": -1.1737914142884165e-05,
+        "anchor_plus_pair_separately_computed": -1.2270785656021133e-05
+      },
+      "first_order_used_computed_direction_dot_delta": -0.0003352232480935413,
+      "updated_tensor": "b0_combined_direct_nativecast_step0p00025_updated_bf16",
+      "delta_tensor": "b0_combined_direct_nativecast_step0p00025_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 1,
+      "branch_name": "hold",
+      "objective": "anchor",
+      "mode": "full_computed",
+      "step_size": 0.001,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 1.3507811900126399e-06,
+        "latent_rms": 4.625948905944824,
+        "requested_delta_rms": 0.004625948905944824,
+        "realized_delta_rms": 0.004592781886458397,
+        "trust_bound": 0.004625948905944824,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.04802083224058151,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.004592781903556983,
+      "changed_entries": 2766,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.958823766715606,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -0.0003426273934836743,
+        "pair": 0.00021694766181989955,
+        "combined": -7.905448003608928e-05,
+        "anchor_plus_pair_separately_computed": -0.00012567973166377477
+      },
+      "first_order_used_computed_direction_dot_delta": -0.0003426273934836743,
+      "updated_tensor": "b1_anchor_full_computed_step0p001_updated_bf16",
+      "delta_tensor": "b1_anchor_full_computed_step0p001_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 1,
+      "branch_name": "hold",
+      "objective": "anchor",
+      "mode": "direct_nativecast",
+      "step_size": 0.001,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 2.9902537335146917e-06,
+        "latent_rms": 4.625948905944824,
+        "requested_delta_rms": 0.004625948905944824,
+        "realized_delta_rms": 0.002417500363662839,
+        "trust_bound": 0.004625948905944824,
+        "backoffs": 1,
+        "status": "applied",
+        "fraction_latents_changed": 0.01032986119389534,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.002417500381491116,
+      "changed_entries": 595,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.9466492208341123,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -7.617578251739587e-06,
+        "pair": 5.308624774436055e-06,
+        "combined": -1.299635623563944e-06,
+        "anchor_plus_pair_separately_computed": -2.3089534773035325e-06
+      },
+      "first_order_used_computed_direction_dot_delta": -0.0003941723528937402,
+      "updated_tensor": "b1_anchor_direct_nativecast_step0p001_updated_bf16",
+      "delta_tensor": "b1_anchor_direct_nativecast_step0p001_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 1,
+      "branch_name": "hold",
+      "objective": "anchor",
+      "mode": "full_computed",
+      "step_size": 0.00025,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 1.3507811900126399e-06,
+        "latent_rms": 4.625948905944824,
+        "requested_delta_rms": 0.001156487226486206,
+        "realized_delta_rms": 0.001162302098236978,
+        "trust_bound": 0.004625948905944824,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.014288194477558136,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.0011623020476642337,
+      "changed_entries": 823,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.8533120525714571,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -7.716748603026069e-05,
+        "pair": 5.1046346513206053e-05,
+        "combined": -1.5263150349664745e-05,
+        "anchor_plus_pair_separately_computed": -2.6121139517054637e-05
+      },
+      "first_order_used_computed_direction_dot_delta": -7.716748603026069e-05,
+      "updated_tensor": "b1_anchor_full_computed_step0p00025_updated_bf16",
+      "delta_tensor": "b1_anchor_full_computed_step0p00025_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 1,
+      "branch_name": "hold",
+      "objective": "anchor",
+      "mode": "direct_nativecast",
+      "step_size": 0.00025,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 2.9902537335146917e-06,
+        "latent_rms": 4.625948905944824,
+        "requested_delta_rms": 0.001156487226486206,
+        "realized_delta_rms": 0.0011575754033401608,
+        "trust_bound": 0.004625948905944824,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.0060590277425944805,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.0011575754813322103,
+      "changed_entries": 349,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.8570906419727665,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -7.827515512204286e-06,
+        "pair": 6.460908447802893e-06,
+        "combined": -2.876198885726211e-07,
+        "anchor_plus_pair_separately_computed": -1.3666070644013928e-06
+      },
+      "first_order_used_computed_direction_dot_delta": -0.00017088604534665208,
+      "updated_tensor": "b1_anchor_direct_nativecast_step0p00025_updated_bf16",
+      "delta_tensor": "b1_anchor_direct_nativecast_step0p00025_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 1,
+      "branch_name": "hold",
+      "objective": "combined",
+      "mode": "full_computed",
+      "step_size": 0.001,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 1.272274744223978e-06,
+        "latent_rms": 4.625948905944824,
+        "requested_delta_rms": 0.004625948905944824,
+        "realized_delta_rms": 0.004603270906955004,
+        "trust_bound": 0.004625948905944824,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.06440972536802292,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.004603270993945675,
+      "changed_entries": 3710,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.9306600639873314,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -8.900162305591763e-05,
+        "pair": -0.00021824494627886715,
+        "combined": -0.0003139503950581046,
+        "anchor_plus_pair_separately_computed": -0.0003072465693347848
+      },
+      "first_order_used_computed_direction_dot_delta": -0.0003139503950581046,
+      "updated_tensor": "b1_combined_full_computed_step0p001_updated_bf16",
+      "delta_tensor": "b1_combined_full_computed_step0p001_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 1,
+      "branch_name": "hold",
+      "objective": "combined",
+      "mode": "direct_nativecast",
+      "step_size": 0.001,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 4.150630957155954e-06,
+        "latent_rms": 4.625948905944824,
+        "requested_delta_rms": 0.004625948905944824,
+        "realized_delta_rms": 0.002340321196243167,
+        "trust_bound": 0.004625948905944824,
+        "backoffs": 1,
+        "status": "applied",
+        "fraction_latents_changed": 0.015434027649462223,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.0023403211678379387,
+      "changed_entries": 889,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.9188608460535177,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -6.675446317716549e-06,
+        "pair": -2.4430495733085422e-06,
+        "combined": -8.978174453222465e-06,
+        "anchor_plus_pair_separately_computed": -9.118495891025091e-06
+      },
+      "first_order_used_computed_direction_dot_delta": -0.0005141168124296325,
+      "updated_tensor": "b1_combined_direct_nativecast_step0p001_updated_bf16",
+      "delta_tensor": "b1_combined_direct_nativecast_step0p001_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 1,
+      "branch_name": "hold",
+      "objective": "combined",
+      "mode": "full_computed",
+      "step_size": 0.00025,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 1.272274744223978e-06,
+        "latent_rms": 4.625948905944824,
+        "requested_delta_rms": 0.001156487226486206,
+        "realized_delta_rms": 0.0010824737837538123,
+        "trust_bound": 0.004625948905944824,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.018906250596046448,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.0010824737991424341,
+      "changed_entries": 1089,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.7914842588962706,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -2.1644561867484313e-05,
+        "pair": -4.025491842374329e-05,
+        "combined": -6.278603944098737e-05,
+        "anchor_plus_pair_separately_computed": -6.18994802912276e-05
+      },
+      "first_order_used_computed_direction_dot_delta": -6.278603944098737e-05,
+      "updated_tensor": "b1_combined_full_computed_step0p00025_updated_bf16",
+      "delta_tensor": "b1_combined_full_computed_step0p00025_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    },
+    {
+      "branch": 1,
+      "branch_name": "hold",
+      "objective": "combined",
+      "mode": "direct_nativecast",
+      "step_size": 0.00025,
+      "trust_ratio": 0.001,
+      "correction": {
+        "gradient_rms": 4.150630957155954e-06,
+        "latent_rms": 4.625948905944824,
+        "requested_delta_rms": 0.001156487226486206,
+        "realized_delta_rms": 0.001148655661381781,
+        "trust_bound": 0.004625948905944824,
+        "backoffs": 0,
+        "status": "applied",
+        "fraction_latents_changed": 0.009010416455566883,
+        "gradient_nonzero": true
+      },
+      "independently_computed_realized_rms_fp64": 0.0011486556425183271,
+      "changed_entries": 519,
+      "total_entries": 57600,
+      "realized_delta_vs_negative_used_gradient_cosine": 0.844355648457118,
+      "first_order_predictions_using_saved_full_gradients": {
+        "anchor": -3.7145225180168495e-06,
+        "pair": -1.3294471896685423e-06,
+        "combined": -4.727026674533619e-06,
+        "anchor_plus_pair_separately_computed": -5.043969707685392e-06
+      },
+      "first_order_used_computed_direction_dot_delta": -0.00023187389788792423,
+      "updated_tensor": "b1_combined_direct_nativecast_step0p00025_updated_bf16",
+      "delta_tensor": "b1_combined_direct_nativecast_step0p00025_delta_fp32",
+      "actual_new_losses": null,
+      "loss_unavailable_reason": "No model or decoder forward was run for these CPU clone updates."
+    }
+  ],
+  "mode_comparisons": [
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "step_size": 0.001,
+      "full_direct_realized_delta_cosine": 0.08620852922724585,
+      "direct_over_full_realized_delta_l2": 1.0038389752411312,
+      "direct_minus_full_realized_delta_relative_l2": 1.354479134184103,
+      "changed_updated_entries_between_modes": 3320
+    },
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "step_size": 0.00025,
+      "full_direct_realized_delta_cosine": 0.054266645958849384,
+      "direct_over_full_realized_delta_l2": 1.076883161652597,
+      "direct_minus_full_realized_delta_relative_l2": 1.4292654299695342,
+      "changed_updated_entries_between_modes": 1045
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "step_size": 0.001,
+      "full_direct_realized_delta_cosine": 0.07275698722181173,
+      "direct_over_full_realized_delta_l2": 1.0380833157284777,
+      "direct_minus_full_realized_delta_relative_l2": 1.3880062468586245,
+      "changed_updated_entries_between_modes": 2029
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "step_size": 0.00025,
+      "full_direct_realized_delta_cosine": 0.04077893277094973,
+      "direct_over_full_realized_delta_l2": 1.0572927550004825,
+      "direct_minus_full_realized_delta_relative_l2": 1.4253551941273293,
+      "changed_updated_entries_between_modes": 1135
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "step_size": 0.001,
+      "full_direct_realized_delta_cosine": 0.011952119292492262,
+      "direct_over_full_realized_delta_l2": 0.5263695146549042,
+      "direct_minus_full_realized_delta_relative_l2": 1.1244920646655832,
+      "changed_updated_entries_between_modes": 2843
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "step_size": 0.00025,
+      "full_direct_realized_delta_cosine": 0.07154768025213001,
+      "direct_over_full_realized_delta_l2": 0.9959334440290095,
+      "direct_minus_full_realized_delta_relative_l2": 1.3599154274159493,
+      "changed_updated_entries_between_modes": 920
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "step_size": 0.001,
+      "full_direct_realized_delta_cosine": 0.053664288287648076,
+      "direct_over_full_realized_delta_l2": 0.5084039525189765,
+      "direct_minus_full_realized_delta_relative_l2": 1.0972275545153802,
+      "changed_updated_entries_between_modes": 3789
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "step_size": 0.00025,
+      "full_direct_realized_delta_cosine": 0.043226915005690765,
+      "direct_over_full_realized_delta_l2": 1.061139441368765,
+      "direct_minus_full_realized_delta_relative_l2": 1.4262809488827741,
+      "changed_updated_entries_between_modes": 1252
+    }
+  ],
+  "prior_full_step_gpu_controls": [
+    {
+      "branch": 0,
+      "objective": "anchor",
+      "cpu_updated_latent_equals_prior_gpu_clone": true,
+      "cpu_realized_delta_equals_prior_gpu_clone": true,
+      "changed_entries_vs_prior": 0,
+      "prior_actual_loss_changes": {
+        "anchor": -1.498684287071228e-05,
+        "anchor_a": -2.997368574142456e-05,
+        "anchor_b": 0.0,
+        "pair": 2.8576934710144997e-05,
+        "total": 1.3589859008789062e-05
+      },
+      "prior_loss_scope": "Copied from the pinned prior GPU experiment, not measured by this CPU reanalysis."
+    },
+    {
+      "branch": 0,
+      "objective": "combined",
+      "cpu_updated_latent_equals_prior_gpu_clone": true,
+      "cpu_realized_delta_equals_prior_gpu_clone": true,
+      "changed_entries_vs_prior": 0,
+      "prior_actual_loss_changes": {
+        "anchor": 2.2295862436294556e-06,
+        "anchor_a": 4.459172487258911e-06,
+        "anchor_b": 0.0,
+        "pair": -4.495156463235617e-05,
+        "total": -4.272162914276123e-05
+      },
+      "prior_loss_scope": "Copied from the pinned prior GPU experiment, not measured by this CPU reanalysis."
+    },
+    {
+      "branch": 1,
+      "objective": "anchor",
+      "cpu_updated_latent_equals_prior_gpu_clone": true,
+      "cpu_realized_delta_equals_prior_gpu_clone": true,
+      "changed_entries_vs_prior": 0,
+      "prior_actual_loss_changes": {
+        "anchor": 2.725515514612198e-05,
+        "anchor_a": 0.0,
+        "anchor_b": 5.451031029224396e-05,
+        "pair": -0.00013131892774254084,
+        "total": -0.00010406412184238434
+      },
+      "prior_loss_scope": "Copied from the pinned prior GPU experiment, not measured by this CPU reanalysis."
+    },
+    {
+      "branch": 1,
+      "objective": "combined",
+      "cpu_updated_latent_equals_prior_gpu_clone": true,
+      "cpu_realized_delta_equals_prior_gpu_clone": true,
+      "changed_entries_vs_prior": 0,
+      "prior_actual_loss_changes": {
+        "anchor": 4.776660352945328e-05,
+        "anchor_a": 0.0,
+        "anchor_b": 9.553320705890656e-05,
+        "pair": -0.00015646114479750395,
+        "total": -0.0001086946576833725
+      },
+      "prior_loss_scope": "Copied from the pinned prior GPU experiment, not measured by this CPU reanalysis."
+    }
+  ],
+  "all_four_prior_gpu_updates_recovered_exactly": true,
+  "stored_tensors": {
+    "path": "saved_gradient_mode_steps.pt",
+    "sha256": "bf0834d437e657aef2aebc0a0b1673caad21982f4cb4ae221d67ab20b7430c1e",
+    "tensors": {
+      "b0_anchor_full_computed_step0p001_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "6292e48ca71f24750e3421f044a1ecb3cb527d75b343c7e572a1f5872dfa403d"
+      },
+      "b0_anchor_full_computed_step0p001_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "0d29409b042a38886880be988b9878486976f03cf0a6971aeb28f88d2f6aab92"
+      },
+      "b0_anchor_direct_nativecast_step0p001_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "ba7bc7b8bfc9c0fb7d5326e25540dbc06d93954aef1b0f953a8ce7dabf070b82"
+      },
+      "b0_anchor_direct_nativecast_step0p001_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "0ed68da17931eb455ad387c8b91cf1a2a20bcc91694a07adcd096b3911a8d3d3"
+      },
+      "b0_anchor_full_computed_step0p00025_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "6567c3db163925bdd0d8a5931003504e6b18beb3da2a76cee6a70cb383e6560e"
+      },
+      "b0_anchor_full_computed_step0p00025_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "df2cec2987da43a0087fe42aec9d1fa0489a7c3c5015f2f4a1336d0ae1c1e028"
+      },
+      "b0_anchor_direct_nativecast_step0p00025_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "76ce96ca48006df9ec4e94eab8ac3b3607959f3626595b0c20348600661353b6"
+      },
+      "b0_anchor_direct_nativecast_step0p00025_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "94d03f1939e1ca81e22ef9229cbc6abdf45db1ee90fffe57df9ad70079c9e1aa"
+      },
+      "b0_combined_full_computed_step0p001_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "45426a54152eefc42d5238c7d4fe12c5eb900941f8522998d8f5a8dbd44bc24f"
+      },
+      "b0_combined_full_computed_step0p001_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "ac4b031cd45b759d9bd916986167fb6ba4d82472e01598cfbff80dc00da00b61"
+      },
+      "b0_combined_direct_nativecast_step0p001_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "653c1e2e7d4f09fa4272b5704246c86a8b2c2a00eab0510742bcd873c8770aea"
+      },
+      "b0_combined_direct_nativecast_step0p001_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "43020a2885db30f2395f67ffe380156c4a294073ea0a9e0663996d571c1bd050"
+      },
+      "b0_combined_full_computed_step0p00025_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "d6901755d5120a185cdf410535e610e1b075e01d4fd0a21ea9dfc45b35be78a7"
+      },
+      "b0_combined_full_computed_step0p00025_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "c6ab7a3af28b6cd736a1d6fa87a6972b62bfc4da0a309580df63b8e100d462e6"
+      },
+      "b0_combined_direct_nativecast_step0p00025_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "bd259e50af9df461cee9a71449ba7f9863edc4622ac604c960b360507feda7bf"
+      },
+      "b0_combined_direct_nativecast_step0p00025_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "e7e8489f5bdaafe066a48229939689b6059b9b59cab3bb326ac5fa1554b83419"
+      },
+      "b1_anchor_full_computed_step0p001_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "8c36f85ac001abaacef16f04243e5f86ef4e39d9c6709f7c360362c4ac68b755"
+      },
+      "b1_anchor_full_computed_step0p001_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "547dc86f0167ffaaef4d4be9363357a4ba888da150290e8bb01570c8797feaa9"
+      },
+      "b1_anchor_direct_nativecast_step0p001_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "6a5df1f95e6ae78e74e436a04b6ce1bb081cd3bf62394ea72d6a46b50dcbcc32"
+      },
+      "b1_anchor_direct_nativecast_step0p001_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "12a39bffbcb8bf244513eb6b81ef33f321035d4441bc358a198484ddd9bb94f6"
+      },
+      "b1_anchor_full_computed_step0p00025_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "58dc2ff3bd2f210e186bb519c49d6814c7da35e7f078c08b3811da6a530824f5"
+      },
+      "b1_anchor_full_computed_step0p00025_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "af8184befe152ebf9f0e82fa71d5529d18389cf33624fc15c28f9d3c1f5839dc"
+      },
+      "b1_anchor_direct_nativecast_step0p00025_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "0b77311ddec6e7ab5f232d649a6ae9d404de6540120e12e42e36000559b884e2"
+      },
+      "b1_anchor_direct_nativecast_step0p00025_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "ddafc97b887582ae17c3fecb2a1227e2a94f48873b5f077fc7102025951ce372"
+      },
+      "b1_combined_full_computed_step0p001_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "173d0d222a2f033a5387a340952031a1fd1a40bb7b692e6f14bddf07e7cc8c14"
+      },
+      "b1_combined_full_computed_step0p001_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "6e530b1d2c0d1f16ed166ccaf528d4fc0f9af0f7ed4b92c488ce0570ef172dab"
+      },
+      "b1_combined_direct_nativecast_step0p001_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "4f08ebf43cf2c998eff1cf3ee709fa1e32fc4c8fef086506bcd57ca0efe904f7"
+      },
+      "b1_combined_direct_nativecast_step0p001_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "b8769d67b728b63d7949153fd28215c853ea15617d176de34e0dce0072da2b9e"
+      },
+      "b1_combined_full_computed_step0p00025_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "8e3a4c072efb632f860c10f2e1002f75826866a45b9724c5caa01e0d83d0c102"
+      },
+      "b1_combined_full_computed_step0p00025_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "153cf678e85a424b68638c350a89d122ad38393723f821d48fccddeca4d2332b"
+      },
+      "b1_combined_direct_nativecast_step0p00025_updated_bf16": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.bfloat16",
+        "elements": 57600,
+        "sha256": "c8acd97955e55de276b28add39b5aa3b57e3ce15eb54a19e357f7f9de8407dea"
+      },
+      "b1_combined_direct_nativecast_step0p00025_delta_fp32": {
+        "shape": [
+          1,
+          5,
+          4,
+          72,
+          40
+        ],
+        "dtype": "torch.float32",
+        "elements": 57600,
+        "sha256": "191884028bc58bcd3d7686fdeea7911e7141dd2f9c212746b4cdfd446443ad2c"
+      }
+    }
+  },
+  "input_hashes": {
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/run.json": "6d897f32b2a5df9c17ea6289bd608f054c417fae69975de84df60a21345dd2c5",
+    "docs/environment/further_study_20261128/precision_independent_verification.json": "d5741fa6980d911257a09dba740a3472195cea223e68ddc4b6dbb3d5ead40eb7",
+    "src/causal_guidance/sampling/guided.py": "3b8d77ff6df8077f0a95b449820f86d50a611513d5aa637335333d03f9c01255",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/fixed_state.pt": "3828f3d2e751e4a954d520b0332feaa85bb6c244b39f5b3500b95073da00c54a",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b0_denoiser_anchor.pt": "55d7c6b08fc8b9f1a4096270c20c6784874024dde4b4814e3f553749b399e360",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b0_denoiser_pair.pt": "ceed81bfaece9488f7eb3e26e860c0fa0f091fc772c0e5aa743cc3f14f6eff29",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b0_denoiser_combined.pt": "e49758ee99e2761e371bc5ed154c3c022efea587b6a566970d55724d0d6628cd",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b0_response_anchor.pt": "6064ca7c7701020c2438e279ae128b22e152ead0b0b0c73edd07fdf68687cd89",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b0_response_combined.pt": "0ed1f7cc8881c855695166fa83c82b14a33b12b0a17175f89d3c2c62efe7b0cd",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b1_denoiser_anchor.pt": "162837e19c7fcec407bbf8a4a10b77ac325962e99d5194673ba724c878f1fb30",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b1_denoiser_pair.pt": "eef74b20a438ed1bf1df23fcaa573b1f57249ccf9cfeda379c24eaf9ebf6d53a",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b1_denoiser_combined.pt": "56bccf032df6a0779e0151de5ba618bf6fc15e2b5f315245e449d3ccfefdb9ca",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b1_response_anchor.pt": "714e336b8675e1c1518d87842c8430f295ad8959e22449ee842040fba8d8f9d5",
+    "results/milestone2/precision_diagnostic_20261128_761e6b2ea535fa0ea477/b1_response_combined.pt": "e3b6ce31a23e5e752277c6055ced6199b166cf65c76fb31d81d71f27bea260b7"
+  },
+  "model_calls": 0,
+  "decoder_calls": 0,
+  "gpu_allocations": 0,
+  "solver_advances": 0,
+  "holdout_consumed": false,
+  "limitations": [
+    "The computed full gradient is not higher-precision ground truth.",
+    "The direct path omits the denoiser Jacobian; it still uses the saved decoder derivative.",
+    "FP64 is used only for reporting geometry and dot products, not for rerunning the model derivative.",
+    "Direct/model cancellation ratio is geometric, not an additive causal attribution or condition-number proof.",
+    "CPU clone updates may exhibit device-sensitive FP32 reductions; prior full-step GPU recovery is checked explicitly, while new direct/smaller steps still need GPU comparison.",
+    "First-order dot products are predictions with computed gradients; they are not observed losses or action-quality measurements.",
+    "Requested strengths do not guarantee identical realized movement across modes after BF16 rounding/backoff.",
+    "No final-video or action ranking is established."
+  ]
+}

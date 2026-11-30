@@ -1,0 +1,68 @@
+{
+  "status": "passed_display_layout_review",
+  "reviewed_utc": "2026-11-30T11:02:06.515042+00:00",
+  "reviewer": "assistant_visual_inspection",
+  "files": [
+    {
+      "path": "docs/environment/long_rollout_20261130/review/assets/comparison_view1_poster.png",
+      "sha256": "f70b6862bbdb9c2df7f1348b2e7d6464cca4fccfcf4db06a6fbf896b50ca7c87"
+    },
+    {
+      "path": "docs/environment/long_rollout_20261130/review_visual_checks/mosaic_decoded_first.png",
+      "sha256": "dc74ba2e5edba938870659d6b65a3a10366e049180097e0b32228d1a37d09cb2"
+    },
+    {
+      "path": "docs/environment/long_rollout_20261130/review_visual_checks/mosaic_decoded_last.png",
+      "sha256": "6d3205791fe3dc97b32545da85e7dd1e715824fe3176d84b5531ae1839ddb2f9"
+    },
+    {
+      "path": "docs/environment/long_rollout_20261130/review_visual_checks/drift_mean.png",
+      "sha256": "14e7332272fbf6fadf89a420d667edcae5273d0eabf81d9cb4dd4ecd2f069be4"
+    },
+    {
+      "path": "docs/environment/long_rollout_20261130/review_visual_checks/drift_a.png",
+      "sha256": "974deaa96be128179c8e3ee9c4ab7bfc73ee42491e24861d170a0dabb06ed2f9"
+    },
+    {
+      "path": "docs/environment/long_rollout_20261130/review_visual_checks/drift_b.png",
+      "sha256": "c0e3fbe5397285ec6882bfd577272252340a3e6dccd795e806859dcd69d413db"
+    },
+    {
+      "path": "docs/environment/long_rollout_20261130/review/assets/initial_mask_view1.png",
+      "sha256": "a28b9858268556a1edc709a023a2f796758ea5905265f511353884c3a7b31776"
+    },
+    {
+      "path": "docs/environment/long_rollout_20261130/review/assets/recorded/view1_24.png",
+      "sha256": "4f30476f43312228e0f76c132e68d7864f52cc49b3c02541b1db64922bf87eab"
+    },
+    {
+      "path": "docs/environment/long_rollout_20261130/review/assets/crops/M0_a_24.png",
+      "sha256": "b8a8f8d934de4477c1ed700f7cbcaf6361f8e262d0ecae9d2f432c3b8e5e3591"
+    },
+    {
+      "path": "docs/environment/long_rollout_20261130/review/assets/crops/B_anchor_a_24.png",
+      "sha256": "d5dcc2368674dcf0148f9f087d93e462228f1777b3822b3c95507de6f926e2ea"
+    },
+    {
+      "path": "docs/environment/long_rollout_20261130/review/assets/crops/M2_a_24.png",
+      "sha256": "60d93381c88e50220005d29aff807910575c37484034f7426da634ff093a6f8a"
+    }
+  ],
+  "observations": [
+    "Mosaic first and last decoded frames have readable method/branch/time labels, six complete unresized tiles, and unclipped footer text.",
+    "Both rows are explicitly labeled predictions; the separate factual reference is not mixed into the mosaic.",
+    "All three drift plots have readable axes/legend and preserve the common vertical scale, six-chunk timing and separate dashed recorded-replay context.",
+    "Plot rasters use the exact pinned Matplotlib function and coordinates from packaged metrics; original SVGs were parsed and left unchanged.",
+    "Initial/crop mask outlines and recorded endpoint are visible; crop files retain native pixel scale."
+  ],
+  "scope_limits": [
+    "This checks display construction and readability, not action correctness or a method ranking.",
+    "Only the listed stills and plots were visually inspected; this is not a human video review.",
+    "No installed browser engine was available; actual browser layout/playback remains untested. Thirteen synthetic control checks and all local-link checks passed."
+  ],
+  "package_unchanged_after_visual_review": true,
+  "model_calls": 0,
+  "gpu_calls": 0,
+  "archive_sha256": "74ce9c0f1c72287bc8e751bbd3f92cacbb5e29f4bd38e043092ff4c3b0071aa5",
+  "comparison_sha256": "1799c60083dab83c7d72549a01478d258258a226d27252de930b79253bf69445"
+}
