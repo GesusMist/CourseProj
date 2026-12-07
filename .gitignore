@@ -27,3 +27,6 @@ artifacts/*.tar.gz
 /reports/milestone2/case_atlas/
 /reports/milestone2/build/*.png
 /reports/milestone2/build/*.jpg
+
+# Final report intermediate TeX files and page previews
+reports/final_20261206/build/

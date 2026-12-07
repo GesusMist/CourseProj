@@ -1,0 +1,52 @@
+{
+  "client_date": "2026-12-06",
+  "kind": "assistant scientific and page-by-page visual review",
+  "pdf_sha256": "065c8672262ec93e4d5f39bea03e1754f7d681e955b6aa89d64243d0a5785dc9",
+  "pages": 10,
+  "status": "passed",
+  "human_review": "unreviewed",
+  "numeric_review": {
+    "percentage_macros_checked": 21,
+    "tables_and_unit_directions": "matched independently locked data",
+    "independent_bridge_checks": 3784,
+    "existing_analysis_checks": 641
+  },
+  "build_review": {
+    "unresolved_citations": false,
+    "overfull_boxes": false,
+    "style_identity": "official unmodified CVPR files verified"
+  },
+  "visual_review": {
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "result": "No clipping, overlapping text, missing glyphs, or illegible tables/figures found; appendix consolidated and bridge-caption scope corrected.",
+    "reviewers": "root and delegated assistant; no human rating"
+  },
+  "rendered_page_sha256": {
+    "page-01.png": "fd96002027fdce8127265f6547ca77d2b10d426200bf8bda8ec0185d8c98b40d",
+    "page-02.png": "0bdc7046de650f048ac3ef6f4071ed297e7fb79495bc2aa97aad38d02d2666fc",
+    "page-03.png": "13917f078ea9d419d5986c707f36a791c3b7234ad9ae2d8008fb582a29c52185",
+    "page-04.png": "ae412685394c085a410a32f105435d8998b97bd15ba547f9b86de51e979b144f",
+    "page-05.png": "b9d4a0d825318285cadca87472f234defd132f72b5d24b2f22a3856da28096d5",
+    "page-06.png": "8767242727159f21f7d33b51917a042f55a3201c44c7b643562649ef84e12a59",
+    "page-07.png": "99e354f18b20974c8f4a5e0328e74f3b791f372ea28cadac7641bc70e0903b6e",
+    "page-08.png": "6823ccc836cf5c116f7f84943fffeddb10cad57c7a28bf5f05e3f1e9ae98d9f7",
+    "page-09.png": "d9a302acd89c25b6646a002365b4410fcb3271bfc79c6e89f6aaf607c21b24bf",
+    "page-10.png": "d49558abb0ed89318c5d930de942399b927352f6dd7bebb06c677859482c74fd"
+  },
+  "remaining_author_work": [
+    "Review scientific wording and full report",
+    "Confirm course AI-use and submission requirements",
+    "Approve and submit the coursework"
+  ]
+}

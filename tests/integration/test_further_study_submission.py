@@ -20,7 +20,7 @@ class FurtherStudySubmission(unittest.TestCase):
         self.addCleanup(self.fixture.doCleanups)
         self.root = self.fixture.root
         (self.root / "configs/local.yaml").write_text("account: 654321\nphase2_gpu_hours_cap: 14.0\n")
-        for name in ("precision_diagnostic", "strict_pilot", "gradient_modes", "long_rollout", "user_background"):
+        for name in ("precision_diagnostic", "strict_pilot", "gradient_modes", "long_rollout", "user_background", "user_mask_long_video", "final_mask_bridge"):
             (self.root / ("slurm/" + name + ".sbatch")).write_text("# synthetic fixture\n")
         self.fixture.config.update(budget_policy="precision_additivity_20261128",
             numerical_mode="strict_deterministic", gpu_walltime_hours=.5,
@@ -76,6 +76,70 @@ class FurtherStudySubmission(unittest.TestCase):
         attempts = self.root / "manifests/submission_attempts"
         (attempts / "unresolved.json").write_text('{"reserved_gpu_hours":0.5,"status":"ambiguous"}')
         with self.assertRaisesRegex(ValueError, "Unresolved Slurm"):
+            self.invoke(submit=True)
+
+    def test_requested_long_video_policy_one_hour_without_relaxing_old_limits(self):
+        self.fixture.config.update(budget_policy="user_mask_long_video_20261130",
+                                   gpu_walltime_hours=1.0, phase2_gpu_hours_cap=15.0)
+        (self.root / "configs/local.yaml").write_text("account: 654321\nphase2_gpu_hours_cap: 15.0\n")
+        for p in (self.root / "manifests/jobs").glob("*.json"):
+            p.unlink()
+        (self.root / "manifests/jobs/prior.json").write_text(json.dumps({"reserved_gpu_hours":14.0}))
+        self.fixture.write_config()
+        call = self.invoke(submit=True)
+        self.assertIn("--time=01:00:00", call.args[0])
+        preflight=json.loads((self.root / self.fixture.config["submission_preflight_path"]).read_text())
+        self.assertEqual(preflight["maximum_requested_su"],135.0)
+        self.assertEqual(preflight["reserved_gpu_hours_before"],14.0)
+        self.assertEqual(preflight["cap_gpu_hours"],15.0)
+        for update in ({"gpu_walltime_hours":1.01}, {"phase2_gpu_hours_cap":15.01},
+                       {"gpu_walltime_hours":float("inf")}, {"numerical_mode":"historical_defaults"},
+                       {"budget_policy":"user_background_20261130"}):
+            with self.subTest(update=update):
+                with self.assertRaises(ValueError):
+                    submission.execution_policy(dict(self.fixture.config, **update))
+
+    def test_requested_long_video_policy_still_obeys_local_cap(self):
+        self.fixture.config.update(budget_policy="user_mask_long_video_20261130",
+                                   gpu_walltime_hours=1.0, phase2_gpu_hours_cap=15.0)
+        for p in (self.root / "manifests/jobs").glob("*.json"):
+            p.unlink()
+        (self.root / "manifests/jobs/prior.json").write_text(json.dumps({"reserved_gpu_hours":14.0}))
+        self.fixture.write_config()
+        with self.assertRaisesRegex(ValueError,"reservation cap"):
+            self.invoke(submit=True)
+
+    def test_final_mask_bridge_is_bounded_to_one_half_hour(self):
+        self.fixture.config.update(budget_policy="final_mask_bridge_20261206",
+                                   gpu_walltime_hours=.5, phase2_gpu_hours_cap=15.5)
+        (self.root / "configs/local.yaml").write_text("account: 654321\nphase2_gpu_hours_cap: 15.5\n")
+        for path in (self.root / "manifests/jobs").glob("*.json"):
+            path.unlink()
+        (self.root / "manifests/jobs/prior.json").write_text(json.dumps({"reserved_gpu_hours":15.0}))
+        self.fixture.write_config()
+        call = self.invoke(submit=True)
+        self.assertIn("slurm/final_mask_bridge.sbatch", call.args[0])
+        self.assertIn("--time=00:30:00", call.args[0])
+        record = json.loads((self.root / self.fixture.config["submission_preflight_path"]).read_text())
+        self.assertEqual(record["maximum_requested_su"], 67.5)
+        self.assertEqual(record["reserved_gpu_hours_before"], 15.0)
+        self.assertEqual(record["cap_gpu_hours"], 15.5)
+        for update in ({"gpu_walltime_hours":.51}, {"phase2_gpu_hours_cap":15.51},
+                       {"budget_policy":"user_mask_long_video_20261130"},
+                       {"budget_policy":"user_background_20261130"}):
+            with self.subTest(update=update):
+                with self.assertRaises(ValueError):
+                    submission.execution_policy(dict(self.fixture.config, **update))
+
+    def test_final_mask_bridge_still_requires_local_budget_capacity(self):
+        self.fixture.config.update(budget_policy="final_mask_bridge_20261206",
+                                   gpu_walltime_hours=.5, phase2_gpu_hours_cap=15.5)
+        (self.root / "configs/local.yaml").write_text("account: 654321\nphase2_gpu_hours_cap: 15.0\n")
+        for path in (self.root / "manifests/jobs").glob("*.json"):
+            path.unlink()
+        (self.root / "manifests/jobs/prior.json").write_text(json.dumps({"reserved_gpu_hours":15.0}))
+        self.fixture.write_config()
+        with self.assertRaisesRegex(ValueError, "reservation cap"):
             self.invoke(submit=True)
 
     def test_invalid_local_cap_fails_closed(self):

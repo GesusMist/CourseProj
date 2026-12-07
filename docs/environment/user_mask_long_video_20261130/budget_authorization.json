@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-11-30T21:00:39.422579+00:00",
+  "user_request": "no I need the 5 seconds version. also do for 199 view1.",
+  "prior_authorization": "we have enough budget: about 9000 Sus, so continue.",
+  "interpretation": "Genuine five-second model predictions for18599/start14 and199/start6, four methods, user masks; no slower playback/repetition.",
+  "active_phase": 2,
+  "split": "dev",
+  "case_ids": [
+    "official_18599_start14",
+    "official_199_start6"
+  ],
+  "seed": 0,
+  "methods": [
+    "M0",
+    "B_anchor",
+    "M2_full",
+    "M2_quarter"
+  ],
+  "chunks": 6,
+  "main_chunk_pairs": 48,
+  "active_zero_control_pairs": 2,
+  "gpu_count": 1,
+  "gpu_type": "a100",
+  "walltime_hours": 1.0,
+  "conservative_reserved_before": 13.999999999999998,
+  "new_cumulative_cap_hours": 15.0,
+  "maximum_requested_su_at_live_rate": 135.0,
+  "live_rate_su_per_hour": 135.0,
+  "live_account_balance_su": 9103.58,
+  "scope_of_cap_change": "New allowlisted policy only; historical half-hour/fourteen-hour policy limits stay unchanged. Existing reservations are not reclaimed.",
+  "holdout_consumed": false,
+  "no_new_training": true,
+  "status": "authorized_by_existing_budget_and_current_request_not_yet_submitted"
+}

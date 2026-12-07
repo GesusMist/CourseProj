@@ -1,0 +1,14 @@
+test_199_old_backend_comparison_is_explicitly_diagnostic (test_user_mask_long_video.UserMaskLongVideoContracts.test_199_old_backend_comparison_is_explicitly_diagnostic) ... ok
+test_active_zero_preserves_exact_records_and_legitimate_skips (test_user_mask_long_video.UserMaskLongVideoContracts.test_active_zero_preserves_exact_records_and_legitimate_skips) ... ok
+test_both_cases_total_actual_forward_and_vjp_counts (test_user_mask_long_video.UserMaskLongVideoContracts.test_both_cases_total_actual_forward_and_vjp_counts) ... ok
+test_changed_scope_numerics_or_unbounded_resources_rejected (test_user_mask_long_video.UserMaskLongVideoContracts.test_changed_scope_numerics_or_unbounded_resources_rejected) ... ok
+test_first_chunk_and_third_chunk_gates (test_user_mask_long_video.UserMaskLongVideoContracts.test_first_chunk_and_third_chunk_gates) ... ok
+test_fixed_two_case_horizon_methods_and_budget (test_user_mask_long_video.UserMaskLongVideoContracts.test_fixed_two_case_horizon_methods_and_budget) ... ok
+test_native_comparison_enforces_shape_dtype_and_values (test_user_mask_long_video.UserMaskLongVideoContracts.test_native_comparison_enforces_shape_dtype_and_values) ... ok
+test_source_paths_stay_within_project (test_user_mask_long_video.UserMaskLongVideoContracts.test_source_paths_stay_within_project) ... ok
+test_zero_control_rejects_degenerate_or_shared_history_scope (test_user_mask_long_video.UserMaskLongVideoContracts.test_zero_control_rejects_degenerate_or_shared_history_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.160s
+
+OK

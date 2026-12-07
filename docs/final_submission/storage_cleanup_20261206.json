@@ -1,0 +1,2621 @@
+{
+  "before": [
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1047,
+      "device": 1001377972,
+      "inode": 414346032277622384,
+      "kind": "file",
+      "mtime_ns": 1796073659000000000,
+      "mtime_utc": "2026-11-30T21:20:59Z",
+      "path": "/home/shig/.copilot/logs/process-1795686100764-2711911.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1047,
+      "device": 1001377972,
+      "inode": 414346032344740266,
+      "kind": "file",
+      "mtime_ns": 1796074515000000000,
+      "mtime_utc": "2026-11-30T21:35:15Z",
+      "path": "/home/shig/.copilot/logs/process-1796073505042-879432.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1042,
+      "device": 1001377972,
+      "inode": 414346032277723983,
+      "kind": "file",
+      "mtime_ns": 1796076368000000000,
+      "mtime_utc": "2026-11-30T22:06:08Z",
+      "path": "/home/shig/.copilot/logs/process-1796075488715-72810.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1047,
+      "device": 1001377972,
+      "inode": 414346032344770082,
+      "kind": "file",
+      "mtime_ns": 1796166328000000000,
+      "mtime_utc": "2026-12-01T23:05:28Z",
+      "path": "/home/shig/.copilot/logs/process-1796165533431-2253354.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1041,
+      "device": 1001377972,
+      "inode": 414346032344770094,
+      "kind": "file",
+      "mtime_ns": 1796169970000000000,
+      "mtime_utc": "2026-12-02T00:06:10Z",
+      "path": "/home/shig/.copilot/logs/process-1796166524930-2271233.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1047,
+      "device": 1001377972,
+      "inode": 414346032277728433,
+      "kind": "file",
+      "mtime_ns": 1796370550000000000,
+      "mtime_utc": "2026-12-04T07:49:10Z",
+      "path": "/home/shig/.copilot/logs/process-1796193793341-3040156.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 862,
+      "device": 1001377972,
+      "inode": 414346032344780672,
+      "kind": "file",
+      "mtime_ns": 1796419817000000000,
+      "mtime_utc": "2026-12-04T21:30:17Z",
+      "path": "/home/shig/.copilot/logs/process-1796370310233-3699741.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 862,
+      "device": 1001377972,
+      "inode": 414346042713086829,
+      "kind": "file",
+      "mtime_ns": 1796423503000000000,
+      "mtime_utc": "2026-12-04T22:31:43Z",
+      "path": "/home/shig/.copilot/logs/process-1796421702013-107347.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 414346035733797580,
+      "kind": "directory",
+      "mtime_ns": 1796165503000000000,
+      "mtime_utc": "2026-12-01T22:51:43Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346035733797585,
+      "kind": "file",
+      "mtime_ns": 1796165503000000000,
+      "mtime_utc": "2026-12-01T22:51:43Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124/agentHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4920,
+      "device": 1001377972,
+      "inode": 414346035733797584,
+      "kind": "file",
+      "mtime_ns": 1796166324000000000,
+      "mtime_utc": "2026-12-01T23:05:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124/agenthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 414346035733797583,
+      "kind": "file",
+      "mtime_ns": 1796165490000000000,
+      "mtime_utc": "2026-12-01T22:51:30Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346035733797582,
+      "kind": "file",
+      "mtime_ns": 1796165490000000000,
+      "mtime_utc": "2026-12-01T22:51:30Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 405,
+      "device": 1001377972,
+      "inode": 414346035733797581,
+      "kind": "file",
+      "mtime_ns": 1796166321000000000,
+      "mtime_utc": "2026-12-01T23:05:21Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674179,
+      "kind": "directory",
+      "mtime_ns": 1796166499000000000,
+      "mtime_utc": "2026-12-01T23:08:19Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674186,
+      "kind": "directory",
+      "mtime_ns": 1796166519000000000,
+      "mtime_utc": "2026-12-01T23:08:39Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674197,
+      "kind": "directory",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/GitHub.copilot-chat"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4728,
+      "device": 1001377972,
+      "inode": 144132113820674202,
+      "kind": "file",
+      "mtime_ns": 1796166531000000000,
+      "mtime_utc": "2026-12-01T23:08:51Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/GitHub.copilot-chat/GitHub Copilot Chat.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674207,
+      "kind": "directory",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/GitHub.vscode-pull-request-github"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 15328,
+      "device": 1001377972,
+      "inode": 144132113820674209,
+      "kind": "file",
+      "mtime_ns": 1796172245000000000,
+      "mtime_utc": "2026-12-02T00:44:05Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/GitHub.vscode-pull-request-github/GitHub Pull Request.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674190,
+      "kind": "directory",
+      "mtime_ns": 1796166504000000000,
+      "mtime_utc": "2026-12-01T23:08:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/openai.chatgpt"
+    },
+    {
+      "allocated_bytes": 36864,
+      "bytes": 30860,
+      "device": 1001377972,
+      "inode": 144132113820674192,
+      "kind": "file",
+      "mtime_ns": 1796172245000000000,
+      "mtime_utc": "2026-12-02T00:44:05Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/openai.chatgpt/Codex.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674217,
+      "kind": "directory",
+      "mtime_ns": 1796166519000000000,
+      "mtime_utc": "2026-12-01T23:08:39Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/output_logging_20261201T170819"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132113820674218,
+      "kind": "file",
+      "mtime_ns": 1796166519000000000,
+      "mtime_utc": "2026-12-01T23:08:39Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/output_logging_20261201T170819/1-GitHub Copilot Log (Code References).log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132113820674188,
+      "kind": "file",
+      "mtime_ns": 1796166499000000000,
+      "mtime_utc": "2026-12-01T23:08:19Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/remoteExtHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 65536,
+      "bytes": 63742,
+      "device": 1001377972,
+      "inode": 144132113820674189,
+      "kind": "file",
+      "mtime_ns": 1796172754000000000,
+      "mtime_utc": "2026-12-02T00:52:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/remoteexthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674198,
+      "kind": "directory",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.git"
+    },
+    {
+      "allocated_bytes": 53248,
+      "bytes": 46665,
+      "device": 1001377972,
+      "inode": 144132113820674203,
+      "kind": "file",
+      "mtime_ns": 1796172682000000000,
+      "mtime_utc": "2026-12-02T00:51:22Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.git/Git.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674200,
+      "kind": "directory",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 47,
+      "device": 1001377972,
+      "inode": 144132113820674205,
+      "kind": "file",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.github/GitHub.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674199,
+      "kind": "directory",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.json-language-features"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132113820674204,
+      "kind": "file",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.json-language-features/JSON Language Server.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 144132113820674182,
+      "kind": "file",
+      "mtime_ns": 1796166492000000000,
+      "mtime_utc": "2026-12-01T23:08:12Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 2000,
+      "device": 1001377972,
+      "inode": 144132113820674185,
+      "kind": "file",
+      "mtime_ns": 1796166495000000000,
+      "mtime_utc": "2026-12-01T23:08:15Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/ptyhost.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132113820674181,
+      "kind": "file",
+      "mtime_ns": 1796166492000000000,
+      "mtime_utc": "2026-12-01T23:08:12Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 24876,
+      "device": 1001377972,
+      "inode": 144132113820674180,
+      "kind": "file",
+      "mtime_ns": 1796173098000000000,
+      "mtime_utc": "2026-12-02T00:58:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 414346035733797655,
+      "kind": "directory",
+      "mtime_ns": 1796166515000000000,
+      "mtime_utc": "2026-12-01T23:08:35Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346035733797666,
+      "kind": "file",
+      "mtime_ns": 1796166515000000000,
+      "mtime_utc": "2026-12-01T23:08:35Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823/agentHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4801,
+      "device": 1001377972,
+      "inode": 414346035733797664,
+      "kind": "file",
+      "mtime_ns": 1796169966000000000,
+      "mtime_utc": "2026-12-02T00:06:06Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823/agenthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 414346035733797657,
+      "kind": "file",
+      "mtime_ns": 1796166507000000000,
+      "mtime_utc": "2026-12-01T23:08:27Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346035733797658,
+      "kind": "file",
+      "mtime_ns": 1796166507000000000,
+      "mtime_utc": "2026-12-01T23:08:27Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 669,
+      "device": 1001377972,
+      "inode": 414346035733797656,
+      "kind": "file",
+      "mtime_ns": 1796169965000000000,
+      "mtime_utc": "2026-12-02T00:06:05Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196296607,
+      "kind": "directory",
+      "mtime_ns": 1796193748000000000,
+      "mtime_utc": "2026-12-02T06:42:28Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196296671,
+      "kind": "directory",
+      "mtime_ns": 1796193766000000000,
+      "mtime_utc": "2026-12-02T06:42:46Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196297223,
+      "kind": "directory",
+      "mtime_ns": 1796193754000000000,
+      "mtime_utc": "2026-12-02T06:42:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/GitHub.copilot-chat"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4838,
+      "device": 1001377972,
+      "inode": 144132115196297294,
+      "kind": "file",
+      "mtime_ns": 1796193784000000000,
+      "mtime_utc": "2026-12-02T06:43:04Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/GitHub.copilot-chat/GitHub Copilot Chat.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196299767,
+      "kind": "directory",
+      "mtime_ns": 1796193765000000000,
+      "mtime_utc": "2026-12-02T06:42:45Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/GitHub.vscode-pull-request-github"
+    },
+    {
+      "allocated_bytes": 233472,
+      "bytes": 226619,
+      "device": 1001377972,
+      "inode": 144132115196299769,
+      "kind": "file",
+      "mtime_ns": 1796368784000000000,
+      "mtime_utc": "2026-12-04T07:19:44Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/GitHub.vscode-pull-request-github/GitHub Pull Request.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196297163,
+      "kind": "directory",
+      "mtime_ns": 1796193753000000000,
+      "mtime_utc": "2026-12-02T06:42:33Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/openai.chatgpt"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4262,
+      "device": 1001377972,
+      "inode": 144132115196297224,
+      "kind": "file",
+      "mtime_ns": 1796370000000000000,
+      "mtime_utc": "2026-12-04T07:40:00Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/openai.chatgpt/Codex.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196300034,
+      "kind": "directory",
+      "mtime_ns": 1796193766000000000,
+      "mtime_utc": "2026-12-02T06:42:46Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/output_logging_20261202T004228"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196300035,
+      "kind": "file",
+      "mtime_ns": 1796193766000000000,
+      "mtime_utc": "2026-12-02T06:42:46Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/output_logging_20261202T004228/1-GitHub Copilot Log (Code References).log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196296674,
+      "kind": "file",
+      "mtime_ns": 1796193748000000000,
+      "mtime_utc": "2026-12-02T06:42:28Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/remoteExtHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 221184,
+      "bytes": 219106,
+      "device": 1001377972,
+      "inode": 144132115196296673,
+      "kind": "file",
+      "mtime_ns": 1796370243000000000,
+      "mtime_utc": "2026-12-04T07:44:03Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/remoteexthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196297296,
+      "kind": "directory",
+      "mtime_ns": 1796193754000000000,
+      "mtime_utc": "2026-12-02T06:42:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/vscode.git"
+    },
+    {
+      "allocated_bytes": 1835008,
+      "bytes": 1828714,
+      "device": 1001377972,
+      "inode": 144132115196297298,
+      "kind": "file",
+      "mtime_ns": 1796370136000000000,
+      "mtime_utc": "2026-12-04T07:42:16Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/vscode.git/Git.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196297295,
+      "kind": "directory",
+      "mtime_ns": 1796193754000000000,
+      "mtime_utc": "2026-12-02T06:42:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/vscode.github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 47,
+      "device": 1001377972,
+      "inode": 144132115196297297,
+      "kind": "file",
+      "mtime_ns": 1796193754000000000,
+      "mtime_utc": "2026-12-02T06:42:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/vscode.github/GitHub.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 175,
+      "device": 1001377972,
+      "inode": 144132115196296610,
+      "kind": "file",
+      "mtime_ns": 1796370243000000000,
+      "mtime_utc": "2026-12-04T07:44:03Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 2000,
+      "device": 1001377972,
+      "inode": 144132115196296611,
+      "kind": "file",
+      "mtime_ns": 1796193742000000000,
+      "mtime_utc": "2026-12-02T06:42:22Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/ptyhost.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196296609,
+      "kind": "file",
+      "mtime_ns": 1796193739000000000,
+      "mtime_utc": "2026-12-02T06:42:19Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 1896448,
+      "bytes": 1892754,
+      "device": 1001377972,
+      "inode": 144132115196296608,
+      "kind": "file",
+      "mtime_ns": 1796370544000000000,
+      "mtime_utc": "2026-12-04T07:49:04Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 414346036321036903,
+      "kind": "directory",
+      "mtime_ns": 1796193777000000000,
+      "mtime_utc": "2026-12-02T06:42:57Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346036321036908,
+      "kind": "file",
+      "mtime_ns": 1796193777000000000,
+      "mtime_utc": "2026-12-02T06:42:57Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244/agentHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4921,
+      "device": 1001377972,
+      "inode": 414346036321036907,
+      "kind": "file",
+      "mtime_ns": 1796370547000000000,
+      "mtime_utc": "2026-12-04T07:49:07Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244/agenthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 414346036321036906,
+      "kind": "file",
+      "mtime_ns": 1796193769000000000,
+      "mtime_utc": "2026-12-02T06:42:49Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346036321036905,
+      "kind": "file",
+      "mtime_ns": 1796193769000000000,
+      "mtime_utc": "2026-12-02T06:42:49Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1573,
+      "device": 1001377972,
+      "inode": 414346036321036904,
+      "kind": "file",
+      "mtime_ns": 1796370545000000000,
+      "mtime_utc": "2026-12-04T07:49:05Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 414346041286991488,
+      "kind": "directory",
+      "mtime_ns": 1796370309000000000,
+      "mtime_utc": "2026-12-04T07:45:09Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952473,
+      "kind": "directory",
+      "mtime_ns": 1796372058000000000,
+      "mtime_utc": "2026-12-04T08:14:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952571,
+      "kind": "directory",
+      "mtime_ns": 1796370323000000000,
+      "mtime_utc": "2026-12-04T07:45:23Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/GitHub.copilot-chat"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4728,
+      "device": 1001377972,
+      "inode": 144132116202952672,
+      "kind": "file",
+      "mtime_ns": 1796370330000000000,
+      "mtime_utc": "2026-12-04T07:45:30Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/GitHub.copilot-chat/GitHub Copilot Chat.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952679,
+      "kind": "directory",
+      "mtime_ns": 1796370324000000000,
+      "mtime_utc": "2026-12-04T07:45:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/GitHub.vscode-pull-request-github"
+    },
+    {
+      "allocated_bytes": 49152,
+      "bytes": 41305,
+      "device": 1001377972,
+      "inode": 144132116202952680,
+      "kind": "file",
+      "mtime_ns": 1796429598000000000,
+      "mtime_utc": "2026-12-05T00:13:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/GitHub.vscode-pull-request-github/GitHub Pull Request.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952569,
+      "kind": "directory",
+      "mtime_ns": 1796370312000000000,
+      "mtime_utc": "2026-12-04T07:45:12Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/openai.chatgpt"
+    },
+    {
+      "allocated_bytes": 81920,
+      "bytes": 73972,
+      "device": 1001377972,
+      "inode": 144132116202952570,
+      "kind": "file",
+      "mtime_ns": 1796429090000000000,
+      "mtime_utc": "2026-12-05T00:04:50Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/openai.chatgpt/Codex.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952682,
+      "kind": "directory",
+      "mtime_ns": 1796370326000000000,
+      "mtime_utc": "2026-12-04T07:45:26Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/output_logging_20261204T014509"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132116202952683,
+      "kind": "file",
+      "mtime_ns": 1796370326000000000,
+      "mtime_utc": "2026-12-04T07:45:26Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/output_logging_20261204T014509/1-GitHub Copilot Log (Code References).log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132116202952476,
+      "kind": "file",
+      "mtime_ns": 1796370309000000000,
+      "mtime_utc": "2026-12-04T07:45:09Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/remoteExtHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 536576,
+      "bytes": 531676,
+      "device": 1001377972,
+      "inode": 144132116202952474,
+      "kind": "file",
+      "mtime_ns": 1796430394000000000,
+      "mtime_utc": "2026-12-05T00:26:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/remoteexthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952671,
+      "kind": "directory",
+      "mtime_ns": 1796370324000000000,
+      "mtime_utc": "2026-12-04T07:45:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.git"
+    },
+    {
+      "allocated_bytes": 335872,
+      "bytes": 331720,
+      "device": 1001377972,
+      "inode": 144132116202952676,
+      "kind": "file",
+      "mtime_ns": 1796430336000000000,
+      "mtime_utc": "2026-12-05T00:25:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.git/Git.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952670,
+      "kind": "directory",
+      "mtime_ns": 1796370324000000000,
+      "mtime_utc": "2026-12-04T07:45:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 47,
+      "device": 1001377972,
+      "inode": 144132116202952675,
+      "kind": "file",
+      "mtime_ns": 1796370324000000000,
+      "mtime_utc": "2026-12-04T07:45:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.github/GitHub.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952701,
+      "kind": "directory",
+      "mtime_ns": 1796372058000000000,
+      "mtime_utc": "2026-12-04T08:14:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.json-language-features"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132116202952702,
+      "kind": "file",
+      "mtime_ns": 1796372058000000000,
+      "mtime_utc": "2026-12-04T08:14:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.json-language-features/JSON Language Server.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 175,
+      "device": 1001377972,
+      "inode": 414346041286991491,
+      "kind": "file",
+      "mtime_ns": 1796430391000000000,
+      "mtime_utc": "2026-12-05T00:26:31Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 2000,
+      "device": 1001377972,
+      "inode": 414346041286991494,
+      "kind": "file",
+      "mtime_ns": 1796370309000000000,
+      "mtime_utc": "2026-12-04T07:45:09Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/ptyhost.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346041286991490,
+      "kind": "file",
+      "mtime_ns": 1796370303000000000,
+      "mtime_utc": "2026-12-04T07:45:03Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 73728,
+      "bytes": 68193,
+      "device": 1001377972,
+      "inode": 414346041286991489,
+      "kind": "file",
+      "mtime_ns": 1796430695000000000,
+      "mtime_utc": "2026-12-05T00:31:35Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952465,
+      "kind": "directory",
+      "mtime_ns": 1796370306000000000,
+      "mtime_utc": "2026-12-04T07:45:06Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132116202952472,
+      "kind": "file",
+      "mtime_ns": 1796370306000000000,
+      "mtime_utc": "2026-12-04T07:45:06Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504/agentHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 12288,
+      "bytes": 11479,
+      "device": 1001377972,
+      "inode": 144132116202952470,
+      "kind": "file",
+      "mtime_ns": 1796419845000000000,
+      "mtime_utc": "2026-12-04T21:30:45Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504/agenthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 144132116202952467,
+      "kind": "file",
+      "mtime_ns": 1796370304000000000,
+      "mtime_utc": "2026-12-04T07:45:04Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132116202952468,
+      "kind": "file",
+      "mtime_ns": 1796370304000000000,
+      "mtime_utc": "2026-12-04T07:45:04Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1600,
+      "device": 1001377972,
+      "inode": 144132116202952466,
+      "kind": "file",
+      "mtime_ns": 1796419843000000000,
+      "mtime_utc": "2026-12-04T21:30:43Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385680,
+      "kind": "directory",
+      "mtime_ns": 1796421707000000000,
+      "mtime_utc": "2026-12-04T22:01:47Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385708,
+      "kind": "directory",
+      "mtime_ns": 1796421722000000000,
+      "mtime_utc": "2026-12-04T22:02:02Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385712,
+      "kind": "directory",
+      "mtime_ns": 1796421712000000000,
+      "mtime_utc": "2026-12-04T22:01:52Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/GitHub.copilot-chat"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 5428,
+      "device": 1001377972,
+      "inode": 144132115196385715,
+      "kind": "file",
+      "mtime_ns": 1796422240000000000,
+      "mtime_utc": "2026-12-04T22:10:40Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/GitHub.copilot-chat/GitHub Copilot Chat.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385725,
+      "kind": "directory",
+      "mtime_ns": 1796421720000000000,
+      "mtime_utc": "2026-12-04T22:02:00Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/GitHub.vscode-pull-request-github"
+    },
+    {
+      "allocated_bytes": 12288,
+      "bytes": 9684,
+      "device": 1001377972,
+      "inode": 144132115196385727,
+      "kind": "file",
+      "mtime_ns": 1796422623000000000,
+      "mtime_utc": "2026-12-04T22:17:03Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/GitHub.vscode-pull-request-github/GitHub Pull Request.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385711,
+      "kind": "directory",
+      "mtime_ns": 1796421711000000000,
+      "mtime_utc": "2026-12-04T22:01:51Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/openai.chatgpt"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 366,
+      "device": 1001377972,
+      "inode": 144132115196385713,
+      "kind": "file",
+      "mtime_ns": 1796424157000000000,
+      "mtime_utc": "2026-12-04T22:42:37Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/openai.chatgpt/Codex.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385729,
+      "kind": "directory",
+      "mtime_ns": 1796421722000000000,
+      "mtime_utc": "2026-12-04T22:02:02Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/output_logging_20261204T160147"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196385730,
+      "kind": "file",
+      "mtime_ns": 1796421722000000000,
+      "mtime_utc": "2026-12-04T22:02:02Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/output_logging_20261204T160147/1-GitHub Copilot Log (Code References).log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196385710,
+      "kind": "file",
+      "mtime_ns": 1796421707000000000,
+      "mtime_utc": "2026-12-04T22:01:47Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/remoteExtHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 253952,
+      "bytes": 250031,
+      "device": 1001377972,
+      "inode": 144132115196385709,
+      "kind": "file",
+      "mtime_ns": 1796435169000000000,
+      "mtime_utc": "2026-12-05T01:46:09Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/remoteexthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385714,
+      "kind": "directory",
+      "mtime_ns": 1796421712000000000,
+      "mtime_utc": "2026-12-04T22:01:52Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/vscode.git"
+    },
+    {
+      "allocated_bytes": 28672,
+      "bytes": 25034,
+      "device": 1001377972,
+      "inode": 144132115196385717,
+      "kind": "file",
+      "mtime_ns": 1796422242000000000,
+      "mtime_utc": "2026-12-04T22:10:42Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/vscode.git/Git.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385716,
+      "kind": "directory",
+      "mtime_ns": 1796421712000000000,
+      "mtime_utc": "2026-12-04T22:01:52Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/vscode.github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 47,
+      "device": 1001377972,
+      "inode": 144132115196385718,
+      "kind": "file",
+      "mtime_ns": 1796421712000000000,
+      "mtime_utc": "2026-12-04T22:01:52Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/vscode.github/GitHub.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 175,
+      "device": 1001377972,
+      "inode": 144132115196385683,
+      "kind": "file",
+      "mtime_ns": 1796435195000000000,
+      "mtime_utc": "2026-12-05T01:46:35Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 2000,
+      "device": 1001377972,
+      "inode": 144132115196385684,
+      "kind": "file",
+      "mtime_ns": 1796421681000000000,
+      "mtime_utc": "2026-12-04T22:01:21Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/ptyhost.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196385682,
+      "kind": "file",
+      "mtime_ns": 1796421678000000000,
+      "mtime_utc": "2026-12-04T22:01:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 28672,
+      "bytes": 25531,
+      "device": 1001377972,
+      "inode": 144132115196385681,
+      "kind": "file",
+      "mtime_ns": 1796435470000000000,
+      "mtime_utc": "2026-12-05T01:51:10Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 414346040364320858,
+      "kind": "directory",
+      "mtime_ns": 1796421691000000000,
+      "mtime_utc": "2026-12-04T22:01:31Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346040364320866,
+      "kind": "file",
+      "mtime_ns": 1796421691000000000,
+      "mtime_utc": "2026-12-04T22:01:31Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122/agentHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 7684,
+      "device": 1001377972,
+      "inode": 414346040364320865,
+      "kind": "file",
+      "mtime_ns": 1796423688000000000,
+      "mtime_utc": "2026-12-04T22:34:48Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122/agenthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 414346040364320862,
+      "kind": "file",
+      "mtime_ns": 1796421684000000000,
+      "mtime_utc": "2026-12-04T22:01:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346040364320861,
+      "kind": "file",
+      "mtime_ns": 1796421684000000000,
+      "mtime_utc": "2026-12-04T22:01:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 2475,
+      "device": 1001377972,
+      "inode": 414346040364320859,
+      "kind": "file",
+      "mtime_ns": 1796423686000000000,
+      "mtime_utc": "2026-12-04T22:34:46Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122/remoteagent.log"
+    }
+  ],
+  "completed_utc": "2026-12-07T03:07:45.894594Z",
+  "deleted": [
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1047,
+      "device": 1001377972,
+      "inode": 414346032277622384,
+      "kind": "file",
+      "mtime_ns": 1796073659000000000,
+      "mtime_utc": "2026-11-30T21:20:59Z",
+      "path": "/home/shig/.copilot/logs/process-1795686100764-2711911.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1047,
+      "device": 1001377972,
+      "inode": 414346032344740266,
+      "kind": "file",
+      "mtime_ns": 1796074515000000000,
+      "mtime_utc": "2026-11-30T21:35:15Z",
+      "path": "/home/shig/.copilot/logs/process-1796073505042-879432.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1042,
+      "device": 1001377972,
+      "inode": 414346032277723983,
+      "kind": "file",
+      "mtime_ns": 1796076368000000000,
+      "mtime_utc": "2026-11-30T22:06:08Z",
+      "path": "/home/shig/.copilot/logs/process-1796075488715-72810.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1047,
+      "device": 1001377972,
+      "inode": 414346032344770082,
+      "kind": "file",
+      "mtime_ns": 1796166328000000000,
+      "mtime_utc": "2026-12-01T23:05:28Z",
+      "path": "/home/shig/.copilot/logs/process-1796165533431-2253354.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1041,
+      "device": 1001377972,
+      "inode": 414346032344770094,
+      "kind": "file",
+      "mtime_ns": 1796169970000000000,
+      "mtime_utc": "2026-12-02T00:06:10Z",
+      "path": "/home/shig/.copilot/logs/process-1796166524930-2271233.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1047,
+      "device": 1001377972,
+      "inode": 414346032277728433,
+      "kind": "file",
+      "mtime_ns": 1796370550000000000,
+      "mtime_utc": "2026-12-04T07:49:10Z",
+      "path": "/home/shig/.copilot/logs/process-1796193793341-3040156.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 862,
+      "device": 1001377972,
+      "inode": 414346032344780672,
+      "kind": "file",
+      "mtime_ns": 1796419817000000000,
+      "mtime_utc": "2026-12-04T21:30:17Z",
+      "path": "/home/shig/.copilot/logs/process-1796370310233-3699741.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 862,
+      "device": 1001377972,
+      "inode": 414346042713086829,
+      "kind": "file",
+      "mtime_ns": 1796423503000000000,
+      "mtime_utc": "2026-12-04T22:31:43Z",
+      "path": "/home/shig/.copilot/logs/process-1796421702013-107347.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346035733797585,
+      "kind": "file",
+      "mtime_ns": 1796165503000000000,
+      "mtime_utc": "2026-12-01T22:51:43Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124/agentHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4920,
+      "device": 1001377972,
+      "inode": 414346035733797584,
+      "kind": "file",
+      "mtime_ns": 1796166324000000000,
+      "mtime_utc": "2026-12-01T23:05:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124/agenthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 414346035733797583,
+      "kind": "file",
+      "mtime_ns": 1796165490000000000,
+      "mtime_utc": "2026-12-01T22:51:30Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346035733797582,
+      "kind": "file",
+      "mtime_ns": 1796165490000000000,
+      "mtime_utc": "2026-12-01T22:51:30Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 405,
+      "device": 1001377972,
+      "inode": 414346035733797581,
+      "kind": "file",
+      "mtime_ns": 1796166321000000000,
+      "mtime_utc": "2026-12-01T23:05:21Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4728,
+      "device": 1001377972,
+      "inode": 144132113820674202,
+      "kind": "file",
+      "mtime_ns": 1796166531000000000,
+      "mtime_utc": "2026-12-01T23:08:51Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/GitHub.copilot-chat/GitHub Copilot Chat.log"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 15328,
+      "device": 1001377972,
+      "inode": 144132113820674209,
+      "kind": "file",
+      "mtime_ns": 1796172245000000000,
+      "mtime_utc": "2026-12-02T00:44:05Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/GitHub.vscode-pull-request-github/GitHub Pull Request.log"
+    },
+    {
+      "allocated_bytes": 36864,
+      "bytes": 30860,
+      "device": 1001377972,
+      "inode": 144132113820674192,
+      "kind": "file",
+      "mtime_ns": 1796172245000000000,
+      "mtime_utc": "2026-12-02T00:44:05Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/openai.chatgpt/Codex.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132113820674218,
+      "kind": "file",
+      "mtime_ns": 1796166519000000000,
+      "mtime_utc": "2026-12-01T23:08:39Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/output_logging_20261201T170819/1-GitHub Copilot Log (Code References).log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132113820674188,
+      "kind": "file",
+      "mtime_ns": 1796166499000000000,
+      "mtime_utc": "2026-12-01T23:08:19Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/remoteExtHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 65536,
+      "bytes": 63742,
+      "device": 1001377972,
+      "inode": 144132113820674189,
+      "kind": "file",
+      "mtime_ns": 1796172754000000000,
+      "mtime_utc": "2026-12-02T00:52:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/remoteexthost.log"
+    },
+    {
+      "allocated_bytes": 53248,
+      "bytes": 46665,
+      "device": 1001377972,
+      "inode": 144132113820674203,
+      "kind": "file",
+      "mtime_ns": 1796172682000000000,
+      "mtime_utc": "2026-12-02T00:51:22Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.git/Git.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 47,
+      "device": 1001377972,
+      "inode": 144132113820674205,
+      "kind": "file",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.github/GitHub.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132113820674204,
+      "kind": "file",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.json-language-features/JSON Language Server.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 144132113820674182,
+      "kind": "file",
+      "mtime_ns": 1796166492000000000,
+      "mtime_utc": "2026-12-01T23:08:12Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 2000,
+      "device": 1001377972,
+      "inode": 144132113820674185,
+      "kind": "file",
+      "mtime_ns": 1796166495000000000,
+      "mtime_utc": "2026-12-01T23:08:15Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/ptyhost.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132113820674181,
+      "kind": "file",
+      "mtime_ns": 1796166492000000000,
+      "mtime_utc": "2026-12-01T23:08:12Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 24876,
+      "device": 1001377972,
+      "inode": 144132113820674180,
+      "kind": "file",
+      "mtime_ns": 1796173098000000000,
+      "mtime_utc": "2026-12-02T00:58:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346035733797666,
+      "kind": "file",
+      "mtime_ns": 1796166515000000000,
+      "mtime_utc": "2026-12-01T23:08:35Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823/agentHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4801,
+      "device": 1001377972,
+      "inode": 414346035733797664,
+      "kind": "file",
+      "mtime_ns": 1796169966000000000,
+      "mtime_utc": "2026-12-02T00:06:06Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823/agenthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 414346035733797657,
+      "kind": "file",
+      "mtime_ns": 1796166507000000000,
+      "mtime_utc": "2026-12-01T23:08:27Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346035733797658,
+      "kind": "file",
+      "mtime_ns": 1796166507000000000,
+      "mtime_utc": "2026-12-01T23:08:27Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 669,
+      "device": 1001377972,
+      "inode": 414346035733797656,
+      "kind": "file",
+      "mtime_ns": 1796169965000000000,
+      "mtime_utc": "2026-12-02T00:06:05Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4838,
+      "device": 1001377972,
+      "inode": 144132115196297294,
+      "kind": "file",
+      "mtime_ns": 1796193784000000000,
+      "mtime_utc": "2026-12-02T06:43:04Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/GitHub.copilot-chat/GitHub Copilot Chat.log"
+    },
+    {
+      "allocated_bytes": 233472,
+      "bytes": 226619,
+      "device": 1001377972,
+      "inode": 144132115196299769,
+      "kind": "file",
+      "mtime_ns": 1796368784000000000,
+      "mtime_utc": "2026-12-04T07:19:44Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/GitHub.vscode-pull-request-github/GitHub Pull Request.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4262,
+      "device": 1001377972,
+      "inode": 144132115196297224,
+      "kind": "file",
+      "mtime_ns": 1796370000000000000,
+      "mtime_utc": "2026-12-04T07:40:00Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/openai.chatgpt/Codex.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196300035,
+      "kind": "file",
+      "mtime_ns": 1796193766000000000,
+      "mtime_utc": "2026-12-02T06:42:46Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/output_logging_20261202T004228/1-GitHub Copilot Log (Code References).log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196296674,
+      "kind": "file",
+      "mtime_ns": 1796193748000000000,
+      "mtime_utc": "2026-12-02T06:42:28Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/remoteExtHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 221184,
+      "bytes": 219106,
+      "device": 1001377972,
+      "inode": 144132115196296673,
+      "kind": "file",
+      "mtime_ns": 1796370243000000000,
+      "mtime_utc": "2026-12-04T07:44:03Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/remoteexthost.log"
+    },
+    {
+      "allocated_bytes": 1835008,
+      "bytes": 1828714,
+      "device": 1001377972,
+      "inode": 144132115196297298,
+      "kind": "file",
+      "mtime_ns": 1796370136000000000,
+      "mtime_utc": "2026-12-04T07:42:16Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/vscode.git/Git.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 47,
+      "device": 1001377972,
+      "inode": 144132115196297297,
+      "kind": "file",
+      "mtime_ns": 1796193754000000000,
+      "mtime_utc": "2026-12-02T06:42:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/vscode.github/GitHub.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 175,
+      "device": 1001377972,
+      "inode": 144132115196296610,
+      "kind": "file",
+      "mtime_ns": 1796370243000000000,
+      "mtime_utc": "2026-12-04T07:44:03Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 2000,
+      "device": 1001377972,
+      "inode": 144132115196296611,
+      "kind": "file",
+      "mtime_ns": 1796193742000000000,
+      "mtime_utc": "2026-12-02T06:42:22Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/ptyhost.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196296609,
+      "kind": "file",
+      "mtime_ns": 1796193739000000000,
+      "mtime_utc": "2026-12-02T06:42:19Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 1896448,
+      "bytes": 1892754,
+      "device": 1001377972,
+      "inode": 144132115196296608,
+      "kind": "file",
+      "mtime_ns": 1796370544000000000,
+      "mtime_utc": "2026-12-04T07:49:04Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346036321036908,
+      "kind": "file",
+      "mtime_ns": 1796193777000000000,
+      "mtime_utc": "2026-12-02T06:42:57Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244/agentHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4921,
+      "device": 1001377972,
+      "inode": 414346036321036907,
+      "kind": "file",
+      "mtime_ns": 1796370547000000000,
+      "mtime_utc": "2026-12-04T07:49:07Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244/agenthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 414346036321036906,
+      "kind": "file",
+      "mtime_ns": 1796193769000000000,
+      "mtime_utc": "2026-12-02T06:42:49Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346036321036905,
+      "kind": "file",
+      "mtime_ns": 1796193769000000000,
+      "mtime_utc": "2026-12-02T06:42:49Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1573,
+      "device": 1001377972,
+      "inode": 414346036321036904,
+      "kind": "file",
+      "mtime_ns": 1796370545000000000,
+      "mtime_utc": "2026-12-04T07:49:05Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 4728,
+      "device": 1001377972,
+      "inode": 144132116202952672,
+      "kind": "file",
+      "mtime_ns": 1796370330000000000,
+      "mtime_utc": "2026-12-04T07:45:30Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/GitHub.copilot-chat/GitHub Copilot Chat.log"
+    },
+    {
+      "allocated_bytes": 49152,
+      "bytes": 41305,
+      "device": 1001377972,
+      "inode": 144132116202952680,
+      "kind": "file",
+      "mtime_ns": 1796429598000000000,
+      "mtime_utc": "2026-12-05T00:13:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/GitHub.vscode-pull-request-github/GitHub Pull Request.log"
+    },
+    {
+      "allocated_bytes": 81920,
+      "bytes": 73972,
+      "device": 1001377972,
+      "inode": 144132116202952570,
+      "kind": "file",
+      "mtime_ns": 1796429090000000000,
+      "mtime_utc": "2026-12-05T00:04:50Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/openai.chatgpt/Codex.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132116202952683,
+      "kind": "file",
+      "mtime_ns": 1796370326000000000,
+      "mtime_utc": "2026-12-04T07:45:26Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/output_logging_20261204T014509/1-GitHub Copilot Log (Code References).log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132116202952476,
+      "kind": "file",
+      "mtime_ns": 1796370309000000000,
+      "mtime_utc": "2026-12-04T07:45:09Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/remoteExtHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 536576,
+      "bytes": 531676,
+      "device": 1001377972,
+      "inode": 144132116202952474,
+      "kind": "file",
+      "mtime_ns": 1796430394000000000,
+      "mtime_utc": "2026-12-05T00:26:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/remoteexthost.log"
+    },
+    {
+      "allocated_bytes": 335872,
+      "bytes": 331720,
+      "device": 1001377972,
+      "inode": 144132116202952676,
+      "kind": "file",
+      "mtime_ns": 1796430336000000000,
+      "mtime_utc": "2026-12-05T00:25:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.git/Git.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 47,
+      "device": 1001377972,
+      "inode": 144132116202952675,
+      "kind": "file",
+      "mtime_ns": 1796370324000000000,
+      "mtime_utc": "2026-12-04T07:45:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.github/GitHub.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132116202952702,
+      "kind": "file",
+      "mtime_ns": 1796372058000000000,
+      "mtime_utc": "2026-12-04T08:14:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.json-language-features/JSON Language Server.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 175,
+      "device": 1001377972,
+      "inode": 414346041286991491,
+      "kind": "file",
+      "mtime_ns": 1796430391000000000,
+      "mtime_utc": "2026-12-05T00:26:31Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 2000,
+      "device": 1001377972,
+      "inode": 414346041286991494,
+      "kind": "file",
+      "mtime_ns": 1796370309000000000,
+      "mtime_utc": "2026-12-04T07:45:09Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/ptyhost.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346041286991490,
+      "kind": "file",
+      "mtime_ns": 1796370303000000000,
+      "mtime_utc": "2026-12-04T07:45:03Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 73728,
+      "bytes": 68193,
+      "device": 1001377972,
+      "inode": 414346041286991489,
+      "kind": "file",
+      "mtime_ns": 1796430695000000000,
+      "mtime_utc": "2026-12-05T00:31:35Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132116202952472,
+      "kind": "file",
+      "mtime_ns": 1796370306000000000,
+      "mtime_utc": "2026-12-04T07:45:06Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504/agentHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 12288,
+      "bytes": 11479,
+      "device": 1001377972,
+      "inode": 144132116202952470,
+      "kind": "file",
+      "mtime_ns": 1796419845000000000,
+      "mtime_utc": "2026-12-04T21:30:45Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504/agenthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 144132116202952467,
+      "kind": "file",
+      "mtime_ns": 1796370304000000000,
+      "mtime_utc": "2026-12-04T07:45:04Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132116202952468,
+      "kind": "file",
+      "mtime_ns": 1796370304000000000,
+      "mtime_utc": "2026-12-04T07:45:04Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1600,
+      "device": 1001377972,
+      "inode": 144132116202952466,
+      "kind": "file",
+      "mtime_ns": 1796419843000000000,
+      "mtime_utc": "2026-12-04T21:30:43Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 5428,
+      "device": 1001377972,
+      "inode": 144132115196385715,
+      "kind": "file",
+      "mtime_ns": 1796422240000000000,
+      "mtime_utc": "2026-12-04T22:10:40Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/GitHub.copilot-chat/GitHub Copilot Chat.log"
+    },
+    {
+      "allocated_bytes": 12288,
+      "bytes": 9684,
+      "device": 1001377972,
+      "inode": 144132115196385727,
+      "kind": "file",
+      "mtime_ns": 1796422623000000000,
+      "mtime_utc": "2026-12-04T22:17:03Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/GitHub.vscode-pull-request-github/GitHub Pull Request.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 366,
+      "device": 1001377972,
+      "inode": 144132115196385713,
+      "kind": "file",
+      "mtime_ns": 1796424157000000000,
+      "mtime_utc": "2026-12-04T22:42:37Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/openai.chatgpt/Codex.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196385730,
+      "kind": "file",
+      "mtime_ns": 1796421722000000000,
+      "mtime_utc": "2026-12-04T22:02:02Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/output_logging_20261204T160147/1-GitHub Copilot Log (Code References).log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196385710,
+      "kind": "file",
+      "mtime_ns": 1796421707000000000,
+      "mtime_utc": "2026-12-04T22:01:47Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/remoteExtHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 253952,
+      "bytes": 250031,
+      "device": 1001377972,
+      "inode": 144132115196385709,
+      "kind": "file",
+      "mtime_ns": 1796435169000000000,
+      "mtime_utc": "2026-12-05T01:46:09Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/remoteexthost.log"
+    },
+    {
+      "allocated_bytes": 28672,
+      "bytes": 25034,
+      "device": 1001377972,
+      "inode": 144132115196385717,
+      "kind": "file",
+      "mtime_ns": 1796422242000000000,
+      "mtime_utc": "2026-12-04T22:10:42Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/vscode.git/Git.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 47,
+      "device": 1001377972,
+      "inode": 144132115196385718,
+      "kind": "file",
+      "mtime_ns": 1796421712000000000,
+      "mtime_utc": "2026-12-04T22:01:52Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/vscode.github/GitHub.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 175,
+      "device": 1001377972,
+      "inode": 144132115196385683,
+      "kind": "file",
+      "mtime_ns": 1796435195000000000,
+      "mtime_utc": "2026-12-05T01:46:35Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 2000,
+      "device": 1001377972,
+      "inode": 144132115196385684,
+      "kind": "file",
+      "mtime_ns": 1796421681000000000,
+      "mtime_utc": "2026-12-04T22:01:21Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/ptyhost.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 144132115196385682,
+      "kind": "file",
+      "mtime_ns": 1796421678000000000,
+      "mtime_utc": "2026-12-04T22:01:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 28672,
+      "bytes": 25531,
+      "device": 1001377972,
+      "inode": 144132115196385681,
+      "kind": "file",
+      "mtime_ns": 1796435470000000000,
+      "mtime_utc": "2026-12-05T01:51:10Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346040364320866,
+      "kind": "file",
+      "mtime_ns": 1796421691000000000,
+      "mtime_utc": "2026-12-04T22:01:31Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122/agentHostTelemetry.log"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 7684,
+      "device": 1001377972,
+      "inode": 414346040364320865,
+      "kind": "file",
+      "mtime_ns": 1796423688000000000,
+      "mtime_utc": "2026-12-04T22:34:48Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122/agenthost.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 63,
+      "device": 1001377972,
+      "inode": 414346040364320862,
+      "kind": "file",
+      "mtime_ns": 1796421684000000000,
+      "mtime_utc": "2026-12-04T22:01:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122/mcpGateway.log"
+    },
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414346040364320861,
+      "kind": "file",
+      "mtime_ns": 1796421684000000000,
+      "mtime_utc": "2026-12-04T22:01:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122/remoteTelemetry.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 2475,
+      "device": 1001377972,
+      "inode": 414346040364320859,
+      "kind": "file",
+      "mtime_ns": 1796423686000000000,
+      "mtime_utc": "2026-12-04T22:34:46Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122/remoteagent.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674197,
+      "kind": "directory",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/GitHub.copilot-chat"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674207,
+      "kind": "directory",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/GitHub.vscode-pull-request-github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674190,
+      "kind": "directory",
+      "mtime_ns": 1796166504000000000,
+      "mtime_utc": "2026-12-01T23:08:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/openai.chatgpt"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674217,
+      "kind": "directory",
+      "mtime_ns": 1796166519000000000,
+      "mtime_utc": "2026-12-01T23:08:39Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/output_logging_20261201T170819"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674198,
+      "kind": "directory",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.git"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674200,
+      "kind": "directory",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674199,
+      "kind": "directory",
+      "mtime_ns": 1796166516000000000,
+      "mtime_utc": "2026-12-01T23:08:36Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1/vscode.json-language-features"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196297223,
+      "kind": "directory",
+      "mtime_ns": 1796193754000000000,
+      "mtime_utc": "2026-12-02T06:42:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/GitHub.copilot-chat"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196299767,
+      "kind": "directory",
+      "mtime_ns": 1796193765000000000,
+      "mtime_utc": "2026-12-02T06:42:45Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/GitHub.vscode-pull-request-github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196297163,
+      "kind": "directory",
+      "mtime_ns": 1796193753000000000,
+      "mtime_utc": "2026-12-02T06:42:33Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/openai.chatgpt"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196300034,
+      "kind": "directory",
+      "mtime_ns": 1796193766000000000,
+      "mtime_utc": "2026-12-02T06:42:46Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/output_logging_20261202T004228"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196297296,
+      "kind": "directory",
+      "mtime_ns": 1796193754000000000,
+      "mtime_utc": "2026-12-02T06:42:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/vscode.git"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196297295,
+      "kind": "directory",
+      "mtime_ns": 1796193754000000000,
+      "mtime_utc": "2026-12-02T06:42:34Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1/vscode.github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952571,
+      "kind": "directory",
+      "mtime_ns": 1796370323000000000,
+      "mtime_utc": "2026-12-04T07:45:23Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/GitHub.copilot-chat"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952679,
+      "kind": "directory",
+      "mtime_ns": 1796370324000000000,
+      "mtime_utc": "2026-12-04T07:45:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/GitHub.vscode-pull-request-github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952569,
+      "kind": "directory",
+      "mtime_ns": 1796370312000000000,
+      "mtime_utc": "2026-12-04T07:45:12Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/openai.chatgpt"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952682,
+      "kind": "directory",
+      "mtime_ns": 1796370326000000000,
+      "mtime_utc": "2026-12-04T07:45:26Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/output_logging_20261204T014509"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952671,
+      "kind": "directory",
+      "mtime_ns": 1796370324000000000,
+      "mtime_utc": "2026-12-04T07:45:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.git"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952670,
+      "kind": "directory",
+      "mtime_ns": 1796370324000000000,
+      "mtime_utc": "2026-12-04T07:45:24Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952701,
+      "kind": "directory",
+      "mtime_ns": 1796372058000000000,
+      "mtime_utc": "2026-12-04T08:14:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1/vscode.json-language-features"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385712,
+      "kind": "directory",
+      "mtime_ns": 1796421712000000000,
+      "mtime_utc": "2026-12-04T22:01:52Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/GitHub.copilot-chat"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385725,
+      "kind": "directory",
+      "mtime_ns": 1796421720000000000,
+      "mtime_utc": "2026-12-04T22:02:00Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/GitHub.vscode-pull-request-github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385711,
+      "kind": "directory",
+      "mtime_ns": 1796421711000000000,
+      "mtime_utc": "2026-12-04T22:01:51Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/openai.chatgpt"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385729,
+      "kind": "directory",
+      "mtime_ns": 1796421722000000000,
+      "mtime_utc": "2026-12-04T22:02:02Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/output_logging_20261204T160147"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385714,
+      "kind": "directory",
+      "mtime_ns": 1796421712000000000,
+      "mtime_utc": "2026-12-04T22:01:52Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/vscode.git"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385716,
+      "kind": "directory",
+      "mtime_ns": 1796421712000000000,
+      "mtime_utc": "2026-12-04T22:01:52Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1/vscode.github"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674186,
+      "kind": "directory",
+      "mtime_ns": 1796166519000000000,
+      "mtime_utc": "2026-12-01T23:08:39Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806/exthost1"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196296671,
+      "kind": "directory",
+      "mtime_ns": 1796193766000000000,
+      "mtime_utc": "2026-12-02T06:42:46Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213/exthost1"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952473,
+      "kind": "directory",
+      "mtime_ns": 1796372058000000000,
+      "mtime_utc": "2026-12-04T08:14:18Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500/exthost1"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385708,
+      "kind": "directory",
+      "mtime_ns": 1796421722000000000,
+      "mtime_utc": "2026-12-04T22:02:02Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114/exthost1"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 414346035733797580,
+      "kind": "directory",
+      "mtime_ns": 1796165503000000000,
+      "mtime_utc": "2026-12-01T22:51:43Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T165124"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132113820674179,
+      "kind": "directory",
+      "mtime_ns": 1796166499000000000,
+      "mtime_utc": "2026-12-01T23:08:19Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170806"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 414346035733797655,
+      "kind": "directory",
+      "mtime_ns": 1796166515000000000,
+      "mtime_utc": "2026-12-01T23:08:35Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261201T170823"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196296607,
+      "kind": "directory",
+      "mtime_ns": 1796193748000000000,
+      "mtime_utc": "2026-12-02T06:42:28Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004213"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 414346036321036903,
+      "kind": "directory",
+      "mtime_ns": 1796193777000000000,
+      "mtime_utc": "2026-12-02T06:42:57Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261202T004244"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 414346041286991488,
+      "kind": "directory",
+      "mtime_ns": 1796370309000000000,
+      "mtime_utc": "2026-12-04T07:45:09Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014500"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132116202952465,
+      "kind": "directory",
+      "mtime_ns": 1796370306000000000,
+      "mtime_utc": "2026-12-04T07:45:06Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T014504"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132115196385680,
+      "kind": "directory",
+      "mtime_ns": 1796421707000000000,
+      "mtime_utc": "2026-12-04T22:01:47Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160114"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 414346040364320858,
+      "kind": "directory",
+      "mtime_ns": 1796421691000000000,
+      "mtime_utc": "2026-12-04T22:01:31Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261204T160122"
+    }
+  ],
+  "preserved_after": [
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414345955270274021,
+      "kind": "file",
+      "mtime_ns": 1792177359000000000,
+      "mtime_utc": "2026-10-16T19:02:39Z",
+      "path": "/home/shig/.copilot/logs/.copilot-log.lock"
+    },
+    {
+      "allocated_bytes": 20480,
+      "bytes": 18916,
+      "device": 1001377972,
+      "inode": 414346042713091090,
+      "kind": "file",
+      "mtime_ns": 1796612438000000000,
+      "mtime_utc": "2026-12-07T03:00:38Z",
+      "path": "/home/shig/.copilot/logs/process-1796609737953-3821778.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132124155317657,
+      "kind": "directory",
+      "mtime_ns": 1796609732000000000,
+      "mtime_utc": "2026-12-07T02:15:32Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261206T201526"
+    }
+  ],
+  "preserved_before": [
+    {
+      "allocated_bytes": 0,
+      "bytes": 0,
+      "device": 1001377972,
+      "inode": 414345955270274021,
+      "kind": "file",
+      "mtime_ns": 1792177359000000000,
+      "mtime_utc": "2026-10-16T19:02:39Z",
+      "path": "/home/shig/.copilot/logs/.copilot-log.lock"
+    },
+    {
+      "allocated_bytes": 20480,
+      "bytes": 18916,
+      "device": 1001377972,
+      "inode": 414346042713091090,
+      "kind": "file",
+      "mtime_ns": 1796612438000000000,
+      "mtime_utc": "2026-12-07T03:00:38Z",
+      "path": "/home/shig/.copilot/logs/process-1796609737953-3821778.log"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 4096,
+      "device": 1001377972,
+      "inode": 144132124155317657,
+      "kind": "directory",
+      "mtime_ns": 1796609732000000000,
+      "mtime_utc": "2026-12-07T02:15:32Z",
+      "path": "/scratch/user/shig/fastervsserver/data/logs/20261206T201526"
+    }
+  ],
+  "preserved_paths": [
+    "/home/shig/.copilot/logs/.copilot-log.lock",
+    "/home/shig/.copilot/logs/process-1796609737953-3821778.log",
+    "/scratch/user/shig/fastervsserver/data/logs/20261206T201526"
+  ],
+  "quota_after": {
+    "/home": "Disk quotas for prj 131231 (pid 131231):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n           /home 7851184  10485760 10485760       -    9335    10000   10000       -\n    fs01-MDT0000    1436        -   51696       -    4471        -    4616       -\n    fs01-MDT0001    1372        -   51336       -    4864        -    4872       -\n    fs01-OST0064       0        -       0       -       -        -       -       -\n    fs01-OST0065       0        -       0       -       -        -       -       -\n    fs01-OST00c8  579760        -  631320       -       -        -       -       -\n    fs01-OST00c9  926844        -  963208       -       -        -       -       -\n    fs01-OST00ca  364132        -  410524       -       -        -       -       -\n    fs01-OST00cb  823544        -  872412       -       -        -       -       -\n    fs01-OST00cc  436232        -  474036       -       -        -       -       -\n    fs01-OST00cd  631948        -  673584       -       -        -       -       -\n    fs01-OST00ce  663852        -  714384       -       -        -       -       -\n    fs01-OST00cf  781092        -  827532       -       -        -       -       -\n    fs01-OST00d0  765928        -  823184       -       -        -       -       -\n    fs01-OST00d1  824476        -  890012       -       -        -       -       -\n    fs01-OST00d2  441676        -  488908       -       -        -       -       -\n    fs01-OST00d3  608892        -  655360       -       -        -       -       -\nTotal allocated inode limit: 9488, total allocated block limit: 8424464\n",
+    "/scratch": "Disk quotas for prj 231231 (pid 231231):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n        /scratch 586232068  1073741824 1073741824       -  225073   250000  250000       -\n    fs01-MDT0000   58824        - 16777220       -  118860        -  122806       -\n    fs01-MDT0001   44888        - 15728936       -  106213        -  108168       -\n    fs01-OST0064       0        -       0       -       -        -       -       -\n    fs01-OST0065       0        -       0       -       -        -       -       -\n    fs01-OST00c8 41087180        - 47278140       -       -        -       -       -\n    fs01-OST00c9 77689080        - 91346920       -       -        -       -       -\n    fs01-OST00ca 47317168        - 61882172       -       -        -       -       -\n    fs01-OST00cb 38965868        - 46161964       -       -        -       -       -\n    fs01-OST00cc 39311196        - 47205976       -       -        -       -       -\n    fs01-OST00cd 53266588        - 62186132       -       -        -       -       -\n    fs01-OST00ce 69039440        - 82108736       -       -        -       -       -\n    fs01-OST00cf 28329364        - 31460536       -       -        -       -       -\n    fs01-OST00d0 52411160        - 60837424       -       -        -       -       -\n    fs01-OST00d1 48490812        - 61887448       -       -        -       -       -\n    fs01-OST00d2 43594376        - 45134192       -       -        -       -       -\n    fs01-OST00d3 46626120        - 56355220       -       -        -       -       -\nTotal allocated inode limit: 230974, total allocated block limit: 693844860\n"
+  },
+  "quota_before": {
+    "/home": "Disk quotas for prj 131231 (pid 131231):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n           /home 7851184  10485760 10485760       -    9343    10000   10000       -\n    fs01-MDT0000    1436        -   51696       -    4471        -    4616       -\n    fs01-MDT0001    1372        -   51336       -    4872        -    4872       -\n    fs01-OST0064       0        -       0       -       -        -       -       -\n    fs01-OST0065       0        -       0       -       -        -       -       -\n    fs01-OST00c8  579760        -  631320       -       -        -       -       -\n    fs01-OST00c9  926844        -  963208       -       -        -       -       -\n    fs01-OST00ca  364132        -  410524       -       -        -       -       -\n    fs01-OST00cb  823544        -  872412       -       -        -       -       -\n    fs01-OST00cc  436232        -  474036       -       -        -       -       -\n    fs01-OST00cd  631948        -  673584       -       -        -       -       -\n    fs01-OST00ce  663852        -  714384       -       -        -       -       -\n    fs01-OST00cf  781092        -  827532       -       -        -       -       -\n    fs01-OST00d0  765928        -  823184       -       -        -       -       -\n    fs01-OST00d1  824476        -  890012       -       -        -       -       -\n    fs01-OST00d2  441676        -  488908       -       -        -       -       -\n    fs01-OST00d3  608892        -  655360       -       -        -       -       -\nTotal allocated inode limit: 9488, total allocated block limit: 8424464\n",
+    "/scratch": "Disk quotas for prj 231231 (pid 231231):\n      Filesystem  kbytes   bquota  blimit  bgrace   files   iquota  ilimit  igrace\n        /scratch 586232328  1073741824 1073741824       -  225193   250000  250000       -\n    fs01-MDT0000   58980        - 16777220       -  118950        -  122806       -\n    fs01-MDT0001   44912        - 15728936       -  106243        -  108168       -\n    fs01-OST0064       0        -       0       -       -        -       -       -\n    fs01-OST0065       0        -       0       -       -        -       -       -\n    fs01-OST00c8 41087184        - 47278140       -       -        -       -       -\n    fs01-OST00c9 77689080        - 91346920       -       -        -       -       -\n    fs01-OST00ca 47317172        - 61882172       -       -        -       -       -\n    fs01-OST00cb 38965868        - 46161964       -       -        -       -       -\n    fs01-OST00cc 39311196        - 47205976       -       -        -       -       -\n    fs01-OST00cd 53266588        - 62186132       -       -        -       -       -\n    fs01-OST00ce 69039504        - 82108736       -       -        -       -       -\n    fs01-OST00cf 28329364        - 31460536       -       -        -       -       -\n    fs01-OST00d0 52411164        - 60837424       -       -        -       -       -\n    fs01-OST00d1 48490812        - 61887448       -       -        -       -       -\n    fs01-OST00d2 43594376        - 45134192       -       -        -       -       -\n    fs01-OST00d3 46626128        - 56355220       -       -        -       -       -\nTotal allocated inode limit: 230974, total allocated block limit: 693844860\n"
+  },
+  "safety_checks": {
+    "all_candidates_older_than_24_hours": true,
+    "candidate_snapshot_unchanged_after_seconds": 2,
+    "final_process_scan": {
+      "checked_pids": [
+        900342,
+        900447,
+        909729,
+        986697,
+        986784,
+        3820833,
+        3820837,
+        3820843,
+        3820844,
+        3820948,
+        3821062,
+        3821153,
+        3821160,
+        3821248,
+        3821255,
+        3821273,
+        3821284,
+        3821778,
+        3822138,
+        3822633,
+        3823013,
+        3850264
+      ],
+      "references": [],
+      "uninspectable_fd_pids": [
+        3820837,
+        3820843
+      ]
+    },
+    "former_copilot_pids_absent": true,
+    "initial_process_scan": {
+      "checked_pids": [
+        900342,
+        900447,
+        909729,
+        986697,
+        986784,
+        3820833,
+        3820837,
+        3820843,
+        3820844,
+        3820948,
+        3821062,
+        3821153,
+        3821160,
+        3821248,
+        3821255,
+        3821273,
+        3821284,
+        3821778,
+        3822138,
+        3822633,
+        3823013,
+        3850264
+      ],
+      "references": [],
+      "uninspectable_fd_pids": [
+        3820837,
+        3820843
+      ]
+    },
+    "no_candidate_symlinks_or_special_files": true
+  },
+  "schema_version": 1,
+  "scope": "Exact eight inactive Copilot logs and nine inactive VS Code log trees authorized by parent; no Git or Codex history/plugin/model/result cleanup.",
+  "started_utc": "2026-12-07T03:07:43.586757Z",
+  "status": "completed",
+  "targets": [
+    "/home/shig/.copilot/logs/process-1795686100764-2711911.log",
+    "/home/shig/.copilot/logs/process-1796073505042-879432.log",
+    "/home/shig/.copilot/logs/process-1796075488715-72810.log",
+    "/home/shig/.copilot/logs/process-1796165533431-2253354.log",
+    "/home/shig/.copilot/logs/process-1796166524930-2271233.log",
+    "/home/shig/.copilot/logs/process-1796193793341-3040156.log",
+    "/home/shig/.copilot/logs/process-1796370310233-3699741.log",
+    "/home/shig/.copilot/logs/process-1796421702013-107347.log",
+    "/scratch/user/shig/fastervsserver/data/logs/20261201T165124",
+    "/scratch/user/shig/fastervsserver/data/logs/20261201T170806",
+    "/scratch/user/shig/fastervsserver/data/logs/20261201T170823",
+    "/scratch/user/shig/fastervsserver/data/logs/20261202T004213",
+    "/scratch/user/shig/fastervsserver/data/logs/20261202T004244",
+    "/scratch/user/shig/fastervsserver/data/logs/20261204T014500",
+    "/scratch/user/shig/fastervsserver/data/logs/20261204T014504",
+    "/scratch/user/shig/fastervsserver/data/logs/20261204T160114",
+    "/scratch/user/shig/fastervsserver/data/logs/20261204T160122"
+  ],
+  "totals": {
+    "allocated_bytes_including_directories": 6164480,
+    "logical_file_bytes": 5787773,
+    "removed_directories": 39,
+    "removed_files": 83
+  }
+}

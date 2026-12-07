@@ -1,0 +1,34 @@
+{
+  "status": "ready_for_author_review",
+  "client_date": "2026-12-06",
+  "submission_deadline": "2026-12-08",
+  "report": {
+    "path": "reports/final_20261206/main.pdf",
+    "pages": 10,
+    "sha256": "065c8672262ec93e4d5f39bea03e1754f7d681e955b6aa89d64243d0a5785dc9",
+    "human_review": "unreviewed"
+  },
+  "source_archive": {
+    "path": "artifacts/CS689Zhengzhong_source_20261206.zip",
+    "sha256": "fd0b67fddc5dbd16c2f305d4b3f9ec937ecb0ab3f8f75f47e6a725980bcca150",
+    "bytes": 40879804
+  },
+  "native_evidence_archive": {
+    "path": "/scratch/user/shig/cs689_causal_guidance/exports/final_20261206/CS689Zhengzhong_native_evidence_20261206.zip",
+    "sha256": "2ea145697e4d2722e0d38b06f886be686b4259cde2a65335206bed4f75a0f695",
+    "bytes": 2446475423
+  },
+  "validation": {
+    "equipped_workspace_cpu_passed": 307,
+    "portable_cpu_passed": 304,
+    "portable_upstream_only_skips": 3,
+    "delivery_helper_tests_passed": 11,
+    "existing_native_analysis_checks": 641,
+    "final_bridge_checks": 3784,
+    "identical_recomputed_csvs": 19,
+    "shared_source_native_members_identical": 155
+  },
+  "frozen_production_source_digest": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715",
+  "coursework_portal_submitted": false,
+  "post_archive_records": "Delivery validation and storage-cleanup receipts are preserved separately from the immutable source archive."
+}

@@ -62,6 +62,8 @@ def preflight_destination(config):
 
 
 POLICIES = {
+    "final_mask_bridge_20261206": ("scripts/run_final_mask_bridge.py", "slurm/final_mask_bridge.sbatch", "cs689-final-mask-bridge"),
+    "user_mask_long_video_20261130": ("scripts/run_user_mask_long_video.py", "slurm/user_mask_long_video.sbatch", "cs689-user-long-video"),
     "user_background_20261130": ("scripts/run_user_background_study.py", "slurm/user_background.sbatch", "cs689-user-background"),
     "long_rollout_20261130": ("scripts/run_long_rollout.py", "slurm/long_rollout.sbatch", "cs689-long-rollout"),
     "gradient_modes_20261129": ("scripts/diagnose_gradient_modes.py", "slurm/gradient_modes.sbatch", "cs689-grad-mode"),
@@ -74,14 +76,20 @@ POLICIES = {
 def execution_policy(config):
     if config.get("budget_policy") not in POLICIES or config.get("numerical_mode") != "strict_deterministic":
         raise ValueError("Unknown or non-strict further-study policy")
+    if config["budget_policy"] == "final_mask_bridge_20261206":
+        max_hours, max_cap = .5, 15.5
+    elif config["budget_policy"] == "user_mask_long_video_20261130":
+        max_hours, max_cap = 1.0, 15.0
+    else:
+        max_hours, max_cap = .5, 14.0
     hours = float(config["gpu_walltime_hours"])
-    if not math.isfinite(hours) or hours <= 0 or hours > .5:
+    if not math.isfinite(hours) or hours <= 0 or hours > max_hours:
         raise ValueError("Study exceeds bounded allocation policy")
     seconds = round(hours * 3600)
     if seconds <= 0 or abs(hours * 3600 - seconds) > 1e-6:
         raise ValueError("Study walltime must be a positive whole number of seconds")
     cap = float(config["phase2_gpu_hours_cap"])
-    if not math.isfinite(cap) or not 0 < cap <= 14:
+    if not math.isfinite(cap) or not 0 < cap <= max_cap:
         raise ValueError("Study exceeds the authorized bounded reservation cap")
     if config.get("host_memory") != "24G" or config.get("gpu_type") != "a100":
         raise ValueError("Re-estimate resources before changing the 24G/A100 study")
@@ -148,7 +156,7 @@ def main(argv=None):
         key = digest_json(dict(config=config, source=source_hash, slurm=slurm_hash))
         if any(item.get("submission_key") == key for item in records):
             raise ValueError("Exact study already submitted; inspect before versioned retry")
-        wall = f"00:{seconds // 60:02}:{seconds % 60:02}"
+        wall = f"{seconds // 3600:02}:{seconds % 3600 // 60:02}:{seconds % 60:02}"
         command = ["sbatch", "--account=" + account, "--time=" + wall, "--export=ALL",
                    "--mem=24G", "--cpus-per-task=4", "--gres=gpu:a100:1",
                    slurm]

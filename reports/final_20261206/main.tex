@@ -1,0 +1,551 @@
+% Full final project draft. Historical milestone reports remain immutable.
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[pagenumbers]{cvpr}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,booktabs}
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\usepackage[breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
+\def\paperID{CSCE689}
+\def\confName{CVPR}
+\def\confYear{2026}
+\newcommand{\Dobs}{D_{\mathrm{obs}}}
+\newcommand{\Dself}{D_{\mathrm{self}}}
+\newcommand{\Gap}{G_{\mathrm{pair}}}
+\newcommand{\Anchor}{\textsc{Anchor}}
+\newcommand{\Full}{\textsc{Pair-1}}
+\newcommand{\Quarter}{\textsc{Pair-.25}}
+\input{tables/values.tex}
+\title{Training-Free Causal Guidance\\for Action-Conditioned Video Diffusion Models}
+\author{Shi Gu\\Texas A\&M University}
+\begin{document}
+\maketitle
+\begin{abstract}
+Can feedback from two action-conditioned futures improve a frozen video
+world model during sampling? We implement paired background-locality
+feedback on Ctrl-World and compare it with independent anchoring to the
+observed image. The implementation preserves cached observations, initial
+noise, action inputs, and solver settings across methods, and differentiates
+through the current denoiser and video decoder without training any weights.
+The completed study evaluates locality, rather than the proposal's
+unvalidated action-accuracy component. In a strict three-input, two-seed
+study using user-marked background regions in two cameras, full pairing
+increases observed-image background error by \ShortFullDobs\% and branch
+disagreement by \ShortFullGap\% relative to anchoring. A quarter pairing
+weight reduces the penalty but does not outperform anchoring on background
+error in any of the six units. \BridgeAbstract{}
+In two single-seed, five-second rollouts, full pairing instead reduces
+branch disagreement by \LongFullGapReduction\% while increasing background
+error by \LongFullDobs\%. These development results support a narrow negative
+conclusion: paired locality feedback does not establish an advantage over
+independent anchoring, and branch agreement alone is insufficient evidence
+of better action-conditioned prediction. The release includes native-output
+audits, reproducible analysis, a source package, and explicit numerical and
+evaluation limitations.
+\end{abstract}
+
+\section{Introduction}
+Action-conditioned video models predict how a scene may evolve under a robot's
+controls. IRASim and Ctrl-World provide concrete settings for fine-grained
+robot video prediction, with Ctrl-World modeling multiple camera views
+\cite{irasim2025,ctrlworld2026}. Such models are attractive as visual simulators,
+but plausible appearance does not guarantee a correct response to an action.
+This project investigates whether a pretrained model can receive useful
+feedback during inference without further training.
+
+Our motivating comparison starts two generated futures from the same
+observation and diffusion noise, then supplies different action sequences.
+The robot and contacted objects may evolve differently, while genuinely
+unaffected background regions should remain stable. This suggests a paired
+consistency objective. It also creates a basic ambiguity: two incorrect or
+nearly static videos can agree with each other. We therefore compare pairing
+against an explicit \emph{independent anchoring} baseline, rather than
+attributing every gain over native generation to paired feedback.
+
+The original proposal includes action-response and cross-action reasoning.
+Reliable image-space robot tracking and calibrated action targets were not
+validated in this project. We consequently complete the proposal's locality
+fallback: guide a frozen Ctrl-World checkpoint with user-specified image
+regions and measure background behavior. The term ``causal'' in the title
+refers to this intervention-inspired motivation. These experiments neither
+identify physical causal effects nor validate robot control performance.
+
+The work contributes an auditable implementation of current-step guidance,
+a controlled comparison against anchoring, and evidence about where the
+pairing objective fails to deliver its intended benefit. In the principal
+short-clip study, pairing worsens observed-image background error in all six
+case/seed units. Genuine longer continuations expose a different
+agreement--fidelity tradeoff. A final same-camera bridge separates changes in
+mask support from changes in the normalized camera objective. We retain
+negative results, technical controls, failed earlier attempts, and the
+limits of the numerical implementation instead of presenting development
+results as a held-out benchmark.
+
+\section{Related Work}
+\paragraph{Action-conditioned world models.}
+IRASim explicitly aligns action conditioning with video frames, while
+Ctrl-World combines multi-view prediction with action and history
+conditioning \cite{irasim2025,ctrlworld2026}. We use the released Ctrl-World
+checkpoint and its official example data associated with DROID
+\cite{droid2024}; we do not retrain either model. CoCo studies action-related
+statistical shortcuts and introduces consistency constraints during
+training \cite{coco2026}. Its motivation does not by itself establish that
+the checkpoint used here exhibits the same measured failures.
+
+\paragraph{Inference-time guidance.}
+TITAN-Guide uses forward-gradient guidance for video alignment
+\cite{titan2025}. WorldForge refines camera control at inference time
+\cite{worldforge2026}. WMReward uses a latent world model as feedback for
+inference-time physics alignment \cite{wmreward2026}. These methods establish
+that training-free intervention is a broader research direction; neither
+training-free sampling nor differentiating a video objective is a novelty
+claim of this project. Our narrower comparison uses simple masked image
+losses, matched model inputs, and an anchoring control.
+
+\paragraph{Multiple possible futures.}
+Twin Rollouts formulates noise-coupled counterfactual branching
+\cite{twin2026}. OneWorld uses learned shared mechanism evidence across
+actions \cite{oneworld2026}. Shared noise reduces one source of variation in
+our comparison, but does not make model branches observed physical
+counterfactuals. We evaluate the additional effect of a specific paired
+locality term. We do not reproduce these works' full frameworks or compare
+benchmark scores across incompatible data and evaluation settings.
+
+\paragraph{Evaluation.}
+Pixel error and structural similarity provide reproducible appearance
+measurements \cite{ssim2004}. Learned perceptual measures such as LPIPS
+\cite{lpips2018} could complement them, but no validated LPIPS result is
+claimed here. None of these appearance metrics alone measures whether the
+robot followed the requested motion.
+
+\section{Method}
+\subsection{Matched action branches}
+Let $I_0$ denote the observed initial multi-view image, $h$ the observation
+history, and $a$ and $b$ two action trajectories. In the recorded examples,
+$a$ replays the available trajectory and $b$ holds the starting pose. The
+branches share the exact cached history encodings and sampled diffusion
+noise. The neutral language instruction is ``Move the robot gripper.''
+Within each case/seed comparison, methods receive the same realized input
+tensors and solver configuration. Different seeds provide different noise,
+not new independent scenes.
+
+The frozen backbone predicts five slots per chunk at $320\!\times\!192$
+resolution in each of three camera views. Slot zero represents the current
+frame; slots one through four are future frames. Six history frames and the
+native 50-step Euler schedule are preserved. The strict comparisons use
+native bfloat16 network computation and the pinned checkpoint and upstream
+source revision. Only external views zero and one are eligible for guidance;
+all three views are saved. Decoder calls preserve each view's temporal
+sequence rather than flattening different cameras into one video.
+
+\subsection{Locality objectives}
+Let $X^a_t$ and $X^b_t$ denote the decoded current estimates of clean video.
+A binary mask $M_v$ specifies the selected background support in camera $v$.
+For an image difference $U$, define
+\begin{equation}
+ d_{M_v}(U)=\frac{\sum_{p,c}M_v(p)|U_{p,c}|}{3\sum_p M_v(p)}.
+\end{equation}
+Let $\langle\cdot\rangle_{v,t}$ average equally over selected cameras and
+future slots $t\in\{1,2,3,4\}$. The independent anchoring loss is
+\begin{equation}
+ L_{\mathrm{anchor}}=\tfrac12\left\langle
+ d_{M_v}(X^a_{t,v}-I_{0,v})+d_{M_v}(X^b_{t,v}-I_{0,v})
+ \right\rangle_{v,t}.
+\end{equation}
+The paired locality term is
+\begin{equation}
+ L_{\mathrm{pair}}=\left\langle d_{M_v}(X^a_{t,v}-X^b_{t,v})\right\rangle_{v,t},
+ \qquad L=L_{\mathrm{anchor}}+\lambda L_{\mathrm{pair}}.
+\end{equation}
+We compare native sampling (M0), independent anchoring ($\lambda=0$), full
+pairing ($\lambda=1$), and quarter pairing ($\lambda=0.25$). ``Full'' names the
+pair weight; it does not mean the proposal's full action-guidance method M3.
+The independent action-and-anchor M1 and combined action/locality M3 are not evaluated.
+
+Masks are assumed to identify content unaffected by either action. This
+assumption is not certified by the current annotations. In particular,
+masking a region does not prove that shadows, reflections, camera movement,
+or robot contact cannot alter it. The loss tests a chosen image prior, not
+a physical invariance theorem.
+
+\subsection{Current-step derivatives and bounded updates}
+For the native velocity-prediction Euler parameterization with zero stochastic churn, the clean latent
+estimate at noise level $\sigma$ can be written
+\begin{equation}
+ \widehat z_0=A_\sigma z+B_\sigma f_\theta(z),\quad
+ A_\sigma=\frac{1}{1+\sigma^2},\quad
+ B_\sigma=-\frac{\sigma}{\sqrt{1+\sigma^2}}.
+\end{equation}
+The conditioning, classifier-free guidance, and scheduler preconditioning
+inside $f_\theta$ are preserved. If $g_0=\nabla_{\widehat z_0}L$ is obtained through the video decoder,
+the intended current-state derivative is
+\begin{equation}
+ g_z=A_\sigma g_0+J_{f_\theta}(z)^\top B_\sigma g_0.
+ \label{eq:chain}
+\end{equation}
+The implementation stages decoder and denoiser vector--Jacobian products
+so that their large graphs need not remain resident simultaneously. It
+includes both terms in Eq.~\ref{eq:chain}, rather than detaching the denoiser
+prediction. No derivative is propagated through earlier sampling steps and
+no model parameter is optimized. The term \texttt{exact\_current\_step} in
+code denotes this graph scope, not a guarantee of high-precision numerical
+accuracy in bfloat16.
+
+Both branch partial derivatives are evaluated from the same pre-correction
+pair. Each treats the other branch's current prediction as fixed for its
+partial derivative. Both latents are then updated; neither branch sees the
+other's newly corrected value in the same update. Guidance uses unclamped
+floating-point decoder values mapped to image scale. Saved evaluation
+frames are separately clamped to $[0,1]$.
+
+At zero-based denoising indices $30,40,45$, define
+$S=\max(\operatorname{RMS}(z),0.1)$ and propose
+\begin{equation}
+ \Delta z=-\eta S\frac{g_z}{\operatorname{RMS}(g_z)},\qquad \eta=0.001.
+\end{equation}
+A trust limit of $0.001S$ is checked on the \emph{realized} update after
+casting back to model precision. If rounding violates the bound, the
+proposal is halved, up to 16 times; nonfinite or negligible gradients are
+not forced into an update. The corrected state is passed through the
+denoiser again before the scheduler advances exactly once. Diagnostics
+record gradient validity, changed elements, backoff, and local loss response.
+A norm bound constrains the perturbation but does not guarantee descent of
+the nonlinear image objective.
+
+\subsection{Controls}
+The native bridge control must reproduce saved unguided arrays exactly.
+A separate \emph{active zero-pair} control enters the paired guidance path
+with $\lambda=0$ and must match the anchoring path in the tested arrays and
+gradient evidence. This is stronger than disabling all guidance. Controls
+run before expansion, and a failed control prevents remaining scientific
+pairs from running. Before and after hashes verify that weights, source,
+and pinned inputs did not change. These controls establish tested process
+consistency; they do not establish cross-device reproducibility or derivative
+accuracy relative to a high-precision reference.
+
+\section{Experimental Design}
+\subsection{Development scope and study separation}
+The final main short-clip comparison contains three recorded inputs:
+\texttt{899/start8}, \texttt{1799/start23}, and \texttt{18599/start14}, each
+with seeds zero and one. These six units reuse the same observations across
+methods. Eighteen guided scientific pairs were generated for anchoring,
+full pairing, and quarter pairing; six matched native pairs were reused.
+The native and active-zero controls run on 899/start8, seed zero; the
+six native comparison pairs are reused, not six fresh native replications.
+Both technical controls are excluded from scientific means. Every method
+uses the strict deterministic backend settings, matching software and A100
+hardware. Backend settings are recorded with each run.
+
+Earlier exploratory studies used small masks and the default numerical
+backend. Their seven campaigns contain 135 pairs across 15 development
+inputs, including repeated seeds, settings, and initial-layout examples.
+They are preserved but not pooled with the strict final study. Other
+historical strict and diagnostic runs are also retained separately. The
+number of videos, frames, or technical repeats is not an independent scene
+sample size. Physical-site independence of the selected inputs is unverified.
+
+The held-out protocol remains marked \texttt{not\_frozen\_do\_not\_run}, and
+the test manifest is empty. The proposal's planned held-out evaluation was
+not completed. All performance statements in this report are developmental
+and descriptive; no held-out generalization result or significance test
+across physical sites is asserted.
+
+\subsection{User masks and the same-camera bridge}
+The revised annotation set contains 30 masks across 15 inputs: 18 directly
+returned regions and 12 copies within the same camera across related
+windows. Seven UI draft regions were explicitly authorized. Their raw
+raster geometry is preserved without erosion, registration, or subset
+selection. These masks were supplied after viewing outputs and are not
+independent ground truth about unaffected content. The broad 18599 mask
+visibly includes part of the robot arm, illustrating why semantic invariance
+cannot be assumed from the mask label alone.
+
+The original selected masks covered approximately 1.32--2.22\% of a camera
+image; the revised set covers approximately 33.98--80.66\%. Figure
+\ref{fig:masks} shows the three main inputs. The initial revised experiment
+changed both support and camera count, so its difference from the original
+study could not isolate either change.
+
+\begin{figure*}[t]
+ \centering
+ \includegraphics[width=\textwidth]{figures/mask_support_comparison.pdf}
+ \caption{The main development inputs and their mask supports. The historical
+ selected camera is view 1 for 899/start8 and view 0 for the other two inputs.
+ User masks retain the exact returned geometry. The bridge changes mask
+ support on that same camera before comparing the two-camera objective.
+ These regions are user-selected assumptions, not independently certified
+ unaffected scene segments.}
+ \label{fig:masks}
+\end{figure*}
+
+The final bridge fixes the historical selected camera for each input and
+uses its revised user mask. It runs anchoring and full pairing for the same
+six units, plus native and active-zero controls: 12 scientific and two
+technical pairs. Its configuration and analysis definitions were pinned
+before the new run. All three generation settings---old mask/one camera,
+user mask/one camera, and user masks/two cameras---are evaluated on the same
+user masks. We also retain selected-camera and other-camera results.
+This isolates the effect of replacing support at fixed camera selection and
+then the effect of the specified two-camera objective. Because the loss
+averages over selected cameras, adding a camera also redistributes normalized
+objective weight. This is not a comparison at fixed per-camera gradient dose.
+
+\subsection{Longer rollouts}
+We analyze the saved user-mask continuations for \texttt{18599/start14} and
+\texttt{199/start6}, seed zero, for all four methods. Each rollout contains
+six generated chunks. After the first chunk, the branches maintain their own
+generated histories rather than resetting to a shared observed history.
+The stitched video retains the first slot zero and four future slots from
+each chunk: 25 frames at 5 fps, with nominal timestamps from 0 to 4.8 seconds and a
+five-second display duration. No interpolation, looping, or slowdown creates
+the longer sequence. Forty-eight scientific chunk pairs and two control
+chunk pairs yield eight scientific paired rollouts.
+
+The December analysis uses already saved native arrays and introduces no
+new long-video generation. Its definitions were fixed before computing the
+new aggregates. It reports the first four future frames, later twenty, and
+all twenty-four separately. The earlier one-input/small-mask long pilot is
+not pooled with these revised-mask examples.
+
+\section{Metrics and Interpretation}
+All primary image arithmetic is recomputed in float64 from the native saved
+float32 frames, not from compressed MP4 files. We average equally over the
+two external cameras, then future frames and branches as applicable, and
+finally over the intended case/seed units. Different mask areas do not
+reweight cameras. Technical controls never enter method means.
+
+\paragraph{Observed-image background error.}
+$\Dobs$ is the mean masked absolute difference between each future image
+and $I_0$, averaged over both branches. It measures fidelity to the initial
+observed background under the chosen masks. It includes any reconstruction
+offset already present at generated slot zero; calling it purely temporal
+drift would obscure that component.
+
+\paragraph{Branch disagreement.}
+$\Gap$ is the masked absolute difference between the two generated branches.
+Lower values indicate greater agreement on the selected support, but do
+not imply either branch is correct. For example, two identical static
+videos can have zero disagreement while ignoring their different actions.
+
+\paragraph{Initial offset and temporal change.}
+$R_0$ measures generated slot-zero error relative to $I_0$. $\Dself$ measures
+future change relative to each branch's own generated slot zero. The two
+help diagnose appearance offset and temporal change, but they are not an
+additive decomposition of $\Dobs$ because absolute differences do not add in
+that way. A static copy of the generated initial frame has $\Dself=0$ and
+$\Dobs=R_0$ without validating action response.
+
+\paragraph{Appearance checks and cost.}
+We retain previously audited background and factual-branch MSE, mean-dB
+PSNR, and SSIM. The factual comparison is meaningful only for the replay
+branch with available recorded frames; there is no observed counterfactual
+future for the hold branch. These measures are secondary appearance
+checks. Factual PSNR and SSIM use full external-camera replay frames
+against recorded futures. Background scores compare masked regions against
+the observed initial frame; background SSIM retains only complete
+$11\!\times\!11$ windows inside the mask, rather than blacking out the
+remaining image. We separately report sampling time, end-to-end pair time, peak
+allocated memory, and scheduler allocation time. Costs for reused native
+pairs originate in their recorded earlier allocation.
+
+\paragraph{Uncertainty.}
+We expose all six short-study units and both long inputs. Percentage
+contrasts are $100(x-r)/r$ for the stated reference $r$; main table contrasts
+use ratios of cohort means, rather than means of per-unit percentages.
+No confidence interval treats frames, cameras, or seeds as independent
+physical sites. Small changes should be interpreted alongside the matched
+controls, numerical limitations, and small development scope.
+
+\section{Results}
+\subsection{The main short-clip comparison}
+\input{tables/short.tex}
+Independent anchoring has the lowest mean $\Dobs$ among the four methods
+(Table~\ref{tab:short}). Relative to native sampling it lowers this error
+by \AnchorVsNativeDobsReduction\%. Full pairing increases $\Dobs$ by
+\ShortFullDobs\% and $\Gap$ by \ShortFullGap\% relative to anchoring.
+Quarter pairing reduces these penalties to \ShortQuarterDobs\% and
+\ShortQuarterGap\%, respectively. Both pairing weights have higher $\Dobs$
+than anchoring in every one of the six units, although the sign of the
+branch-disagreement change varies by unit.
+
+\begin{figure}[t]
+ \centering
+ \includegraphics[width=\linewidth]{figures/short_background_tradeoff.pdf}
+ \caption{Mean observed-image error and branch disagreement in the strict
+ two-camera short study. Each point is a method averaged over the same six
+ case/seed units. Individual contrasts are retained in the appendix.
+ Lower observed-image error and lower branch disagreement are desirable on
+ this selected support, but neither validates robot action accuracy.}
+ \label{fig:short}
+\end{figure}
+
+The initial-frame offset is numerically much larger than subsequent change
+relative to the generated initial frame. Pairing also raises $R_0$ compared
+with anchoring, while mean $\Dself$ changes only slightly. This supports
+separating observed-image error from within-generation temporal change; it
+does not identify a causal decomposition. The reported background PSNR and
+SSIM favor anchoring over either pairing weight, as do the small factual
+replay appearance differences (Table~\ref{tab:quality}). Those secondary
+measures do not establish improved action adherence.
+\input{tables/quality.tex}
+
+\subsection{Separating mask support and camera count}
+\input{tables/bridge_results.tex}
+
+\subsection{Five-second continuations}
+\input{tables/long.tex}
+Across the two saved long examples, full pairing has \LongFullDobs\% higher
+$\Dobs$ and \LongFullGapReduction\% lower $\Gap$ than anchoring.
+Quarter pairing has \LongQuarterDobs\% higher $\Dobs$ and
+\LongQuarterGapReduction\% lower $\Gap$ (Table~\ref{tab:long}). Both examples
+show the same all-future direction for these paired contrasts. This differs
+from the short-cohort mean, where pairing increased both errors. These are
+not contradictory estimates of one population: the inputs, temporal horizon,
+and branch histories differ.
+
+\begin{figure*}[t]
+ \centering
+ \includegraphics[width=\textwidth]{figures/long_background_curves.pdf}
+ \caption{Observed-image error and branch disagreement along genuine saved
+ continuations. Curves use native RGB arrays and the fixed user masks; the
+ two inputs and seed zero provide descriptive examples. The first interval
+ contains four future frames and later intervals continue from independently
+ generated branch histories. Compressed review videos are not metric inputs.}
+ \label{fig:long}
+\end{figure*}
+
+The later twenty frames contribute most of the continuation horizon. Their
+metrics are retained separately in the accompanying CSVs, along with
+per-camera and per-input values. Agreement can improve while fidelity to the
+observed background worsens. A claim that pairing makes the simulator better
+would therefore need an additional validated action-response measure and
+independent scenes, rather than selecting the favorable agreement metric.
+
+\subsection{Computation and numerical evidence}
+\input{tables/cost.tex}
+Native sampling performs 100 denoiser forwards per pair (50 per branch).
+Guidance performs 112, with six decoder and six denoiser vector--Jacobian
+products. Two-camera guidance performs 36 per-view guidance decodes; the
+one-camera bridge performs 18. Every method retains 100 solver advances
+per pair. Extra decoding for saved outputs is not counted as a guidance
+decode. Measured times and peak allocated memory appear in
+Table~\ref{tab:cost}; they exclude model loading and scheduler overhead and
+are not a controlled cross-allocation speed benchmark. Sampling time includes
+Euler scheduler computation; excluded scheduling overhead means Slurm queuing
+and allocation startup.
+
+Earlier default-backend runs did not reproduce guided arrays even when
+native arrays matched. Strict backend settings subsequently reproduced the
+tested guided controls. Fixed-state gradient diagnostics nevertheless
+showed discrepancies between combined and separately accumulated derivative
+paths, and some bounded corrections increased the local loss. A later
+full-versus-detached derivative probe did not establish a repair.
+Accordingly, repeatability and the presence of the full formal chain rule
+must not be confused with a validated high-precision gradient oracle.
+We retain the native bfloat16 implementation and disclose these limits.
+
+\ValidationSummary
+
+\AccountingSummary
+
+\section{Discussion and Limitations}
+\paragraph{What the results support.}
+For the tested locality objectives and development inputs, independent
+anchoring is the stronger observed-background baseline. Pairing does not
+provide a consistent joint improvement in observed-image fidelity and
+branch agreement. The longer examples demonstrate a tradeoff rather than
+a general failure to affect the outputs. The practical contribution is the
+controlled comparison and its reproducible negative result, not a claim of
+state-of-the-art video prediction.
+
+\paragraph{What remains unmeasured.}
+There is no validated multi-frame robot tracker, calibrated image-space
+action target, or independent action-response score. M1 and M3 remain
+unimplemented as validated experiments. No current generated-quality human
+rating is claimed. The author has not yet reviewed this final draft. The
+held-out protocol remains unfrozen, and none of the studied windows is a
+substitute for independent physical sites. The full proposed causal-guidance
+hypothesis therefore remains unresolved.
+
+\paragraph{Masks and evaluation selection.}
+The revised masks were output-informed, can cover large image regions, and
+include twelve copies across six additional input windows (two cameras each). Exact preservation is
+important for provenance but does not prove semantic validity. A fixed
+initial-image target can penalize legitimate changes in illumination or
+occlusion, while a pairing term can reward shared errors. The final bridge
+separates two specified implementation changes on the same inputs; it does
+not remove annotation selection bias or establish universal mask robustness.
+
+\paragraph{Numerical and deployment scope.}
+The released weights and native bfloat16 path remain frozen. The experiment
+was run on one pinned numerical stack and A100 hardware. Tested exact
+control equality does not promise equality on another GPU, driver, or
+library version. Staged derivatives, quantization backoff, and short sparse
+corrections constrain memory and perturbation size; they do not guarantee
+optimizer convergence or perceptual improvement. The artifacts are an
+experimental research implementation, not a validated robot controller.
+
+\paragraph{A focused next study.}
+The most useful extension is a small, independently annotated action-response
+benchmark with tracked gripper motion, camera calibration or justified image
+coordinates, and genuinely held-out scenes. A high-precision fixed-state
+reference should first establish derivative accuracy and expected local
+response. Only then should guidance strengths or schedules be tuned on a
+separate development set and the protocol frozen for final evaluation.
+Collecting more seeds on the present windows cannot substitute for those
+missing measurements.
+
+\section{Conclusion}
+We implemented training-free paired locality guidance for a frozen
+multi-view action-conditioned video diffusion model and tested its added
+value over independent anchoring. The completed development study does not
+show an advantage for pairing on observed-background error. Short clips and
+longer continuations reveal that branch agreement and fidelity to the
+observed scene can move in different directions. The final contribution is
+an auditable implementation, controlled ablations, and a transparent account
+of the unresolved action, annotation, and numerical questions.
+
+\section*{Reproducibility and Assistance}
+The accompanying source package contains code, tests, pinned configurations,
+annotation provenance, report sources, and compact results. A separate
+native-evidence archive contains the selected arrays and immutable records
+needed for metric recomputation; model weights and the installed environment
+remain external. The report build generates numerical tables from audited
+CSVs and records file hashes. Historical run metadata is preserved without
+rewriting its original paths or hashes. See the submission README for setup,
+analysis, and archive-verification commands.
+
+OpenAI Codex assisted with implementation, experiment orchestration, audits,
+analysis, and this draft. Automated and assistant reviews are labeled as
+such and are not human ratings. The author is responsible for reviewing the
+content, checking the course's AI-use and submission requirements, and
+approving the final submission. No coursework portal submission is implied
+by preparing these artifacts.
+
+{\small
+\bibliographystyle{ieeenat_fullname}
+\bibliography{references}
+}
+
+\clearpage
+\onecolumn
+\appendix
+\section{All Short-Study Units}
+\input{tables/units.tex}
+Table~\ref{tab:units} exposes every full/quarter pairing contrast in the main
+short study. Values are absolute differences from anchoring; positive
+$\Delta\Dobs$ means higher observed-image error. Signs and numerical
+magnitudes should be read together. A six-of-six direction on reused
+case/seed units is descriptive evidence, not a six-site population test.
+
+\section{Execution and Evidence Map}
+\input{tables/evidence.tex}
+The report uses the strict revised-mask study as its primary short result.
+The bridge is a prespecified final comparison at existing settings. The
+long analysis is a new analysis of previously generated outputs. Earlier
+default-backend campaigns, gradient diagnostics, and old-mask long examples
+remain available in the source history and evidence records but do not
+inflate the main result's sample size. A source archive is distinct from a
+full numerical evidence archive, and neither includes the third-party model
+weights. Checksums identify every packaged member.
+\end{document}

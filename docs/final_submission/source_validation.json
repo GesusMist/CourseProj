@@ -1,0 +1,71 @@
+{
+  "cpu_suites": [
+    {
+      "discovered": 138,
+      "errors": 0,
+      "external_upstream_exclusions": [],
+      "failures": 0,
+      "skips": [],
+      "status": "passed",
+      "suite": "unit",
+      "tests_run": 138
+    },
+    {
+      "discovered": 169,
+      "errors": 0,
+      "external_upstream_exclusions": [
+        "test_candidates.CandidateInventory.test_candidate_serialization_is_deterministic_and_strict_json",
+        "test_candidates.CandidateInventory.test_official_records_preserve_unknowns_and_exclude_current_slot",
+        "test_expanded_inputs.ExpandedInputTests.test_real_prepared_cohorts_preserve_scope_and_sources"
+      ],
+      "failures": 0,
+      "skips": [
+        {
+          "reason": "Requires the genuine pinned third_party/Ctrl-World Git checkout and its official source/metadata (plus twelve materialized videos for candidate inventory); source ZIP does not contain that external checkout. Use --with-upstream when installed.",
+          "test": "test_candidates.CandidateInventory.test_candidate_serialization_is_deterministic_and_strict_json"
+        },
+        {
+          "reason": "Requires the genuine pinned third_party/Ctrl-World Git checkout and its official source/metadata (plus twelve materialized videos for candidate inventory); source ZIP does not contain that external checkout. Use --with-upstream when installed.",
+          "test": "test_candidates.CandidateInventory.test_official_records_preserve_unknowns_and_exclude_current_slot"
+        },
+        {
+          "reason": "Requires the genuine pinned third_party/Ctrl-World Git checkout and its official source/metadata (plus twelve materialized videos for candidate inventory); source ZIP does not contain that external checkout. Use --with-upstream when installed.",
+          "test": "test_expanded_inputs.ExpandedInputTests.test_real_prepared_cohorts_preserve_scope_and_sources"
+        }
+      ],
+      "status": "passed",
+      "suite": "integration",
+      "tests_run": 169
+    }
+  ],
+  "cpu_tests_passed": 304,
+  "cpu_tests_skipped": 3,
+  "cpu_tests_visited": 307,
+  "created_utc": "2026-12-07T03:14:30.716801+00:00",
+  "fresh_directory": "/tmp/cs689-final-source-review-20261206-v2/CS689Zhengzhong",
+  "git_metadata_present": false,
+  "logs_sha256": {
+    "source_extraction.json": "a3328c8aeba430a3c272595fb6c1440ce1b8a0fea2a447205e9cac2d154d547f",
+    "source_portable_tests.txt": "e795bfb047c1e2317859e0ab2cf5e560b919db009dd08c6380b62b1ec2a83749",
+    "source_report_rebuild.txt": "c50942e9775a5e0076031388bb486c59dc327b4584fc88d14dbb12bd12a07f57"
+  },
+  "models_in_package": false,
+  "native_result_arrays_present": false,
+  "original_full_equipped_validation": "307 passed separately in docs/environment/final_wrapup_20261206/cpu_validation/validation.json",
+  "prior_attempts_retained": [
+    "attempts/source_without_audited_pngs",
+    "attempts/source_before_third_upstream_exclusion"
+  ],
+  "production_source_digest": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715",
+  "source_archive": "CS689Zhengzhong_source_20261206.zip",
+  "source_archive_sha256": "fd0b67fddc5dbd16c2f305d4b3f9ec937ecb0ab3f8f75f47e6a725980bcca150",
+  "standalone_report": {
+    "human_review": "unreviewed",
+    "latex_passes": 3,
+    "pages": 10,
+    "rebuilt_pdf_sha256": "de55d4b30dc927faedec6bba79b2f8eeafa88d60afecda09118cb7fcf5f55e41",
+    "source_inputs_unchanged": true,
+    "status": "passed"
+  },
+  "status": "passed"
+}

@@ -1,5 +1,66 @@
 # Project status
 
+## December 6 final wrap-up: experiments complete
+
+The final report is prepared for the December 8 submission under
+[reports/final_20261206](reports/final_20261206/README.md), with a full CVPR draft
+for author review and no fixed page constraint. All 307 CPU tests passed
+(138 unit, 169 integration) against unchanged final experiment/package source
+`2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715`.
+
+Job 3299968 completed with exit 0:0. The prespecified same-camera bridge passed
+3,784 independent checks: all 14 pairs, 84 camera videos and 24 historical
+comparison pairs, exact native/active-zero controls, and all 78 corrections
+applied without skips. Frozen model/source and cached input hashes passed.
+Only the historical camera receives guidance (899/view 1, 1799/view 0,
+18599/view 0); both external cameras are evaluated on the same exact user masks.
+
+Replacing small masks on that same camera lowers anchoring's mean observed-image
+background error by 0.5436%; adding the second user-masked camera lowers it a
+further 1.2636%. Both reductions occur in all six units. At the new one-camera
+setting, full pairing still has 0.3871% higher error in all six units and 2.7867%
+higher mean branch disagreement than anchoring. The main two-camera short study
+retains its 1.3954% error and 5.5880% disagreement penalties for full pairing.
+The bridge separates both implementation changes without a new weight sweep.
+
+The new CPU analysis of saved two-case five-second continuations passed 641
+checks. Across their 24 future frames, full pairing has 1.3580% higher error and
+5.8378% lower disagreement than anchoring; quarter pairing has 0.4667% higher
+error and 4.4135% lower disagreement. These are two single-seed development
+examples, with no new long-video inference and no action-accuracy claim.
+
+The final job used 666 GPU-seconds (11 minutes 6 seconds), estimated 24.975 SU
+at the verified rate; this is not posted billing. Cumulative actual allocation
+is 18,624 GPU-seconds (5.173333 hours), with 15.5 conservative reserved hours.
+No project job remains active. See [final accounting](docs/environment/final_wrapup_20261206/final_accounting.json),
+[final audit](docs/environment/final_wrapup_20261206/bridge_independent_verification.json),
+and [locked report evidence](docs/environment/final_wrapup_20261206/derived_outputs_manifest.json).
+A plot-only audit rerun and its corrected publication references are documented
+in the adjacent audit-publication/amendment records; raw experiments and numeric
+CSVs did not change.
+
+Source and native-evidence ZIPs are prepared separately according to
+[delivery instructions](docs/final_submission/README.md). Report/page and clean
+extraction checks are recorded with those artifacts. The held-out manifest
+remains empty and the final confirmatory protocol unfrozen; M1/M3, calibrated
+action accuracy, independent scene generalization and current human output
+ratings remain unvalidated. The author reviews the report and course requirements;
+no coursework portal submission is claimed.
+
+## November 30 requested five-second grids: completed
+
+The two requested unlabeled2×2videos are complete: [18599 view1](results/analysis/user_mask_long_video_20261130/videos/CS689_18599_view1_5seconds_2x2.mp4) and [199 view1](results/analysis/user_mask_long_video_20261130/videos/CS689_199_view1_5seconds_2x2.mp4). Both are genuine25-frame predictions at5FPS, with Ctrl-World/anchoring on top and full/quarter pairing below; seed0, recorded-action branch. No slowdown, interpolation or looping was used. Each method uses six autoregressive chunks under the exact user masks in both external cameras.
+
+Job3289561 completed0:0. All288CPUtests passed before launch; the [independent native audit](docs/environment/user_mask_long_video_20261130/independent_verification.json) passed7,163checks including935exactarraycomparisons. All50chunk-pairs,8stitchedrollouts and48sourcecameraMP4s passed. Bothactive-zero controls matched anchoring exactly; all228corrections applied without skips. All four18599opening segments matched prior outputs exactly; the199historicalM0diagnostic comparison also matched exactly. Frozen model and source checks passed. The two final grids passed frame/duration/tile-content checks and assistant visual inspection of their final frames.
+
+This allocation used2,340seconds (39minutes), estimated87.75SU at the verified rate; this is not posted billing. Cumulative actual allocation is17,958GPU-seconds (4.988333hours), with15/15conservative reservedhours. No project jobs remain active. See [accounting](docs/environment/user_mask_long_video_20261130/job_accounting.json) and [completed work record](docs/environment/user_mask_long_video_20261130/current_work.json). The PSNR/SSIM workbook below remains the separate one-second experiment; these two single-seed long rollouts are not merged into those means.
+
+## November 30 PSNR/SSIM supplement and comparison video
+
+The [updated score workbook](results/analysis/current_score_export_20261130/CS689Zhengzhong_new_mask_scores_with_PSNR_SSIM_20261130.xlsx) adds MSE, PSNR and SSIM from the same 18 new guided pairs and six reused Ctrl-World baselines. Background metrics compare both branches with the observed starting image on user masks; factual metrics compare replay only with recorded future frames over each full external-camera image. Background SSIM uses only complete 11×11 windows inside the unchanged masks. Equal-camera/seed/input mean PSNR is averaged in dB. Anchoring has the highest mean PSNR/SSIM in both categories, with small descriptive differences; no action-accuracy claim follows. All earlier workbook scores are retained, and the original workbook remains unchanged. CPU computation took38.45seconds; no generation or GPU job was required.
+
+The [unlabeled 2×2 video](results/analysis/current_score_export_20261130/official_18599_start14_seed0_replay_view1_four_methods_unlabeled.mp4) shows18599/start14, seed0, replay branch, external view1: Ctrl-World/anchoring above full/quarter pairing. It contains the five native frames at5FPS (one second),640×384. Metric checks and workbook validation are in [the image-quality evidence folder](results/analysis/current_score_export_20261130/image_quality/); video validation is beside the MP4.
+
 ## November 30 consolidated current scores
 
 The [single Excel workbook](results/analysis/current_score_export_20261130/CS689Zhengzhong_new_mask_scores_20261130.xlsx) contains only the three new user-mask guidance methods and matched unguided Ctrl-World baseline, all evaluated on the same user masks. Summary, per-input, per-seed and per-camera tables cover three inputs and two seeds; the six M0 predictions are reused. Previous-mask guided predictions and technical controls are excluded. Export checks reproduce camera/seed/input means and verify every workbook table cell against the audited sources. No new experiment was run. See the [export verification](results/analysis/current_score_export_20261130/current_scores_export_verification.json).

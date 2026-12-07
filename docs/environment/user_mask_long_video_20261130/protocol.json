@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-30T21:02:40.324744+00:00",
+  "purpose": "Genuine five-second four-method comparison videos requested for18599/view1 and199/view1; no text labels.",
+  "active_phase": 2,
+  "split": "dev",
+  "case_ids": [
+    "official_18599_start14",
+    "official_199_start6"
+  ],
+  "seed": 0,
+  "chunks": 6,
+  "methods": [
+    "M0",
+    "B_anchor",
+    "M2_full",
+    "M2_quarter"
+  ],
+  "guidance_views": [
+    0,
+    1
+  ],
+  "input_plan_path": "docs/environment/user_mask_long_video_20261130/input_plan.json",
+  "input_plan_sha256": "c57dfd494e6e598c54e37cc971624442e5813f439bca96611613543d1db8759a",
+  "mask_manifest": "annotations/user_background_20261130/manifest.json",
+  "mask_manifest_sha256": "fe939c83a9d1cdafacd0f2ac6da9e820365694657c352f23594148ebd1f06d7b",
+  "guidance": {
+    "guidance_steps": [
+      30,
+      40,
+      45
+    ],
+    "step_size": 0.001,
+    "trust_ratio": 0.001,
+    "anchor_weight": 1.0,
+    "gradient_mode": "exact_current_step"
+  },
+  "pair_weights": {
+    "M0": 0.0,
+    "B_anchor": 0.0,
+    "M2_full": 1.0,
+    "M2_quarter": 0.25
+  },
+  "noise_seed_base": 2026113000,
+  "noise_policy": "Reuse each case initial cached noise; continuation chunks share deterministic noise across all methods and bothbranches. No additional VAE encoding.",
+  "zero_pair_control_chunk": 2,
+  "first_chunk_validation": "18599 allfourmethods mustexactlymatch saved matching outputs beforecontinuation;199M0historicaldefaultbackend comparison isdiagnostic-only, not an exactstrictclaim. Activezero mustmatchanchor atchunk2 separately ineachcase.",
+  "history_policy": "Each branch conditions only on its own generated endpoint latents/history after chunk0; no recorded future image enters sampling.",
+  "reference_policy": "Original starting image remains the anchor target throughout; exact unchanged user masks for both externalcameras.",
+  "export": {
+    "layout": [
+      "M0",
+      "B_anchor",
+      "M2_full",
+      "M2_quarter"
+    ],
+    "order": "top-left,top-right,bottom-left,bottom-right",
+    "view": 1,
+    "branch": "a",
+    "fps": 5,
+    "frames": 25,
+    "playback_seconds": 5.0,
+    "first_to_last_nominal_seconds": 4.8,
+    "labels": false,
+    "interpolation": false,
+    "slow_playback": false,
+    "looped_padding": false
+  },
+  "expected_counts": {
+    "main_pairs": 48,
+    "control_pairs": 2,
+    "pairs": 50,
+    "denoiser_forwards": 5456,
+    "solver_advances": 5000,
+    "decoder_vjps": 228,
+    "denoiser_vjps": 228,
+    "guidance_per_view_decodes": 1368
+  },
+  "limitations": [
+    "Development visualization, not heldout evaluation.",
+    "Requested poses retain original angle wraps and gripper changes; not puretranslations or duration-onlycomparison.",
+    "User masks remain candidatebackgroundregions, not certified unaffected for everylonghorizon.",
+    "Latest score workbook remains the separate one-second experiment."
+  ],
+  "budget_authorization": "docs/environment/user_mask_long_video_20261130/budget_authorization.json",
+  "budget_authorization_sha256": "c0d3125284ef5ff8b6e6d1ae9e704efdef9e737982e17306ff7997c69e16f62e",
+  "holdout_consumed": false
+}

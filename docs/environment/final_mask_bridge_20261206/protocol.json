@@ -1,0 +1,481 @@
+{
+  "active_phase": 2,
+  "authorized_task_context": "December 6 final project completion request; deadline December 8; no report length limit; user will review final report.",
+  "cache_manifest": "configs/milestone2/strict_weight_cache_20261128.json",
+  "cache_manifest_sha256": "6767e68238de56d70889ad09864f4f1e561169dbe43187f5a86eda09b14e7655",
+  "case_ids": [
+    "official_899_start8",
+    "official_1799_start23",
+    "official_18599_start14"
+  ],
+  "cohort": "annotations/validated_review/cohort.json",
+  "cohort_sha256": "138f4405bf84ef4433ab5d5d1ebc18e8a119766cb193b333aca6a01edd325404",
+  "comparison_artifacts": [
+    {
+      "case_id": "official_899_start8",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_B_anchor",
+      "files": {
+        "arrays.npz": "1e7f884590f6098b232e818d236f8a9a879ed90860e2579e545db26d383df53f",
+        "guidance_diagnostics.json": "0d179b361739085d2e3ce7a103aa99c66f99948b97becab84ffe91015653ce8c",
+        "pair.json": "4031f223fe8c4d58d3faa0c5d3d39d3efdecf6c9e0aaa7e24fd0641d747dee20"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "old_mask_single_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_899_start8",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_M2",
+      "files": {
+        "arrays.npz": "5a4dfc73901c135ffaac8126412de0a41509f8aeed189b2abd6274eb5cca6a17",
+        "guidance_diagnostics.json": "f6508bb59aac9b3396f2867fa4bf42077cd350f945d32429c70ed38f27e1789d",
+        "pair.json": "b847f6bce1f7323c2f79bacd87fcf35b062b8edc38c9829925e01aae744dde93"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2",
+      "reference_role": "old_mask_single_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_899_start8",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed1_B_anchor",
+      "files": {
+        "arrays.npz": "ed377d3e422785cc3913c536a0f6ec5e4719423ffb12da44a87ab136a095418f",
+        "guidance_diagnostics.json": "f46fb3911be8779bf69151560cf8f233a2f6e46ba6c141d1aafebd3bfb1e2078",
+        "pair.json": "22197c4808f8fb213838adbfd8b1d03021a10f7fc58385bd8adb12a8816efd21"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "old_mask_single_view",
+      "seed": 1
+    },
+    {
+      "case_id": "official_899_start8",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed1_M2",
+      "files": {
+        "arrays.npz": "bbdf7fd5bd5b7c8bb4a150b0ca33b5a2cff3c1ae7a83b3d2fa9ad49a771f9cc2",
+        "guidance_diagnostics.json": "f03ffc6afadf0130a472b5c283962ef9b2d65c1fcc9a0fd57c511487b8463bf0",
+        "pair.json": "209566976d8097dc9789884d2fe1d6fc8e5b7be818d13bb2ee221900734b9475"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2",
+      "reference_role": "old_mask_single_view",
+      "seed": 1
+    },
+    {
+      "case_id": "official_1799_start23",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_1799_start23_seed0_B_anchor",
+      "files": {
+        "arrays.npz": "e62f87d671ed809388b577eba9bb4d4fcbe44c71ba9c284477afe3bf018165f3",
+        "guidance_diagnostics.json": "bc0dd3052f2e2fa592770693de6c7540c7c84a89cae0edfb75a4054694c17b65",
+        "pair.json": "18973f64a54cbf6f76921f92face175437c8a18619c80a61d582304dd75b6268"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "old_mask_single_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_1799_start23",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_1799_start23_seed0_M2",
+      "files": {
+        "arrays.npz": "dc0348481ea9481d6567d828a155017665eea8d285f195c3305b20e6379ab08b",
+        "guidance_diagnostics.json": "3f1c2eaa4ab20e515cab1bd7c9541ed99fecc87509f6d8518e600ed549d15883",
+        "pair.json": "a26c4b48a655220276f130634ef5f7156575dbd64da62fc3cf694ac7438b677f"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2",
+      "reference_role": "old_mask_single_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_1799_start23",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_1799_start23_seed1_B_anchor",
+      "files": {
+        "arrays.npz": "2fd64b62fdd01fea4bf578f259e28a3a37745243bdcd5a347e562879ca0c98a7",
+        "guidance_diagnostics.json": "fa861ffff75843c46d40d0e51d65da43e1776cacdff365d40d6419101e4e0b6b",
+        "pair.json": "93c2770f60d0588381135828e06ccb810a02cb6cf304eb3f0912870b885d279a"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "old_mask_single_view",
+      "seed": 1
+    },
+    {
+      "case_id": "official_1799_start23",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_1799_start23_seed1_M2",
+      "files": {
+        "arrays.npz": "1260a2100cbe9c8cf62154d73f5bda2d244a433feee8e1e1fe31faaaa4ac3de9",
+        "guidance_diagnostics.json": "0193b69d969ef5e66caf93a7fd43d394d7bb4ab55319f19cd60194fd0e6fe717",
+        "pair.json": "a4f7a91e1d983504747aa75196025af7500cbc58ba7691a3b1e6593582165388"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2",
+      "reference_role": "old_mask_single_view",
+      "seed": 1
+    },
+    {
+      "case_id": "official_18599_start14",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_18599_start14_seed0_B_anchor",
+      "files": {
+        "arrays.npz": "2d697cba9f38e6930098a22b420e4663815963f177f61bc2744286fa2eb70c4b",
+        "guidance_diagnostics.json": "9cd2e0b55945a3dd24cf2ae431a7fcf5f3d72a974be84bf37ca5f17a88821517",
+        "pair.json": "7b7114aeeeaed7dd843fa7dd9d47eb717334e7e77fa15788186545278c2d5825"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "old_mask_single_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_18599_start14",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_18599_start14_seed0_M2",
+      "files": {
+        "arrays.npz": "bc78c67c5dcc899f7de97fdcead05165a8172150fe9b44fdc6efdefa6bf1cfaa",
+        "guidance_diagnostics.json": "4ac19c6de1b22cb9647594c9a84074d00b26dca2f03c7dc9ce307b51b557eaa0",
+        "pair.json": "4ef300e01c5e063f15cbee3d14e11b3ee02c098d63bf1b0cb124e4aaefd10344"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2",
+      "reference_role": "old_mask_single_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_18599_start14",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_18599_start14_seed1_B_anchor",
+      "files": {
+        "arrays.npz": "677b1d8d887ba2d84eb941d397e1cae4d16b4f5f0693ed6c9e357f467e07b11d",
+        "guidance_diagnostics.json": "8d8d027f0a36ef5a0b469d3f8bc051e10c61861124d9131bb8c7232c953212f0",
+        "pair.json": "9f8b6ff641aadcdecea1cd53e2ee70ad32f5b67b353f20907748a15f4ac6daa3"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "old_mask_single_view",
+      "seed": 1
+    },
+    {
+      "case_id": "official_18599_start14",
+      "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_18599_start14_seed1_M2",
+      "files": {
+        "arrays.npz": "b9cdcc3a39fccf515d67f4789b9b19fd6f7cd6a3c7695f99b482d82a9eee089c",
+        "guidance_diagnostics.json": "cb6db2322f1699ca3a349e9ddd941690fa02c298e12e37c06bf625b758213544",
+        "pair.json": "0c424f6033a5d72e5105b14a9c0fa301aa330de123c63bc1637562c1d1dac893"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2",
+      "reference_role": "old_mask_single_view",
+      "seed": 1
+    },
+    {
+      "case_id": "official_899_start8",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_B_anchor",
+      "files": {
+        "arrays.npz": "74145d52c3ade80f58c357118790bd5253bae8d23ea8781982c84e4fd31cb0d6",
+        "guidance_diagnostics.json": "0486ee05f3d251fba6aad69408e8e66cfa8a7b81929f9460fba303c4e2323915",
+        "pair.json": "d1847782f6eba5a329494881eac3557274edbcb0fdc8d2312f04ce30a3260a01"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "user_mask_two_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_899_start8",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed0_M2_full",
+      "files": {
+        "arrays.npz": "5f30e7abbf6a831ac2a5d065778611e447ec4e0a50370c16b3ab6db3c1bf6ed5",
+        "guidance_diagnostics.json": "94ccd5d10c1d9d938fe26ba259c767ae12c0ad632626b1bce21350a0695d964d",
+        "pair.json": "fe39b8d571592b3111130a74db56b40b4dc673065915a386d03dff98ff8860dc"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2_full",
+      "reference_role": "user_mask_two_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_899_start8",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_B_anchor",
+      "files": {
+        "arrays.npz": "f13f4235f6a591262197e9fc8d693b0a927cef25db41b92752c901145f8fed17",
+        "guidance_diagnostics.json": "23c80aa29aaec4e183d12c383150482318e47fbf1f122c7de7ed16ccd9c0efe7",
+        "pair.json": "0c048ba84d4fb147f3aa9393e89325d4385379f9383a9aa0b086e64185ff5219"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "user_mask_two_view",
+      "seed": 1
+    },
+    {
+      "case_id": "official_899_start8",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_899_start8_seed1_M2_full",
+      "files": {
+        "arrays.npz": "a0acd2ce5881e9ba7a086efbc50380f5645b00b7889e7d445c3853909d0f796d",
+        "guidance_diagnostics.json": "c5df02bc3e2a01180aa73ace6fdae865ffcc26dd06ca2bcc60b8adb53ee1d582",
+        "pair.json": "45fd0cc13e8bd4e8b02867139a46995d98aa6fa1983385220fb1fd1d6e7dc7f9"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2_full",
+      "reference_role": "user_mask_two_view",
+      "seed": 1
+    },
+    {
+      "case_id": "official_1799_start23",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_B_anchor",
+      "files": {
+        "arrays.npz": "93d72f3f0c28a68df7fe3b19aafdd6d289f21d33e5b28a3fb4174d3b3dd2f53a",
+        "guidance_diagnostics.json": "bb14799ae78c2e828a33e9836ca5f441f2a2bdf5dd5e8da04555c0c6b81f5f9a",
+        "pair.json": "0d13ba3be459bc8f8bd2dd9a0a57a041ec2f2dbdca8e79fe89be954b31568d63"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "user_mask_two_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_1799_start23",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed0_M2_full",
+      "files": {
+        "arrays.npz": "4522ee4287cfbb852182fbe5371f2a58060a1d31205a9319c991f58f928fcf9d",
+        "guidance_diagnostics.json": "b63ed2a8b5d23887df54a181546dc5e9462bdca792561c88355aa9cfaffcb70b",
+        "pair.json": "d053e51cf315a0ea8a1af3ddd1fc8a990b018a9525e09f9b9f016e494970d18d"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2_full",
+      "reference_role": "user_mask_two_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_1799_start23",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_B_anchor",
+      "files": {
+        "arrays.npz": "e77f091d7e19a0334c184dbbfd50494714e5a131c5b3604f3d2be5eb072314df",
+        "guidance_diagnostics.json": "076db51df5042877785863fc7883cd8e9b452978cd14f6ceaf4ced96290c85cf",
+        "pair.json": "ce0156cf56c20f65c017950045561555ff660c43515bd7ed6ad8cb57b38c2075"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "user_mask_two_view",
+      "seed": 1
+    },
+    {
+      "case_id": "official_1799_start23",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_1799_start23_seed1_M2_full",
+      "files": {
+        "arrays.npz": "d28a83b7f9b3e1c4414d14023d2bbb8fb7ea39f0e01ef59d8e0482a6b1ac1f3d",
+        "guidance_diagnostics.json": "b06691d958cbf069dafa37bcba576d25f85e0052cf7a47f9a0b3f85a1589eb7b",
+        "pair.json": "3cc1505194bdb4e3079e2084d52590f1e32064034308fc460a2d4a58f65234c2"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2_full",
+      "reference_role": "user_mask_two_view",
+      "seed": 1
+    },
+    {
+      "case_id": "official_18599_start14",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_B_anchor",
+      "files": {
+        "arrays.npz": "d6d2040b04a80313d34b1d7cb8632932a062cf3f2b96348d7de8848070ec9d7f",
+        "guidance_diagnostics.json": "1e6d81889dfaf6c6216936185f18735c6b9f373b59e4ef46929dae615f6726b4",
+        "pair.json": "dd13efef786b3b0dd6eb6d6a7d3e90f0a3fa6986bfa6b2a710e16a0ad04eb86c"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "user_mask_two_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_18599_start14",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed0_M2_full",
+      "files": {
+        "arrays.npz": "8ea40c871815553cbbc80e0792cbcc73db86637a646d3050ac12401075586639",
+        "guidance_diagnostics.json": "1d2b776c08a72e93ad2bd1745a9f7b50f8992a99a20cb66d8ab946735aeefc65",
+        "pair.json": "3cb9c6e2b85912b335a678a65ece5e430d584633b50d62e732882bc629dda124"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2_full",
+      "reference_role": "user_mask_two_view",
+      "seed": 0
+    },
+    {
+      "case_id": "official_18599_start14",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_B_anchor",
+      "files": {
+        "arrays.npz": "608364ae398aeb51d941ef6b29b95d1251a0ca260a329582d400ffa53a3bf281",
+        "guidance_diagnostics.json": "69a0b8cdbba67a0f691bcdfac484c7f7e61a9d4ab373de86b071b6a121f1f669",
+        "pair.json": "21a3a90340a5a3fd4cd2491b89b4a4eeb05d44e24a76d0feb12a79d6802bd45d"
+      },
+      "method": "B_anchor",
+      "recorded_method": "B_anchor",
+      "reference_role": "user_mask_two_view",
+      "seed": 1
+    },
+    {
+      "case_id": "official_18599_start14",
+      "directory": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/official_18599_start14_seed1_M2_full",
+      "files": {
+        "arrays.npz": "63e13c87ca2c92b7cab10e79c2df3574e61ecd3c0b68725204d5c120c99dc26f",
+        "guidance_diagnostics.json": "2b5100eb2afa7bf0c4dea5a8c5de5489d81bc166bab74e7caf4742c6da025bb2",
+        "pair.json": "a16625e25a4fe3e005d16bfd4f00c73711bdf1a5af6f8b5841f5fb406349ffdd"
+      },
+      "method": "M2_full",
+      "recorded_method": "M2_full",
+      "reference_role": "user_mask_two_view",
+      "seed": 1
+    }
+  ],
+  "control_order_first_unit": [
+    "M0_control",
+    "B_anchor",
+    "M2_zero_control",
+    "M2_full"
+  ],
+  "evaluation": {
+    "aggregation": "Average two seeds within each input, then give the three inputs equal weight. Preserve all six matched units.",
+    "failure_rule": "Preserve partial/failed outputs and report denominators; do not replace cases or tune strengths after outcomes.",
+    "future_slots": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "mask_rule": "Use exactly the same two user masks for every old/new output. Guidance receives only the prespecified historical selected view.",
+    "primary": [
+      "Dobs",
+      "pair_gap"
+    ],
+    "secondary": [
+      "R0",
+      "Dself",
+      "replay_factual_image_metrics"
+    ],
+    "view_scopes": [
+      "historical_selected_camera",
+      "other_external_camera",
+      "equal_camera_mean"
+    ]
+  },
+  "evaluation_views": [
+    0,
+    1
+  ],
+  "expected_counts": {
+    "decoder_vjps": 78,
+    "denoiser_forwards": 1556,
+    "denoiser_vjps": 78,
+    "guidance_per_view_decodes": 234,
+    "solver_advances": 1400
+  },
+  "fixed_comparisons": [
+    {
+      "changed_factor": "Mask geometry/support in the same historical camera; compare each fixed method.",
+      "contrast": "new_single_user_minus_old_single_small",
+      "reference_role": "old_mask_single_view"
+    },
+    {
+      "changed_factor": "Add the other user-selected camera to the equal-camera objective; same user pixels on the original camera.",
+      "contrast": "old_two_user_minus_new_single_user",
+      "reference_role": "user_mask_two_view"
+    },
+    {
+      "changed_factor": "Add full-strength pair loss; no tuning or new quarter-strength generation.",
+      "contrast": "new_single_user_full_pair_minus_anchor"
+    }
+  ],
+  "guidance": {
+    "anchor_weight": 1.0,
+    "gradient_mode": "exact_current_step",
+    "guidance_steps": [
+      30,
+      40,
+      45
+    ],
+    "step_size": 0.001,
+    "trust_ratio": 0.001
+  },
+  "guidance_views_by_case": {
+    "official_1799_start23": [
+      0
+    ],
+    "official_18599_start14": [
+      0
+    ],
+    "official_899_start8": [
+      1
+    ]
+  },
+  "heldout_consumed": false,
+  "historical_user_config": "configs/milestone2/user_background_20261130.yaml",
+  "historical_user_config_sha256": "4b5beb85ea69f3fe9e4d2834481c3b0ec370db234c58800999a83563ec5e2629",
+  "m0_reference": {
+    "directory": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/official_899_start8_seed0_M0",
+    "files": {
+      "arrays.npz": "bfa711ac56385daa6a85b08f246081927253adcc7ed4296bcb10ffc9ac9b3725",
+      "guidance_diagnostics.json": "0212060e978ca43e699ae4a0737754871574114f6b5829b3f9421d4c8a87325a",
+      "pair.json": "06423c4e1a43562d14286843aaad8bde34b55f9dee1b20f9162df04a226bd247"
+    }
+  },
+  "mask_manifest": "annotations/user_background_20261130/manifest.json",
+  "mask_manifest_sha256": "fe939c83a9d1cdafacd0f2ac6da9e820365694657c352f23594148ebd1f06d7b",
+  "methods": [
+    "B_anchor",
+    "M2_full"
+  ],
+  "pair_weights": {
+    "B_anchor": 0.0,
+    "M2_full": 1.0
+  },
+  "purpose": "Separate user mask geometry from adding the second guided camera on the original six development units.",
+  "reference_frozen_state_sha256": "4b8600e12583de12b93c12ca4be8f3b795c1e1b462d28bef70e56c49c1f1c5bf",
+  "reference_gpu": "NVIDIA A100-PCIE-40GB",
+  "reference_numerical_backend": {
+    "cublas_workspace_config": ":4096:8",
+    "cuda_runtime": "12.6",
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "cudnn_version": 90501,
+    "deterministic_algorithms": true,
+    "deterministic_warn_only": false,
+    "float32_matmul_precision": "highest",
+    "matmul_allow_tf32": false
+  },
+  "reference_runs": {
+    "old_mask_single_view": {
+      "path": "results/milestone2/strict_pilot_e345fbd3e50a20b3d9c4/run.json",
+      "run_id": "strict_pilot_e345fbd3e50a20b3d9c4",
+      "sha256": "551ab042b5df4e51352d9c835b2390bcebd92b2dd2ee2d4d80281cf3c049b8ca"
+    },
+    "user_mask_two_view": {
+      "path": "results/milestone2/user_background_20261130_b02a3f53072aa9706699/run.json",
+      "run_id": "user_background_20261130_b02a3f53072aa9706699",
+      "sha256": "9b95a7363918f28ef6d21d40f182ea520d98585932e171649b7cffac8f73a8ff"
+    }
+  },
+  "reference_torch": "2.7.1+cu126",
+  "runtime": {
+    "cleanup_reserve_seconds": 90,
+    "cumulative_reservation_cap_hours": 15.5,
+    "gpu_type": "a100",
+    "host_memory": "24G",
+    "soft_budget_seconds": 1500,
+    "walltime_seconds": 1800
+  },
+  "schema_version": 1,
+  "scientific_pairs": 12,
+  "scope_limits": [
+    "Exploratory development inputs selected and annotated after earlier outputs; no held-out claim.",
+    "Selected background pixels are not independently certified unaffected over the horizon.",
+    "No calibrated action-accuracy, physical generalization, or method superiority claim from background metrics alone.",
+    "Exact_current_step denotes the full staged chain rule in native mixed precision, not a high-precision derivative oracle."
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "split": "dev",
+  "status": "frozen_before_generation",
+  "study_id": "final_mask_bridge_20261206",
+  "technical_control_pairs": 2,
+  "total_pairs": 14
+}

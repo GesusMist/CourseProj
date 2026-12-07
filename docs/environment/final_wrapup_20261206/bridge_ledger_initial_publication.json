@@ -1,0 +1,56 @@
+{
+  "artifact_validation": "passed",
+  "artifact_verification": "docs/environment/final_wrapup_20261206/bridge_independent_verification.json",
+  "artifact_verification_sha256": "b0e8bd254133d86ea6c0cabf7575da928eb851ffca8d9e3076e3aa6be706e603",
+  "camera_videos": 84,
+  "case_ids": [
+    "official_899_start8",
+    "official_1799_start23",
+    "official_18599_start14"
+  ],
+  "evaluation_views": [
+    0,
+    1
+  ],
+  "evidence_type": "same_camera_user_mask_bridge",
+  "finished_utc": "2026-12-07T02:48:23.673521+00:00",
+  "frozen_state_unchanged": true,
+  "guidance_views_by_case": {
+    "official_1799_start23": [
+      0
+    ],
+    "official_18599_start14": [
+      0
+    ],
+    "official_899_start8": [
+      1
+    ]
+  },
+  "holdout_consumed": false,
+  "main_pairs": 12,
+  "mask_manifest": "annotations/user_background_20261130/manifest.json",
+  "mask_manifest_sha256": "fe939c83a9d1cdafacd0f2ac6da9e820365694657c352f23594148ebd1f06d7b",
+  "methods": [
+    "B_anchor",
+    "M2_full"
+  ],
+  "reported_status": "completed",
+  "run_id": "final_mask_bridge_20261206_98451ec7410cb095fd68",
+  "scheduler_state": "COMPLETED",
+  "seeds": [
+    0,
+    1
+  ],
+  "slurm_job_id": "3299968",
+  "source_digest": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715",
+  "source_record": "/scratch/user/shig/cs689_causal_guidance/results/milestone2/final_mask_bridge_20261206_98451ec7410cb095fd68/run.json",
+  "source_record_sha256": "a30da3534cfcc52da603bdfb5f796b262e58b17695cd6cd9d1895f3bc3e1cc84",
+  "sources_unchanged": true,
+  "split": "dev",
+  "stage": "development_pilot",
+  "started_utc": "2026-12-07T02:37:35.833675+00:00",
+  "status": "completed",
+  "technical_control_pairs": 2,
+  "total_pairs": 14,
+  "unique_case_seed_units": 6
+}

@@ -1,0 +1,31 @@
+{
+  "accounting": {
+    "accounting_final": true,
+    "allocated_cpus": 4,
+    "allocated_gpu_hours": 0.185,
+    "allocated_gpus": 1,
+    "allocated_tres": "billing=4,cpu=4,gres/gpu:a100=1,gres/gpu=1,mem=24G,node=1",
+    "application_success": null,
+    "application_success_reason": "Scheduler state alone does not verify experiment artifacts",
+    "elapsed_seconds": 666,
+    "ended": "2026-12-07T02:48:35",
+    "exit_code": "0:0",
+    "gpu_hours_interpretation": "final_allocated_elapsed",
+    "job_id": "3299968",
+    "job_name": "cs689-final-mask-bridge",
+    "sacct_display_timezone": "UTC",
+    "scheduler_state": "COMPLETED",
+    "scheduler_state_raw": "COMPLETED",
+    "started": "2026-12-07T02:37:29"
+  },
+  "accounting_observed_utc": "2026-12-07T02:50:20.880882+00:00",
+  "artifact_validation": "passed",
+  "artifact_verification": "docs/environment/final_wrapup_20261206/bridge_independent_verification.json",
+  "attempt_id": "28fd1144f4ec4d4fa2259fc2a1fdfe87",
+  "config": "configs/final/wrapup_mask_bridge_20261206.yaml",
+  "job_id": "3299968",
+  "name": "cs689-final-mask-bridge",
+  "reserved_gpu_hours": 0.5,
+  "status": "completed",
+  "submission_key": "6fcee838c0488e4dca709b00bcd95696b0c1987045b520626b00c8bbdc4f1ed5"
+}

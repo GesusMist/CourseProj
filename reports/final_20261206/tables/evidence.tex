@@ -1,0 +1,8 @@
+\begin{itemize}
+\item Main short study: \texttt{user\_background\_20261130}; three inputs, two seeds, 18 scientific guided pairs and six reused native pairs. Table inputs: \texttt{existing\_main\_results.csv}.
+\item Same-camera bridge: \texttt{final\_mask\_bridge\_20261206}; 12 scientific pairs plus two controls. Protocol and output identities are pinned in the experiment record.
+\item Long continuations: \texttt{user\_mask\_long\_video\_20261130}; two inputs, seed zero, eight paired rollouts. Table inputs: \texttt{long\_method\_means.csv}.
+\item Analysis and audit entrypoints: \texttt{analyze\_evidence.py} and \texttt{verify\_bridge.py} under the dated final-wrapup evidence directory. Both use saved data and require no model inference.
+\item CPU suite: complete unit and integration logs plus before/after source hashes under \texttt{cpu\_validation/}.
+\item Source/package verifier: \texttt{scripts/package\_final\_submission.py}. Separate manifests distinguish source/report contents from native evidence. Private local configuration, credentials, installed environments, and model weights are excluded.
+\end{itemize}

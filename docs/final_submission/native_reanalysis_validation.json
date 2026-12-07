@@ -1,0 +1,24 @@
+{
+  "audit_files": {
+    "bridge_independent_verification.json": "cc4072d2b8e5e7373d4acaa421b8c5d2ecd6792c9e14c74e19c94c7fca8310ab",
+    "derived_outputs_manifest.json": "7e218281d1255414d5ad70d7c6dd830bcd0aebfdbed3ca77826bf8d298d68228",
+    "existing_analysis_verification.json": "b1aeb8d14ff44a7fb658c172c128bf0b2f3ab04fde813c1725fe2ced9066d574"
+  },
+  "authoritative_workspace_audit_and_derived_manifest_unchanged": true,
+  "bridge_checks": 3784,
+  "bridge_native_videos_checked": 84,
+  "correction_status_counts": {
+    "applied": 78
+  },
+  "created_utc": "2026-12-07T03:04:11.496440+00:00",
+  "csv_outputs_identical": 19,
+  "existing_analysis_checks": 641,
+  "maximum_error": {
+    "bridge": 1.862645149230957e-09,
+    "existing": 0.0
+  },
+  "native_archive_sha256": "2ea145697e4d2722e0d38b06f886be686b4259cde2a65335206bed4f75a0f695",
+  "scope": "Fresh native-evidence extraction plus exact frozen source overlay; no Git, models, GPU or network downloads. Full source-ZIP CPU/report validation is separate.",
+  "staging_attempt_note": "Initial source overlay lacked manifests/test_cases.jsonl (normally included in source ZIP); supplied exact empty source file and preserved failed attempt log. Both reanalyses then passed.",
+  "status": "passed"
+}

@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-12-07T03:10:55.596510+00:00",
+  "explicit_upstream_exclusions": [
+    "test_candidates.CandidateInventory.test_candidate_serialization_is_deterministic_and_strict_json",
+    "test_candidates.CandidateInventory.test_official_records_preserve_unknowns_and_exclude_current_slot",
+    "test_expanded_inputs.ExpandedInputTests.test_real_prepared_cohorts_preserve_scope_and_sources"
+  ],
+  "file_sha256": {
+    "docs/final_submission/build_native_evidence.py": "b6558cc66874866ee89a52d2e026baa995ff0f7fab0b46d91b8381fc8aa6d19d",
+    "docs/final_submission/build_source_delivery.py": "055fe564a547c220d8751051118772d9510e639de09507859e7d84f82045914d",
+    "docs/final_submission/extract_delivery.py": "cb1921b4307055f1459d5d598e106c1c27eb376704e6865dc565050ad0931658",
+    "docs/final_submission/helper_tests_20261206.txt": "ef0b5c19f7b2f440eead386194b56948da69282a1aa0ac1704bc6c60d1441c96",
+    "docs/final_submission/test_delivery_helpers.py": "602ca6966e388abed3c96731cea5c80c2d7a87e09f27456d07294259aaa57af4",
+    "docs/final_submission/validate_portable.py": "d81e9624697107c1a03ba110718070ae4d5d4bdb565763621af91487f32fa8ee",
+    "scripts/package_final_submission.py": "a0e8c840ca3e39228fcf60edf1beb4e5f92fa52ed19a951853a09448fbb644ba"
+  },
+  "focused_test_log": "docs/final_submission/helper_tests_20261206.txt",
+  "focused_tests": 11,
+  "fresh_extracted_source_suite": "pending finalized source ZIP",
+  "initial_source_validation": {
+    "errors": 1,
+    "integration_visited": 169,
+    "reason": "Third real-upstream dependency exposed by fresh extraction; added explicitly without altering production/tests.",
+    "skips": 2,
+    "unit_passed": 138
+  },
+  "production_source_digest": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715",
+  "scope": "Eleven focused stdlib delivery-wrapper checks. Final source-ZIP CPU/report validation is recorded beside the archive.",
+  "source_report_figure_exception": "Four explicitly selected final audited PNGs are needed to verify the report derived-output manifest; historical previews remain excluded.",
+  "status": "passed"
+}

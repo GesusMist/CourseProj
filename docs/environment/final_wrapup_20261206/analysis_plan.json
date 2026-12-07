@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "analysis_id": "final_wrapup_20261206",
+  "scope": "Frozen analysis definitions recorded before new bridge outputs and before computing latest long-rollout aggregates. Existing short-study results were known when this plan was written.",
+  "split": "development_only",
+  "heldout_claim": false,
+  "case_seed_independence": "Case windows, seeds, frames, camera views, and technical controls are not independent physical scenes. No physical-site independence has been established.",
+  "mask_manifest": "annotations/user_background_20261130/manifest.json",
+  "mask_manifest_sha256": "fe939c83a9d1cdafacd0f2ac6da9e820365694657c352f23594148ebd1f06d7b",
+  "raw_mask_return_sha256": "60e5defa734e95b197aa7b887e89c6d426e361787d8bb9d7cd349378e12802cd",
+  "short_cases": ["official_899_start8", "official_1799_start23", "official_18599_start14"],
+  "seeds": [0, 1],
+  "selected_views": {"official_899_start8": 1, "official_1799_start23": 0, "official_18599_start14": 0},
+  "bridge": {
+    "new_methods": ["B_anchor", "M2_full"],
+    "new_scientific_pairs": 12,
+    "new_technical_controls": ["official_899_start8_seed0_M0_control", "official_899_start8_seed0_M2_zero_control"],
+    "old_small_mask_one_view_run": "strict_pilot_e345fbd3e50a20b3d9c4",
+    "user_mask_two_view_run": "user_background_20261130_b02a3f53072aa9706699",
+    "contrasts": ["user_mask_one_view minus old_small_mask_one_view", "user_mask_two_views minus user_mask_one_view", "M2_full minus B_anchor within each generation scope"],
+    "evaluation_views": ["selected_camera", "other_camera", "both_external_equal"],
+    "note": "All generation variants are scored on identical user masks. The extra camera receives equal normalized loss weight; this is the effect of the specified two-camera objective, not an isolated increase in total gradient dose."
+  },
+  "long_rollouts": {
+    "source_run": "user_mask_long_video_20261130_fbde85cf040e8153bcee",
+    "cases": ["official_18599_start14", "official_199_start6"],
+    "seed": 0,
+    "methods": ["M0", "B_anchor", "M2_full", "M2_quarter"],
+    "new_inference": false,
+    "intervals": {"first_four_future": [1, 5], "later_twenty_future": [5, 25], "all_twenty_four_future": [1, 25]},
+    "evaluation_views": ["external_0", "external_1", "both_external_equal"],
+    "factual_quality": "Not included in this closure analysis; no new assumption about recorded-reference temporal alignment is introduced.",
+    "limitations": "Two development trajectories, one seed each. Native longer actions include rotation/gripper changes; masks are not certified unaffected for all 25 slots. Dependent frame curves do not supply a larger inferential sample."
+  },
+  "metrics": {
+    "numeric_domain": "Stored clamped float32 RGB in [0,1], converted to float64 before subtraction and reduction; no MP4 measurement.",
+    "Dobs": "Mean absolute future RGB difference from observed initial image, equal branch weight, normalized independently by each camera mask's pixels and three color channels.",
+    "pair_gap": "Mean absolute RGB difference between the replay and hold branches over the same mask and future slots.",
+    "R0": "Mean absolute generated slot-zero RGB difference from the observed initial image, equal branch weight.",
+    "Dself": "Mean absolute future RGB difference from each branch's own generated slot-zero image, equal branch weight.",
+    "relationship": "Dobs, R0, and Dself are separate nonadditive statistics. Low Dself or pair_gap does not establish action accuracy; static controls are retained.",
+    "aggregation": "Normalize per camera; equal mean over specified cameras; equal future slots; equal seeds within each case; equal cases. Report raw means and individual case/seed differences. No p-values or independent-scene confidence claim.",
+    "relative_delta": "100*(comparison-reference)/reference; null if reference equals zero. Absolute differences remain primary."
+  },
+  "quality_sources": "Previously audited short-study background/factual MSE, mean-dB PSNR, and SSIM only; no new LPIPS or action-accuracy claim.",
+  "costs": "Native per-pair sampling_seconds/pair_seconds and peak allocated/reserved memory; scheduler allocation seconds and SU estimates reported separately. Technical controls do not enter scientific method means.",
+  "preservation": "No existing outputs, masks, or historical analyses are overwritten. New artifacts are confined to this directory."
+}

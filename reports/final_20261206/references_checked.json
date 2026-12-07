@@ -1,0 +1,29 @@
+{
+  "client_date": "2026-12-06",
+  "kind": "primary-source bibliography and claim-scope check",
+  "checked_this_wrapup": {
+    "ctrlworld2026": "https://ctrl-world.github.io/",
+    "irasim2025": "https://gen-irasim.github.io/",
+    "droid2024": "https://roboticsproceedings.org/rss20/p120.html",
+    "coco2026": "https://arxiv.org/abs/2608.04653v1",
+    "titan2025": "https://openaccess.thecvf.com/content/ICCV2025/html/Simon_TITAN-Guide_Taming_Inference-Time_Alignment_for_Guided_Text-to-Video_Diffusion_Models_ICCV_2025_paper.html",
+    "worldforge2026": "https://arxiv.org/abs/2509.15130",
+    "wmreward2026": "https://arxiv.org/abs/2601.10553",
+    "twin2026": "https://arxiv.org/abs/2608.08982v1",
+    "oneworld2026": "https://arxiv.org/html/2609.30946v1",
+    "ssim2004": "https://ece.uwaterloo.ca/~z70wang/research/ssim/"
+  },
+  "inherited_reference_audit": {
+    "lpips2018": [
+      "docs/environment/reference_recheck_a.json",
+      "docs/environment/reference_recheck_b.json"
+    ]
+  },
+  "claim_limits": [
+    "No benchmark score comparisons to cited methods",
+    "No claim that CoCo diagnoses this particular checkpoint",
+    "No claim of a validated LPIPS result",
+    "Counterfactual branch motivation does not establish physical causality",
+    "Dataset subset independence and counts are not inferred from paper scale"
+  ]
+}

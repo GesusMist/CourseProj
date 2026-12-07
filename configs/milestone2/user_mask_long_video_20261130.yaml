@@ -1,0 +1,41 @@
+active_phase: 2
+split: dev
+budget_policy: user_mask_long_video_20261130
+case_ids:
+- official_18599_start14
+- official_199_start6
+seed: 0
+chunks: 6
+methods:
+- M0
+- B_anchor
+- M2_full
+- M2_quarter
+mask_manifest: annotations/user_background_20261130/manifest.json
+mask_manifest_sha256: fe939c83a9d1cdafacd0f2ac6da9e820365694657c352f23594148ebd1f06d7b
+guidance_views:
+- 0
+- 1
+numerical_mode: strict_deterministic
+cublas_workspace_config: :4096:8
+network_precision: native_bfloat16
+phase2_gpu_hours_cap: 15.0
+host_memory: 24G
+gpu_type: a100
+gpu_walltime_hours: 1.0
+soft_budget_seconds: 3400
+cleanup_reserve_seconds: 120
+zero_pair_control_chunk: 2
+noise_seed_base: 2026113000
+protocol_path: docs/environment/user_mask_long_video_20261130/protocol.json
+protocol_sha256: d4f4fdf2eb7c4ee2eb0f383bbc15fd3b3a9b84ee8876f64140f93aa4defcbbde
+submission_preflight_path: docs/environment/user_mask_long_video_20261130/submission_preflight.json
+guidance:
+  guidance_steps:
+  - 30
+  - 40
+  - 45
+  step_size: 0.001
+  trust_ratio: 0.001
+  anchor_weight: 1.0
+  gradient_mode: exact_current_step

@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "total_tests": 288,
+  "suites": {
+    "unit": {
+      "status": "passed",
+      "tests": 121,
+      "log": "docs/environment/user_mask_long_video_20261130/unit_tests.log",
+      "sha256": "55b5f2873ace6ae55de35a67cc2d413d743c1e805898b02366f3d674709c423a"
+    },
+    "integration": {
+      "status": "passed",
+      "tests": 167,
+      "log": "docs/environment/user_mask_long_video_20261130/integration_tests.log",
+      "sha256": "c3f95ab9aad6c3beb31d2e093aac023be5c0364563022ab2f0bfa7fb440ead53"
+    }
+  },
+  "source_digest": "0b9d47abfb5e555a9c09dfbb6626d1ade4aae4c315250784bd6d05ea3dba88fb",
+  "config_sha256": "8e050826556058b768a64f0a35b57385df32a64fd678cf03c88e34da03dff4c3",
+  "runner_sha256": "e3e02a53488d3b227be7846270a8b833655e13c16f75786c88a408a02f594ecf",
+  "plan_status": "passed",
+  "initial_plan_failure": "Resolved campaign root was required by the existing contained-path validator for the results symlink; fixed beforeGPU work and real-input plan passed.",
+  "prior_run_sources_unchanged": true
+}

@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "outputs": {
+    "bridge_aggregates.csv": "31b7617b90c2f7867523d510f823673a7a4ba82e092c83a88a1dcb8114ecdaa0",
+    "bridge_case_seed_contrasts.csv": "cbb9a85918b99cbca5455c6e145ce5129bfdf0e529021dc98eaaaa6c8b8b2a9d",
+    "bridge_contrast_means.csv": "238d8a2cd7f85b8db55474e515a6e0d2b2c417418a6ed1031e3d32441ebb4a69",
+    "bridge_contrasts.csv": "238d8a2cd7f85b8db55474e515a6e0d2b2c417418a6ed1031e3d32441ebb4a69",
+    "bridge_method_costs.csv": "24c67d4d130ac9da85e708f66ee4fb9473ed19b3fcfe813d6c2761b96535b973",
+    "bridge_method_means.csv": "31b7617b90c2f7867523d510f823673a7a4ba82e092c83a88a1dcb8114ecdaa0",
+    "bridge_pair_costs.csv": "77093a7e708d38113df7c2a413f65a4027fa73eda580c70620c24960b976ad12",
+    "bridge_per_unit.csv": "4ec5e436ea9f916984457e46d3a64aaf78eede94c42d4ae0c35fbc1881fb1bf2",
+    "bridge_preserved_comparators.csv": "ca06968f77c930b909126b3627367ee6012b762d49d1a49401b559364f6f636d",
+    "existing_case_seed_deltas.csv": "780588179e7ec979274ee3c590dff248046143a8e7c39465d9014034a3fb9ad4",
+    "existing_main_results.csv": "1992e52d561533815e9770104f255975c6eb3088874a71f25865e390442e15d5",
+    "existing_method_costs.csv": "43ac7270d1f6d4bd49fafae7ef8ee1de7917f771a982638f5b5481d6f0130ba9",
+    "existing_pair_costs.csv": "3636c68d50114af72245b3f42555478f3f787329d9b229d1113742a2e468ab61",
+    "long_case_contrasts.csv": "6538ac89199174bc5c565790852adbc971a3971d920e9101bdac6f2e13753289",
+    "long_chunk_costs.csv": "ef46976fde655b36a72e4386385e621e502d0d5fbebdc2bee17ca8113ab382da",
+    "long_frame_metrics.csv": "e2c24b5e8ebadaf8a7b94867db055ee83919d5d5a048b4ee1451496998f12d7b",
+    "long_interval_metrics.csv": "4f8984a3edc6baec1b656bfb808114c78ee6f9a1ebf5bffebf4bc8bf326d2605",
+    "long_method_means.csv": "02e9d4ed6a95b19fbedc3c5fe758bb3bad15531d61dbe9ff08cca8c8369f76c5",
+    "mask_figure_sources.csv": "16d90d083fb12a84418593a33d67e84b1ad53ac8a0adef97612bb31911c593b1",
+    "bridge_individual_differences.pdf": "18f918b54d9ec676520cfa1028d9a7ecccf4d8a940014e48914a16b6da25653c",
+    "long_background_curves.pdf": "c3fa6d6bec1f0ba745cedf607c889759e8b67c467355679027bb8399b3090c27",
+    "mask_support_comparison.pdf": "70a6def9d3c1875634b3194ad8a525edd8b7c2f386a2d8e3678a83e5880d543a",
+    "short_background_tradeoff.pdf": "94978baf34f774fb7ade89acd5937890fcb520c9e16b42c6055229c68a303006",
+    "bridge_individual_differences.png": "1afb2c9ed61c66cb988530ed9f7c7e94a0c281a4fe63fc08f878111435f6ec73",
+    "long_background_curves.png": "c2035783cf67e8a0134eb13e311dc5ae4500ae43a7fd746f483d80c900992e2e",
+    "mask_support_comparison.png": "36f172e0529a78db34b3244fd72e33144f32b8c151257289b21e028bdf811c65",
+    "short_background_tradeoff.png": "19cba90a77db638c69e15c968263fc8225e5dd33419d7f6f129770e3a3cef2ad"
+  },
+  "audits": {
+    "existing_analysis_verification.json": "f6c9afc199be90e92b05ad23d08114479a1feef7596c48420136a00ff2599b2c",
+    "bridge_independent_verification.json": "1077aa183531d7f94234b9d970c8dcef8229a66b7541266de1b7d104f517bcfd"
+  }
+}

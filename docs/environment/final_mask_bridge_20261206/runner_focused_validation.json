@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-12-07T02:32:40.030461Z",
+  "errors": 0,
+  "failures": 0,
+  "pinned_comparison_pairs": 24,
+  "plan_command": "PYTHONDONTWRITEBYTECODE=1 /scratch/user/shig/cs689_causal_guidance/env/bin/python scripts/run_final_mask_bridge.py --config configs/final/wrapup_mask_bridge_20261206.yaml --plan",
+  "plan_pairs": 14,
+  "runner_syntax": "passed",
+  "scientific_pairs": 12,
+  "scope": "CPU-only focused contracts and actual-input plan; no GPU inference or job submission",
+  "skips": 0,
+  "slurm_bash_n": "passed",
+  "source_sha256": {
+    "configs/final/wrapup_mask_bridge_20261206.yaml": "760234e1da5b0ad1eef06f0d6b2060e60c6770fe242f1296048dbc76d8f9bbb1",
+    "scripts/run_final_mask_bridge.py": "584386503064ccb0d4aebf2ce69352b8bb091b4bba00ba9b71988e57bbc1c53a",
+    "slurm/final_mask_bridge.sbatch": "23d517c575726dc2111f6e0dd3ba1ea0f239ada5289f23b36adfd197d5ee1d74",
+    "src/causal_guidance/sampling/guided.py": "a0726618fd15ec0c4ceb68a3a5199a01743d3313407d7622c5676f17e149da10",
+    "tests/unit/test_final_mask_bridge.py": "3b7055ba4afec52b4a60667957368ff2817a9892ee9344fe1deccd92876b758f"
+  },
+  "status": "passed",
+  "test_command": "PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 /scratch/user/shig/cs689_causal_guidance/env/bin/python -m unittest discover -s tests/unit -p test_final_mask_bridge.py -v",
+  "test_elapsed_seconds": 64.647,
+  "tests": 8
+}

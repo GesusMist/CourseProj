@@ -355,3 +355,30 @@
   can be called completed and validated.
 
 - 2026-11-30 completion: job 3289324 passed independent native verification for20 pairs/120 MP4, including exact M0 and active-zero controls. The18 scientific pairs show full/quarter pairing higher in Dobs than new anchoring across all 6 units. Final scheduler993 seconds recorded once in the experiment ledger; estimated 37.2375 SU. Historical rescoring and new generation remain separately tabulated. Retain new anchoring as the background fidelity reference, without claiming action accuracy or isolated mask-quality causality.
+
+- November30 requested five-second comparison videos: user explicitly requests genuine long predictions for18599/view1 and199/view1, retaining four methods and latest user masks. Prepare one bounded1-hour A100 allocation (maximum135SU at the fresh live rate), within the existing approximately9000SU authorization. Increase the local conservative reservation cap from14to15hours only for this dated policy; preserve old reservations and old policy limits. Use two development windows, seed0, six chunks, independent branch histories, shared per-chunk noise, exact18599 first-chunk bridges and one active-zero continuation control per case. This is new inference, not slowed or repeated playback, and does not consume final holdout.
+
+- November30 genuine long-video completion: job3289561 completed and independently validated all50chunk-pairs/8rollouts/48videos. Deliver two unlabeled25-frame2×2MP4s for18599/view1 and199/view1, seed0/replay, using exact user masks. Preserve the one-second score workbook as a separate experiment. Bothcontinuationzero controls and all18599firstchunkbridges passed;199historicalM0diagnostic actuallymatched aswell. Source/model unchanged. Record2340allocatedseconds/~87.75SU once, total17958GPU-seconds and15/15reservedhours; no further GPU workqueued.
+
+- December 6 final wrap-up: the user requests continued experiments and code/report completion by December 8, with no report length limit and author review. Freeze one missing bridge: the same user masks with the original per-case single guided camera, on three existing inputs and two seeds, comparing anchoring and full pairing. Retain strict numerical settings and all earlier outcomes. Evaluate all outputs on the same two user masks, with selected-camera and spillover summaries. Add no new strength sweep or held-out claim. A dedicated half-hour policy raises cumulative reservations from15to15.5hours under the existing compute authorization; live balance is4357.31SU and no project job is active. Also quantify the existing two-case long videos on CPU. Preserve the historical reports; prepare a separate final draft and reproducible code package for author review.
+
+
+## 2026-12-06: close the development study with the same-camera bridge
+
+Job 3299968 completed 14 pairs in 666 allocated GPU-seconds. All 307 CPU tests and
+3,784 independent bridge checks passed; all 78 corrections applied. Native and
+active-zero controls were exact, with inputs, model and source frozen. The new
+one-camera study leaves full pairing with 0.3871% higher observed-image error and
+2.7867% higher mean disagreement than anchoring. Broader masks and then the second
+camera separately lower anchoring error by 0.5436% and 1.2636%, each in all six
+units. No additional tuning sweep is warranted for this wrap-up.
+
+CPU-only analysis of two saved long examples passed 641 checks: full pairing raises
+observed-image error by 1.3580% while lowering disagreement by 5.8378%; quarter
+pairing raises error by 0.4667% while lowering disagreement by 4.4135%. These remain
+separate from short-study means. Cumulative actual GPU allocation is 18,624 seconds
+(5.173333 hours), with 15.5 conservative reserved hours and no active project jobs.
+The full CVPR report states the unvalidated action component, unfrozen holdout,
+output-informed mask assumptions and bfloat16 derivative limitations. Deliver
+source/report and selected native evidence separately, verify fresh extraction,
+and retain author review before course submission.

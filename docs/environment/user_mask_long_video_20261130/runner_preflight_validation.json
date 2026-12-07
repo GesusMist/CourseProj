@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "created_utc": "2026-11-30T21:07:16.031859+00:00",
+  "scope": "Nine focused CPU contract tests and real two-case input --plan; no GPU/model execution by this agent.",
+  "focused_tests": 9,
+  "focused_seconds": 0.16,
+  "planned_pairs": 50,
+  "input_plan_passed": true,
+  "files": {
+    "docs/environment/user_mask_long_video_20261130/runner_focused_tests.txt": "349902534ff580b3a9d8bc04498b745e1d121a4de583e2b6fbf55bcd8a553304",
+    "docs/environment/user_mask_long_video_20261130/runner_actual_input_plan.json": "49deba53ffe663ab6829bb79b8deba7e2a94e4ae058d613bd304cf04049ebe31",
+    "scripts/run_user_mask_long_video.py": "e3e02a53488d3b227be7846270a8b833655e13c16f75786c88a408a02f594ecf",
+    "tests/unit/test_user_mask_long_video.py": "89c6469fdc10e55703cbdddc0cb48105aec975f9fc6f8a55a104bbbdb758674d",
+    "configs/milestone2/user_mask_long_video_20261130.yaml": "8e050826556058b768a64f0a35b57385df32a64fd678cf03c88e34da03dff4c3"
+  },
+  "preflight_issue_resolved": "Initial dry plan detected the historical validator requires a resolved campaign root across the results symlink; passing reference.resolve() fixed this without changing cached inputs or the validator.",
+  "zero_control_requirement": "Six scheduled updates; exact inputs/outputs/first gradients/scientific records; at least one realized nonzero update in each branch; retain and report legitimate quantization skips.",
+  "production_source_frozen": true
+}

@@ -1,0 +1,41 @@
+{
+  "status": "completed_validated",
+  "user_request": "Genuine five-second four-method comparison for18599view1 and199view1.",
+  "cases": [
+    "official_18599_start14",
+    "official_199_start6"
+  ],
+  "config": "configs/milestone2/user_mask_long_video_20261130.yaml",
+  "protocol": "docs/environment/user_mask_long_video_20261130/protocol.json",
+  "input_plan": "docs/environment/user_mask_long_video_20261130/input_plan.json",
+  "runner_plan": "docs/environment/user_mask_long_video_20261130/runner_plan_validated.json",
+  "gpu_job": "3289561",
+  "source_frozen": false,
+  "cpu_validation": "All288tests passed:121unit+167integration.",
+  "next": null,
+  "approved_source_digest": "0b9d47abfb5e555a9c09dfbb6626d1ade4aae4c315250784bd6d05ea3dba88fb",
+  "approved_preflight_sha256": "7280ca02b9f3d6f4668659493e76380ecdd83ae515e3e22458739a7797c05ee1",
+  "updated_utc": "2026-11-30T21:56:28.482335+00:00",
+  "gpu_run": "results/milestone2/user_mask_long_video_20261130_fbde85cf040e8153bcee",
+  "current_stage": "two_verified_five_second_grids_exported",
+  "task_status": "completed",
+  "independent_audit": "docs/environment/user_mask_long_video_20261130/independent_verification.json",
+  "independent_audit_sha256": "cb302b7dc5f4b9e99818139ff9e709b2ce6fc3a9b692065034db1f63257b023c",
+  "allocation_seconds": 2340,
+  "estimated_su": 87.75,
+  "video_manifest": "results/analysis/user_mask_long_video_20261130/videos/comparison_video_manifest.json",
+  "videos": [
+    {
+      "path": "results/analysis/user_mask_long_video_20261130/videos/CS689_18599_view1_5seconds_2x2.mp4",
+      "sha256": "855c3c8f0d6700f8b393a4dd1b344475c590cbe0893d7b35a59fa7678e838ea4",
+      "duration_seconds": 5,
+      "frames": 25
+    },
+    {
+      "path": "results/analysis/user_mask_long_video_20261130/videos/CS689_199_view1_5seconds_2x2.mp4",
+      "sha256": "92daa7fe52cc89f56eca14ee743f07176221b8615e6cd10b9a233216612fad9e",
+      "duration_seconds": 5,
+      "frames": 25
+    }
+  ]
+}

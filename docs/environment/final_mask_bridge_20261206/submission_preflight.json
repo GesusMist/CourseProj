@@ -1,0 +1,17 @@
+{
+  "account": "142684264336",
+  "cap_gpu_hours": 15.5,
+  "config": "configs/final/wrapup_mask_bridge_20261206.yaml",
+  "config_sha256": "760234e1da5b0ad1eef06f0d6b2060e60c6770fe242f1296048dbc76d8f9bbb1",
+  "holdout_consumed": false,
+  "hourly_rate_su": 135.0,
+  "live_account_balance_su": 4357.31,
+  "maximum_requested_su": 67.5,
+  "requested_gpu_hours": 0.5,
+  "reserved_gpu_hours_before": 14.999999999999998,
+  "runner": "scripts/run_final_mask_bridge.py",
+  "slurm": "slurm/final_mask_bridge.sbatch",
+  "slurm_sha256": "23d517c575726dc2111f6e0dd3ba1ea0f239ada5289f23b36adfd197d5ee1d74",
+  "source_digest": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715",
+  "submission_key": "6fcee838c0488e4dca709b00bcd95696b0c1987045b520626b00c8bbdc4f1ed5"
+}

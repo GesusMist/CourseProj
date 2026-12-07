@@ -1,0 +1,57 @@
+{
+  "current_main_study": {
+    "source": "user_background_20261130_b02a3f53072aa9706699",
+    "scientific_pairs": 18,
+    "reused_M0_pairs": 6,
+    "technical_pairs_excluded": 2,
+    "inputs": 3,
+    "seeds": 2,
+    "strict_backend": true
+  },
+  "old_strict_comparator": {
+    "source": "strict_pilot_e345fbd3e50a20b3d9c4",
+    "quarter_source": "strict_pilot_d50b0002ee26201b1656",
+    "inputs": 3,
+    "seeds": 2,
+    "scope": "Old small masks and one guided camera; distinct from revised user-mask generation."
+  },
+  "historical_default_backend": {
+    "source": "docs/environment/user_background_20261130/historical_case_summary.csv",
+    "inputs": 15,
+    "case_seed_units": 25,
+    "primary_pairs": 75,
+    "scope": "Retrospective descriptive rescoring; not pooled with strict six-unit study; physical-site independence unverified."
+  },
+  "old_single_long_pilot": {
+    "source": "long_rollout_20261130_4bafd92baebb9851a5e6",
+    "inputs": 1,
+    "seed": 0,
+    "methods": 3,
+    "scope": "Old small-mask guidance; not pooled with latest user-mask long rollouts."
+  },
+  "current_long_rollouts": {
+    "source": "user_mask_long_video_20261130_fbde85cf040e8153bcee",
+    "inputs": 2,
+    "seeds": 1,
+    "methods": 4,
+    "stitched_rollouts": 8,
+    "scientific_chunk_pairs": 48,
+    "technical_chunk_pairs_excluded": 2,
+    "future_frames_per_rollout": 24,
+    "new_inference": false
+  },
+  "heldout": {
+    "protocol": "protocols/final.yaml",
+    "status": "not_frozen_do_not_run",
+    "test_manifest_empty": true
+  },
+  "unavailable_claims": [
+    "Calibrated physical action accuracy",
+    "M1/M3 full action guidance",
+    "Independent physical-scene generalization",
+    "Held-out performance",
+    "Validated LPIPS",
+    "Human-rated generated quality for current cohorts"
+  ],
+  "notes": "Methods are locality-only; full pairing means lambda_pair=1, not the full action-guidance method M3. No independent scene sample size is asserted."
+}

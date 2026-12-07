@@ -1,0 +1,11 @@
+{
+  "reason": "Post-audit display-only seed-marker separation prompted a complete independent audit rerun; authoritative science CSVs and GPU outputs unchanged. Current publication references updated to the final audited bytes.",
+  "old_audit_sha256": "b0e8bd254133d86ea6c0cabf7575da928eb851ffca8d9e3076e3aa6be706e603",
+  "new_audit_sha256": "1077aa183531d7f94234b9d970c8dcef8229a66b7541266de1b7d104f517bcfd",
+  "final_audit_checks": 3784,
+  "run_json_sha256": "a30da3534cfcc52da603bdfb5f796b262e58b17695cd6cd9d1895f3bc3e1cc84",
+  "initial_accounting_preserved": "final_accounting_initial_publication.json",
+  "initial_ledger_entry_preserved": "bridge_ledger_initial_publication.json",
+  "original_intermediate_audit_bytes_preserved": false,
+  "final_native_source_unchanged": true
+}

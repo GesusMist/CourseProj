@@ -1,0 +1,27 @@
+{
+  "attempt_id": "28fd1144f4ec4d4fa2259fc2a1fdfe87",
+  "candidate_job_id": "3299968",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--account=142684264336",
+    "--time=00:30:00",
+    "--export=ALL",
+    "--mem=24G",
+    "--cpus-per-task=4",
+    "--gres=gpu:a100:1",
+    "slurm/final_mask_bridge.sbatch"
+  ],
+  "config": "configs/final/wrapup_mask_bridge_20261206.yaml",
+  "job_id": "3299968",
+  "name": "cs689-final-mask-bridge",
+  "reserved_gpu_hours": 0.5,
+  "resolution": "accepted",
+  "returncode": 0,
+  "started_utc": "2026-12-07T02:37:25.009339+00:00",
+  "status": "resolved",
+  "stderr": "",
+  "stdout": "3299968\n",
+  "submission_key": "6fcee838c0488e4dca709b00bcd95696b0c1987045b520626b00c8bbdc4f1ed5",
+  "updated_utc": "2026-12-07T02:37:27.093860+00:00"
+}

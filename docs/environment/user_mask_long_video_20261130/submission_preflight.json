@@ -1,0 +1,17 @@
+{
+  "account": "142684264336",
+  "cap_gpu_hours": 15.0,
+  "config": "configs/milestone2/user_mask_long_video_20261130.yaml",
+  "config_sha256": "8e050826556058b768a64f0a35b57385df32a64fd678cf03c88e34da03dff4c3",
+  "holdout_consumed": false,
+  "hourly_rate_su": 135.0,
+  "live_account_balance_su": 9103.58,
+  "maximum_requested_su": 135.0,
+  "requested_gpu_hours": 1.0,
+  "reserved_gpu_hours_before": 13.999999999999998,
+  "runner": "scripts/run_user_mask_long_video.py",
+  "slurm": "slurm/user_mask_long_video.sbatch",
+  "slurm_sha256": "f8fae291bacd3ab446c51dd0172791af729a0a9596bca71214352e0a91329a79",
+  "source_digest": "0b9d47abfb5e555a9c09dfbb6626d1ade4aae4c315250784bd6d05ea3dba88fb",
+  "submission_key": "54af48e665d7bb4eaa17ea9f6bb61c9ef0b25db7aa20b188571641f9e37fcf69"
+}

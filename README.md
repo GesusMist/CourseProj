@@ -5,7 +5,27 @@ Shi Gu · CSCE 689 · Fall 2026. The project briefs are `codex_verified.md` and
 Phase 2 studies inference-time locality guidance for frozen Ctrl-World; the final
 holdout remains unused.
 
-The [November 30 user-background study](docs/user_background_study_20261130.md) is the latest numerical update. It uses your exact regions across all 15 inputs and adds a completed three-input/two-seed GPU experiment. New two-camera anchoring reduces background error relative to its old version, while full and quarter pairing still increase that error in every tested unit. Earlier small-mask percentages below remain historical. Read the [updated case table](docs/environment/user_background_20261130/historical_case_summary.csv) and [offline figures/video gallery](docs/environment/user_background_20261130/report/index.html). The new run and its controls passed independent verification; current CPU validation is277 tests. No action-accuracy benefit is established. Download the [compact offline results review](artifacts/CS689Zhengzhong_user_background_study_20261130.zip) to inspect the figures, tables and videos on your own computer.
+The [final CVPR report draft](reports/final_20261206/main.pdf) and
+[submission instructions](docs/final_submission/README.md) bring the completed
+experiments together for author review. The final same-camera mask comparison
+passed 3,784 independent checks after all 307 CPU tests passed. It separates the
+benefits of broader masks and a second guided camera, while full pairing still
+has 0.39% higher background error than anchoring on the same-camera setting.
+The main two-camera study and two saved five-second continuations are reported
+separately; the latter show lower disagreement at the cost of higher observed-image
+error. No action-accuracy or held-out benefit is established.
+
+Download the [source/report ZIP](artifacts/CS689Zhengzhong_source_20261206.zip),
+or use the [report build instructions](reports/final_20261206/README.md).
+A separate native-evidence ZIP is required for full metric/audit recomputation;
+its selection and integrity records are documented in the submission folder.
+Model weights and the installed environment remain external. Current outcomes,
+accounting and limitations are in [STATUS.md](STATUS.md).
+
+The entries below preserve dated historical studies and their original validation
+counts. They are not the current submission summary.
+
+The [November 30 user-background study](docs/user_background_study_20261130.md) records the November 30 numerical update. It uses your exact regions across all 15 inputs and adds a completed three-input/two-seed GPU experiment. New two-camera anchoring reduces background error relative to its old version, while full and quarter pairing still increase that error in every tested unit. Earlier small-mask percentages below remain historical. Read the [updated case table](docs/environment/user_background_20261130/historical_case_summary.csv) and [offline figures/video gallery](docs/environment/user_background_20261130/report/index.html). The new run and its controls passed independent verification; current CPU validation is277 tests. No action-accuracy benefit is established. Download the [compact offline results review](artifacts/CS689Zhengzhong_user_background_study_20261130.zip) to inspect the figures, tables and videos on your own computer.
 
 The [November 30 longer-rollout study](docs/long_rollout_study_20261130.md) adds genuine
 five-second predictions on one development case/seed. Watch the
@@ -106,8 +126,8 @@ Evaluation and comparison commands are documented in
 [docs/pilot_evaluation.md](docs/pilot_evaluation.md); fresh setup and recovery are in
 [docs/runbook.md](docs/runbook.md). Inference needs a Slurm allocation. Submission
 checks phase, development-only inputs, the real guidance gate, project concurrency
-and the configured cumulative GPU reservation cap (currently fourteen hours under
-the November 28 authorization). Ambiguous scheduler responses
+and the configured cumulative GPU reservation cap (15.5 hours for the bounded December 6 bridge;
+earlier policies retain their original limits). Ambiguous scheduler responses
 are journaled and must be reconciled before another submission; they never trigger
 an automatic retry. Reading the report or atlas requires no model inference.
 

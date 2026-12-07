@@ -211,3 +211,48 @@ Use `scripts/run_long_rollout.py --config configs/milestone2/long_rollout_202611
 requires its own preflight and versioned submission; the existing exact submission
 is complete and duplicate-protected. The final protocol/holdout remains untouched.
 The standalone video review is for inspection; it does not contain all native arrays.
+
+## December 6 final report and submission package
+
+The final report lives in `reports/final_20261206/`; the milestone report is an
+immutable historical document. Build the final report with:
+
+```bash
+bash reports/final_20261206/reproduce_report.sh
+```
+
+It generates tables from audited CSVs and checks PDF citations, layout diagnostics,
+source hashes, and the original CVPR style. No GPU or weights are needed for this
+build. Read `docs/final_submission/README.md` for code/evidence delivery and portable
+validation, including the three integration tests that need the genuine pinned
+upstream checkout and official videos.
+
+The complete equipped-workspace validation is 307 CPU tests, with logs under
+`docs/environment/final_wrapup_20261206/cpu_validation/`. Later package-extraction
+checks are recorded separately; they must not be represented as fresh GPU evidence.
+
+The final inference runner is `scripts/run_final_mask_bridge.py` and its frozen
+configuration is `configs/final/wrapup_mask_bridge_20261206.yaml`. Its guarded
+submission uses at most 30 minutes on one A100, 4 CPUs and 24 GB host memory.
+The dated policy permits 15.5 cumulative reserved GPU-hours; older policies retain
+their original caps. Do not re-submit the completed experiment to inspect it.
+The protocol remains development-only; `protocols/final.yaml` is not frozen.
+
+With the selected native-evidence package restored into a fresh checkout, use the
+project environment for CPU reanalysis:
+
+```bash
+python -B docs/environment/final_wrapup_20261206/analyze_evidence.py
+python -B docs/environment/final_wrapup_20261206/verify_bridge.py \
+  --run results/milestone2/final_mask_bridge_20261206_98451ec7410cb095fd68 \
+  --expected-source 2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715 \
+  --expected-config-sha 760234e1da5b0ad1eef06f0d6b2060e60c6770fe242f1296048dbc76d8f9bbb1
+```
+
+Run analyses in a copied delivery tree; they rewrite their dated derived tables
+and audit summaries. Exact native inputs, masks and source snapshots stay immutable.
+The two-case long-video runner and its historical audit remain separately under
+`scripts/run_user_mask_long_video.py` and
+`docs/environment/user_mask_long_video_20261130/verify_run.py`; the latter also
+expects scheduler access. The final CPU analysis supports portable long-metric
+recomputation without live Slurm queries.

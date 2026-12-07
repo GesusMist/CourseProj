@@ -1,0 +1,5 @@
+method,generation,n_rows,sampling_seconds,pair_seconds,peak_allocated_bytes,peak_reserved_bytes,mean_peak_allocated_GiB,mean_peak_reserved_GiB,scope
+B_anchor,new,6,23.818988636495003,29.492233649817837,17484224682.666668,19087578453.333332,16.28345314661662,17.776692708333332,Per-pair measured costs; excludes model loading and scheduler allocation overhead.
+M0,reused_M0,6,19.494460086677766,19.972321811161237,5506347178.666667,6389672618.666667,5.128185431162517,5.950846354166667,Per-pair measured costs; excludes model loading and scheduler allocation overhead.
+M2_full,new,6,22.59834409749601,28.498599143174943,17483787776.0,19094568960.0,16.28304624557495,17.783203125,Per-pair measured costs; excludes model loading and scheduler allocation overhead.
+M2_quarter,new,6,22.51378729433054,28.260708941010915,17483787776.0,19094568960.0,16.28304624557495,17.783203125,Per-pair measured costs; excludes model loading and scheduler allocation overhead.

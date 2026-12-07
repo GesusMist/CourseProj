@@ -1,0 +1,21 @@
+{
+  "copy_method": "Unique temporary inode in project root, checksum verified, then rename into artifacts; existing targets refused.",
+  "files": [
+    {
+      "bytes": 40879804,
+      "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261206.zip",
+      "sha256": "fd0b67fddc5dbd16c2f305d4b3f9ec937ecb0ab3f8f75f47e6a725980bcca150"
+    },
+    {
+      "bytes": 568,
+      "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261206.zip.integrity.json",
+      "sha256": "3fefd3256ac4c260e29f603dcb9601cd6fbb8c9de7ecfe3f9fa32cbdb8b4f1c1"
+    },
+    {
+      "bytes": 102,
+      "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261206.zip.sha256",
+      "sha256": "9cd26be5117b2536a1d8f46dd83600ddc247e149108eeae025d32afb3c09603b"
+    }
+  ],
+  "status": "passed"
+}

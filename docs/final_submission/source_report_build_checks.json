@@ -1,0 +1,40 @@
+{
+  "cited_keys": [
+    "coco2026",
+    "ctrlworld2026",
+    "droid2024",
+    "irasim2025",
+    "lpips2018",
+    "oneworld2026",
+    "ssim2004",
+    "titan2025",
+    "twin2026",
+    "wmreward2026",
+    "worldforge2026"
+  ],
+  "input_sha256": {
+    "main.tex": "1913d40213c7e8e5e4631cae57160292d2817bea666ab29374bdc6e45f676162",
+    "references.bib": "06d7f733e9e582c3030442cdaf5133c62dabd8dfc9c6d5315b96960cad7af4cb",
+    "cvpr.sty": "2602473285d1a7df2a445ac89b76e1afa0acab78e056f0369d19770245190153",
+    "ieeenat_fullname.bst": "e38e6166bd7b1e6d23a1b79dcdb55c656e4fcdbe91bdf6b50d827e6b5d1aacfc",
+    "generate_tables.py": "dc5e3d6907fefbfa348a6270d4a43ecc809e297e022688d3e746cfe69d7c04ab",
+    "numeric_provenance.json": "cd3093a8a8a57e0574cb9b314e6a37bfcbac7b302cb9d4ffeb5d90306b625fd0",
+    "tables/bridge.tex": "592080e9bd496b756cf644d541f2099ce826a476acde264eee15bb02c53e5235",
+    "tables/bridge_results.tex": "9672b1b58cb2675c1d9a064ea2db7b4522756a175811e5fe309a44a23e1b3d0e",
+    "tables/cost.tex": "03dc4050d51ac9e5ac8554d2f05406f0575e8d5a7fcd1105ab6ff7d9d3b595ed",
+    "tables/evidence.tex": "677669c943e67a9178498d53797623a3b35e4d0707cdf9d9e79819864833d71b",
+    "tables/long.tex": "7aa60af515040478a83849b80e8a54204cfad5a8b7e7509d385cdb298763af8d",
+    "tables/quality.tex": "f30bb78aa1689d8eeed9190d442942130c948c656921f2f5b54add3c9f7f62e0",
+    "tables/short.tex": "cc7faab476325db4f4d89ee37f4258a9f8b05530d0053a813e49a15ae81a2bb9",
+    "tables/units.tex": "57e4d10afa4f0e38e477811ea6b2ed0f6843bfe78c86782ed8441cdb75d47191",
+    "tables/values.tex": "9bd4db5c91a0e8295da08ff7906fd1c2ee11194e218add853609fbe140e2c808",
+    "figures/bridge_individual_differences.pdf": "18f918b54d9ec676520cfa1028d9a7ecccf4d8a940014e48914a16b6da25653c",
+    "figures/long_background_curves.pdf": "c3fa6d6bec1f0ba745cedf607c889759e8b67c467355679027bb8399b3090c27",
+    "figures/mask_support_comparison.pdf": "70a6def9d3c1875634b3194ad8a525edd8b7c2f386a2d8e3678a83e5880d543a",
+    "figures/short_background_tradeoff.pdf": "94978baf34f774fb7ade89acd5937890fcb520c9e16b42c6055229c68a303006"
+  },
+  "compiled_pages": 10,
+  "source_inputs_unchanged": true,
+  "latex_passes": 3,
+  "human_review": "unreviewed"
+}
