@@ -8,15 +8,3 @@ LongFullDobs,1.3579953281952717,long_method_means.csv,Relative percent contrast 
 LongFullGapReduction,5.837783985307709,long_method_means.csv,Relative percent contrast of cohort means; sign described in manuscript
 LongQuarterDobs,0.46673522821942814,long_method_means.csv,Relative percent contrast of cohort means; sign described in manuscript
 LongQuarterGapReduction,4.41346479487803,long_method_means.csv,Relative percent contrast of cohort means; sign described in manuscript
-BridgeFullDobs,0.3870747951810779,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction
-BridgeFullGap,2.7867411729959333,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction
-BridgeMaskAnchorDobs,-0.5436327607372186,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction
-BridgeCameraAnchorDobs,-1.263631511301341,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction
-BridgeMaskAnchorGap,2.305730879335052,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction
-BridgeCameraAnchorGap,1.2971849886335511,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction
-BridgeMaskFullDobs,-0.1966574356315252,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction
-BridgeCameraFullDobs,-0.2719100227044999,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction
-BridgeMaskSelectedDobs,-1.2167902899999083,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction
-BridgeMaskOtherDobs,0.051929598688402,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction
-BridgeCameraSelectedDobs,-0.12072080013411994,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction
-BridgeCameraOtherDobs,-2.2619761761883717,bridge_contrasts.csv,Signed relative percent contrast of means; manuscript explicitly describes direction

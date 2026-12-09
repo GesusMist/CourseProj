@@ -1,4 +1,4 @@
-% Full final project draft. Historical milestone reports remain immutable.
+% Final project report: two-camera short clips and longer continuations.
 \documentclass[10pt,twocolumn,letterpaper]{article}
 \usepackage[pagenumbers]{cvpr}
 \usepackage[T1]{fontenc}
@@ -33,7 +33,7 @@ study using user-marked background regions in two cameras, full pairing
 increases observed-image background error by \ShortFullDobs\% and branch
 disagreement by \ShortFullGap\% relative to anchoring. A quarter pairing
 weight reduces the penalty but does not outperform anchoring on background
-error in any of the six units. \BridgeAbstract{}
+error in any of the six units.
 In two single-seed, five-second rollouts, full pairing instead reduces
 branch disagreement by \LongFullGapReduction\% while increasing background
 error by \LongFullDobs\%. These development results support a narrow negative
@@ -75,11 +75,9 @@ a controlled comparison against anchoring, and evidence about where the
 pairing objective fails to deliver its intended benefit. In the principal
 short-clip study, pairing worsens observed-image background error in all six
 case/seed units. Genuine longer continuations expose a different
-agreement--fidelity tradeoff. A final same-camera bridge separates changes in
-mask support from changes in the normalized camera objective. We retain
-negative results, technical controls, failed earlier attempts, and the
-limits of the numerical implementation instead of presenting development
-results as a held-out benchmark.
+agreement--fidelity tradeoff. Both studies use the same user-defined
+background-locality objectives. We report technical controls and numerical
+limitations alongside the development results.
 
 \section{Related Work}
 \paragraph{Action-conditioned world models.}
@@ -149,13 +147,15 @@ Let $\langle\cdot\rangle_{v,t}$ average equally over selected cameras and
 future slots $t\in\{1,2,3,4\}$. The independent anchoring loss is
 \begin{equation}
  L_{\mathrm{anchor}}=\tfrac12\left\langle
- d_{M_v}(X^a_{t,v}-I_{0,v})+d_{M_v}(X^b_{t,v}-I_{0,v})
+ \sum_{j\in\{a,b\}} d_{M_v}(X^j_{t,v}-I_{0,v})
  \right\rangle_{v,t}.
 \end{equation}
 The paired locality term is
 \begin{equation}
- L_{\mathrm{pair}}=\left\langle d_{M_v}(X^a_{t,v}-X^b_{t,v})\right\rangle_{v,t},
- \qquad L=L_{\mathrm{anchor}}+\lambda L_{\mathrm{pair}}.
+ \begin{aligned}
+ L_{\mathrm{pair}}&=\left\langle d_{M_v}(X^a_{t,v}-X^b_{t,v})\right\rangle_{v,t},\\
+ L&=L_{\mathrm{anchor}}+\lambda L_{\mathrm{pair}}.
+ \end{aligned}
 \end{equation}
 We compare native sampling (M0), independent anchoring ($\lambda=0$), full
 pairing ($\lambda=1$), and quarter pairing ($\lambda=0.25$). ``Full'' names the
@@ -213,7 +213,7 @@ A norm bound constrains the perturbation but does not guarantee descent of
 the nonlinear image objective.
 
 \subsection{Controls}
-The native bridge control must reproduce saved unguided arrays exactly.
+The native-equivalence control must reproduce saved unguided arrays exactly.
 A separate \emph{active zero-pair} control enters the paired guidance path
 with $\lambda=0$ and must match the anchoring path in the tested arrays and
 gradient evidence. This is stronger than disabling all guidance. Controls
@@ -236,13 +236,9 @@ Both technical controls are excluded from scientific means. Every method
 uses the strict deterministic backend settings, matching software and A100
 hardware. Backend settings are recorded with each run.
 
-Earlier exploratory studies used small masks and the default numerical
-backend. Their seven campaigns contain 135 pairs across 15 development
-inputs, including repeated seeds, settings, and initial-layout examples.
-They are preserved but not pooled with the strict final study. Other
-historical strict and diagnostic runs are also retained separately. The
-number of videos, frames, or technical repeats is not an independent scene
-sample size. Physical-site independence of the selected inputs is unverified.
+The number of videos, frames, or technical repeats is not an independent
+scene sample size. Physical-site independence of the selected inputs is
+unverified.
 
 The held-out protocol remains marked \texttt{not\_frozen\_do\_not\_run}, and
 the test manifest is empty. The proposal's planned held-out evaluation was
@@ -250,45 +246,19 @@ not completed. All performance statements in this report are developmental
 and descriptive; no held-out generalization result or significance test
 across physical sites is asserted.
 
-\subsection{User masks and the same-camera bridge}
-The revised annotation set contains 30 masks across 15 inputs: 18 directly
-returned regions and 12 copies within the same camera across related
-windows. Seven UI draft regions were explicitly authorized. Their raw
-raster geometry is preserved without erosion, registration, or subset
-selection. These masks were supplied after viewing outputs and are not
-independent ground truth about unaffected content. The broad 18599 mask
-visibly includes part of the robot arm, illustrating why semantic invariance
-cannot be assumed from the mask label alone.
+\subsection{User-defined background regions}
+Each selected input has two user-provided binary masks, one for each external
+camera. The short and long studies together use eight masks across four
+input windows, with 18599/start14 shared between the studies. The masks
+cover approximately 33.98--80.66\% of their respective camera images. Both
+external cameras contribute equally to the guidance loss and evaluation.
 
-The original selected masks covered approximately 1.32--2.22\% of a camera
-image; the revised set covers approximately 33.98--80.66\%. Figure
-\ref{fig:masks} shows the three main inputs. The initial revised experiment
-changed both support and camera count, so its difference from the original
-study could not isolate either change.
-
-\begin{figure*}[t]
- \centering
- \includegraphics[width=\textwidth]{figures/mask_support_comparison.pdf}
- \caption{The main development inputs and their mask supports. The historical
- selected camera is view 1 for 899/start8 and view 0 for the other two inputs.
- User masks retain the exact returned geometry. The bridge changes mask
- support on that same camera before comparing the two-camera objective.
- These regions are user-selected assumptions, not independently certified
- unaffected scene segments.}
- \label{fig:masks}
-\end{figure*}
-
-The final bridge fixes the historical selected camera for each input and
-uses its revised user mask. It runs anchoring and full pairing for the same
-six units, plus native and active-zero controls: 12 scientific and two
-technical pairs. Its configuration and analysis definitions were pinned
-before the new run. All three generation settings---old mask/one camera,
-user mask/one camera, and user masks/two cameras---are evaluated on the same
-user masks. We also retain selected-camera and other-camera results.
-This isolates the effect of replacing support at fixed camera selection and
-then the effect of the specified two-camera objective. Because the loss
-averages over selected cameras, adding a camera also redistributes normalized
-objective weight. This is not a comparison at fixed per-camera gradient dose.
+The supplied raster geometry is preserved without erosion, registration,
+or subset selection. The regions were selected after viewing model outputs
+and are not independent ground truth about unaffected content. The broad
+18599 mask visibly includes part of the robot arm, illustrating why semantic
+invariance cannot be assumed from the mask label alone. These assumptions
+are held fixed when comparing native sampling, anchoring, and pairing.
 
 \subsection{Longer rollouts}
 We analyze the saved user-mask continuations for \texttt{18599/start14} and
@@ -304,8 +274,7 @@ chunk pairs yield eight scientific paired rollouts.
 The December analysis uses already saved native arrays and introduces no
 new long-video generation. Its definitions were fixed before computing the
 new aggregates. It reports the first four future frames, later twenty, and
-all twenty-four separately. The earlier one-input/small-mask long pilot is
-not pooled with these revised-mask examples.
+all twenty-four separately.
 
 \section{Metrics and Interpretation}
 All primary image arithmetic is recomputed in float64 from the native saved
@@ -389,9 +358,6 @@ replay appearance differences (Table~\ref{tab:quality}). Those secondary
 measures do not establish improved action adherence.
 \input{tables/quality.tex}
 
-\subsection{Separating mask support and camera count}
-\input{tables/bridge_results.tex}
-
 \subsection{Five-second continuations}
 \input{tables/long.tex}
 Across the two saved long examples, full pairing has \LongFullDobs\% higher
@@ -425,8 +391,8 @@ independent scenes, rather than selecting the favorable agreement metric.
 \input{tables/cost.tex}
 Native sampling performs 100 denoiser forwards per pair (50 per branch).
 Guidance performs 112, with six decoder and six denoiser vector--Jacobian
-products. Two-camera guidance performs 36 per-view guidance decodes; the
-one-camera bridge performs 18. Every method retains 100 solver advances
+products. Two-camera guidance performs 36 per-view guidance decodes.
+Every method retains 100 solver advances
 per pair. Extra decoding for saved outputs is not counted as a guidance
 decode. Measured times and peak allocated memory appear in
 Table~\ref{tab:cost}; they exclude model loading and scheduler overhead and
@@ -445,8 +411,6 @@ must not be confused with a validated high-precision gradient oracle.
 We retain the native bfloat16 implementation and disclose these limits.
 
 \ValidationSummary
-
-\AccountingSummary
 
 \section{Discussion and Limitations}
 \paragraph{What the results support.}
@@ -468,13 +432,12 @@ substitute for independent physical sites. The full proposed causal-guidance
 hypothesis therefore remains unresolved.
 
 \paragraph{Masks and evaluation selection.}
-The revised masks were output-informed, can cover large image regions, and
-include twelve copies across six additional input windows (two cameras each). Exact preservation is
-important for provenance but does not prove semantic validity. A fixed
-initial-image target can penalize legitimate changes in illumination or
-occlusion, while a pairing term can reward shared errors. The final bridge
-separates two specified implementation changes on the same inputs; it does
-not remove annotation selection bias or establish universal mask robustness.
+The user-provided masks were output-informed and can cover large image
+regions. Exact preservation is important for provenance but does not prove
+semantic validity. A fixed initial-image target can penalize legitimate
+changes in illumination or occlusion, while a pairing term can reward shared
+errors. These studies do not remove annotation selection bias or establish
+universal mask robustness.
 
 \paragraph{Numerical and deployment scope.}
 The released weights and native bfloat16 path remain frozen. The experiment
@@ -511,7 +474,7 @@ annotation provenance, report sources, and compact results. A separate
 native-evidence archive contains the selected arrays and immutable records
 needed for metric recomputation; model weights and the installed environment
 remain external. The report build generates numerical tables from audited
-CSVs and records file hashes. Historical run metadata is preserved without
+CSVs and records file hashes. Executed run metadata is preserved without
 rewriting its original paths or hashes. See the submission README for setup,
 analysis, and archive-verification commands.
 
@@ -540,12 +503,9 @@ case/seed units is descriptive evidence, not a six-site population test.
 
 \section{Execution and Evidence Map}
 \input{tables/evidence.tex}
-The report uses the strict revised-mask study as its primary short result.
-The bridge is a prespecified final comparison at existing settings. The
-long analysis is a new analysis of previously generated outputs. Earlier
-default-backend campaigns, gradient diagnostics, and old-mask long examples
-remain available in the source history and evidence records but do not
-inflate the main result's sample size. A source archive is distinct from a
-full numerical evidence archive, and neither includes the third-party model
-weights. Checksums identify every packaged member.
+The report presents the strict two-camera short study and a separate
+analysis of the saved long continuations. The shared 18599/start14 input does
+not increase the number of distinct input windows. A source archive is
+distinct from a full numerical evidence archive, and neither includes the
+third-party model weights. Checksums identify every packaged member.
 \end{document}

@@ -7,15 +7,14 @@ holdout remains unused.
 
 The [final CVPR report draft](reports/final_20261206/main.pdf) and
 [submission instructions](docs/final_submission/README.md) bring the completed
-experiments together for author review. The final same-camera mask comparison
-passed 3,784 independent checks after all 307 CPU tests passed. It separates the
-benefits of broader masks and a second guided camera, while full pairing still
-has 0.39% higher background error than anchoring on the same-camera setting.
-The main two-camera study and two saved five-second continuations are reported
-separately; the latter show lower disagreement at the cost of higher observed-image
-error. No action-accuracy or held-out benefit is established.
+experiments together for author review. The report covers the current two-camera
+short study and two saved five-second continuations. Pairing increases
+observed-image background error relative to anchoring in both studies; the longer
+continuations show lower cross-branch disagreement. No action-accuracy or held-out
+benefit is established. The revised eight-page draft has been rebuilt after the
+requested report-scope change; the underlying experiment results are unchanged.
 
-Download the [source/report ZIP](artifacts/CS689Zhengzhong_source_20261206.zip),
+Download the [source/report ZIP](artifacts/CS689Zhengzhong_source_20261208.zip),
 or use the [report build instructions](reports/final_20261206/README.md).
 A separate native-evidence ZIP is required for full metric/audit recomputation;
 its selection and integrity records are documented in the submission folder.

@@ -382,3 +382,12 @@ The full CVPR report states the unvalidated action component, unfrozen holdout,
 output-informed mask assumptions and bfloat16 derivative limitations. Deliver
 source/report and selected native evidence separately, verify fresh extraction,
 and retain author review before course submission.
+
+
+## 2026-12-08 — Final report scope
+
+The author requested removal of the historical-mask detour from the final report.
+The active final draft now covers the current two-camera short study and the two
+saved long-rollout examples. Its detour-specific text, figures, tables, claims,
+and build dependencies are removed. Retained numerical results are unchanged.
+Raw experiment evidence and earlier dated archives remain preserved provenance.

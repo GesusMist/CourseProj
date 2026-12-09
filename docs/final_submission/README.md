@@ -5,6 +5,12 @@ The final report is prepared separately under `reports/final_20261206/`. The
 November 1 report under `reports/milestone2/` remains a historical snapshot.
 Creating an archive does not submit coursework or upload files.
 
+The December 8 delivery refresh contains the revised report covering the current
+short study and two-case long-video study. Its source/report archive is
+`CS689Zhengzhong_source_20261208.zip`. The December 6 source archive and numerical
+evidence archive remain preserved; the latter is still the optional native-data
+companion. See `report_refresh_20261208.md` for the refresh scope and validation.
+
 ## What the source ZIP contains
 
 The source packager reads the current working tree, including files not yet
@@ -18,9 +24,9 @@ archives, old report copies, historical gallery images, and build previews.
 Every exclusion is recorded in `PACKAGE_MANIFEST.json`. Required figures for the
 final report must therefore be real files under its own `figures/` directory;
 do not link them to excluded galleries or external scratch paths.
-The final source wrapper also includes the four audited PNGs under the final
-analysis directory because the report checks the complete derived-output manifest.
-That explicit, hash-checked exception does not include historical previews.
+The December 8 report verifies its own `evidence_selection.json`, containing the
+CSV/PDF inputs it actually uses. Its source archive needs no PNG exception. The
+older source wrapper and selection remain available for the December 6 package.
 
 This is a source and report package, not a full numerical reproduction backup.
 Saved summaries establish what was reported. Recomputing native metrics and
@@ -35,14 +41,15 @@ Use Python 3.11 or later. These commands use only the standard library and do no
 run model code, install dependencies, submit jobs, or alter source files:
 
 ```bash
-python -B docs/final_submission/build_source_delivery.py \
-  --external-root results=/absolute/path/to/project/results --list
-python -B docs/final_submission/build_source_delivery.py \
-  --include-manifest docs/final_submission/source_additions_20261206.json \
-  --external-root results=/absolute/path/to/project/results \
-  --output /path/to/delivery/CS689Zhengzhong_source_20261206.zip
 python -B scripts/package_final_submission.py \
-  --verify /path/to/delivery/CS689Zhengzhong_source_20261206.zip
+  --include-manifest docs/final_submission/source_additions_20261208.json \
+  --external-root results=/absolute/path/to/project/results --list
+python -B scripts/package_final_submission.py \
+  --include-manifest docs/final_submission/source_additions_20261208.json \
+  --external-root results=/absolute/path/to/project/results \
+  --output /path/to/delivery/CS689Zhengzhong_source_20261208.zip
+python -B scripts/package_final_submission.py \
+  --verify /path/to/delivery/CS689Zhengzhong_source_20261208.zip
 ```
 
 An existing ZIP, partial ZIP, or sidecar is never overwritten. The adjacent
@@ -52,10 +59,9 @@ symlink entries, and checks that inputs did not change during packaging. The
 manifest uses sorted paths and fixed ZIP timestamps, so identical selected bytes
 produce identical hashes. Build only after code, report, and evidence edits stop.
 
-`source_additions_20261206.json` explicitly adds the small analysis scripts,
+`source_additions_20261208.json` explicitly adds the small analysis scripts,
 CSV/JSON tables, workbooks, and upstream attribution otherwise outside the
-automatic source directories, together with the four final audited PNGs. Its 51
-files total 8,164,016 bytes. This preserves
+automatic source directories. Its 47 files total 5,846,641 bytes. This preserves
 the final analysis's summary inputs without copying the full `results/` tree.
 When `results/` is an ordinary directory in an extracted package, omit
 `--external-root`; that option is needed only for the original workspace symlink.
@@ -112,8 +118,10 @@ The wrapper requires a finalized selection with `status: "ready"` and one
 `--list` can validate a draft without building an archive. The numerical package
 limit is 4 GiB total and 256 MiB per file; limits never discover extra files.
 Independent verification checks the ZIP and every included snapshot member.
-The approved destination on FASTER is
+The preserved numerical evidence destination on FASTER is
 `/scratch/user/shig/cs689_causal_guidance/exports/final_20261206/`.
+The new source/report delivery uses
+`/scratch/user/shig/cs689_causal_guidance/exports/final_20261208/`.
 
 The external-root option must match the workspace link and cannot authorize
 parent traversal, nested symlinks, private config, or model weights. The same
@@ -128,7 +136,7 @@ and reject any conflicting shared file before writing:
 
 ```bash
 python -B docs/final_submission/extract_delivery.py \
-  --source /path/to/delivery/CS689Zhengzhong_source_20261206.zip \
+  --source /path/to/delivery/CS689Zhengzhong_source_20261208.zip \
   --evidence /path/to/delivery/CS689Zhengzhong_native_evidence_20261206.zip \
   --destination /path/to/new-review-directory
 cd /path/to/new-review-directory/CS689Zhengzhong
@@ -246,12 +254,13 @@ hashes. A clean reviewer checkout can inspect evidence, run software tests, and
 build bundled reports without obtaining model weights; native inference and
 full-result audits require the external assets described above.
 
-The final CPU analysis
+The preserved full-archive CPU analysis
 `docs/environment/final_wrapup_20261206/analyze_evidence.py` and its companion
 `verify_bridge.py` map known original repository/results paths to the extraction
 root without rewriting historical metadata. They use saved arrays and do not run
-model inference. After combining the finalized source and native-evidence packages
-in a new directory, run the existing short-table and long-metric analysis with:
+model inference. The current report builds directly from its bundled selected
+evidence; the optional commands below revalidate the broader December 6 numerical
+archive. Run them only in a new extraction combining source and native evidence:
 
 ```bash
 python -B docs/environment/final_wrapup_20261206/analyze_evidence.py
@@ -269,12 +278,16 @@ source/config hashes from its successful independent audit. Preserve the
 immutable `source_snapshot.tar.gz` bytes; never extract old snapshots over the
 current production source tree.
 
-Run the final analysis first, then the bridge verifier, then the report builder.
+For that optional full-archive reanalysis, run the analysis first and then the
+bridge verifier.
 The bridge verifier publishes `derived_outputs_manifest.json` after both audits
 pass. Running the analysis again changes derived-figure metadata and audit
-timestamps, so rerun the bridge verifier to refresh that manifest before rebuilding
-the report. This is intentional provenance tracking, not a request to edit saved
-experiment inputs.
+timestamps, so rerun the bridge verifier to refresh the full-archive audit.
+The December 8 report separately checks its selected output/audit hashes. Build
+that report from the intact delivered evidence. Regenerated evidence requires
+explicitly reviewing and repinning `reports/final_20261206/evidence_selection.json`
+before using it in a report rebuild; the global audit does not update that
+report-specific selection. Keep optional reanalysis in a separate extraction.
 
 ## Report building
 

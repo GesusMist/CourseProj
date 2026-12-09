@@ -1,0 +1,43 @@
+{
+  "delivery_date": "2026-12-08",
+  "included_in_source_zip": false,
+  "optional_native_archive": {
+    "bytes": 2446475423,
+    "date": "2026-12-06",
+    "full_validation_not_rerun_for_report_revision": true,
+    "path": "/scratch/user/shig/cs689_causal_guidance/exports/final_20261206/CS689Zhengzhong_native_evidence_20261206.zip",
+    "sha256": "2ea145697e4d2722e0d38b06f886be686b4259cde2a65335206bed4f75a0f695",
+    "unchanged": true
+  },
+  "original_december6_archives_preserved": true,
+  "post_archive_receipt": true,
+  "prior_delivery_index": "docs/final_submission/delivery_index_20261206.json",
+  "receipt_note": "This index and the dated validation receipt were created after sealing the source ZIP to avoid self-referential archive hashes.",
+  "report": {
+    "author_human_review": "unreviewed",
+    "dated_copy": "/scratch/user/shig/cs689_causal_guidance/exports/final_20261208/CS689Zhengzhong_report_20261208.pdf",
+    "evidence_selection_sha256": "3b455a9b12260ad4b3c475304e735daa40794de6f44b00e83ba8fdd17451c181",
+    "pages": 8,
+    "path": "/home/shig/CS689Zhengzhong/reports/final_20261206/main.pdf",
+    "review_record_sha256": "c82699320dc2bce7375c6eb49f4d95184d0c940048a0da48b77a7ba6357babae",
+    "sha256": "78c019310444bd8d81b83c19260ad6eccb5790c0ecab97a65c66baada45397f8"
+  },
+  "scope": "Current short study and two saved long-rollout examples; source/report-only refresh.",
+  "source_archive": {
+    "bytes": 35325813,
+    "export_path": "/scratch/user/shig/cs689_causal_guidance/exports/final_20261208/CS689Zhengzhong_source_20261208.zip",
+    "integrity_sidecar": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261208.zip.integrity.json",
+    "manifest_sha256": "fe049b372b70e9fe4f520ece7db55b06b3fd1352015d20f3a57f7d55db0ff47c",
+    "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261208.zip",
+    "sha256": "74236004238286f46f15814ecdea7fa76a9b4b396e13262531c8eea1805c926e"
+  },
+  "status": "ready_for_author_review",
+  "submission_or_upload_performed": false,
+  "validation": {
+    "cpu_and_native_suite_results": "Historical December 6 results preserved distinctly; no fresh suite rerun.",
+    "export_path": "/scratch/user/shig/cs689_causal_guidance/exports/final_20261208/source_validation_20261208.json",
+    "fresh_checks": "Source integrity and extraction; scoped evidence pins; eight-page rebuild with 16 obsolete/global files withheld; matching PDF text and build inputs; 631 unchanged protected files; 151 shared native files identical.",
+    "path": "docs/final_submission/report_refresh_validation_20261208.json",
+    "sha256": "7b71bdf8f333ef35eb328a2adc47e1efcf50ae7c8f5b53db05ee40e4d02a0d79"
+  }
+}

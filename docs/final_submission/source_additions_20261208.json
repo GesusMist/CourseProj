@@ -1,0 +1,297 @@
+{
+  "file_records": [
+    {
+      "bytes": 24320,
+      "path": "results/analysis/current_score_export_20261130/CS689Zhengzhong_new_mask_scores_20261130.xlsx",
+      "sha256": "86943762debfea8c1ccdcc300f46a0d7d5681d42ea890ec7dfc659173244e516"
+    },
+    {
+      "bytes": 37933,
+      "path": "results/analysis/current_score_export_20261130/CS689Zhengzhong_new_mask_scores_with_PSNR_SSIM_20261130.xlsx",
+      "sha256": "353cc6ddb0a6e845cee7ff2517f8e1fa072ab8c968a87c4622777602002e9a76"
+    },
+    {
+      "bytes": 6061,
+      "path": "results/analysis/current_score_export_20261130/build_18599_unlabeled_grid.py",
+      "sha256": "8c8c0c448c5e0a6e25ac5967048f56e47588c5fa77843ba2faa7f2fcf63b9419"
+    },
+    {
+      "bytes": 2154,
+      "path": "results/analysis/current_score_export_20261130/current_scores_export_verification.json",
+      "sha256": "fc3759ffe6929e206a47746a2b57dc366c32d51de411aadf484a419cb1405e49"
+    },
+    {
+      "bytes": 1843,
+      "path": "results/analysis/current_score_export_20261130/image_quality/aggregates.csv",
+      "sha256": "331e4ace801c0da125100b1d02f326330489a89134d617647530fe97dbc59a42"
+    },
+    {
+      "bytes": 9080,
+      "path": "results/analysis/current_score_export_20261130/image_quality/compute_quality.py",
+      "sha256": "e7033c8094cd321b7ebd6f999c22441ad9a6c852f2c5fa5bb557ae692e48acd9"
+    },
+    {
+      "bytes": 2346,
+      "path": "results/analysis/current_score_export_20261130/image_quality/independent_quality_verification.json",
+      "sha256": "483424c82ecea782c21db7199a9a7ab1d2a7587404b6cc4a867973b2dc7a2440"
+    },
+    {
+      "bytes": 751,
+      "path": "results/analysis/current_score_export_20261130/image_quality/mask_support.csv",
+      "sha256": "d491b3b2cec6c0df2f6af9135805c4b72ec51395124aaa0058be1e43c27119d1"
+    },
+    {
+      "bytes": 617,
+      "path": "results/analysis/current_score_export_20261130/image_quality/output_hashes.json",
+      "sha256": "f3f9c34fdbbec299475a74a0ec90f1582aefe1a6ef2c496709361bf6df96123e"
+    },
+    {
+      "bytes": 5999,
+      "path": "results/analysis/current_score_export_20261130/image_quality/per_case.csv",
+      "sha256": "7bb8086edf088f36ff144f1dfb683417fd76480ca1975197e556db5155722f04"
+    },
+    {
+      "bytes": 17962,
+      "path": "results/analysis/current_score_export_20261130/image_quality/per_unit.csv",
+      "sha256": "e5a2f611b61f58d95d3f8d195a619f2380c6470526254935eb8aaa172ad8be35"
+    },
+    {
+      "bytes": 14853,
+      "path": "results/analysis/current_score_export_20261130/image_quality/sources.json",
+      "sha256": "553f7210bf7ebea71f53fe2dc3cc317820ff42b980b59ab3391b85bd0884a58a"
+    },
+    {
+      "bytes": 3510,
+      "path": "results/analysis/current_score_export_20261130/image_quality/summary.json",
+      "sha256": "3ec4e8a9e0ba10ac52360d86c9f8d31ba68277c4851f401a30622779b2c46526"
+    },
+    {
+      "bytes": 10361,
+      "path": "results/analysis/current_score_export_20261130/image_quality/update_workbook.py",
+      "sha256": "e8cd854fbf1d4c54d66f8e25a98e0dff7b584afd59d33e41f79d0f20e9b2a7c4"
+    },
+    {
+      "bytes": 1940,
+      "path": "results/analysis/current_score_export_20261130/image_quality/workbook_verification.json",
+      "sha256": "d7ddbafc3904c27682171fdc64f796689fc10bb05db66188d639527581f0db51"
+    },
+    {
+      "bytes": 10258,
+      "path": "results/analysis/current_score_export_20261130/official_18599_start14_seed0_replay_view1_four_methods_validation.json",
+      "sha256": "1a7d1a063c57cfce397422d8fc83efb79126ae8c69b73f0f01d2006e9ace7440"
+    },
+    {
+      "bytes": 980,
+      "path": "results/analysis/current_score_export_20261130/official_18599_start14_seed0_replay_view1_four_methods_visual_review.json",
+      "sha256": "6a57ac2ee5ef499103150e0dab0349f960c9630443a702b95dbd449c54ed3629"
+    },
+    {
+      "bytes": 51742,
+      "path": "results/analysis/user_background_20261130/aggregates.csv",
+      "sha256": "7720291e844bdf27d745fbc67dd9074a209077827dad460cce382eee1cc00c35"
+    },
+    {
+      "bytes": 954380,
+      "path": "results/analysis/user_background_20261130/contrasts.csv",
+      "sha256": "edd9f357f5caaef6d1236b719780e6aa29d0325d4623a9f77a6ff66d4346e3a7"
+    },
+    {
+      "bytes": 1793304,
+      "path": "results/analysis/user_background_20261130/frame_metrics.csv",
+      "sha256": "c1b5ba9ef57f0bc20a9b0fa8420fe6223aaf80e309932d2a19c66ac4af1fcdd7"
+    },
+    {
+      "bytes": 130940,
+      "path": "results/analysis/user_background_20261130/old_mask_bridge.csv",
+      "sha256": "cd9a84fc3e5995590e037c63e8e46d489a41074b0f82e23a9a59cfedfa14dd6d"
+    },
+    {
+      "bytes": 718,
+      "path": "results/analysis/user_background_20261130/output_hashes.json",
+      "sha256": "276179d6ae7ad4e3fdd3044d79eb5687f2405c0f8649dca4a935dd05b63acf0f"
+    },
+    {
+      "bytes": 445779,
+      "path": "results/analysis/user_background_20261130/pair_metrics.csv",
+      "sha256": "f870de01ffa21cc5140af9439c9289730f643ece41dd2933a0a32d5086ce9fa4"
+    },
+    {
+      "bytes": 342906,
+      "path": "results/analysis/user_background_20261130/records.json",
+      "sha256": "884a39f5a9e85e5ab16bc1d6a10ce8643a861ad7e7c54b22027c2d89f5d467b8"
+    },
+    {
+      "bytes": 101080,
+      "path": "results/analysis/user_background_20261130/source_variation.csv",
+      "sha256": "eb1e85bd2bbb02a96cb91bfaf7bcf7b9ee996a233a9f7a4a90c10e3c9d95f9d2"
+    },
+    {
+      "bytes": 565766,
+      "path": "results/analysis/user_background_20261130/summary.json",
+      "sha256": "fa7274a244e3f991b9265d236b70ec8becda4f563ad23ac9510095db63436ab0"
+    },
+    {
+      "bytes": 12647,
+      "path": "results/analysis/user_background_20261130/temporal_diagnostic/aggregates.csv",
+      "sha256": "1a7fead808859f4c4b5e610a33c51a63f794b801f15b8f4cd01881efeb2b8484"
+    },
+    {
+      "bytes": 985,
+      "path": "results/analysis/user_background_20261130/temporal_diagnostic/formula_fixture.json",
+      "sha256": "0ca6f010ed8b2ee8e660b9e154195204bd25f71d0e26984326b1bf1cd85a5b33"
+    },
+    {
+      "bytes": 538,
+      "path": "results/analysis/user_background_20261130/temporal_diagnostic/output_hashes.json",
+      "sha256": "c236f3dcc9bb5ca6a0b9d4415324849f325a4b5bed1e5012b44475f8f8e60240"
+    },
+    {
+      "bytes": 446,
+      "path": "results/analysis/user_background_20261130/temporal_diagnostic/output_hashes_v2.json",
+      "sha256": "d315efc1110263838ee99133701b0e6fa3202b89945fe75598c46656cc44475b"
+    },
+    {
+      "bytes": 351783,
+      "path": "results/analysis/user_background_20261130/temporal_diagnostic/per_frame.csv",
+      "sha256": "aff17db36a7e111838d497812ba31341fa9e9643eafb19ed2729d86814008182"
+    },
+    {
+      "bytes": 73180,
+      "path": "results/analysis/user_background_20261130/temporal_diagnostic/per_record.csv",
+      "sha256": "655c46adbf6b6eae25ce0b0ad8d256e757991b59d48ebc1643c7928a8943cff3"
+    },
+    {
+      "bytes": 43579,
+      "path": "results/analysis/user_background_20261130/temporal_diagnostic/summary.json",
+      "sha256": "8e1fff9dcb8438713342aa4ec2af53e7c789f03950c49df8df1c0b69e3f3978d"
+    },
+    {
+      "bytes": 5154,
+      "path": "results/analysis/user_background_new_generation_20261130/aggregates.csv",
+      "sha256": "7960110fc96664faf3a7c0c0546b699bf6955fcb9cc55ef63aa50bb867537dcf"
+    },
+    {
+      "bytes": 14969,
+      "path": "results/analysis/user_background_new_generation_20261130/both_metrics_counts.csv",
+      "sha256": "545869c6bb6bb03b6f88e9fe60b149bddc1d3981708a9e473801510f2b488f52"
+    },
+    {
+      "bytes": 245418,
+      "path": "results/analysis/user_background_new_generation_20261130/contrasts.csv",
+      "sha256": "2fc35adca1357425be9d84340fbc840d9d5ace514c8804c8c325e1e566e28075"
+    },
+    {
+      "bytes": 620,
+      "path": "results/analysis/user_background_new_generation_20261130/output_hashes.json",
+      "sha256": "98e0e8b1750e7744fb56386d8e1ac347aa9b2f3745739076f78654f9e0ef9526"
+    },
+    {
+      "bytes": 211709,
+      "path": "results/analysis/user_background_new_generation_20261130/per_frame.csv",
+      "sha256": "9c587835761e9cf5f2285ca76e2ae0d43b36929189f9aa8ea2cecfdea113a59b"
+    },
+    {
+      "bytes": 45979,
+      "path": "results/analysis/user_background_new_generation_20261130/per_unit.csv",
+      "sha256": "b5edaef0b5f03fe5581f3c570a7babe6eaf17e1d1d488ab0709fea01618e2c6c"
+    },
+    {
+      "bytes": 124504,
+      "path": "results/analysis/user_background_new_generation_20261130/records.json",
+      "sha256": "605c1f601ebfc2d9dae1ec8e8de9afb37a82b0ec2f317e73690a1d4e228ff7c1"
+    },
+    {
+      "bytes": 144891,
+      "path": "results/analysis/user_background_new_generation_20261130/summary.json",
+      "sha256": "e3c40cf5113d9036478a5cabf36adc85d8b22672a63f5d832f0851e11125bb8c"
+    },
+    {
+      "bytes": 4364,
+      "path": "results/analysis/user_mask_long_video_20261130/videos/CS689_18599_video_validation.json",
+      "sha256": "1a07529240ab80d32146b1b1ab4ebc13aa63cb28419da3c78aeb37dcd5052982"
+    },
+    {
+      "bytes": 4334,
+      "path": "results/analysis/user_mask_long_video_20261130/videos/CS689_199_video_validation.json",
+      "sha256": "ebb7268a10d578d5cb3ba0586a6fdb0c6c56517c7048c0c12de0479e65f6d8d6"
+    },
+    {
+      "bytes": 9879,
+      "path": "results/analysis/user_mask_long_video_20261130/videos/comparison_video_manifest.json",
+      "sha256": "5b43ed58ee6fbfdab263ce7df27ed7bbcf58df56f7f301b0bc47e91472a6e7f8"
+    },
+    {
+      "bytes": 927,
+      "path": "results/analysis/user_mask_long_video_20261130/videos/visual_review.json",
+      "sha256": "56f89d1d4df7294f3b69fcb4130460788367d6e716c8e55d5950125edb22a184"
+    },
+    {
+      "bytes": 1076,
+      "path": "third_party/Ctrl-World/LICENSE.txt",
+      "sha256": "6f4b58b0ca0f41d51df6c24b03cb2844edc32a23b88d8afb8d0a25f629525f3e"
+    },
+    {
+      "bytes": 12076,
+      "path": "third_party/Ctrl-World/readme.md",
+      "sha256": "8240c328dfa3dbf8f24b641eb933f628f0366eaca7bd3248852189f771693278"
+    }
+  ],
+  "files": [
+    "results/analysis/current_score_export_20261130/CS689Zhengzhong_new_mask_scores_20261130.xlsx",
+    "results/analysis/current_score_export_20261130/CS689Zhengzhong_new_mask_scores_with_PSNR_SSIM_20261130.xlsx",
+    "results/analysis/current_score_export_20261130/build_18599_unlabeled_grid.py",
+    "results/analysis/current_score_export_20261130/current_scores_export_verification.json",
+    "results/analysis/current_score_export_20261130/image_quality/aggregates.csv",
+    "results/analysis/current_score_export_20261130/image_quality/compute_quality.py",
+    "results/analysis/current_score_export_20261130/image_quality/independent_quality_verification.json",
+    "results/analysis/current_score_export_20261130/image_quality/mask_support.csv",
+    "results/analysis/current_score_export_20261130/image_quality/output_hashes.json",
+    "results/analysis/current_score_export_20261130/image_quality/per_case.csv",
+    "results/analysis/current_score_export_20261130/image_quality/per_unit.csv",
+    "results/analysis/current_score_export_20261130/image_quality/sources.json",
+    "results/analysis/current_score_export_20261130/image_quality/summary.json",
+    "results/analysis/current_score_export_20261130/image_quality/update_workbook.py",
+    "results/analysis/current_score_export_20261130/image_quality/workbook_verification.json",
+    "results/analysis/current_score_export_20261130/official_18599_start14_seed0_replay_view1_four_methods_validation.json",
+    "results/analysis/current_score_export_20261130/official_18599_start14_seed0_replay_view1_four_methods_visual_review.json",
+    "results/analysis/user_background_20261130/aggregates.csv",
+    "results/analysis/user_background_20261130/contrasts.csv",
+    "results/analysis/user_background_20261130/frame_metrics.csv",
+    "results/analysis/user_background_20261130/old_mask_bridge.csv",
+    "results/analysis/user_background_20261130/output_hashes.json",
+    "results/analysis/user_background_20261130/pair_metrics.csv",
+    "results/analysis/user_background_20261130/records.json",
+    "results/analysis/user_background_20261130/source_variation.csv",
+    "results/analysis/user_background_20261130/summary.json",
+    "results/analysis/user_background_20261130/temporal_diagnostic/aggregates.csv",
+    "results/analysis/user_background_20261130/temporal_diagnostic/formula_fixture.json",
+    "results/analysis/user_background_20261130/temporal_diagnostic/output_hashes.json",
+    "results/analysis/user_background_20261130/temporal_diagnostic/output_hashes_v2.json",
+    "results/analysis/user_background_20261130/temporal_diagnostic/per_frame.csv",
+    "results/analysis/user_background_20261130/temporal_diagnostic/per_record.csv",
+    "results/analysis/user_background_20261130/temporal_diagnostic/summary.json",
+    "results/analysis/user_background_new_generation_20261130/aggregates.csv",
+    "results/analysis/user_background_new_generation_20261130/both_metrics_counts.csv",
+    "results/analysis/user_background_new_generation_20261130/contrasts.csv",
+    "results/analysis/user_background_new_generation_20261130/output_hashes.json",
+    "results/analysis/user_background_new_generation_20261130/per_frame.csv",
+    "results/analysis/user_background_new_generation_20261130/per_unit.csv",
+    "results/analysis/user_background_new_generation_20261130/records.json",
+    "results/analysis/user_background_new_generation_20261130/summary.json",
+    "results/analysis/user_mask_long_video_20261130/videos/CS689_18599_video_validation.json",
+    "results/analysis/user_mask_long_video_20261130/videos/CS689_199_video_validation.json",
+    "results/analysis/user_mask_long_video_20261130/videos/comparison_video_manifest.json",
+    "results/analysis/user_mask_long_video_20261130/videos/visual_review.json",
+    "third_party/Ctrl-World/LICENSE.txt",
+    "third_party/Ctrl-World/readme.md"
+  ],
+  "omitted_prior_png_exceptions": [
+    "docs/environment/final_wrapup_20261206/bridge_individual_differences.png",
+    "docs/environment/final_wrapup_20261206/long_background_curves.png",
+    "docs/environment/final_wrapup_20261206/mask_support_comparison.png",
+    "docs/environment/final_wrapup_20261206/short_background_tradeoff.png"
+  ],
+  "purpose": "December 8 report-only source refresh: small analysis scripts, tables, workbooks and upstream attribution. The report-scoped selection uses bundled CSV/PDF inputs and needs no PNG exception.",
+  "schema_version": 1,
+  "selection_origin": "docs/final_submission/source_additions_20261206.json"
+}

@@ -4,11 +4,11 @@
   "files": [
     {
       "path": "main.pdf",
-      "sha256": "065c8672262ec93e4d5f39bea03e1754f7d681e955b6aa89d64243d0a5785dc9"
+      "sha256": "78c019310444bd8d81b83c19260ad6eccb5790c0ecab97a65c66baada45397f8"
     },
     {
       "path": "main.tex",
-      "sha256": "1913d40213c7e8e5e4631cae57160292d2817bea666ab29374bdc6e45f676162"
+      "sha256": "1ed2164cb90a82ab86f145ad332f0e7ddb9ddd0038d9f12853ccf776fdaea0c9"
     },
     {
       "path": "references.bib",
@@ -24,19 +24,15 @@
     },
     {
       "path": "numeric_provenance.json",
-      "sha256": "cd3093a8a8a57e0574cb9b314e6a37bfcbac7b302cb9d4ffeb5d90306b625fd0"
+      "sha256": "0ec1e5df9e85c99ca27980f0c10ce6a82d7b0cdb3ec353851da8b2fc47e26440"
+    },
+    {
+      "path": "evidence_selection.json",
+      "sha256": "3b455a9b12260ad4b3c475304e735daa40794de6f44b00e83ba8fdd17451c181"
     },
     {
       "path": "claims.csv",
-      "sha256": "f999dff11a6db96bd1762e03610951ec190012b95e8a566613879e23c213e187"
-    },
-    {
-      "path": "tables/bridge.tex",
-      "sha256": "592080e9bd496b756cf644d541f2099ce826a476acde264eee15bb02c53e5235"
-    },
-    {
-      "path": "tables/bridge_results.tex",
-      "sha256": "9672b1b58cb2675c1d9a064ea2db7b4522756a175811e5fe309a44a23e1b3d0e"
+      "sha256": "1f8b49f86eccf4e5c32fec1b2b030a40d12049491c6f24ea4a3dfbd309366980"
     },
     {
       "path": "tables/cost.tex",
@@ -44,7 +40,7 @@
     },
     {
       "path": "tables/evidence.tex",
-      "sha256": "677669c943e67a9178498d53797623a3b35e4d0707cdf9d9e79819864833d71b"
+      "sha256": "55572240cdd687cdcd50457c96353fb70e83285ae75eb7ac524da9e3b8acc351"
     },
     {
       "path": "tables/long.tex",
@@ -64,19 +60,11 @@
     },
     {
       "path": "tables/values.tex",
-      "sha256": "9bd4db5c91a0e8295da08ff7906fd1c2ee11194e218add853609fbe140e2c808"
-    },
-    {
-      "path": "figures/bridge_individual_differences.pdf",
-      "sha256": "18f918b54d9ec676520cfa1028d9a7ecccf4d8a940014e48914a16b6da25653c"
+      "sha256": "a25ca5c626531ca98f783b14b698effa01847c0d2ffd04f813c4318d0a86a481"
     },
     {
       "path": "figures/long_background_curves.pdf",
       "sha256": "c3fa6d6bec1f0ba745cedf607c889759e8b67c467355679027bb8399b3090c27"
-    },
-    {
-      "path": "figures/mask_support_comparison.pdf",
-      "sha256": "70a6def9d3c1875634b3194ad8a525edd8b7c2f386a2d8e3678a83e5880d543a"
     },
     {
       "path": "figures/short_background_tradeoff.pdf",

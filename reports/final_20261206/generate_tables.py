@@ -15,7 +15,7 @@ parser.add_argument('--allow-incomplete',action='store_true')
 args=parser.parse_args()
 inputs={}
 claims=[]
-lockpath=DATA/'derived_outputs_manifest.json'
+lockpath=HERE/'evidence_selection.json'
 if lockpath.exists():
     evidence_lock=json.loads(lockpath.read_text())
     assert evidence_lock['status']=='passed'
@@ -25,7 +25,7 @@ if lockpath.exists():
         assert json.loads(path.read_text())['status']=='passed', 'Audit did not pass: '+name
     for name,digest in evidence_lock['outputs'].items():
         assert hashlib.sha256((DATA/name).read_bytes()).hexdigest()==digest, 'Audited output changed: '+name
-    for name in ('short_background_tradeoff.pdf','long_background_curves.pdf','mask_support_comparison.pdf','bridge_individual_differences.pdf'):
+    for name in ('short_background_tradeoff.pdf','long_background_curves.pdf'):
         assert name in evidence_lock['outputs'], 'Required audited figure missing: '+name
         shutil.copyfile(str(DATA/name),str(HERE/'figures'/name))
     inputs[str(lockpath.relative_to(ROOT))]=hashlib.sha256(lockpath.read_bytes()).hexdigest()
@@ -87,61 +87,11 @@ unit_table.write_text(unit_table.read_text().replace('[t]','[htbp]'))
 validation=record('cpu_validation/validation.json')
 assert validation['status']=='passed' and validation['sources_unchanged']
 validation_text='All '+str(validation['total_tests'])+' CPU tests passed ('+str(validation['suites'][0]['tests'])+' unit and '+str(validation['suites'][1]['tests'])+' integration) against unchanged final experiment/package source.'
-bridgefile=DATA/'bridge_method_means.csv'
-if bridgefile.exists():
-    # Detailed interpretation is separately reviewed after independent verification.
-    bridge=read('bridge_method_means.csv')
-    contrasts=read('bridge_contrasts.csv')
-    indexed_bridge={(r['contrast'],r['method'],r['view_scope'],r['test_generation']):r for r in contrasts}
-    selections={
-      'BridgeFullDobs':('pairing','M2_full_minus_B_anchor','both_external_equal','user_mask_single_view','Dobs'),
-      'BridgeFullGap':('pairing','M2_full_minus_B_anchor','both_external_equal','user_mask_single_view','pair_gap'),
-      'BridgeMaskAnchorDobs':('mask_support','B_anchor','both_external_equal','user_mask_single_view','Dobs'),
-      'BridgeCameraAnchorDobs':('second_camera','B_anchor','both_external_equal','user_mask_two_view','Dobs'),
-      'BridgeMaskAnchorGap':('mask_support','B_anchor','both_external_equal','user_mask_single_view','pair_gap'),
-      'BridgeCameraAnchorGap':('second_camera','B_anchor','both_external_equal','user_mask_two_view','pair_gap'),
-      'BridgeMaskFullDobs':('mask_support','M2_full','both_external_equal','user_mask_single_view','Dobs'),
-      'BridgeCameraFullDobs':('second_camera','M2_full','both_external_equal','user_mask_two_view','Dobs'),
-      'BridgeMaskSelectedDobs':('mask_support','B_anchor','selected_camera','user_mask_single_view','Dobs'),
-      'BridgeMaskOtherDobs':('mask_support','B_anchor','other_camera','user_mask_single_view','Dobs'),
-      'BridgeCameraSelectedDobs':('second_camera','B_anchor','selected_camera','user_mask_two_view','Dobs'),
-      'BridgeCameraOtherDobs':('second_camera','B_anchor','other_camera','user_mask_two_view','Dobs')}
-    for name,key in selections.items():
-        value=float(indexed_bridge[key[:4]][key[4]+'_relative_percent_of_means'])
-        macros[name]=abs(value)
-        claim(name,value,'bridge_contrasts.csv','Signed relative percent contrast of means; manuscript explicitly describes direction')
-    bridge_rows=[]
-    scope_labels={'old_mask_single_view':'Small / 1','user_mask_single_view':'User / 1','user_mask_two_view':'User / 2'}
-    for row in bridge:
-        if row['view_scope']=='both_external_equal':
-            bridge_rows.append([scope_labels[row['generation']],labels[row['method']]]+['{:.3f}'.format(1000*float(row[k])) for k in ('Dobs','pair_gap')])
-    table('bridge.tex',r'Bridge comparison on identical two-camera user evaluation masks. Generation varies mask support and guided camera count (Mask / views). Each row averages the same six case/seed units. Errors $\times10^{-3}$.','tab:bridge','llrr',r'Mask / views & Method & $\Dobs$ & $\Gap$',bridge_rows)
-    verification=record('bridge_independent_verification.json')
-    assert verification['status']=='passed' and verification['all_inputs_unchanged']
-    assert verification['source_digest']==validation['source_digest_after']
-    validation_text+=' The final bridge passed '+str(verification['checks'])+' independent checks, covering all 14 pairs, 84 camera videos, and 24 historical comparison pairs. Native and active-zero controls matched exactly; all 78 scheduled corrections applied without skips.'
-    for name in ('short_background_tradeoff.pdf','long_background_curves.pdf','mask_support_comparison.pdf','bridge_individual_differences.pdf'):
-        if (HERE/'figures'/name).exists():
-            assert evidence_lock and hashlib.sha256((HERE/'figures'/name).read_bytes()).hexdigest()==evidence_lock['outputs'][name], 'Report figure differs from audited output: '+name
-    if not (TABLES/'bridge_results.tex').exists():raise RuntimeError('Write the reviewed bridge interpretation before final compilation')
-    bridgeabstract=(TABLES/'bridge_abstract.txt').read_text().strip()
-else:
-    if not args.allow_incomplete:raise RuntimeError('Final bridge results are required')
-    bridgeabstract='The final same-camera bridge is awaiting completion.'
-    output('bridge_results.tex','The prespecified bridge is running. This draft will be updated only after its native outputs pass independent checks.')
-accounting_path=DATA/'final_accounting.json'
-if accounting_path.exists():
-    account=record('final_accounting.json')
-    accounting='Across recorded project GPU allocations, including failed and diagnostic attempts, total allocated time is '+str(account['total_gpu_seconds'])+' seconds ('+'{:.4f}'.format(account['total_gpu_hours'])+' GPU-hours). Conservative reservation accounting totals '+str(account['reserved_gpu_hours'])+' hours; reserved time is not actual GPU use.'
-else:
-    if not args.allow_incomplete:raise RuntimeError('Final scheduler accounting is required')
-    accounting='Final scheduler accounting will be updated after the concluding job terminates.'
-output('values.tex','\n'.join('\\newcommand{\\'+key+'}{'+format(value,'.2f')+'}' for key,value in macros.items())+'\n\\newcommand{\\BridgeAbstract}{'+bridgeabstract+'}\n\\newcommand{\\ValidationSummary}{'+validation_text+'}\n\\newcommand{\\AccountingSummary}{'+accounting+'}')
+output('values.tex','\n'.join('\\newcommand{\\'+key+'}{'+format(value,'.2f')+'}' for key,value in macros.items())+'\n\\newcommand{\\ValidationSummary}{'+validation_text+'}')
 output('evidence.tex',r'''\begin{itemize}
 \item Main short study: \texttt{user\_background\_20261130}; three inputs, two seeds, 18 scientific guided pairs and six reused native pairs. Table inputs: \texttt{existing\_main\_results.csv}.
-\item Same-camera bridge: \texttt{final\_mask\_bridge\_20261206}; 12 scientific pairs plus two controls. Protocol and output identities are pinned in the experiment record.
 \item Long continuations: \texttt{user\_mask\_long\_video\_20261130}; two inputs, seed zero, eight paired rollouts. Table inputs: \texttt{long\_method\_means.csv}.
-\item Analysis and audit entrypoints: \texttt{analyze\_evidence.py} and \texttt{verify\_bridge.py} under the dated final-wrapup evidence directory. Both use saved data and require no model inference.
+\item CPU analysis: \texttt{analyze\_evidence.py} under the dated final-wrapup evidence directory recomputes the short-study summary and long-rollout metrics from saved data. The report build checks its selected input hashes before generating tables.
 \item CPU suite: complete unit and integration logs plus before/after source hashes under \texttt{cpu\_validation/}.
 \item Source/package verifier: \texttt{scripts/package\_final\_submission.py}. Separate manifests distinguish source/report contents from native evidence. Private local configuration, credentials, installed environments, and model weights are excluded.
 \end{itemize}''')

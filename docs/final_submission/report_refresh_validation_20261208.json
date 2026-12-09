@@ -1,0 +1,114 @@
+{
+  "artifact_copies": {
+    "copy_method": "Verified unique temporary inode in project root, then rename into artifacts; existing destinations refused.",
+    "files": [
+      {
+        "bytes": 35325813,
+        "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261208.zip",
+        "sha256": "74236004238286f46f15814ecdea7fa76a9b4b396e13262531c8eea1805c926e"
+      },
+      {
+        "bytes": 568,
+        "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261208.zip.integrity.json",
+        "sha256": "04def2d6092017d5fa694b4f2b61863c7d064b1e65a2351a6f983d7ff471978d"
+      },
+      {
+        "bytes": 102,
+        "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261208.zip.sha256",
+        "sha256": "dd96fc69642cb17641343bcefc008702d53dde3e8c61821a056fbdb5b8bfd613"
+      }
+    ],
+    "status": "passed"
+  },
+  "created_utc": "2026-12-09T03:53:22.418960+00:00",
+  "fresh_cpu_suite_run": false,
+  "fresh_native_suite_run": false,
+  "fresh_report_rebuild": {
+    "compiled_pages": 8,
+    "delivered_pdf_sha256": "78c019310444bd8d81b83c19260ad6eccb5790c0ecab97a65c66baada45397f8",
+    "human_review": "unreviewed",
+    "latex_passes": 3,
+    "obsolete_topic_pattern_matches": [],
+    "pdf_text_identical": true,
+    "rebuilt_pdf_sha256": "87678f23b8ce6669bed0f570fd618054287455d15d68c33687b2e8adc2c14c2b",
+    "report_build_input_hashes_identical": true,
+    "source_inputs_unchanged": true,
+    "status": "passed",
+    "withheld_evidence_count": 16
+  },
+  "historical_validation": {
+    "bridge_audit_checks": 3784,
+    "date": "2026-12-06",
+    "existing_long_audit_checks": 641,
+    "full_equipped_cpu_passed": 307,
+    "portable_cpu_passed": 304,
+    "portable_upstream_skips": 3,
+    "results_reused_not_rerun": true
+  },
+  "included_in_source_zip": false,
+  "kind": "December 8 report-only source-package validation",
+  "native_manifest_compatibility": {
+    "conflicts": [],
+    "shared_files_identical": 151
+  },
+  "original_archives_preserved": {
+    "native_bytes": 2446475423,
+    "native_full_hash_not_rerun": true,
+    "native_recorded_sha256": "2ea145697e4d2722e0d38b06f886be686b4259cde2a65335206bed4f75a0f695",
+    "old_source_bytes": 40879804,
+    "old_source_sha256": "fd0b67fddc5dbd16c2f305d4b3f9ec937ecb0ab3f8f75f47e6a725980bcca150"
+  },
+  "post_archive_receipt": true,
+  "production_source_digest": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715",
+  "reason_no_suite_rerun": "631 protected code/test/dependency/config/annotation files are unchanged from the validated December 6 source archive; only report and delivery presentation changed.",
+  "runtime_equivalence": {
+    "changed": [],
+    "checked_files": 631,
+    "comparison": "Current runtime/code/tests/dependencies/configuration/annotations against December 6 validated source ZIP",
+    "expected_production_source_digest": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715",
+    "missing": [],
+    "passed": true,
+    "production_source_digest": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715"
+  },
+  "selected_evidence": {
+    "audits": {
+      "existing_analysis_verification.json": "f6c9afc199be90e92b05ad23d08114479a1feef7596c48420136a00ff2599b2c"
+    },
+    "outputs": {
+      "existing_case_seed_deltas.csv": "780588179e7ec979274ee3c590dff248046143a8e7c39465d9014034a3fb9ad4",
+      "existing_main_results.csv": "1992e52d561533815e9770104f255975c6eb3088874a71f25865e390442e15d5",
+      "existing_method_costs.csv": "43ac7270d1f6d4bd49fafae7ef8ee1de7917f771a982638f5b5481d6f0130ba9",
+      "long_background_curves.pdf": "c3fa6d6bec1f0ba745cedf607c889759e8b67c467355679027bb8399b3090c27",
+      "long_method_means.csv": "02e9d4ed6a95b19fbedc3c5fe758bb3bad15531d61dbe9ff08cca8c8369f76c5",
+      "short_background_tradeoff.pdf": "94978baf34f774fb7ade89acd5937890fcb520c9e16b42c6055229c68a303006"
+    },
+    "scope": "Current two-camera short study and two saved long-rollout examples",
+    "selected_from_manifest_sha256": "0f00485935ae50351da3ee647d5a4a9b17f5ee11273efabcd8158d21b65f6163",
+    "status": "passed"
+  },
+  "source_archive_integrity": {
+    "all_member_hashes": "passed",
+    "archive": "CS689Zhengzhong_source_20261208.zip",
+    "archive_bytes": 35325813,
+    "archive_sha256": "74236004238286f46f15814ecdea7fa76a9b4b396e13262531c8eea1805c926e",
+    "excluded_entries": 727,
+    "files": 1674,
+    "input_bytes": 62262081,
+    "kind": "source",
+    "manifest_sha256": "fe049b372b70e9fe4f520ece7db55b06b3fd1352015d20f3a57f7d55db0ff47c",
+    "path_and_symlink_checks": "passed",
+    "source_digest": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715",
+    "source_inputs_unchanged": true,
+    "status": "passed"
+  },
+  "source_archive_sha256": "74236004238286f46f15814ecdea7fa76a9b4b396e13262531c8eea1805c926e",
+  "status": "passed",
+  "validation_files": {
+    "manifest_compatibility_20261208.json": "4678ba70ee0cf3c1bc46a5b0cc8701579ea3d6042a273ffd5ba1f983ab94b14e",
+    "report_rebuild_validation_20261208.json": "3335ad1427fe89811d3c668a5f075b7b8ab24bde1fcc644985a6bba46d5331c5",
+    "runtime_baseline_20261208.json": "d1a0f8459a8f0b17e606dd00ddf0734dd3954e19da8c1e9cbee9f9a3a68bf5f6",
+    "source_extraction.json": "4ba64a3e7de6ae0e2ac86ed5c355ce58b58072fd7d1a533a89e69d325a471dc2",
+    "source_report_rebuild.txt": "3c93925ebfc7c64f3cdd45bb92f641d2f7bd6e2dd60a0287e94d76f89052f676",
+    "withheld_evidence_20261208.json": "4d14d44db2b9ed46023435391c4cb3c156bbe29e848781a3e28c7235308d87c5"
+  }
+}

@@ -1,5 +1,16 @@
 # Project status
 
+## December 8 report revision
+
+The current [eight-page final report](reports/final_20261206/main.pdf) covers only
+the current two-camera short study and two saved long-rollout examples. At the
+author's request, the historical-mask detour and same-camera comparison have been
+removed from the report, its figures, tables, claims, and build dependencies.
+The five retained numerical tables and nine percentage claims are unchanged.
+The [refreshed source/report delivery](docs/final_submission/report_refresh_20261208.md)
+records the updated build and package checks. No experiment or runtime code changed.
+Earlier dated experiment records below remain preserved provenance.
+
 ## December 6 final wrap-up: experiments complete
 
 The final report is prepared for the December 8 submission under

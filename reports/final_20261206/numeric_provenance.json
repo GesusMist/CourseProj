@@ -1,17 +1,13 @@
 {
   "kind": "generated report table provenance",
   "inputs": {
-    "docs/environment/final_wrapup_20261206/derived_outputs_manifest.json": "0f00485935ae50351da3ee647d5a4a9b17f5ee11273efabcd8158d21b65f6163",
+    "reports/final_20261206/evidence_selection.json": "3b455a9b12260ad4b3c475304e735daa40794de6f44b00e83ba8fdd17451c181",
     "docs/environment/final_wrapup_20261206/existing_analysis_verification.json": "f6c9afc199be90e92b05ad23d08114479a1feef7596c48420136a00ff2599b2c",
     "docs/environment/final_wrapup_20261206/existing_main_results.csv": "1992e52d561533815e9770104f255975c6eb3088874a71f25865e390442e15d5",
     "docs/environment/final_wrapup_20261206/long_method_means.csv": "02e9d4ed6a95b19fbedc3c5fe758bb3bad15531d61dbe9ff08cca8c8369f76c5",
     "docs/environment/final_wrapup_20261206/existing_method_costs.csv": "43ac7270d1f6d4bd49fafae7ef8ee1de7917f771a982638f5b5481d6f0130ba9",
     "docs/environment/final_wrapup_20261206/existing_case_seed_deltas.csv": "780588179e7ec979274ee3c590dff248046143a8e7c39465d9014034a3fb9ad4",
-    "docs/environment/final_wrapup_20261206/cpu_validation/validation.json": "98c052e175a262fd2c053c99291ddb46a511367726c441f951801b56663175fe",
-    "docs/environment/final_wrapup_20261206/bridge_method_means.csv": "31b7617b90c2f7867523d510f823673a7a4ba82e092c83a88a1dcb8114ecdaa0",
-    "docs/environment/final_wrapup_20261206/bridge_contrasts.csv": "238d8a2cd7f85b8db55474e515a6e0d2b2c417418a6ed1031e3d32441ebb4a69",
-    "docs/environment/final_wrapup_20261206/bridge_independent_verification.json": "1077aa183531d7f94234b9d970c8dcef8229a66b7541266de1b7d104f517bcfd",
-    "docs/environment/final_wrapup_20261206/final_accounting.json": "3f5f95de19fd6b51d7cbc6c597e67a1873cfbe16db7e9772a05b04484ab300df"
+    "docs/environment/final_wrapup_20261206/cpu_validation/validation.json": "98c052e175a262fd2c053c99291ddb46a511367726c441f951801b56663175fe"
   },
   "derived_claims": [
     {
@@ -67,78 +63,6 @@
       "value": 4.41346479487803,
       "evidence": "long_method_means.csv",
       "meaning": "Relative percent contrast of cohort means; sign described in manuscript"
-    },
-    {
-      "claim_id": "BridgeFullDobs",
-      "value": 0.3870747951810779,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
-    },
-    {
-      "claim_id": "BridgeFullGap",
-      "value": 2.7867411729959333,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
-    },
-    {
-      "claim_id": "BridgeMaskAnchorDobs",
-      "value": -0.5436327607372186,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
-    },
-    {
-      "claim_id": "BridgeCameraAnchorDobs",
-      "value": -1.263631511301341,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
-    },
-    {
-      "claim_id": "BridgeMaskAnchorGap",
-      "value": 2.305730879335052,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
-    },
-    {
-      "claim_id": "BridgeCameraAnchorGap",
-      "value": 1.2971849886335511,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
-    },
-    {
-      "claim_id": "BridgeMaskFullDobs",
-      "value": -0.1966574356315252,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
-    },
-    {
-      "claim_id": "BridgeCameraFullDobs",
-      "value": -0.2719100227044999,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
-    },
-    {
-      "claim_id": "BridgeMaskSelectedDobs",
-      "value": -1.2167902899999083,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
-    },
-    {
-      "claim_id": "BridgeMaskOtherDobs",
-      "value": 0.051929598688402,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
-    },
-    {
-      "claim_id": "BridgeCameraSelectedDobs",
-      "value": -0.12072080013411994,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
-    },
-    {
-      "claim_id": "BridgeCameraOtherDobs",
-      "value": -2.2619761761883717,
-      "evidence": "bridge_contrasts.csv",
-      "meaning": "Signed relative percent contrast of means; manuscript explicitly describes direction"
     }
   ],
   "incomplete_draft_allowed": false

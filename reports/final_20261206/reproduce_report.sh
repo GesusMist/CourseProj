@@ -24,7 +24,7 @@ cited={k for group in re.findall(r'\\cite\{([^}]+)\}',tex) for k in group.split(
 assert not cited-keys,'Undefined citation keys'
 for item in json.loads(Path('cvpr_template_provenance.json').read_text())['files']:
     assert hashlib.sha256(Path(item['path']).read_bytes()).hexdigest()==item['sha256'],'Official style changed'
-paths=[Path('main.tex'),Path('references.bib'),Path('cvpr.sty'),Path('ieeenat_fullname.bst'),Path('generate_tables.py'),Path('numeric_provenance.json')]+sorted(Path('tables').glob('*.tex'))+sorted(Path('figures').glob('*.pdf'))
+paths=[Path('main.tex'),Path('references.bib'),Path('cvpr.sty'),Path('ieeenat_fullname.bst'),Path('generate_tables.py'),Path('numeric_provenance.json'),Path('evidence_selection.json')]+sorted(Path('tables').glob('*.tex'))+sorted(Path('figures').glob('*.pdf'))
 Path('build/source_checks.json').write_text(json.dumps({'cited_keys':sorted(cited),'input_sha256':{str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}},indent=2)+'\n')
 PY
 pdflatex -interaction=nonstopmode -halt-on-error -output-directory=build main.tex > build/latex-pass1.txt
@@ -52,7 +52,7 @@ pdftoppm -scale-to 1600 -png main.pdf build/rendered/page
 python3 - <<'PY'
 from pathlib import Path
 import hashlib,json
-paths=[Path('main.pdf'),Path('main.tex'),Path('references.bib'),Path('cvpr.sty'),Path('ieeenat_fullname.bst'),Path('numeric_provenance.json'),Path('claims.csv')]+sorted(Path('tables').glob('*.tex'))+sorted(Path('figures').glob('*.pdf'))
+paths=[Path('main.pdf'),Path('main.tex'),Path('references.bib'),Path('cvpr.sty'),Path('ieeenat_fullname.bst'),Path('numeric_provenance.json'),Path('evidence_selection.json'),Path('claims.csv')]+sorted(Path('tables').glob('*.tex'))+sorted(Path('figures').glob('*.pdf'))
 Path('report_manifest.json').write_text(json.dumps({'kind':'compiled final draft','human_review':'unreviewed','files':[{'path':str(p),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in paths]},indent=2)+'\n')
 print('Compiled final report; see build/source_checks.json for page count and hashes.')
 PY

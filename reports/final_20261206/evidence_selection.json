@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "scope": "Current two-camera short study and two saved long-rollout examples",
+  "selected_from_manifest_sha256": "0f00485935ae50351da3ee647d5a4a9b17f5ee11273efabcd8158d21b65f6163",
+  "outputs": {
+    "existing_main_results.csv": "1992e52d561533815e9770104f255975c6eb3088874a71f25865e390442e15d5",
+    "existing_method_costs.csv": "43ac7270d1f6d4bd49fafae7ef8ee1de7917f771a982638f5b5481d6f0130ba9",
+    "existing_case_seed_deltas.csv": "780588179e7ec979274ee3c590dff248046143a8e7c39465d9014034a3fb9ad4",
+    "long_method_means.csv": "02e9d4ed6a95b19fbedc3c5fe758bb3bad15531d61dbe9ff08cca8c8369f76c5",
+    "short_background_tradeoff.pdf": "94978baf34f774fb7ade89acd5937890fcb520c9e16b42c6055229c68a303006",
+    "long_background_curves.pdf": "c3fa6d6bec1f0ba745cedf607c889759e8b67c467355679027bb8399b3090c27"
+  },
+  "audits": {
+    "existing_analysis_verification.json": "f6c9afc199be90e92b05ad23d08114479a1feef7596c48420136a00ff2599b2c"
+  }
+}
