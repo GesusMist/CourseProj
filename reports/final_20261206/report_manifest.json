@@ -4,7 +4,7 @@
   "files": [
     {
       "path": "main.pdf",
-      "sha256": "0632276db66e2edff4e193d208b7e7391af284ea8de03e3af012ca6f78e077b5"
+      "sha256": "508e31fdea67ef6eb95c66de9ae0363f36e9befb7f52f077f1955fc4cbf378d4"
     },
     {
       "path": "main.tex",
@@ -36,7 +36,7 @@
     },
     {
       "path": "tables/cost.tex",
-      "sha256": "03dc4050d51ac9e5ac8554d2f05406f0575e8d5a7fcd1105ab6ff7d9d3b595ed"
+      "sha256": "cb10e1c62b6e024b44f9bd74690da2cf03bea7834894d9b69d7f82f2d3f9fae9"
     },
     {
       "path": "tables/evidence.tex",
@@ -44,19 +44,19 @@
     },
     {
       "path": "tables/long.tex",
-      "sha256": "7aa60af515040478a83849b80e8a54204cfad5a8b7e7509d385cdb298763af8d"
+      "sha256": "6008a6434380cececbf130349b4dd119a6e1058e090d32dcd9dabb0958a6c345"
     },
     {
       "path": "tables/quality.tex",
-      "sha256": "f30bb78aa1689d8eeed9190d442942130c948c656921f2f5b54add3c9f7f62e0"
+      "sha256": "78ecaa8dbc830105c0805995c144b083c99f1ce2dc76fa2d678c2b90ee724e1c"
     },
     {
       "path": "tables/short.tex",
-      "sha256": "cc7faab476325db4f4d89ee37f4258a9f8b05530d0053a813e49a15ae81a2bb9"
+      "sha256": "f954a1ca41c197f1f8f3c95901176c7042fb829ca6ef687578cc36447cdeb7cf"
     },
     {
       "path": "tables/units.tex",
-      "sha256": "57e4d10afa4f0e38e477811ea6b2ed0f6843bfe78c86782ed8441cdb75d47191"
+      "sha256": "b6e6d289e5d636613531d94762db6c467389802ce0dc9792b378663dee4b9347"
     },
     {
       "path": "tables/values.tex",

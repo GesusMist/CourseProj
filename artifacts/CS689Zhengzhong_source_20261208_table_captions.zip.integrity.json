@@ -1,0 +1,15 @@
+{
+  "all_member_hashes": "passed",
+  "archive": "CS689Zhengzhong_source_20261208_table_captions.zip",
+  "archive_bytes": 35323670,
+  "archive_sha256": "4fb8a2d96b363a974f2c2cdee9488adc3428899c2de10154e7ea370847dfed5d",
+  "excluded_entries": 733,
+  "files": 1677,
+  "input_bytes": 62265538,
+  "kind": "source",
+  "manifest_sha256": "1bee0a4610a2c64104231d30bbb3617ebb677239d1725f67f1fab470d0f8de91",
+  "path_and_symlink_checks": "passed",
+  "source_digest": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715",
+  "source_inputs_unchanged": true,
+  "status": "passed"
+}

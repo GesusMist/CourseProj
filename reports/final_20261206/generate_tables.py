@@ -65,11 +65,11 @@ macros={
  'LongQuarterDobs':delta(long['M2_quarter']['Dobs'],long['B_anchor']['Dobs']),
  'LongQuarterGapReduction':-delta(long['M2_quarter']['pair_gap'],long['B_anchor']['pair_gap'])}
 for key,value in macros.items():claim(key,value,'long_method_means.csv' if key.startswith('Long') else 'existing_main_results.csv','Relative percent contrast of cohort means; sign described in manuscript')
-for title,data,n in [('short',short,'Six development case/seed units; two cameras; four future frames'),('long',long,'Two development inputs, seed zero; two cameras; 24 future frames')]:
-    table(title+'.tex',n+r'. All errors $\times10^{-3}$; lower is better on the chosen support. $R_0$ is initial-frame error and $\Dself$ is change from generated slot zero.','tab:'+title,'lrrrr',r'Method & $\Dobs$ & $\Gap$ & $R_0$ & $\Dself$',[[labels[m]]+['{:.3f}'.format(1000*float(data[m][k])) for k in ('Dobs','pair_gap','R0','Dself')] for m in methods])
-table('quality.tex',r'Secondary appearance checks on the short study. BG denotes masked background; factual scores use replay only. PSNR is mean dB and SSIM is unitless (higher is better).','tab:quality','lrrrr',r' & \multicolumn{2}{c}{BG} & \multicolumn{2}{c}{Factual} \\ Method & PSNR & SSIM & PSNR & SSIM',[[labels[m],'{:.3f}'.format(float(short[m]['bg_psnr_db'])),'{:.4f}'.format(float(short[m]['bg_ssim'])),'{:.3f}'.format(float(short[m]['factual_psnr_db'])),'{:.4f}'.format(float(short[m]['factual_ssim']))] for m in methods])
+for title,data,description in [('short',short,'Background metrics for short predictions'),('long',long,'Background metrics for longer video continuations')]:
+    table(title+'.tex',description+r': observed-background error ($\Dobs$), branch disagreement ($\Gap$), initial-frame error ($R_0$), and change from the generated initial frame ($\Dself$). Values are RGB L1 distances in units of $10^{-3}$.','tab:'+title,'lrrrr',r'Method & $\Dobs$ & $\Gap$ & $R_0$ & $\Dself$',[[labels[m]]+['{:.3f}'.format(1000*float(data[m][k])) for k in ('Dobs','pair_gap','R0','Dself')] for m in methods])
+table('quality.tex',r'Background (BG) similarity to the observed initial image and factual replay similarity to recorded future frames. PSNR is mean dB; SSIM is unitless. Higher values indicate greater similarity to the reference images.','tab:quality','lrrrr',r' & \multicolumn{2}{c}{BG} & \multicolumn{2}{c}{Factual} \\ Method & PSNR & SSIM & PSNR & SSIM',[[labels[m],'{:.3f}'.format(float(short[m]['bg_psnr_db'])),'{:.4f}'.format(float(short[m]['bg_ssim'])),'{:.3f}'.format(float(short[m]['factual_psnr_db'])),'{:.4f}'.format(float(short[m]['factual_ssim']))] for m in methods])
 cost={r['method']:r for r in read('existing_method_costs.csv')}
-table('cost.tex',r'Mean measured short-study cost per pair. Native data are reused from an earlier allocation; other rows use the two-camera study. Peak allocated GPU memory is in GiB. Sampling and total pair time are seconds. These descriptive cross-allocation values exclude startup and scheduling.','tab:cost','lrrr','Method & Sampling & Pair total & GPU GiB',[[labels[m]]+['{:.2f}'.format(float(cost[m][k])) for k in ('sampling_seconds','pair_seconds','mean_peak_allocated_GiB')] for m in methods])
+table('cost.tex',r'Mean sampling time, total execution time, and peak allocated GPU memory per action pair. Times are in seconds; memory is in GiB.','tab:cost','lrrr','Method & Sampling & Pair total & GPU GiB',[[labels[m]]+['{:.2f}'.format(float(cost[m][k])) for k in ('sampling_seconds','pair_seconds','mean_peak_allocated_GiB')] for m in methods])
 unit=read('existing_case_seed_deltas.csv')
 indexed={(r['case_id'],r['seed'],r['method']):r for r in unit}
 rows=[]
@@ -81,7 +81,7 @@ for case in ('official_899_start8','official_1799_start23','official_18599_start
             row += ['{:+.4f}'.format(1000*float(r[k])) for k in ('Dobs_minus_anchor','pair_gap_minus_anchor')]
         rows.append(row)
 assert all(float(r['Dobs_minus_anchor'])>0 for r in unit if r['method'] in ('M2_full','M2_quarter'))
-table('units.tex',r'All six units in the main strict two-camera short study. Differences from independent anchoring, $\times10^{-3}$. Positive values mean higher error.','tab:units','llrrrr',r'Input/start & Seed & $\Delta\Dobs$, Pair-1 & $\Delta\Gap$, Pair-1 & $\Delta\Dobs$, Pair-.25 & $\Delta\Gap$, Pair-.25',rows,False)
+table('units.tex',r'Changes in background error and branch disagreement for full and quarter pairing relative to anchoring, shown by input and seed. Entries are pairing minus anchoring in units of $10^{-3}$; positive values indicate greater error or disagreement.','tab:units','llrrrr',r'Input/start & Seed & $\Delta\Dobs$, Pair-1 & $\Delta\Gap$, Pair-1 & $\Delta\Dobs$, Pair-.25 & $\Delta\Gap$, Pair-.25',rows,False)
 unit_table=TABLES/'units.tex'
 unit_table.write_text(unit_table.read_text().replace('[t]','[htbp]'))
 validation=record('cpu_validation/validation.json')

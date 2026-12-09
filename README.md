@@ -14,7 +14,7 @@ continuations show lower cross-branch disagreement. No action-accuracy or held-o
 benefit is established. The revised eight-page draft has been rebuilt after the
 requested report-scope change; the underlying experiment results are unchanged.
 
-Download the [source/report ZIP](artifacts/CS689Zhengzhong_source_20261208_captions.zip),
+Download the [source/report ZIP](artifacts/CS689Zhengzhong_source_20261208_table_captions.zip),
 or use the [report build instructions](reports/final_20261206/README.md).
 A separate native-evidence ZIP is required for full metric/audit recomputation;
 its selection and integrity records are documented in the submission folder.

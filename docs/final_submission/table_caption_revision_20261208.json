@@ -1,0 +1,108 @@
+{
+  "checks": {
+    "all_member_hashes": "passed",
+    "artifact_copies_verified": true,
+    "final_report_generator_and_five_tables_exact": [
+      {
+        "bytes": 27894,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/main.tex",
+        "sha256": "9d4b10beb960d35647bbd3f32faf41624cb7be27b507f9e3a37b821e9c540546"
+      },
+      {
+        "bytes": 279973,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/main.pdf",
+        "sha256": "508e31fdea67ef6eb95c66de9ae0363f36e9befb7f52f077f1955fc4cbf378d4"
+      },
+      {
+        "bytes": 2848,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/review_record.json",
+        "sha256": "3ac7a9daa43c11c77ecff5f3a67f54975bb09a91e0ec90fb9cfdcb1f72c5e992"
+      },
+      {
+        "bytes": 2325,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/report_manifest.json",
+        "sha256": "fc054fb304f91b35a8c593935af5cfccd079962e8c0abd08112b74ed102b2398"
+      },
+      {
+        "bytes": 8647,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/generate_tables.py",
+        "sha256": "93164f642d4b2a766bc735ffbe7f6b1e75cd7895db67b7683393e411c96de7e7"
+      },
+      {
+        "bytes": 616,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/tables/short.tex",
+        "sha256": "f954a1ca41c197f1f8f3c95901176c7042fb829ca6ef687578cc36447cdeb7cf"
+      },
+      {
+        "bytes": 646,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/tables/quality.tex",
+        "sha256": "78ecaa8dbc830105c0805995c144b083c99f1ce2dc76fa2d678c2b90ee724e1c"
+      },
+      {
+        "bytes": 630,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/tables/long.tex",
+        "sha256": "6008a6434380cececbf130349b4dd119a6e1058e090d32dcd9dabb0958a6c345"
+      },
+      {
+        "bytes": 453,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/tables/cost.tex",
+        "sha256": "cb10e1c62b6e024b44f9bd74690da2cf03bea7834894d9b69d7f82f2d3f9fae9"
+      },
+      {
+        "bytes": 838,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/tables/units.tex",
+        "sha256": "b6e6d289e5d636613531d94762db6c467389802ce0dc9792b378663dee4b9347"
+      }
+    ],
+    "independent_zip_integrity": "passed",
+    "path_and_symlink_checks": "passed",
+    "production_source_digest_unchanged": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715"
+  },
+  "created_utc": "2026-12-09T05:19:02.631619+00:00",
+  "date": "2026-12-08",
+  "export_directory": "/scratch/user/shig/cs689_causal_guidance/exports/final_20261208_table_captions",
+  "included_in_source_archive": false,
+  "kind": "Table-caption-only report and source archive refresh",
+  "manifest_sha256": "1bee0a4610a2c64104231d30bbb3617ebb677239d1725f67f1fab470d0f8de91",
+  "not_rerun": [
+    "CPU test suites",
+    "native analyses",
+    "extracted report rebuild"
+  ],
+  "post_archive_receipt": true,
+  "previous_archives_preserved": true,
+  "report_pdf": {
+    "pages": 8,
+    "path": "reports/final_20261206/main.pdf",
+    "sha256": "508e31fdea67ef6eb95c66de9ae0363f36e9befb7f52f077f1955fc4cbf378d4"
+  },
+  "sidecars": [
+    {
+      "bytes": 583,
+      "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261208_table_captions.zip.integrity.json",
+      "sha256": "09802a6a0bf12fb97c6e68c4120528786d04654a9d8229fdaaee14f016694db6"
+    },
+    {
+      "bytes": 117,
+      "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261208_table_captions.zip.sha256",
+      "sha256": "a3e04f74ccfdd5aeb9e44165b975a4afe27de4a30ab82b0b196f56891344cb86"
+    }
+  ],
+  "source_archive": {
+    "bytes": 35323670,
+    "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261208_table_captions.zip",
+    "sha256": "4fb8a2d96b363a974f2c2cdee9488adc3428899c2de10154e7ea370847dfed5d"
+  },
+  "status": "passed",
+  "validation_scope": "Same validated packager and production source. Root rebuilt and reviewed the table-caption revision; this receipt independently verifies archive integrity and exact finalized report/generator/table bytes."
+}

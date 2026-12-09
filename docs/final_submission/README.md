@@ -6,12 +6,12 @@ November 1 report under `reports/milestone2/` remains a historical snapshot.
 Creating an archive does not submit coursework or upload files.
 
 The latest source/report archive is
-`CS689Zhengzhong_source_20261208_captions.zip`. It includes the revised figure
-captions describing the plots' visual content. The report covers the current
+`CS689Zhengzhong_source_20261208_table_captions.zip`. It includes revised figure and table
+captions describing the displayed content. The report covers the current
 short study and two-case long-video study. Earlier source archives remain
 preserved; `CS689Zhengzhong_native_evidence_20261206.zip` remains the optional
 native-data companion. The caption refresh receipt is
-`caption_revision_20261208.json`; the preceding report-scope refresh is documented
+`table_caption_revision_20261208.json`; the preceding report-scope refresh is documented
 in `report_refresh_20261208.md`.
 
 ## What the source ZIP contains
@@ -50,9 +50,9 @@ python -B scripts/package_final_submission.py \
 python -B scripts/package_final_submission.py \
   --include-manifest docs/final_submission/source_additions_20261208.json \
   --external-root results=/absolute/path/to/project/results \
-  --output /path/to/delivery/CS689Zhengzhong_source_20261208_captions.zip
+  --output /path/to/delivery/CS689Zhengzhong_source_20261208_table_captions.zip
 python -B scripts/package_final_submission.py \
-  --verify /path/to/delivery/CS689Zhengzhong_source_20261208_captions.zip
+  --verify /path/to/delivery/CS689Zhengzhong_source_20261208_table_captions.zip
 ```
 
 An existing ZIP, partial ZIP, or sidecar is never overwritten. The adjacent
