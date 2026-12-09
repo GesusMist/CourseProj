@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "all_member_hashes": "passed",
+    "artifact_copies_verified": true,
+    "final_report_files_exact": [
+      {
+        "bytes": 27894,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/main.tex",
+        "sha256": "9d4b10beb960d35647bbd3f32faf41624cb7be27b507f9e3a37b821e9c540546"
+      },
+      {
+        "bytes": 288101,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/main.pdf",
+        "sha256": "0632276db66e2edff4e193d208b7e7391af284ea8de03e3af012ca6f78e077b5"
+      },
+      {
+        "bytes": 2794,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/review_record.json",
+        "sha256": "feb67b6b1dd5cd41f9b3dfa8fcf3e00dd7491d432d91ec3e0d2eeedf2af3c76b"
+      },
+      {
+        "bytes": 2325,
+        "exact_archive_match": true,
+        "path": "reports/final_20261206/report_manifest.json",
+        "sha256": "01978c20753eac17c94ec14919fafc5ab1ba15658f0f25f4ec2129a4f7f2f81f"
+      }
+    ],
+    "independent_zip_integrity": "passed",
+    "path_and_symlink_checks": "passed",
+    "production_source_digest_unchanged": "2e2d19b38351085af0016afdc62400c95bc877c857a0d36b31fbd9b91f658715"
+  },
+  "created_utc": "2026-12-09T05:10:15.475720+00:00",
+  "date": "2026-12-08",
+  "export_directory": "/scratch/user/shig/cs689_causal_guidance/exports/final_20261208_captions",
+  "included_in_source_archive": false,
+  "kind": "Caption-only report and source archive refresh",
+  "manifest_sha256": "d7615a6aab2a34ddd0a7b98b262a1ffdfbc8c03a6ff7f622ea5a425c4f86dac1",
+  "not_rerun": [
+    "CPU test suites",
+    "native analyses",
+    "extracted report rebuild"
+  ],
+  "post_archive_receipt": true,
+  "previous_archives_preserved": true,
+  "report_pdf": {
+    "pages": 8,
+    "path": "reports/final_20261206/main.pdf",
+    "sha256": "0632276db66e2edff4e193d208b7e7391af284ea8de03e3af012ca6f78e077b5"
+  },
+  "sidecars": [
+    {
+      "bytes": 577,
+      "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261208_captions.zip.integrity.json",
+      "sha256": "e1aaedbd14096f2e5e2154828f666dab2526dcbdb63ddf4c57fa999af0398c06"
+    },
+    {
+      "bytes": 111,
+      "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261208_captions.zip.sha256",
+      "sha256": "1c5d7c6e1a680e51e143b8973512d1dd8852c46f8f0203382bc5bc9f878e6659"
+    }
+  ],
+  "source_archive": {
+    "bytes": 35330028,
+    "path": "/home/shig/CS689Zhengzhong/artifacts/CS689Zhengzhong_source_20261208_captions.zip",
+    "sha256": "d6bb5a4e3f493fe511499f3f2cac90211f7f133f65a44f0d0f1a7dee3c1c2371"
+  },
+  "status": "passed",
+  "validation_scope": "Same validated packager and production source; root rebuilt and reviewed the caption-only report. This receipt verifies the new archive and exact finalized report bytes without repeating unrelated suites."
+}

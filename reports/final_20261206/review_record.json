@@ -1,7 +1,7 @@
 {
   "client_date": "2026-12-08",
-  "kind": "assistant scientific and page-by-page visual review",
-  "pdf_sha256": "78c019310444bd8d81b83c19260ad6eccb5790c0ecab97a65c66baada45397f8",
+  "kind": "assistant caption and layout review; prior numerical review retained",
+  "pdf_sha256": "0632276db66e2edff4e193d208b7e7391af284ea8de03e3af012ca6f78e077b5",
   "pages": 8,
   "status": "passed",
   "human_review": "unreviewed",
@@ -22,31 +22,39 @@
   },
   "visual_review": {
     "pages_reviewed": [
-      1,
-      2,
-      3,
       4,
       5,
       6,
-      7,
+      7
+    ],
+    "unchanged_pages_from_prior_review": [
+      1,
+      2,
+      3,
       8
     ],
-    "result": "No clipping, overlapping text, missing glyphs, or illegible tables/figures found. Locality equations fit their columns.",
-    "reviewers": "root pages 1–4; delegated assistant pages 5–8; no human rating"
+    "result": "Revised captions accurately describe the plots and fit without clipping or overlap. Reflowed text and tables remain readable.",
+    "reviewers": "root; delegated assistant additionally checked pages 6–7 before final column wording refinement; no human rating"
   },
   "rendered_page_sha256": {
     "page-1.png": "8a59690cfad30368d4031bd06ad3b599a2f6a98de01df15267dd93a31acfa49d",
     "page-2.png": "849ac89ae71fb8ff56da0afb98a9e601250e66968ef11a6e50bcabad83503044",
     "page-3.png": "41a48326307cf7321af15f7e387bf1affc64503526aac808637cdb30fb4c88d7",
-    "page-4.png": "d9310cb1f80b533413a74c0b197b06c175fda9a5f6422dfdcf7290d6176a6211",
-    "page-5.png": "840ba565492a170cda81efbc05d3bd75e4736ff17f7ca6e1f019ecefe28c8ebc",
-    "page-6.png": "87a369fbd2a2b43102f40e987b379fa3b49dc942ca00632265362846aaabf0c5",
-    "page-7.png": "cda554c073903989fff43b999d4358822df61eaf2b93b53886924362f0ba59b3",
+    "page-4.png": "4bef26ce88c65e5d6d050f26637de3aac9e10b7102d99e592bbf0adf841bf633",
+    "page-5.png": "bfc79e2e024108d9e13a98cdb8eef3a265c951766114932a931526dac74630a1",
+    "page-6.png": "99b600805f8c8848cab1d2017b59701b53462a77342d6102e3d212996ba5b7a7",
+    "page-7.png": "63b5ae47443a909fa2117e0ef80ec03803ba55e3cffd7b3424989023b0523520",
     "page-8.png": "d65be76feefbfcfa5c13b4c617eb4862cf3c9fdbcbe2d39bfedc222fa021c858"
   },
   "remaining_author_work": [
     "Review scientific wording and full report",
     "Confirm course AI-use and submission requirements",
     "Approve and submit the coursework"
-  ]
+  ],
+  "caption_review": {
+    "status": "passed",
+    "scope": "Both figure captions describe plotted metrics, axes/panels, and sampling methods; sample counts and processing details removed from captions.",
+    "figures_tables_claims_and_evidence_pins_unchanged": true,
+    "prior_reviewed_pdf_sha256": "78c019310444bd8d81b83c19260ad6eccb5790c0ecab97a65c66baada45397f8"
+  }
 }

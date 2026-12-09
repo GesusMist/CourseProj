@@ -4,11 +4,11 @@
   "files": [
     {
       "path": "main.pdf",
-      "sha256": "78c019310444bd8d81b83c19260ad6eccb5790c0ecab97a65c66baada45397f8"
+      "sha256": "0632276db66e2edff4e193d208b7e7391af284ea8de03e3af012ca6f78e077b5"
     },
     {
       "path": "main.tex",
-      "sha256": "1ed2164cb90a82ab86f145ad332f0e7ddb9ddd0038d9f12853ccf776fdaea0c9"
+      "sha256": "9d4b10beb960d35647bbd3f32faf41624cb7be27b507f9e3a37b821e9c540546"
     },
     {
       "path": "references.bib",

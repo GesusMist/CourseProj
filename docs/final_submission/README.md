@@ -5,11 +5,14 @@ The final report is prepared separately under `reports/final_20261206/`. The
 November 1 report under `reports/milestone2/` remains a historical snapshot.
 Creating an archive does not submit coursework or upload files.
 
-The December 8 delivery refresh contains the revised report covering the current
-short study and two-case long-video study. Its source/report archive is
-`CS689Zhengzhong_source_20261208.zip`. The December 6 source archive and numerical
-evidence archive remain preserved; the latter is still the optional native-data
-companion. See `report_refresh_20261208.md` for the refresh scope and validation.
+The latest source/report archive is
+`CS689Zhengzhong_source_20261208_captions.zip`. It includes the revised figure
+captions describing the plots' visual content. The report covers the current
+short study and two-case long-video study. Earlier source archives remain
+preserved; `CS689Zhengzhong_native_evidence_20261206.zip` remains the optional
+native-data companion. The caption refresh receipt is
+`caption_revision_20261208.json`; the preceding report-scope refresh is documented
+in `report_refresh_20261208.md`.
 
 ## What the source ZIP contains
 
@@ -47,9 +50,9 @@ python -B scripts/package_final_submission.py \
 python -B scripts/package_final_submission.py \
   --include-manifest docs/final_submission/source_additions_20261208.json \
   --external-root results=/absolute/path/to/project/results \
-  --output /path/to/delivery/CS689Zhengzhong_source_20261208.zip
+  --output /path/to/delivery/CS689Zhengzhong_source_20261208_captions.zip
 python -B scripts/package_final_submission.py \
-  --verify /path/to/delivery/CS689Zhengzhong_source_20261208.zip
+  --verify /path/to/delivery/CS689Zhengzhong_source_20261208_captions.zip
 ```
 
 An existing ZIP, partial ZIP, or sidecar is never overwritten. The adjacent

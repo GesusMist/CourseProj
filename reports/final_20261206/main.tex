@@ -340,11 +340,10 @@ branch-disagreement change varies by unit.
 \begin{figure}[t]
  \centering
  \includegraphics[width=\linewidth]{figures/short_background_tradeoff.pdf}
- \caption{Mean observed-image error and branch disagreement in the strict
- two-camera short study. Each point is a method averaged over the same six
- case/seed units. Individual contrasts are retained in the appendix.
- Lower observed-image error and lower branch disagreement are desirable on
- this selected support, but neither validates robot action accuracy.}
+ \caption{Background error versus branch disagreement for unguided
+ sampling, anchoring, full pairing, and quarter pairing. Moving left indicates
+ better preservation of the observed background; moving down indicates closer
+ agreement between the action branches.}
  \label{fig:short}
 \end{figure}
 
@@ -372,11 +371,10 @@ and branch histories differ.
 \begin{figure*}[t]
  \centering
  \includegraphics[width=\textwidth]{figures/long_background_curves.pdf}
- \caption{Observed-image error and branch disagreement along genuine saved
- continuations. Curves use native RGB arrays and the fixed user masks; the
- two inputs and seed zero provide descriptive examples. The first interval
- contains four future frames and later intervals continue from independently
- generated branch histories. Compressed review videos are not metric inputs.}
+ \caption{Evolution of background error (top row) and branch disagreement
+ (bottom row) during video continuation. Each column corresponds to an input, with
+ colored curves comparing unguided sampling, anchoring, full pairing, and
+ quarter pairing. The horizontal axis is prediction time.}
  \label{fig:long}
 \end{figure*}
 
