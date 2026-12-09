@@ -1,0 +1,218 @@
+{
+  "description": "Download configuration for 20 external model asset files; contains no model weights, dataset, annotations, or experimental outputs.",
+  "models": [
+    {
+      "filename": "README.md",
+      "git_blob_sha1": "147930631d124e2a8880649272479c0d746c8ad1",
+      "relative_path": "assets/yjguo--Ctrl-World/README.md",
+      "repo_id": "yjguo/Ctrl-World",
+      "revision": "8cf814693f411962dc866a2ddb5b785afd17a93a",
+      "sha256": null,
+      "size_bytes": 2317,
+      "url": "https://huggingface.co/yjguo/Ctrl-World/resolve/8cf814693f411962dc866a2ddb5b785afd17a93a/README.md?download=true"
+    },
+    {
+      "filename": "checkpoint-10000.pt",
+      "git_blob_sha1": null,
+      "relative_path": "assets/yjguo--Ctrl-World/checkpoint-10000.pt",
+      "repo_id": "yjguo/Ctrl-World",
+      "revision": "8cf814693f411962dc866a2ddb5b785afd17a93a",
+      "sha256": "ed17de48180d4e6f89fd33c53e9fb7a0196189c1a67d44c2c486a279a80ea8a8",
+      "size_bytes": 9281040326,
+      "url": "https://huggingface.co/yjguo/Ctrl-World/resolve/8cf814693f411962dc866a2ddb5b785afd17a93a/checkpoint-10000.pt?download=true"
+    },
+    {
+      "filename": "README.md",
+      "git_blob_sha1": "8522e1fe72cb2372ff825dad901ccd718ce45d6b",
+      "relative_path": "assets/openai--clip-vit-base-patch32/README.md",
+      "repo_id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "sha256": null,
+      "size_bytes": 7942,
+      "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/README.md?download=true"
+    },
+    {
+      "filename": "config.json",
+      "git_blob_sha1": "a2a88b96561196777ca173b15309ea859f4d2ce0",
+      "relative_path": "assets/openai--clip-vit-base-patch32/config.json",
+      "repo_id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "sha256": null,
+      "size_bytes": 4186,
+      "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json?download=true"
+    },
+    {
+      "filename": "merges.txt",
+      "git_blob_sha1": "bbfec752c9a675946c6dce106def6f35c882dcc2",
+      "relative_path": "assets/openai--clip-vit-base-patch32/merges.txt",
+      "repo_id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "sha256": null,
+      "size_bytes": 524657,
+      "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/merges.txt?download=true"
+    },
+    {
+      "filename": "pytorch_model.bin",
+      "git_blob_sha1": null,
+      "relative_path": "assets/openai--clip-vit-base-patch32/pytorch_model.bin",
+      "repo_id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+      "size_bytes": 605247071,
+      "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/pytorch_model.bin?download=true"
+    },
+    {
+      "filename": "special_tokens_map.json",
+      "git_blob_sha1": "9bfb42aa97dcd61e89f279ccaee988bccb4fabae",
+      "relative_path": "assets/openai--clip-vit-base-patch32/special_tokens_map.json",
+      "repo_id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "sha256": null,
+      "size_bytes": 389,
+      "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/special_tokens_map.json?download=true"
+    },
+    {
+      "filename": "tokenizer_config.json",
+      "git_blob_sha1": "4fdaf6842dd5a725b940c92b6b692490ce59d548",
+      "relative_path": "assets/openai--clip-vit-base-patch32/tokenizer_config.json",
+      "repo_id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "sha256": null,
+      "size_bytes": 592,
+      "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json?download=true"
+    },
+    {
+      "filename": "vocab.json",
+      "git_blob_sha1": "182766ce89b439768edadda342519f33802f5364",
+      "relative_path": "assets/openai--clip-vit-base-patch32/vocab.json",
+      "repo_id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "sha256": null,
+      "size_bytes": 862328,
+      "url": "https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/vocab.json?download=true"
+    },
+    {
+      "filename": "LICENSE.md",
+      "git_blob_sha1": "1d9ce2ee1067327543544de197291726e4fc57a4",
+      "relative_path": "assets/stabilityai--stable-video-diffusion-img2vid/LICENSE.md",
+      "repo_id": "stabilityai/stable-video-diffusion-img2vid",
+      "revision": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+      "sha256": null,
+      "size_bytes": 11852,
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/resolve/9cf024d5bfa8f56622af86c884f26a52f6676f2e/LICENSE.md?download=true"
+    },
+    {
+      "filename": "README.md",
+      "git_blob_sha1": "649c833d063095962389b9949b5946b2e150f4df",
+      "relative_path": "assets/stabilityai--stable-video-diffusion-img2vid/README.md",
+      "repo_id": "stabilityai/stable-video-diffusion-img2vid",
+      "revision": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+      "sha256": null,
+      "size_bytes": 7704,
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/resolve/9cf024d5bfa8f56622af86c884f26a52f6676f2e/README.md?download=true"
+    },
+    {
+      "filename": "feature_extractor/preprocessor_config.json",
+      "git_blob_sha1": "0d9d33b883843d1b370da781f3943051067e1b2c",
+      "relative_path": "assets/stabilityai--stable-video-diffusion-img2vid/feature_extractor/preprocessor_config.json",
+      "repo_id": "stabilityai/stable-video-diffusion-img2vid",
+      "revision": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+      "sha256": null,
+      "size_bytes": 518,
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/resolve/9cf024d5bfa8f56622af86c884f26a52f6676f2e/feature_extractor/preprocessor_config.json?download=true"
+    },
+    {
+      "filename": "image_encoder/config.json",
+      "git_blob_sha1": "07d19bca6ac0fcdd0e7718893422dca78d8afb97",
+      "relative_path": "assets/stabilityai--stable-video-diffusion-img2vid/image_encoder/config.json",
+      "repo_id": "stabilityai/stable-video-diffusion-img2vid",
+      "revision": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+      "sha256": null,
+      "size_bytes": 687,
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/resolve/9cf024d5bfa8f56622af86c884f26a52f6676f2e/image_encoder/config.json?download=true"
+    },
+    {
+      "filename": "image_encoder/model.safetensors",
+      "git_blob_sha1": null,
+      "relative_path": "assets/stabilityai--stable-video-diffusion-img2vid/image_encoder/model.safetensors",
+      "repo_id": "stabilityai/stable-video-diffusion-img2vid",
+      "revision": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+      "sha256": "ed1e5af7b4042ca30ec29999a4a5cfcac90b7fb610fd05ace834f2dcbb763eab",
+      "size_bytes": 2528371296,
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/resolve/9cf024d5bfa8f56622af86c884f26a52f6676f2e/image_encoder/model.safetensors?download=true"
+    },
+    {
+      "filename": "model_index.json",
+      "git_blob_sha1": "fa759849962ccb2e3212e1345ac9b277c4cf293a",
+      "relative_path": "assets/stabilityai--stable-video-diffusion-img2vid/model_index.json",
+      "repo_id": "stabilityai/stable-video-diffusion-img2vid",
+      "revision": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+      "sha256": null,
+      "size_bytes": 498,
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/resolve/9cf024d5bfa8f56622af86c884f26a52f6676f2e/model_index.json?download=true"
+    },
+    {
+      "filename": "scheduler/scheduler_config.json",
+      "git_blob_sha1": "05ea60ddb0d95607f9306e020e4ea355664d0275",
+      "relative_path": "assets/stabilityai--stable-video-diffusion-img2vid/scheduler/scheduler_config.json",
+      "repo_id": "stabilityai/stable-video-diffusion-img2vid",
+      "revision": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+      "sha256": null,
+      "size_bytes": 533,
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/resolve/9cf024d5bfa8f56622af86c884f26a52f6676f2e/scheduler/scheduler_config.json?download=true"
+    },
+    {
+      "filename": "unet/config.json",
+      "git_blob_sha1": "0cba67bfd87937e6176567552f21a04ebc02a0e8",
+      "relative_path": "assets/stabilityai--stable-video-diffusion-img2vid/unet/config.json",
+      "repo_id": "stabilityai/stable-video-diffusion-img2vid",
+      "revision": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+      "sha256": null,
+      "size_bytes": 986,
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/resolve/9cf024d5bfa8f56622af86c884f26a52f6676f2e/unet/config.json?download=true"
+    },
+    {
+      "filename": "unet/diffusion_pytorch_model.safetensors",
+      "git_blob_sha1": null,
+      "relative_path": "assets/stabilityai--stable-video-diffusion-img2vid/unet/diffusion_pytorch_model.safetensors",
+      "repo_id": "stabilityai/stable-video-diffusion-img2vid",
+      "revision": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+      "sha256": "98c5e6b99df6bef015b2681c0f8ab9d4c807b733be46c067d6c9966101698f58",
+      "size_bytes": 6098682464,
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/resolve/9cf024d5bfa8f56622af86c884f26a52f6676f2e/unet/diffusion_pytorch_model.safetensors?download=true"
+    },
+    {
+      "filename": "vae/config.json",
+      "git_blob_sha1": "c5e0302836e1f0e3cb95beea3e3d8330d16c49b9",
+      "relative_path": "assets/stabilityai--stable-video-diffusion-img2vid/vae/config.json",
+      "repo_id": "stabilityai/stable-video-diffusion-img2vid",
+      "revision": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+      "sha256": null,
+      "size_bytes": 609,
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/resolve/9cf024d5bfa8f56622af86c884f26a52f6676f2e/vae/config.json?download=true"
+    },
+    {
+      "filename": "vae/diffusion_pytorch_model.safetensors",
+      "git_blob_sha1": null,
+      "relative_path": "assets/stabilityai--stable-video-diffusion-img2vid/vae/diffusion_pytorch_model.safetensors",
+      "repo_id": "stabilityai/stable-video-diffusion-img2vid",
+      "revision": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+      "sha256": "9975042d7bee021bd53a72b1af14c8627d624f6547ec9abe661b68b962b88c49",
+      "size_bytes": 391017740,
+      "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/resolve/9cf024d5bfa8f56622af86c884f26a52f6676f2e/vae/diffusion_pytorch_model.safetensors?download=true"
+    }
+  ],
+  "references": {
+    "clip_license": "https://github.com/openai/CLIP/blob/main/LICENSE",
+    "dataset_conversion": "https://huggingface.co/datasets/cadene/droid_1.0.1",
+    "dataset_project": "https://droid-dataset.github.io/",
+    "svd_license": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/blob/9cf024d5bfa8f56622af86c884f26a52f6676f2e/LICENSE.md"
+  },
+  "schema_version": 1,
+  "upstream": {
+    "example_data_path": "dataset_example/droid_subset",
+    "license_url": "https://github.com/Robert-gyj/Ctrl-World/blob/99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d/LICENSE.txt",
+    "repo_url": "https://github.com/Robert-gyj/Ctrl-World",
+    "revision": "99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d"
+  }
+}

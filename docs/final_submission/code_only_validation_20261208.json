@@ -1,0 +1,568 @@
+{
+  "status": "passed",
+  "client_date": "2026-12-08",
+  "kind": "code_only_submission",
+  "included_in_zip": false,
+  "archive": {
+    "path": "artifacts/CS689Zhengzhong_code_only_20261208.zip",
+    "bytes": 326218,
+    "sha256": "46b551e1f64177bdf5c18a28011a27c10e266e8b47319ef680cac147f560adc4",
+    "file_count": 103,
+    "all_members_utf8_text": true
+  },
+  "readme": {
+    "source": "submission/README.md",
+    "sha256": "a412077a94faed02fd1d47ad230c6d7f3268fbeb38562875ed0ca43be43c9b17",
+    "scope": "Environment, dependencies, external model/data references, mask format, usage commands, and tests. No experiment seed choices, sample counts, or exact-mask download instructions."
+  },
+  "contents_policy": {
+    "include": [
+      "source code",
+      "public YAML configuration",
+      "dependency definitions",
+      "synthetic tests",
+      "README"
+    ],
+    "exclude": [
+      "results",
+      "intermediate results",
+      "reports",
+      "datasets",
+      "annotation payloads",
+      "model weights",
+      "checkpoints",
+      "logs",
+      "environments",
+      "private local configuration"
+    ]
+  },
+  "validation": {
+    "fresh_extraction": "/tmp/cs689-code-only-extracted-y0c7tlf2/CS689Zhengzhong_code",
+    "sealed_zip_identical_to_tested_zip": true,
+    "core_tests_passed": 34,
+    "submission_helper_tests_passed": 26,
+    "tests_skipped": 0,
+    "independent_packaging_policy_checks_passed": 11,
+    "independent_final_zip_audit": "passed",
+    "real_video_dependency_smoke": "passed; no source/library code changed",
+    "model_download_plan": "passed without download or directory creation",
+    "gpu_experiments_rerun": false
+  },
+  "files": [
+    {
+      "path": "CS689Zhengzhong_code/README.md",
+      "bytes": 7353,
+      "sha256": "a412077a94faed02fd1d47ad230c6d7f3268fbeb38562875ed0ca43be43c9b17"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/final/wrapup_mask_bridge_20261206.yaml",
+      "bytes": 1184,
+      "sha256": "760234e1da5b0ad1eef06f0d6b2060e60c6770fe242f1296048dbc76d8f9bbb1"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/local.example.yaml",
+      "bytes": 283,
+      "sha256": "13dfe8b88fc1d471ee62dde02065228aa51bc4d6065cf5cf54a7ef146694f618"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/methods/anchor_only.yaml",
+      "bytes": 175,
+      "sha256": "f959bc7d4e2fe1f3955204c61c9bc6dfd22ba776fee3d0f5bdaa60610c7730fa"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/methods/full.yaml",
+      "bytes": 167,
+      "sha256": "8cac02d1cf2da9d91518eb0b9280023770fc28b31b9c4cb6b5133726047f1923"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/methods/independent.yaml",
+      "bytes": 168,
+      "sha256": "c7ff80b529a5c71ef6d9801a1a5bf99966b3f6c02c6f17850ded6ad441919eda"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/methods/native.yaml",
+      "bytes": 170,
+      "sha256": "2b2c66c381fa56929df8b49a50e49be4fdf43bb40cf38205463de9be3fc5d3ef"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/methods/paired_locality.yaml",
+      "bytes": 168,
+      "sha256": "5e568b3087b51e2be1f694466321f4d248a40e625710e96208708f3a0d4644ac"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/baseline_repeat.yaml",
+      "bytes": 639,
+      "sha256": "783a8cb288ee4f097df4ce0cdd6029ef80583929a44142222ef43cfc3e926bf5"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/gradient_modes_20261129.yaml",
+      "bytes": 1202,
+      "sha256": "41153aec063ba675a77272c59061f4fb9e7455bb6c68bf8e5ba594dfdf00d0b0"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/guidance_diagnostic.yaml",
+      "bytes": 458,
+      "sha256": "8c22c2d48cca1e007fc921af0dd5caa1c19a53d6f5e6ea81c7639497bd73bf7c"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/guidance_diagnostic_strict.yaml",
+      "bytes": 807,
+      "sha256": "19bc8ec5c4aeed093839e33e6ba4b06ea221dcd1f553b67490f0f7b2d5a289ed"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/guidance_diagnostic_strict_process_repeat_20261128.yaml",
+      "bytes": 1331,
+      "sha256": "01c47dec8f7c05118be50578138c9e0f9b4a603aa4dde725dc60ac98963aa211"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/guidance_diagnostic_strict_retry_20261128.yaml",
+      "bytes": 1087,
+      "sha256": "5f05d38ece0595a6b72921152803b1d73d76ef1c90a31545d3c806865a87b9f9"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/guidance_smoke.yaml",
+      "bytes": 367,
+      "sha256": "148b0519f2626283a4292e1158cf09413fe73dcbf212dd18ae73f3f686aec364"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/initial_snapshot_expansion.yaml",
+      "bytes": 563,
+      "sha256": "8eb40b17dc3bdb9737dd807bf84fbac06d46806615fe0cad0798ae8e3c204362"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/late_step_ablation.yaml",
+      "bytes": 666,
+      "sha256": "a42dc43f63acf5279a1b7f50e6daae6d7c90a4c4f0f8f6e8b3e14f9172ab7cbb"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/locality_matrix.yaml",
+      "bytes": 445,
+      "sha256": "1d1226fe641150783bc9694a0bc795fa8873a6c358fe1e8203c8f88a8f44e91b"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/long_rollout_20261130.yaml",
+      "bytes": 837,
+      "sha256": "6357c1fd07938eced4fe1497a642505abc518cfd05b1365969e6886929966bfd"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/native_smoke.yaml",
+      "bytes": 577,
+      "sha256": "762a8e5789d2172a9e7a2e9a378c65003e1712ac6eb806168611ba6ae12c155a"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/paired_diagnostic.yaml",
+      "bytes": 732,
+      "sha256": "5f50d68e8e233d4f19a864fa781829a1bf38a75fb2c36e89e429e1fd667d1ee9"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/pilot.yaml",
+      "bytes": 445,
+      "sha256": "1d1226fe641150783bc9694a0bc795fa8873a6c358fe1e8203c8f88a8f44e91b"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/precision_diagnostic_20261128.yaml",
+      "bytes": 829,
+      "sha256": "352cb373b6dfa52c6789a4322ab9b4fc5fcdb7370ab5103626ae1e6dcc8a5735"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/recorded_expansion.yaml",
+      "bytes": 601,
+      "sha256": "20afe71c1adc1066b867381c5849b95fcb03f3f9eacc4dd3b422fa8d2322d8b8"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/recorded_expansion_retry.yaml",
+      "bytes": 778,
+      "sha256": "1e54b6d382e3da74f8760227661b5ae5b27d7757288527b0bf852a9c384dd0df"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/strength_half.yaml",
+      "bytes": 548,
+      "sha256": "de370e3f05843e02d2161b636838bf1d4b0e384fbeda5226aacab7e67a3da711"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/strength_quarter.yaml",
+      "bytes": 549,
+      "sha256": "ef91e98c33619d249f149fbdb71a4599bc4ebee96abe6333033babcd6a32e70a"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/strict_process_repeat_20261128.yaml",
+      "bytes": 1045,
+      "sha256": "c19486f2a205d10e52c7488ba512bb48b983106474b52868e7a98d5019134c2f"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/strict_sentinel_20261128.yaml",
+      "bytes": 1033,
+      "sha256": "fa008bb8fd145e0f360354e5d2d6ecc169f3b587e672ec4da30aee13fefbca2f"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/strict_weight_baseline_20261128.yaml",
+      "bytes": 1084,
+      "sha256": "927993a289adc48a5736d34613546f8717a1b8605195b592ea093ed8080d1e97"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/strict_weight_quarter_20261128.yaml",
+      "bytes": 1067,
+      "sha256": "30087aa8dd7108dc32e20744f9e9ff10ed86c5db165b7f06ccab738f6c04ed1f"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/strict_weight_zero_pair_20261128.yaml",
+      "bytes": 1070,
+      "sha256": "ae709f9bceb6ed6b9c1154b02c5397bf63860ce810fe09c930a5bce38b4fb812"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/strict_zero_pair_20261128.yaml",
+      "bytes": 1030,
+      "sha256": "6b8904309323f0d1fb1db74fda47a4dec35a1b12c59ce6e6692e8b2ac865cd2e"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/user_background_20261130.yaml",
+      "bytes": 1094,
+      "sha256": "4b5beb85ea69f3fe9e4d2834481c3b0ec370db234c58800999a83563ec5e2629"
+    },
+    {
+      "path": "CS689Zhengzhong_code/configs/milestone2/user_mask_long_video_20261130.yaml",
+      "bytes": 1074,
+      "sha256": "8e050826556058b768a64f0a35b57385df32a64fd678cf03c88e34da03dff4c3"
+    },
+    {
+      "path": "CS689Zhengzhong_code/pyproject.toml",
+      "bytes": 329,
+      "sha256": "5cd94b1dea4137aaea935a851a0d6f1d1428281352c82dcc6ba3f50ef6cf99d8"
+    },
+    {
+      "path": "CS689Zhengzhong_code/requirements-lock.txt",
+      "bytes": 1995,
+      "sha256": "73e0c5911f984f2c6544d048f37523818d929490ceff6c572c945fc2609abd86"
+    },
+    {
+      "path": "CS689Zhengzhong_code/requirements-runtime.txt",
+      "bytes": 258,
+      "sha256": "6beea486d1880440a9c7a4606a1eda48194dbe164e2ab90418a1ded8d92d4d80"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/analyze_sensitivity.py",
+      "bytes": 25368,
+      "sha256": "8056e3163f8ce1b5c89bb9d9b326589cdb451f8e80dbc92d498d0c413f9f406e"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/audit_factual_masks.py",
+      "bytes": 12219,
+      "sha256": "e574a468c9a66ea2b2b6cdb59ed7a1c7ec04cff8dadabb7d0b6dfc20714cddf0"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/build_case_atlas.py",
+      "bytes": 45346,
+      "sha256": "2269327383ad72dd0279107ee48fc26aa96014be52e6aff7aba09e1b6ee05d82"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/build_manifests.py",
+      "bytes": 9272,
+      "sha256": "fe6dd120c318785d2e1843aef6cb4d551d167e21ca6a6029b546dfc1c668c177"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/campaign_summary_table.py",
+      "bytes": 12512,
+      "sha256": "ce01c2b7131fb7cdb6edbe42ff7f3ec70325b4a2d5709684234157fffb561f6a"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/check_guidance_gate.py",
+      "bytes": 14872,
+      "sha256": "862c41344bad030ec37d37d6a18df6f5217674608a35e71d04b9c92e4c58dae2"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/collect_evidence.py",
+      "bytes": 12314,
+      "sha256": "d3dcc85eec42afd82f14c5c3d2be82b71c262839b0bce5a2d3d489b78e7ffc4e"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/compare_campaigns.py",
+      "bytes": 13315,
+      "sha256": "137cebd09b081612ab7bfccbaca552cd2fd768dec4fea6ee4a7a8672ef727edc"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/crosscheck_pilot_metrics.py",
+      "bytes": 12250,
+      "sha256": "578cf8c49e169f68057ecf1aeabeaf5bc395e12f780fa35b6e9090ef1c40584a"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/diagnose_gradient_modes.py",
+      "bytes": 28937,
+      "sha256": "149d2aebc0ae7ceb6385bfcca4c92fa8fb55af851497ba92622d88dd883878d1"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/diagnose_guidance.py",
+      "bytes": 35085,
+      "sha256": "8b18ade7e641c7f8c35034a719a0c57739937bcaeea19d7663590f2044739fdf"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/diagnose_precision.py",
+      "bytes": 31308,
+      "sha256": "5cc06c6482ea094cabdda91c791a796faaff019d587b5e1053d72f798ed1ddcc"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/evaluate_pilot.py",
+      "bytes": 30858,
+      "sha256": "3b3a57f18a278c461e5ac49230d2ca2d3a92af32c79ba2a15e89fb5c002ec18e"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/fetch_assets.py",
+      "bytes": 5227,
+      "sha256": "3b58aa0fb8f2e9ee5b65b94b5c549a4adcb47c2bba0a4ef2d02e375a02bf552f"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/import_review.py",
+      "bytes": 20570,
+      "sha256": "6dee73ad6066b6b487b7860b0f2dec0f063ee29dde916a32afe55591d848329a"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/make_milestone2_snapshot.py",
+      "bytes": 4558,
+      "sha256": "26cc0c54b7c1d009f0560edf5c2752033166c77ebc19f1fc137ccc39fcb7ec55"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/native_figures.py",
+      "bytes": 7727,
+      "sha256": "28caa88ba3c706f00831a778d113b6a9d5ad3c66fa864327206af1b75c46bf51"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/package_final_submission.py",
+      "bytes": 20346,
+      "sha256": "a0e8c840ca3e39228fcf60edf1beb4e5f92fa52ed19a951853a09448fbb644ba"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/paired_figures.py",
+      "bytes": 7191,
+      "sha256": "8c5b7e97952eee0da8ebd63694ec5ca1a00d9ce8f58645dc14c25a4eda15d99f"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/pilot_figures.py",
+      "bytes": 18046,
+      "sha256": "803b3ec7c8c69346b257a29f5a45c5334d6e404d18403288bea5dab51ba7b546"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/prepare_expanded_cases.py",
+      "bytes": 19990,
+      "sha256": "01c29795c514540316331cdccfd439d0327d1c710a7fb70c5967fb12aed38113"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/prepare_motion_review.py",
+      "bytes": 27637,
+      "sha256": "6cc8f7b104ad6c327e600c7e25a9f71798236bf672818a6dec455b16e9d116f3"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/prepare_review.py",
+      "bytes": 27000,
+      "sha256": "314d7de755e31ef95255aa7ababfcc16c6de71ba4dd8660d5793c23817e1f69a"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/repair_decord_metadata.py",
+      "bytes": 2610,
+      "sha256": "dab6eb53a3465249811bf5fb7c9f3a3426fc17f88082e53b9cdbeba37b2e4262"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/run_final_mask_bridge.py",
+      "bytes": 26340,
+      "sha256": "584386503064ccb0d4aebf2ce69352b8bb091b4bba00ba9b71988e57bbc1c53a"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/run_long_rollout.py",
+      "bytes": 22569,
+      "sha256": "fbfb5ea7e031998f3f1fc71f53989b519b5062ef5aa993dc27255de3d31954be"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/run_pilot.py",
+      "bytes": 20903,
+      "sha256": "5f6b5f831510a35c44334d0dd6e2797a36a1f2fb3045626c26384a032a57b6cb"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/run_strict_pilot.py",
+      "bytes": 24746,
+      "sha256": "c243bcb1ef230fa85eb55b6eab6cc09ee6321b038a26fa903996b3ff15103d92"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/run_user_background_study.py",
+      "bytes": 29731,
+      "sha256": "9797f1ea748c38b1abcf902b87bcc6a125737c590d9d1e4accc5e507fb09c0f7"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/run_user_mask_long_video.py",
+      "bytes": 34756,
+      "sha256": "e3e02a53488d3b227be7846270a8b833655e13c16f75786c88a408a02f594ecf"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/submit_further_study.py",
+      "bytes": 10062,
+      "sha256": "0dde6f01d1fc5ebd2b98fa2b7f810b5dc8cf484c78b2c63334737a27f966bbc2"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/submit_guidance_diagnostic.py",
+      "bytes": 8106,
+      "sha256": "4159603fbe975d05c7edee7c41ea2e6f6f5fd46af0f1b4b89b39427c4955f359"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/submit_jobs.py",
+      "bytes": 3693,
+      "sha256": "5ac2abe8570756ad3b1ae25bb3e8a033345813811918bb89c1a35730d3fb24d7"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/submit_pilot.py",
+      "bytes": 8054,
+      "sha256": "4f2f90eb5c17c213ace2773cfe4d9871433616510f042e32338b57c79c4fd28b"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/summarize_pilot_review.py",
+      "bytes": 6917,
+      "sha256": "be48b6e23d22117851cfc093d47b130be0bf9b4b742f678cd7dc4d1e7a9ec293"
+    },
+    {
+      "path": "CS689Zhengzhong_code/scripts/validate_pilot_artifacts.py",
+      "bytes": 24819,
+      "sha256": "fd329b13e9b3d1f944c2c442a029bf915c46222aa447af05f22eaf3da32d687a"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/backbone/ctrl_world_adapter.py",
+      "bytes": 8374,
+      "sha256": "b522c46224cc7b61027bd0c65bf76435bdb0b514dff6df3efe29b712403d349a"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/cli.py",
+      "bytes": 18106,
+      "sha256": "8debae868e5a1f955b6d679218b91e7cf6ceff40ad7029cff24f2ce3141c8fbd"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/config.py",
+      "bytes": 1870,
+      "sha256": "6257dbf9b9e52aa9435c8706b68dcfba421d1c148215ff1a277b8ab8fd38ee05"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/data/actions.py",
+      "bytes": 4248,
+      "sha256": "dbf422f88509f6b07fd05f5bc4b17c0561c354b2d4becabdc359c926e8e58b27"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/data/cases.py",
+      "bytes": 6500,
+      "sha256": "b278259a20dc726f8a3bdfba59e60542e7ea7f64960364df52b7e5ba74000562"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/data/pilot_inputs.py",
+      "bytes": 11047,
+      "sha256": "9fb2c35593abbd0935aff15da62e7576a08694a53a07e455f7ae90705e17b043"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/diagnostics/__init__.py",
+      "bytes": 80,
+      "sha256": "eed126f8a0d115b3521d4a156487db544b2d4e8dce38888a4d82ebd16a204798"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/diagnostics/gradient_modes.py",
+      "bytes": 3527,
+      "sha256": "38ada462afbceec58a1fd0b382e708f8c900a09f57707f17735543e56931c3e9"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/diagnostics/guidance.py",
+      "bytes": 7482,
+      "sha256": "40e4c67a5dae00650f7e35f247bd6296c3a439b5b03e680e938860a5e01a1c1e"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/diagnostics/precision.py",
+      "bytes": 7553,
+      "sha256": "7c8db151f52f73b9e822048f82033212bed7ddf76b237aba1658475a4cbab7b8"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/measurements/losses.py",
+      "bytes": 4451,
+      "sha256": "c69a03719b1022ee3fb3ffe9fa3b59b3834262580eb9e0ac3268b2752e3cb5bf"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/measurements/masks.py",
+      "bytes": 1239,
+      "sha256": "96d4896ba841bb2130cc1417bc4e9b67b771c3513956cab93ad95b170ff20b5c"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/measurements/metrics.py",
+      "bytes": 5029,
+      "sha256": "d98666f3f6b4005151c69e5d046c4e475f6310ebc2ab6a95027485b6818a1cc1"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/sampling/decode_layout.py",
+      "bytes": 1909,
+      "sha256": "d8ba9e4e20092630e0a1a937455ecc9a4c739c2ce0af3aa5f5293eaad08955ab"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/sampling/guided.py",
+      "bytes": 19611,
+      "sha256": "a0726618fd15ec0c4ceb68a3a5199a01743d3313407d7622c5676f17e149da10"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/sampling/long_rollout.py",
+      "bytes": 9862,
+      "sha256": "4070eb3115881f5acca7d73e34b82e95fae86f61d5f290b699b1646c1d2e8a55"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/sampling/native.py",
+      "bytes": 13859,
+      "sha256": "a3f8175591d63207d57f525f503710b7217eaa358b54a1e761968a3820c9c79c"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/sampling/paired.py",
+      "bytes": 27849,
+      "sha256": "c00fa3cc2df5d532b971e12c4165afbaa726f1e4289057fd6f0335cdb7ec4e82"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/sampling/scheduler_adapter.py",
+      "bytes": 1779,
+      "sha256": "cfac5a2fe573362d4b342acc20c56bf181d398dfd5655278f7a43aaead31c91b"
+    },
+    {
+      "path": "CS689Zhengzhong_code/src/causal_guidance/utils/provenance.py",
+      "bytes": 835,
+      "sha256": "210537953e34988b00d171fb743c23a497524224e5aacb9cd5cb6bcf7f34b0e3"
+    },
+    {
+      "path": "CS689Zhengzhong_code/submission/dependencies.json",
+      "bytes": 11756,
+      "sha256": "8a18345105bbacd068af3fbfdb8e95f9544162854c72055fde5dd73a9e3918fc"
+    },
+    {
+      "path": "CS689Zhengzhong_code/submission/fetch_dependencies.py",
+      "bytes": 8536,
+      "sha256": "24065602c1dbddb1c942f22acf31a1f37e0fd426825e3c4d808c3dfeab061205"
+    },
+    {
+      "path": "CS689Zhengzhong_code/submission/package_code.py",
+      "bytes": 7915,
+      "sha256": "78de8960b00a2ec4a3900c9567e803509de198ae01cc05591f54397a1c860f99"
+    },
+    {
+      "path": "CS689Zhengzhong_code/submission/repair_decord.py",
+      "bytes": 2083,
+      "sha256": "c4ade1f9b9094b190c5908691c1b32231775074029addf974c2754f5faa46044"
+    },
+    {
+      "path": "CS689Zhengzhong_code/submission/reproduce.py",
+      "bytes": 24233,
+      "sha256": "3c620c6d95a16445097dadd6c36e3d9fc4e13565afd32ba200425405bb3de416"
+    },
+    {
+      "path": "CS689Zhengzhong_code/submission/test_dependencies.py",
+      "bytes": 8468,
+      "sha256": "6e5f10b8b2aac431834687524ab1c1735e59868252458b633d6ab60e14e8c6b3"
+    },
+    {
+      "path": "CS689Zhengzhong_code/submission/test_reproduce.py",
+      "bytes": 8848,
+      "sha256": "d5e08474cd61629b8133a2adc99a96a48499f0a7c6bd165b2c4f535424b0b809"
+    },
+    {
+      "path": "CS689Zhengzhong_code/tests/unit/test_cpu_foundations.py",
+      "bytes": 13192,
+      "sha256": "3291293c509028a0490fa784bc35a4c18eac9490046eb4b3335cff787e5a7d48"
+    },
+    {
+      "path": "CS689Zhengzhong_code/tests/unit/test_guided.py",
+      "bytes": 9648,
+      "sha256": "8e52a27313d61566e67bce37dfba63d810a3e0c5306293de66f048a453ce9eeb"
+    }
+  ]
+}
