@@ -95,6 +95,18 @@ scratch data are retained; only the new ZIP is placed at the scratch destination
 The original linked results directory is
 `/scratch/user/shig/cs689_causal_guidance/results`; linked older bundles live
 under `/scratch/user/shig/cs689_causal_guidance/exports`.
+Original link map (materialized in the recovery ZIP):
+
+| Repository path | Original target |
+|---|---|
+| `artifacts/CS689Zhengzhong_20261128.json` | `/scratch/user/shig/cs689_causal_guidance/exports/CS689Zhengzhong_20261128.json` |
+| `artifacts/CS689Zhengzhong_20261128.zip` | `/scratch/user/shig/cs689_causal_guidance/exports/CS689Zhengzhong_20261128.zip` |
+| `artifacts/CS689Zhengzhong_20261128.zip.sha256` | `/scratch/user/shig/cs689_causal_guidance/exports/CS689Zhengzhong_20261128.zip.sha256` |
+| `artifacts/CS689Zhengzhong_further_study_20261128.zip` | `/scratch/user/shig/cs689_causal_guidance/exports/CS689Zhengzhong_further_study_20261128.zip` |
+| `artifacts/CS689Zhengzhong_research_update_20261129.zip` | `/scratch/user/shig/cs689_causal_guidance/exports/CS689Zhengzhong_research_update_20261129.zip` |
+| `artifacts/CS689Zhengzhong_study_update_20261128.zip` | `/scratch/user/shig/cs689_causal_guidance/exports/CS689Zhengzhong_study_update_20261128.zip` |
+| `results` | `/scratch/user/shig/cs689_causal_guidance/results` |
+
 Model assets and the installed environment live outside the project folder,
 under `/scratch/user/shig/cs689_causal_guidance/assets` and
 `/scratch/user/shig/cs689_causal_guidance/env`; they are not copied into the
